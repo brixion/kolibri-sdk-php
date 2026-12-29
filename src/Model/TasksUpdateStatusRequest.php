@@ -301,9 +301,6 @@ class TasksUpdateStatusRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -328,11 +325,7 @@ class TasksUpdateStatusRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTaskId($task_id)
     {
-        if (is_null($task_id)) {
-            throw new \InvalidArgumentException('non-nullable task_id cannot be null');
-        }
-
-        if ((mb_strlen($task_id) < 1)) {
+        if ($task_id !== null && (mb_strlen($task_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $task_id when calling TasksUpdateStatusRequest., must be bigger than or equal to 1.');
         }
 

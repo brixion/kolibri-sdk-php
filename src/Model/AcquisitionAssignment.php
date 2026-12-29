@@ -634,9 +634,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setAssignmentPhase($assignment_phase)
     {
-        if (is_null($assignment_phase)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phase cannot be null');
-        }
         $this->container['assignment_phase'] = $assignment_phase;
 
         return $this;
@@ -661,9 +658,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setCommissionGross($commission_gross)
     {
-        if (is_null($commission_gross)) {
-            throw new \InvalidArgumentException('non-nullable commission_gross cannot be null');
-        }
         $this->container['commission_gross'] = $commission_gross;
 
         return $this;
@@ -688,9 +682,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setCommissionPercent($commission_percent)
     {
-        if (is_null($commission_percent)) {
-            throw new \InvalidArgumentException('non-nullable commission_percent cannot be null');
-        }
         $this->container['commission_percent'] = $commission_percent;
 
         return $this;
@@ -715,9 +706,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setCommissionGrossRent($commission_gross_rent)
     {
-        if (is_null($commission_gross_rent)) {
-            throw new \InvalidArgumentException('non-nullable commission_gross_rent cannot be null');
-        }
         $this->container['commission_gross_rent'] = $commission_gross_rent;
 
         return $this;
@@ -742,9 +730,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setCommissionPercentRent($commission_percent_rent)
     {
-        if (is_null($commission_percent_rent)) {
-            throw new \InvalidArgumentException('non-nullable commission_percent_rent cannot be null');
-        }
         $this->container['commission_percent_rent'] = $commission_percent_rent;
 
         return $this;
@@ -769,9 +754,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -796,9 +778,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -823,9 +802,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -850,9 +826,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setIsCancelled($is_cancelled)
     {
-        if (is_null($is_cancelled)) {
-            throw new \InvalidArgumentException('non-nullable is_cancelled cannot be null');
-        }
         $this->container['is_cancelled'] = $is_cancelled;
 
         return $this;
@@ -877,9 +850,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedAcquisitionObjectAssignments($linked_acquisition_object_assignments)
     {
-        if (is_null($linked_acquisition_object_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_acquisition_object_assignments cannot be null');
-        }
         $this->container['linked_acquisition_object_assignments'] = $linked_acquisition_object_assignments;
 
         return $this;
@@ -904,9 +874,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -931,9 +898,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedAppraisers($linked_appraisers)
     {
-        if (is_null($linked_appraisers)) {
-            throw new \InvalidArgumentException('non-nullable linked_appraisers cannot be null');
-        }
         $this->container['linked_appraisers'] = $linked_appraisers;
 
         return $this;
@@ -958,9 +922,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedClients($linked_clients)
     {
-        if (is_null($linked_clients)) {
-            throw new \InvalidArgumentException('non-nullable linked_clients cannot be null');
-        }
         $this->container['linked_clients'] = $linked_clients;
 
         return $this;
@@ -985,9 +946,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -1012,9 +970,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedFinancialAdvisors($linked_financial_advisors)
     {
-        if (is_null($linked_financial_advisors)) {
-            throw new \InvalidArgumentException('non-nullable linked_financial_advisors cannot be null');
-        }
         $this->container['linked_financial_advisors'] = $linked_financial_advisors;
 
         return $this;
@@ -1039,9 +994,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedFolderTree($linked_folder_tree)
     {
-        if (is_null($linked_folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable linked_folder_tree cannot be null');
-        }
         $this->container['linked_folder_tree'] = $linked_folder_tree;
 
         return $this;
@@ -1066,9 +1018,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedInspectors($linked_inspectors)
     {
-        if (is_null($linked_inspectors)) {
-            throw new \InvalidArgumentException('non-nullable linked_inspectors cannot be null');
-        }
         $this->container['linked_inspectors'] = $linked_inspectors;
 
         return $this;
@@ -1093,9 +1042,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedNotaries($linked_notaries)
     {
-        if (is_null($linked_notaries)) {
-            throw new \InvalidArgumentException('non-nullable linked_notaries cannot be null');
-        }
         $this->container['linked_notaries'] = $linked_notaries;
 
         return $this;
@@ -1120,9 +1066,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedOccupants($linked_occupants)
     {
-        if (is_null($linked_occupants)) {
-            throw new \InvalidArgumentException('non-nullable linked_occupants cannot be null');
-        }
         $this->container['linked_occupants'] = $linked_occupants;
 
         return $this;
@@ -1147,9 +1090,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedOfferingAgencies($linked_offering_agencies)
     {
-        if (is_null($linked_offering_agencies)) {
-            throw new \InvalidArgumentException('non-nullable linked_offering_agencies cannot be null');
-        }
         $this->container['linked_offering_agencies'] = $linked_offering_agencies;
 
         return $this;
@@ -1174,9 +1114,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedOffice($linked_office)
     {
-        if (is_null($linked_office)) {
-            throw new \InvalidArgumentException('non-nullable linked_office cannot be null');
-        }
         $this->container['linked_office'] = $linked_office;
 
         return $this;
@@ -1201,9 +1138,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedPeopleWhoOpted($linked_people_who_opted)
     {
-        if (is_null($linked_people_who_opted)) {
-            throw new \InvalidArgumentException('non-nullable linked_people_who_opted cannot be null');
-        }
         $this->container['linked_people_who_opted'] = $linked_people_who_opted;
 
         return $this;
@@ -1228,9 +1162,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedPhotographers($linked_photographers)
     {
-        if (is_null($linked_photographers)) {
-            throw new \InvalidArgumentException('non-nullable linked_photographers cannot be null');
-        }
         $this->container['linked_photographers'] = $linked_photographers;
 
         return $this;
@@ -1255,9 +1186,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedPotentials($linked_potentials)
     {
-        if (is_null($linked_potentials)) {
-            throw new \InvalidArgumentException('non-nullable linked_potentials cannot be null');
-        }
         $this->container['linked_potentials'] = $linked_potentials;
 
         return $this;
@@ -1282,9 +1210,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedProjectDevelopers($linked_project_developers)
     {
-        if (is_null($linked_project_developers)) {
-            throw new \InvalidArgumentException('non-nullable linked_project_developers cannot be null');
-        }
         $this->container['linked_project_developers'] = $linked_project_developers;
 
         return $this;
@@ -1309,9 +1234,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedPropertyManagers($linked_property_managers)
     {
-        if (is_null($linked_property_managers)) {
-            throw new \InvalidArgumentException('non-nullable linked_property_managers cannot be null');
-        }
         $this->container['linked_property_managers'] = $linked_property_managers;
 
         return $this;
@@ -1336,9 +1258,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedPurchasingBrokers($linked_purchasing_brokers)
     {
-        if (is_null($linked_purchasing_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_purchasing_brokers cannot be null');
-        }
         $this->container['linked_purchasing_brokers'] = $linked_purchasing_brokers;
 
         return $this;
@@ -1363,9 +1282,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedSearchAssignment($linked_search_assignment)
     {
-        if (is_null($linked_search_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_search_assignment cannot be null');
-        }
         $this->container['linked_search_assignment'] = $linked_search_assignment;
 
         return $this;
@@ -1390,9 +1306,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedStylists($linked_stylists)
     {
-        if (is_null($linked_stylists)) {
-            throw new \InvalidArgumentException('non-nullable linked_stylists cannot be null');
-        }
         $this->container['linked_stylists'] = $linked_stylists;
 
         return $this;
@@ -1417,9 +1330,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedVendors($linked_vendors)
     {
-        if (is_null($linked_vendors)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendors cannot be null');
-        }
         $this->container['linked_vendors'] = $linked_vendors;
 
         return $this;
@@ -1444,9 +1354,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedTenantRepresentationBrokers($linked_tenant_representation_brokers)
     {
-        if (is_null($linked_tenant_representation_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_tenant_representation_brokers cannot be null');
-        }
         $this->container['linked_tenant_representation_brokers'] = $linked_tenant_representation_brokers;
 
         return $this;
@@ -1471,9 +1378,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedRentalAgents($linked_rental_agents)
     {
-        if (is_null($linked_rental_agents)) {
-            throw new \InvalidArgumentException('non-nullable linked_rental_agents cannot be null');
-        }
         $this->container['linked_rental_agents'] = $linked_rental_agents;
 
         return $this;
@@ -1498,9 +1402,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedSalesBrokers($linked_sales_brokers)
     {
-        if (is_null($linked_sales_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_sales_brokers cannot be null');
-        }
         $this->container['linked_sales_brokers'] = $linked_sales_brokers;
 
         return $this;
@@ -1525,9 +1426,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedContactPersons($linked_contact_persons)
     {
-        if (is_null($linked_contact_persons)) {
-            throw new \InvalidArgumentException('non-nullable linked_contact_persons cannot be null');
-        }
         $this->container['linked_contact_persons'] = $linked_contact_persons;
 
         return $this;
@@ -1552,9 +1450,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMandateDateTime($mandate_date_time)
     {
-        if (is_null($mandate_date_time)) {
-            throw new \InvalidArgumentException('non-nullable mandate_date_time cannot be null');
-        }
         $this->container['mandate_date_time'] = $mandate_date_time;
 
         return $this;
@@ -1579,9 +1474,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -1606,10 +1498,7 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setTitle($title)
     {
-        if (is_null($title)) {
-            throw new \InvalidArgumentException('non-nullable title cannot be null');
-        }
-        if ((mb_strlen($title) > 1000)) {
+        if ($title !== null && (mb_strlen($title) > 1000)) {
             throw new \InvalidArgumentException('invalid length for $title when calling AcquisitionAssignment., must be smaller than or equal to 1000.');
         }
 
@@ -1637,9 +1526,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setPublicReference($public_reference)
     {
-        if (is_null($public_reference)) {
-            throw new \InvalidArgumentException('non-nullable public_reference cannot be null');
-        }
         $this->container['public_reference'] = $public_reference;
 
         return $this;
@@ -1664,9 +1550,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1691,9 +1574,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1718,9 +1598,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1745,9 +1622,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1772,9 +1646,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1799,9 +1670,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1826,9 +1694,6 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1853,11 +1718,7 @@ class AcquisitionAssignment implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling AcquisitionAssignment., must be bigger than or equal to 1.');
         }
 

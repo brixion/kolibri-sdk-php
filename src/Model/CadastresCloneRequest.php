@@ -291,11 +291,7 @@ class CadastresCloneRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling CadastresCloneRequest., must be bigger than or equal to 1.');
         }
 

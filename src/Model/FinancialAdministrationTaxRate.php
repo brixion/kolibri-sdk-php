@@ -367,13 +367,10 @@ class FinancialAdministrationTaxRate implements ModelInterface, ArrayAccess, \Js
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
-        if ((mb_strlen($description) > 500)) {
+        if ($description !== null && (mb_strlen($description) > 500)) {
             throw new \InvalidArgumentException('invalid length for $description when calling FinancialAdministrationTaxRate., must be smaller than or equal to 500.');
         }
-        if ((mb_strlen($description) < 0)) {
+        if ($description !== null && (mb_strlen($description) < 0)) {
             throw new \InvalidArgumentException('invalid length for $description when calling FinancialAdministrationTaxRate., must be bigger than or equal to 0.');
         }
 
@@ -401,13 +398,10 @@ class FinancialAdministrationTaxRate implements ModelInterface, ArrayAccess, \Js
      */
     public function setDescriptionShort($description_short)
     {
-        if (is_null($description_short)) {
-            throw new \InvalidArgumentException('non-nullable description_short cannot be null');
-        }
-        if ((mb_strlen($description_short) > 10)) {
+        if ($description_short !== null && (mb_strlen($description_short) > 10)) {
             throw new \InvalidArgumentException('invalid length for $description_short when calling FinancialAdministrationTaxRate., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($description_short) < 0)) {
+        if ($description_short !== null && (mb_strlen($description_short) < 0)) {
             throw new \InvalidArgumentException('invalid length for $description_short when calling FinancialAdministrationTaxRate., must be bigger than or equal to 0.');
         }
 
@@ -435,13 +429,10 @@ class FinancialAdministrationTaxRate implements ModelInterface, ArrayAccess, \Js
      */
     public function setExportLedgerAccountCode($export_ledger_account_code)
     {
-        if (is_null($export_ledger_account_code)) {
-            throw new \InvalidArgumentException('non-nullable export_ledger_account_code cannot be null');
-        }
-        if ((mb_strlen($export_ledger_account_code) > 10)) {
+        if ($export_ledger_account_code !== null && (mb_strlen($export_ledger_account_code) > 10)) {
             throw new \InvalidArgumentException('invalid length for $export_ledger_account_code when calling FinancialAdministrationTaxRate., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($export_ledger_account_code) < 0)) {
+        if ($export_ledger_account_code !== null && (mb_strlen($export_ledger_account_code) < 0)) {
             throw new \InvalidArgumentException('invalid length for $export_ledger_account_code when calling FinancialAdministrationTaxRate., must be bigger than or equal to 0.');
         }
 
@@ -469,13 +460,10 @@ class FinancialAdministrationTaxRate implements ModelInterface, ArrayAccess, \Js
      */
     public function setExportTaxCode($export_tax_code)
     {
-        if (is_null($export_tax_code)) {
-            throw new \InvalidArgumentException('non-nullable export_tax_code cannot be null');
-        }
-        if ((mb_strlen($export_tax_code) > 10)) {
+        if ($export_tax_code !== null && (mb_strlen($export_tax_code) > 10)) {
             throw new \InvalidArgumentException('invalid length for $export_tax_code when calling FinancialAdministrationTaxRate., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($export_tax_code) < 0)) {
+        if ($export_tax_code !== null && (mb_strlen($export_tax_code) < 0)) {
             throw new \InvalidArgumentException('invalid length for $export_tax_code when calling FinancialAdministrationTaxRate., must be bigger than or equal to 0.');
         }
 
@@ -503,9 +491,6 @@ class FinancialAdministrationTaxRate implements ModelInterface, ArrayAccess, \Js
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -530,9 +515,6 @@ class FinancialAdministrationTaxRate implements ModelInterface, ArrayAccess, \Js
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -557,9 +539,6 @@ class FinancialAdministrationTaxRate implements ModelInterface, ArrayAccess, \Js
      */
     public function setTaxPercentage($tax_percentage)
     {
-        if (is_null($tax_percentage)) {
-            throw new \InvalidArgumentException('non-nullable tax_percentage cannot be null');
-        }
         $this->container['tax_percentage'] = $tax_percentage;
 
         return $this;

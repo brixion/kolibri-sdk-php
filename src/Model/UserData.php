@@ -403,9 +403,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCultureOnWebsiteVisit($culture_on_website_visit)
     {
-        if (is_null($culture_on_website_visit)) {
-            throw new \InvalidArgumentException('non-nullable culture_on_website_visit cannot be null');
-        }
         $this->container['culture_on_website_visit'] = $culture_on_website_visit;
 
         return $this;
@@ -430,9 +427,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailAddress($email_address)
     {
-        if (is_null($email_address)) {
-            throw new \InvalidArgumentException('non-nullable email_address cannot be null');
-        }
         $this->container['email_address'] = $email_address;
 
         return $this;
@@ -457,9 +451,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFirstName($first_name)
     {
-        if (is_null($first_name)) {
-            throw new \InvalidArgumentException('non-nullable first_name cannot be null');
-        }
         $this->container['first_name'] = $first_name;
 
         return $this;
@@ -484,9 +475,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLastName($last_name)
     {
-        if (is_null($last_name)) {
-            throw new \InvalidArgumentException('non-nullable last_name cannot be null');
-        }
         $this->container['last_name'] = $last_name;
 
         return $this;
@@ -511,9 +499,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGender($gender)
     {
-        if (is_null($gender)) {
-            throw new \InvalidArgumentException('non-nullable gender cannot be null');
-        }
         $this->container['gender'] = $gender;
 
         return $this;
@@ -538,9 +523,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumber($phone_number)
     {
-        if (is_null($phone_number)) {
-            throw new \InvalidArgumentException('non-nullable phone_number cannot be null');
-        }
         $this->container['phone_number'] = $phone_number;
 
         return $this;
@@ -565,9 +547,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMobilePhoneNumber($mobile_phone_number)
     {
-        if (is_null($mobile_phone_number)) {
-            throw new \InvalidArgumentException('non-nullable mobile_phone_number cannot be null');
-        }
         $this->container['mobile_phone_number'] = $mobile_phone_number;
 
         return $this;
@@ -592,9 +571,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreetName($street_name)
     {
-        if (is_null($street_name)) {
-            throw new \InvalidArgumentException('non-nullable street_name cannot be null');
-        }
         $this->container['street_name'] = $street_name;
 
         return $this;
@@ -619,9 +595,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumber($house_number)
     {
-        if (is_null($house_number)) {
-            throw new \InvalidArgumentException('non-nullable house_number cannot be null');
-        }
         $this->container['house_number'] = $house_number;
 
         return $this;
@@ -646,9 +619,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCity($city)
     {
-        if (is_null($city)) {
-            throw new \InvalidArgumentException('non-nullable city cannot be null');
-        }
         $this->container['city'] = $city;
 
         return $this;
@@ -673,9 +643,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRegion($region)
     {
-        if (is_null($region)) {
-            throw new \InvalidArgumentException('non-nullable region cannot be null');
-        }
         $this->container['region'] = $region;
 
         return $this;
@@ -700,9 +667,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -727,9 +691,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryIso2Code($country_iso2_code)
     {
-        if (is_null($country_iso2_code)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2_code cannot be null');
-        }
         $this->container['country_iso2_code'] = $country_iso2_code;
 
         return $this;
@@ -754,9 +715,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setObjectStreetName($object_street_name)
     {
-        if (is_null($object_street_name)) {
-            throw new \InvalidArgumentException('non-nullable object_street_name cannot be null');
-        }
         $this->container['object_street_name'] = $object_street_name;
 
         return $this;
@@ -781,9 +739,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setObjectHouseNumber($object_house_number)
     {
-        if (is_null($object_house_number)) {
-            throw new \InvalidArgumentException('non-nullable object_house_number cannot be null');
-        }
         $this->container['object_house_number'] = $object_house_number;
 
         return $this;
@@ -808,9 +763,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setObjectCity($object_city)
     {
-        if (is_null($object_city)) {
-            throw new \InvalidArgumentException('non-nullable object_city cannot be null');
-        }
         $this->container['object_city'] = $object_city;
 
         return $this;
@@ -835,9 +787,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDayParts($day_parts)
     {
-        if (is_null($day_parts)) {
-            throw new \InvalidArgumentException('non-nullable day_parts cannot be null');
-        }
         $this->container['day_parts'] = $day_parts;
 
         return $this;
@@ -862,9 +811,6 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsCollaborationAssignment($is_collaboration_assignment)
     {
-        if (is_null($is_collaboration_assignment)) {
-            throw new \InvalidArgumentException('non-nullable is_collaboration_assignment cannot be null');
-        }
         $this->container['is_collaboration_assignment'] = $is_collaboration_assignment;
 
         return $this;

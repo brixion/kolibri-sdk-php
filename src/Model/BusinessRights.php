@@ -298,9 +298,6 @@ class BusinessRights implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBusinessLawType($business_law_type)
     {
-        if (is_null($business_law_type)) {
-            throw new \InvalidArgumentException('non-nullable business_law_type cannot be null');
-        }
         $this->container['business_law_type'] = $business_law_type;
 
         return $this;
@@ -325,9 +322,6 @@ class BusinessRights implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -352,9 +346,6 @@ class BusinessRights implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLegalStatus($legal_status)
     {
-        if (is_null($legal_status)) {
-            throw new \InvalidArgumentException('non-nullable legal_status cannot be null');
-        }
         $this->container['legal_status'] = $legal_status;
 
         return $this;

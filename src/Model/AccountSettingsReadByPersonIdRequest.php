@@ -291,11 +291,7 @@ class AccountSettingsReadByPersonIdRequest implements ModelInterface, ArrayAcces
      */
     public function setPersonId($person_id)
     {
-        if (is_null($person_id)) {
-            throw new \InvalidArgumentException('non-nullable person_id cannot be null');
-        }
-
-        if ((mb_strlen($person_id) < 1)) {
+        if ($person_id !== null && (mb_strlen($person_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $person_id when calling AccountSettingsReadByPersonIdRequest., must be bigger than or equal to 1.');
         }
 

@@ -423,11 +423,7 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setCommunicationLogId($communication_log_id)
     {
-        if (is_null($communication_log_id)) {
-            throw new \InvalidArgumentException('non-nullable communication_log_id cannot be null');
-        }
-
-        if ((mb_strlen($communication_log_id) < 1)) {
+        if ($communication_log_id !== null && (mb_strlen($communication_log_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $communication_log_id when calling CommunicationLogBlob., must be bigger than or equal to 1.');
         }
 
@@ -455,13 +451,10 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
-        if ((mb_strlen($file_name) > 255)) {
+        if ($file_name !== null && (mb_strlen($file_name) > 255)) {
             throw new \InvalidArgumentException('invalid length for $file_name when calling CommunicationLogBlob., must be smaller than or equal to 255.');
         }
-        if ((mb_strlen($file_name) < 1)) {
+        if ($file_name !== null && (mb_strlen($file_name) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_name when calling CommunicationLogBlob., must be bigger than or equal to 1.');
         }
 
@@ -489,13 +482,10 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
-        if ((mb_strlen($file_extension) > 255)) {
+        if ($file_extension !== null && (mb_strlen($file_extension) > 255)) {
             throw new \InvalidArgumentException('invalid length for $file_extension when calling CommunicationLogBlob., must be smaller than or equal to 255.');
         }
-        if ((mb_strlen($file_extension) < 1)) {
+        if ($file_extension !== null && (mb_strlen($file_extension) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_extension when calling CommunicationLogBlob., must be bigger than or equal to 1.');
         }
 
@@ -523,10 +513,7 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setContentId($content_id)
     {
-        if (is_null($content_id)) {
-            throw new \InvalidArgumentException('non-nullable content_id cannot be null');
-        }
-        if ((mb_strlen($content_id) > 100)) {
+        if ($content_id !== null && (mb_strlen($content_id) > 100)) {
             throw new \InvalidArgumentException('invalid length for $content_id when calling CommunicationLogBlob., must be smaller than or equal to 100.');
         }
 
@@ -554,9 +541,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setMetaData($_meta_data)
     {
-        if (is_null($_meta_data)) {
-            throw new \InvalidArgumentException('non-nullable _meta_data cannot be null');
-        }
         $this->container['_meta_data'] = $_meta_data;
 
         return $this;
@@ -581,9 +565,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -608,9 +589,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -635,9 +613,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -662,9 +637,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -689,9 +661,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -716,9 +685,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -743,9 +709,6 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -770,11 +733,7 @@ class CommunicationLogBlob implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling CommunicationLogBlob., must be bigger than or equal to 1.');
         }
 

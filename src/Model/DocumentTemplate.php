@@ -517,9 +517,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDocumentTemplateType($document_template_type)
     {
-        if (is_null($document_template_type)) {
-            throw new \InvalidArgumentException('non-nullable document_template_type cannot be null');
-        }
         $this->container['document_template_type'] = $document_template_type;
 
         return $this;
@@ -544,9 +541,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setForm($form)
     {
-        if (is_null($form)) {
-            throw new \InvalidArgumentException('non-nullable form cannot be null');
-        }
         $this->container['form'] = $form;
 
         return $this;
@@ -571,9 +565,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -598,9 +589,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsApplicants($needs_applicants)
     {
-        if (is_null($needs_applicants)) {
-            throw new \InvalidArgumentException('non-nullable needs_applicants cannot be null');
-        }
         $this->container['needs_applicants'] = $needs_applicants;
 
         return $this;
@@ -625,9 +613,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsCadastre($needs_cadastre)
     {
-        if (is_null($needs_cadastre)) {
-            throw new \InvalidArgumentException('non-nullable needs_cadastre cannot be null');
-        }
         $this->container['needs_cadastre'] = $needs_cadastre;
 
         return $this;
@@ -652,9 +637,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsListOfGoods($needs_list_of_goods)
     {
-        if (is_null($needs_list_of_goods)) {
-            throw new \InvalidArgumentException('non-nullable needs_list_of_goods cannot be null');
-        }
         $this->container['needs_list_of_goods'] = $needs_list_of_goods;
 
         return $this;
@@ -679,9 +661,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsNotary($needs_notary)
     {
-        if (is_null($needs_notary)) {
-            throw new \InvalidArgumentException('non-nullable needs_notary cannot be null');
-        }
         $this->container['needs_notary'] = $needs_notary;
 
         return $this;
@@ -706,9 +685,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsObjectAssignment($needs_object_assignment)
     {
-        if (is_null($needs_object_assignment)) {
-            throw new \InvalidArgumentException('non-nullable needs_object_assignment cannot be null');
-        }
         $this->container['needs_object_assignment'] = $needs_object_assignment;
 
         return $this;
@@ -733,9 +709,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRequiresObjectAssignment($requires_object_assignment)
     {
-        if (is_null($requires_object_assignment)) {
-            throw new \InvalidArgumentException('non-nullable requires_object_assignment cannot be null');
-        }
         $this->container['requires_object_assignment'] = $requires_object_assignment;
 
         return $this;
@@ -760,9 +733,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsPropertyManagers($needs_property_managers)
     {
-        if (is_null($needs_property_managers)) {
-            throw new \InvalidArgumentException('non-nullable needs_property_managers cannot be null');
-        }
         $this->container['needs_property_managers'] = $needs_property_managers;
 
         return $this;
@@ -787,9 +757,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsSignatures($needs_signatures)
     {
-        if (is_null($needs_signatures)) {
-            throw new \InvalidArgumentException('non-nullable needs_signatures cannot be null');
-        }
         $this->container['needs_signatures'] = $needs_signatures;
 
         return $this;
@@ -814,9 +781,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNeedsVendors($needs_vendors)
     {
-        if (is_null($needs_vendors)) {
-            throw new \InvalidArgumentException('non-nullable needs_vendors cannot be null');
-        }
         $this->container['needs_vendors'] = $needs_vendors;
 
         return $this;
@@ -841,9 +805,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSupportedRealEstateGroups($supported_real_estate_groups)
     {
-        if (is_null($supported_real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable supported_real_estate_groups cannot be null');
-        }
         $this->container['supported_real_estate_groups'] = $supported_real_estate_groups;
 
         return $this;
@@ -868,9 +829,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSupportForRent($support_for_rent)
     {
-        if (is_null($support_for_rent)) {
-            throw new \InvalidArgumentException('non-nullable support_for_rent cannot be null');
-        }
         $this->container['support_for_rent'] = $support_for_rent;
 
         return $this;
@@ -895,9 +853,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSupportForSale($support_for_sale)
     {
-        if (is_null($support_for_sale)) {
-            throw new \InvalidArgumentException('non-nullable support_for_sale cannot be null');
-        }
         $this->container['support_for_sale'] = $support_for_sale;
 
         return $this;
@@ -922,9 +877,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApplicantType($applicant_type)
     {
-        if (is_null($applicant_type)) {
-            throw new \InvalidArgumentException('non-nullable applicant_type cannot be null');
-        }
         $this->container['applicant_type'] = $applicant_type;
 
         return $this;
@@ -949,9 +901,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVendorType($vendor_type)
     {
-        if (is_null($vendor_type)) {
-            throw new \InvalidArgumentException('non-nullable vendor_type cannot be null');
-        }
         $this->container['vendor_type'] = $vendor_type;
 
         return $this;
@@ -976,9 +925,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVersionTimestamp($version_timestamp)
     {
-        if (is_null($version_timestamp)) {
-            throw new \InvalidArgumentException('non-nullable version_timestamp cannot be null');
-        }
         $this->container['version_timestamp'] = $version_timestamp;
 
         return $this;
@@ -1003,9 +949,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1030,9 +973,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1057,9 +997,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1084,9 +1021,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1111,9 +1045,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1138,9 +1069,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1165,9 +1093,6 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1192,11 +1117,7 @@ class DocumentTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling DocumentTemplate., must be bigger than or equal to 1.');
         }
 

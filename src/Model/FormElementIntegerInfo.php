@@ -291,9 +291,6 @@ class FormElementIntegerInfo implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;
@@ -318,9 +315,6 @@ class FormElementIntegerInfo implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setFormat($format)
     {
-        if (is_null($format)) {
-            throw new \InvalidArgumentException('non-nullable format cannot be null');
-        }
         $this->container['format'] = $format;
 
         return $this;

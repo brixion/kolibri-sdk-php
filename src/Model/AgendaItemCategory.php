@@ -495,9 +495,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setBackColor($back_color)
     {
-        if (is_null($back_color)) {
-            throw new \InvalidArgumentException('non-nullable back_color cannot be null');
-        }
         $this->container['back_color'] = $back_color;
 
         return $this;
@@ -522,9 +519,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -549,9 +543,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setFrontColor($front_color)
     {
-        if (is_null($front_color)) {
-            throw new \InvalidArgumentException('non-nullable front_color cannot be null');
-        }
         $this->container['front_color'] = $front_color;
 
         return $this;
@@ -576,9 +567,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsPrivate($is_private)
     {
-        if (is_null($is_private)) {
-            throw new \InvalidArgumentException('non-nullable is_private cannot be null');
-        }
         $this->container['is_private'] = $is_private;
 
         return $this;
@@ -603,9 +591,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setCategoryType($category_type)
     {
-        if (is_null($category_type)) {
-            throw new \InvalidArgumentException('non-nullable category_type cannot be null');
-        }
         $this->container['category_type'] = $category_type;
 
         return $this;
@@ -630,9 +615,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setMinutesBeforeReminder($minutes_before_reminder)
     {
-        if (is_null($minutes_before_reminder)) {
-            throw new \InvalidArgumentException('non-nullable minutes_before_reminder cannot be null');
-        }
         $this->container['minutes_before_reminder'] = $minutes_before_reminder;
 
         return $this;
@@ -657,9 +639,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setNeedsToBeConfirmed($needs_to_be_confirmed)
     {
-        if (is_null($needs_to_be_confirmed)) {
-            throw new \InvalidArgumentException('non-nullable needs_to_be_confirmed cannot be null');
-        }
         $this->container['needs_to_be_confirmed'] = $needs_to_be_confirmed;
 
         return $this;
@@ -684,9 +663,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPriority($priority)
     {
-        if (is_null($priority)) {
-            throw new \InvalidArgumentException('non-nullable priority cannot be null');
-        }
         $this->container['priority'] = $priority;
 
         return $this;
@@ -711,13 +687,10 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setStandardDescription($standard_description)
     {
-        if (is_null($standard_description)) {
-            throw new \InvalidArgumentException('non-nullable standard_description cannot be null');
-        }
-        if ((mb_strlen($standard_description) > 1024)) {
+        if ($standard_description !== null && (mb_strlen($standard_description) > 1024)) {
             throw new \InvalidArgumentException('invalid length for $standard_description when calling AgendaItemCategory., must be smaller than or equal to 1024.');
         }
-        if ((mb_strlen($standard_description) < 0)) {
+        if ($standard_description !== null && (mb_strlen($standard_description) < 0)) {
             throw new \InvalidArgumentException('invalid length for $standard_description when calling AgendaItemCategory., must be bigger than or equal to 0.');
         }
 
@@ -745,9 +718,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setStandardDuration($standard_duration)
     {
-        if (is_null($standard_duration)) {
-            throw new \InvalidArgumentException('non-nullable standard_duration cannot be null');
-        }
         $this->container['standard_duration'] = $standard_duration;
 
         return $this;
@@ -772,9 +742,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTimeMarker($time_marker)
     {
-        if (is_null($time_marker)) {
-            throw new \InvalidArgumentException('non-nullable time_marker cannot be null');
-        }
         $this->container['time_marker'] = $time_marker;
 
         return $this;
@@ -799,9 +766,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setUseReminder($use_reminder)
     {
-        if (is_null($use_reminder)) {
-            throw new \InvalidArgumentException('non-nullable use_reminder cannot be null');
-        }
         $this->container['use_reminder'] = $use_reminder;
 
         return $this;
@@ -826,9 +790,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsUrgent($is_urgent)
     {
-        if (is_null($is_urgent)) {
-            throw new \InvalidArgumentException('non-nullable is_urgent cannot be null');
-        }
         $this->container['is_urgent'] = $is_urgent;
 
         return $this;
@@ -853,9 +814,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsPersonal($is_personal)
     {
-        if (is_null($is_personal)) {
-            throw new \InvalidArgumentException('non-nullable is_personal cannot be null');
-        }
         $this->container['is_personal'] = $is_personal;
 
         return $this;
@@ -880,9 +838,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setReminder($reminder)
     {
-        if (is_null($reminder)) {
-            throw new \InvalidArgumentException('non-nullable reminder cannot be null');
-        }
         $this->container['reminder'] = $reminder;
 
         return $this;
@@ -907,9 +862,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -934,9 +886,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -961,9 +910,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -988,9 +934,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1015,9 +958,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1042,9 +982,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1069,9 +1006,6 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1096,11 +1030,7 @@ class AgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling AgendaItemCategory., must be bigger than or equal to 1.');
         }
 

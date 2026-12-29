@@ -284,9 +284,6 @@ class DocumentSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCompanyLogo($company_logo)
     {
-        if (is_null($company_logo)) {
-            throw new \InvalidArgumentException('non-nullable company_logo cannot be null');
-        }
         $this->container['company_logo'] = $company_logo;
 
         return $this;

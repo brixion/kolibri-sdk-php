@@ -311,9 +311,6 @@ class LeisureFacilityOption implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLeisureTypes($leisure_types)
     {
-        if (is_null($leisure_types)) {
-            throw new \InvalidArgumentException('non-nullable leisure_types cannot be null');
-        }
         $this->container['leisure_types'] = $leisure_types;
 
         return $this;
@@ -338,9 +335,6 @@ class LeisureFacilityOption implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -365,9 +359,6 @@ class LeisureFacilityOption implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -392,9 +383,6 @@ class LeisureFacilityOption implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

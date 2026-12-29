@@ -389,9 +389,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBoughtOutUntil($bought_out_until)
     {
-        if (is_null($bought_out_until)) {
-            throw new \InvalidArgumentException('non-nullable bought_out_until cannot be null');
-        }
         $this->container['bought_out_until'] = $bought_out_until;
 
         return $this;
@@ -416,9 +413,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -443,9 +437,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDate($end_date)
     {
-        if (is_null($end_date)) {
-            throw new \InvalidArgumentException('non-nullable end_date cannot be null');
-        }
         $this->container['end_date'] = $end_date;
 
         return $this;
@@ -470,9 +461,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFixedVariable($fixed_variable)
     {
-        if (is_null($fixed_variable)) {
-            throw new \InvalidArgumentException('non-nullable fixed_variable cannot be null');
-        }
         $this->container['fixed_variable'] = $fixed_variable;
 
         return $this;
@@ -497,9 +485,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGroundLeasePeriod($ground_lease_period)
     {
-        if (is_null($ground_lease_period)) {
-            throw new \InvalidArgumentException('non-nullable ground_lease_period cannot be null');
-        }
         $this->container['ground_lease_period'] = $ground_lease_period;
 
         return $this;
@@ -524,9 +509,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasBuyoutOption($has_buyout_option)
     {
-        if (is_null($has_buyout_option)) {
-            throw new \InvalidArgumentException('non-nullable has_buyout_option cannot be null');
-        }
         $this->container['has_buyout_option'] = $has_buyout_option;
 
         return $this;
@@ -551,9 +533,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasLeasehold($has_leasehold)
     {
-        if (is_null($has_leasehold)) {
-            throw new \InvalidArgumentException('non-nullable has_leasehold cannot be null');
-        }
         $this->container['has_leasehold'] = $has_leasehold;
 
         return $this;
@@ -578,9 +557,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseholdOwner($leasehold_owner)
     {
-        if (is_null($leasehold_owner)) {
-            throw new \InvalidArgumentException('non-nullable leasehold_owner cannot be null');
-        }
         $this->container['leasehold_owner'] = $leasehold_owner;
 
         return $this;
@@ -605,9 +581,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseholdOwnerType($leasehold_owner_type)
     {
-        if (is_null($leasehold_owner_type)) {
-            throw new \InvalidArgumentException('non-nullable leasehold_owner_type cannot be null');
-        }
         $this->container['leasehold_owner_type'] = $leasehold_owner_type;
 
         return $this;
@@ -632,9 +605,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseholdPrice($leasehold_price)
     {
-        if (is_null($leasehold_price)) {
-            throw new \InvalidArgumentException('non-nullable leasehold_price cannot be null');
-        }
         $this->container['leasehold_price'] = $leasehold_price;
 
         return $this;
@@ -659,9 +629,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseTerm($lease_term)
     {
-        if (is_null($lease_term)) {
-            throw new \InvalidArgumentException('non-nullable lease_term cannot be null');
-        }
         $this->container['lease_term'] = $lease_term;
 
         return $this;
@@ -686,9 +653,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMultiplicityLeasehold($multiplicity_leasehold)
     {
-        if (is_null($multiplicity_leasehold)) {
-            throw new \InvalidArgumentException('non-nullable multiplicity_leasehold cannot be null');
-        }
         $this->container['multiplicity_leasehold'] = $multiplicity_leasehold;
 
         return $this;
@@ -713,9 +677,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOwnershipType($ownership_type)
     {
-        if (is_null($ownership_type)) {
-            throw new \InvalidArgumentException('non-nullable ownership_type cannot be null');
-        }
         $this->container['ownership_type'] = $ownership_type;
 
         return $this;
@@ -740,9 +701,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPurchasePrice($purchase_price)
     {
-        if (is_null($purchase_price)) {
-            throw new \InvalidArgumentException('non-nullable purchase_price cannot be null');
-        }
         $this->container['purchase_price'] = $purchase_price;
 
         return $this;
@@ -767,9 +725,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseholdIsBought($leasehold_is_bought)
     {
-        if (is_null($leasehold_is_bought)) {
-            throw new \InvalidArgumentException('non-nullable leasehold_is_bought cannot be null');
-        }
         $this->container['leasehold_is_bought'] = $leasehold_is_bought;
 
         return $this;
@@ -794,9 +749,6 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseholdBoughtOffForever($leasehold_bought_off_forever)
     {
-        if (is_null($leasehold_bought_off_forever)) {
-            throw new \InvalidArgumentException('non-nullable leasehold_bought_off_forever cannot be null');
-        }
         $this->container['leasehold_bought_off_forever'] = $leasehold_bought_off_forever;
 
         return $this;

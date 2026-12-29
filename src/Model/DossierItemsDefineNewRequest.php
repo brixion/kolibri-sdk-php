@@ -298,11 +298,7 @@ class DossierItemsDefineNewRequest implements ModelInterface, ArrayAccess, \Json
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
-
-        if ((mb_strlen($parent_id) < 1)) {
+        if ($parent_id !== null && (mb_strlen($parent_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $parent_id when calling DossierItemsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -330,9 +326,6 @@ class DossierItemsDefineNewRequest implements ModelInterface, ArrayAccess, \Json
      */
     public function setDossierItemType($dossier_item_type)
     {
-        if (is_null($dossier_item_type)) {
-            throw new \InvalidArgumentException('non-nullable dossier_item_type cannot be null');
-        }
         $this->container['dossier_item_type'] = $dossier_item_type;
 
         return $this;

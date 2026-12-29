@@ -304,9 +304,6 @@ class SocialMediaTranslation implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setAccount($account)
     {
-        if (is_null($account)) {
-            throw new \InvalidArgumentException('non-nullable account cannot be null');
-        }
         $this->container['account'] = $account;
 
         return $this;
@@ -331,9 +328,6 @@ class SocialMediaTranslation implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLanguage($language)
     {
-        if (is_null($language)) {
-            throw new \InvalidArgumentException('non-nullable language cannot be null');
-        }
         $this->container['language'] = $language;
 
         return $this;
@@ -358,9 +352,6 @@ class SocialMediaTranslation implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;

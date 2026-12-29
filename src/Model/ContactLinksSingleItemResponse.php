@@ -284,9 +284,6 @@ class ContactLinksSingleItemResponse implements ModelInterface, ArrayAccess, \Js
      */
     public function setContactLinkSnapShot($contact_link_snap_shot)
     {
-        if (is_null($contact_link_snap_shot)) {
-            throw new \InvalidArgumentException('non-nullable contact_link_snap_shot cannot be null');
-        }
         $this->container['contact_link_snap_shot'] = $contact_link_snap_shot;
 
         return $this;

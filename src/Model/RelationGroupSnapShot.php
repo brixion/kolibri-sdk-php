@@ -336,9 +336,6 @@ class RelationGroupSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -363,9 +360,6 @@ class RelationGroupSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setFrontColor($front_color)
     {
-        if (is_null($front_color)) {
-            throw new \InvalidArgumentException('non-nullable front_color cannot be null');
-        }
         $this->container['front_color'] = $front_color;
 
         return $this;
@@ -390,9 +384,6 @@ class RelationGroupSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setBackColor($back_color)
     {
-        if (is_null($back_color)) {
-            throw new \InvalidArgumentException('non-nullable back_color cannot be null');
-        }
         $this->container['back_color'] = $back_color;
 
         return $this;
@@ -417,9 +408,6 @@ class RelationGroupSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setRelationGroupType($relation_group_type)
     {
-        if (is_null($relation_group_type)) {
-            throw new \InvalidArgumentException('non-nullable relation_group_type cannot be null');
-        }
         $this->container['relation_group_type'] = $relation_group_type;
 
         return $this;
@@ -444,9 +432,6 @@ class RelationGroupSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -471,9 +456,6 @@ class RelationGroupSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -498,11 +480,7 @@ class RelationGroupSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling RelationGroupSnapShot., must be bigger than or equal to 1.');
         }
 

@@ -448,9 +448,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -475,9 +472,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -502,9 +496,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -529,9 +520,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -556,9 +544,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -583,9 +568,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -610,9 +592,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDateAssignment($date_assignment)
     {
-        if (is_null($date_assignment)) {
-            throw new \InvalidArgumentException('non-nullable date_assignment cannot be null');
-        }
         $this->container['date_assignment'] = $date_assignment;
 
         return $this;
@@ -637,9 +616,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setMatchMailPeriod($match_mail_period)
     {
-        if (is_null($match_mail_period)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_period cannot be null');
-        }
         $this->container['match_mail_period'] = $match_mail_period;
 
         return $this;
@@ -664,9 +640,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setOfferType($offer_type)
     {
-        if (is_null($offer_type)) {
-            throw new \InvalidArgumentException('non-nullable offer_type cannot be null');
-        }
         $this->container['offer_type'] = $offer_type;
 
         return $this;
@@ -691,9 +664,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -718,9 +688,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -745,9 +712,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAlvOveType($alv_ove_type)
     {
-        if (is_null($alv_ove_type)) {
-            throw new \InvalidArgumentException('non-nullable alv_ove_type cannot be null');
-        }
         $this->container['alv_ove_type'] = $alv_ove_type;
 
         return $this;
@@ -772,9 +736,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setBogOveType($bog_ove_type)
     {
-        if (is_null($bog_ove_type)) {
-            throw new \InvalidArgumentException('non-nullable bog_ove_type cannot be null');
-        }
         $this->container['bog_ove_type'] = $bog_ove_type;
 
         return $this;
@@ -799,9 +760,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setPartOveType($part_ove_type)
     {
-        if (is_null($part_ove_type)) {
-            throw new \InvalidArgumentException('non-nullable part_ove_type cannot be null');
-        }
         $this->container['part_ove_type'] = $part_ove_type;
 
         return $this;
@@ -826,9 +784,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setMinPrice($min_price)
     {
-        if (is_null($min_price)) {
-            throw new \InvalidArgumentException('non-nullable min_price cannot be null');
-        }
         $this->container['min_price'] = $min_price;
 
         return $this;
@@ -853,9 +808,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setMaxPrice($max_price)
     {
-        if (is_null($max_price)) {
-            throw new \InvalidArgumentException('non-nullable max_price cannot be null');
-        }
         $this->container['max_price'] = $max_price;
 
         return $this;
@@ -880,9 +832,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -907,9 +856,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -934,9 +880,6 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIsPaid($is_paid)
     {
-        if (is_null($is_paid)) {
-            throw new \InvalidArgumentException('non-nullable is_paid cannot be null');
-        }
         $this->container['is_paid'] = $is_paid;
 
         return $this;
@@ -961,11 +904,7 @@ class SearchAssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling SearchAssignmentSnapShot., must be bigger than or equal to 1.');
         }
 

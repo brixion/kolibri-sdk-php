@@ -284,9 +284,6 @@ class PhrasesSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setPhrase($phrase)
     {
-        if (is_null($phrase)) {
-            throw new \InvalidArgumentException('non-nullable phrase cannot be null');
-        }
         $this->container['phrase'] = $phrase;
 
         return $this;

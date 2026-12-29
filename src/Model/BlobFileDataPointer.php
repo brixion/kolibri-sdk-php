@@ -308,9 +308,6 @@ class BlobFileDataPointer implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setFileDataId($file_data_id)
     {
-        if (is_null($file_data_id)) {
-            throw new \InvalidArgumentException('non-nullable file_data_id cannot be null');
-        }
         $this->container['file_data_id'] = $file_data_id;
 
         return $this;
@@ -335,9 +332,6 @@ class BlobFileDataPointer implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setFilename($filename)
     {
-        if (is_null($filename)) {
-            throw new \InvalidArgumentException('non-nullable filename cannot be null');
-        }
         $this->container['filename'] = $filename;
 
         return $this;
@@ -362,9 +356,6 @@ class BlobFileDataPointer implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setThumbImageUrl($thumb_image_url)
     {
-        if (is_null($thumb_image_url)) {
-            throw new \InvalidArgumentException('non-nullable thumb_image_url cannot be null');
-        }
         $this->container['thumb_image_url'] = $thumb_image_url;
 
         return $this;
@@ -389,9 +380,6 @@ class BlobFileDataPointer implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLargeImageUrl($large_image_url)
     {
-        if (is_null($large_image_url)) {
-            throw new \InvalidArgumentException('non-nullable large_image_url cannot be null');
-        }
         $this->container['large_image_url'] = $large_image_url;
 
         return $this;

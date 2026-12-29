@@ -421,9 +421,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCustomUserSettings($custom_user_settings)
     {
-        if (is_null($custom_user_settings)) {
-            throw new \InvalidArgumentException('non-nullable custom_user_settings cannot be null');
-        }
         $this->container['custom_user_settings'] = $custom_user_settings;
 
         return $this;
@@ -448,9 +445,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAcceptedTermsDocumentName($accepted_terms_document_name)
     {
-        if (is_null($accepted_terms_document_name)) {
-            throw new \InvalidArgumentException('non-nullable accepted_terms_document_name cannot be null');
-        }
         $this->container['accepted_terms_document_name'] = $accepted_terms_document_name;
 
         return $this;
@@ -475,9 +469,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAcceptedTermsOn($accepted_terms_on)
     {
-        if (is_null($accepted_terms_on)) {
-            throw new \InvalidArgumentException('non-nullable accepted_terms_on cannot be null');
-        }
         $this->container['accepted_terms_on'] = $accepted_terms_on;
 
         return $this;
@@ -502,9 +493,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDefaultCulture($default_culture)
     {
-        if (is_null($default_culture)) {
-            throw new \InvalidArgumentException('non-nullable default_culture cannot be null');
-        }
         $this->container['default_culture'] = $default_culture;
 
         return $this;
@@ -529,9 +517,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSeenContactFormOn($seen_contact_form_on)
     {
-        if (is_null($seen_contact_form_on)) {
-            throw new \InvalidArgumentException('non-nullable seen_contact_form_on cannot be null');
-        }
         $this->container['seen_contact_form_on'] = $seen_contact_form_on;
 
         return $this;
@@ -556,9 +541,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSeenWhatsNewBannerOn($seen_whats_new_banner_on)
     {
-        if (is_null($seen_whats_new_banner_on)) {
-            throw new \InvalidArgumentException('non-nullable seen_whats_new_banner_on cannot be null');
-        }
         $this->container['seen_whats_new_banner_on'] = $seen_whats_new_banner_on;
 
         return $this;
@@ -583,9 +565,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsAdministrator($is_administrator)
     {
-        if (is_null($is_administrator)) {
-            throw new \InvalidArgumentException('non-nullable is_administrator cannot be null');
-        }
         $this->container['is_administrator'] = $is_administrator;
 
         return $this;
@@ -610,9 +589,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWorksAtRealEstateAgencies($works_at_real_estate_agencies)
     {
-        if (is_null($works_at_real_estate_agencies)) {
-            throw new \InvalidArgumentException('non-nullable works_at_real_estate_agencies cannot be null');
-        }
         $this->container['works_at_real_estate_agencies'] = $works_at_real_estate_agencies;
 
         return $this;
@@ -637,9 +613,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRealEstateAgencies($linked_real_estate_agencies)
     {
-        if (is_null($linked_real_estate_agencies)) {
-            throw new \InvalidArgumentException('non-nullable linked_real_estate_agencies cannot be null');
-        }
         $this->container['linked_real_estate_agencies'] = $linked_real_estate_agencies;
 
         return $this;
@@ -664,9 +637,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -691,9 +661,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -718,9 +685,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -745,9 +709,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -772,9 +733,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -799,9 +757,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -826,9 +781,6 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -853,11 +805,7 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling AccountSettings., must be bigger than or equal to 1.');
         }
 

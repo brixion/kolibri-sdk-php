@@ -284,9 +284,6 @@ class DocumentSessionsSingleItemResponse implements ModelInterface, ArrayAccess,
      */
     public function setDocumentSession($document_session)
     {
-        if (is_null($document_session)) {
-            throw new \InvalidArgumentException('non-nullable document_session cannot be null');
-        }
         $this->container['document_session'] = $document_session;
 
         return $this;

@@ -328,9 +328,6 @@ class Confirmation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDaysUntilConfirmation($days_until_confirmation)
     {
-        if (is_null($days_until_confirmation)) {
-            throw new \InvalidArgumentException('non-nullable days_until_confirmation cannot be null');
-        }
         $this->container['days_until_confirmation'] = $days_until_confirmation;
 
         return $this;
@@ -355,9 +352,6 @@ class Confirmation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsConfirmationSmsEnabled($is_confirmation_sms_enabled)
     {
-        if (is_null($is_confirmation_sms_enabled)) {
-            throw new \InvalidArgumentException('non-nullable is_confirmation_sms_enabled cannot be null');
-        }
         $this->container['is_confirmation_sms_enabled'] = $is_confirmation_sms_enabled;
 
         return $this;
@@ -382,9 +376,6 @@ class Confirmation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsConfirmationEmailEnabled($is_confirmation_email_enabled)
     {
-        if (is_null($is_confirmation_email_enabled)) {
-            throw new \InvalidArgumentException('non-nullable is_confirmation_email_enabled cannot be null');
-        }
         $this->container['is_confirmation_email_enabled'] = $is_confirmation_email_enabled;
 
         return $this;
@@ -409,9 +400,6 @@ class Confirmation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailText($email_text)
     {
-        if (is_null($email_text)) {
-            throw new \InvalidArgumentException('non-nullable email_text cannot be null');
-        }
         $this->container['email_text'] = $email_text;
 
         return $this;
@@ -436,9 +424,6 @@ class Confirmation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailSubject($email_subject)
     {
-        if (is_null($email_subject)) {
-            throw new \InvalidArgumentException('non-nullable email_subject cannot be null');
-        }
         $this->container['email_subject'] = $email_subject;
 
         return $this;
@@ -463,9 +448,6 @@ class Confirmation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSmsText($sms_text)
     {
-        if (is_null($sms_text)) {
-            throw new \InvalidArgumentException('non-nullable sms_text cannot be null');
-        }
         $this->container['sms_text'] = $sms_text;
 
         return $this;

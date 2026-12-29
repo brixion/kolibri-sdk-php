@@ -291,11 +291,7 @@ class CompanyListingDefineNewRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setObjectAssignmentId($object_assignment_id)
     {
-        if (is_null($object_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable object_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($object_assignment_id) < 1)) {
+        if ($object_assignment_id !== null && (mb_strlen($object_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $object_assignment_id when calling CompanyListingDefineNewRequest., must be bigger than or equal to 1.');
         }
 

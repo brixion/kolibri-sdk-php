@@ -294,9 +294,6 @@ class FormSection implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSectionId($section_id)
     {
-        if (is_null($section_id)) {
-            throw new \InvalidArgumentException('non-nullable section_id cannot be null');
-        }
         $this->container['section_id'] = $section_id;
 
         return $this;
@@ -321,9 +318,6 @@ class FormSection implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setElements($elements)
     {
-        if (is_null($elements)) {
-            throw new \InvalidArgumentException('non-nullable elements cannot be null');
-        }
         $this->container['elements'] = $elements;
 
         return $this;

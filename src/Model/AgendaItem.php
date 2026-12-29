@@ -571,9 +571,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAllDayEvent($all_day_event)
     {
-        if (is_null($all_day_event)) {
-            throw new \InvalidArgumentException('non-nullable all_day_event cannot be null');
-        }
         $this->container['all_day_event'] = $all_day_event;
 
         return $this;
@@ -598,9 +595,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -625,9 +619,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDateTime($end_date_time)
     {
-        if (is_null($end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable end_date_time cannot be null');
-        }
         $this->container['end_date_time'] = $end_date_time;
 
         return $this;
@@ -652,9 +643,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExceptionDates($exception_dates)
     {
-        if (is_null($exception_dates)) {
-            throw new \InvalidArgumentException('non-nullable exception_dates cannot be null');
-        }
         $this->container['exception_dates'] = $exception_dates;
 
         return $this;
@@ -679,9 +667,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsCanceled($is_canceled)
     {
-        if (is_null($is_canceled)) {
-            throw new \InvalidArgumentException('non-nullable is_canceled cannot be null');
-        }
         $this->container['is_canceled'] = $is_canceled;
 
         return $this;
@@ -706,9 +691,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsConfirmed($is_confirmed)
     {
-        if (is_null($is_confirmed)) {
-            throw new \InvalidArgumentException('non-nullable is_confirmed cannot be null');
-        }
         $this->container['is_confirmed'] = $is_confirmed;
 
         return $this;
@@ -733,9 +715,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsPrivate($is_private)
     {
-        if (is_null($is_private)) {
-            throw new \InvalidArgumentException('non-nullable is_private cannot be null');
-        }
         $this->container['is_private'] = $is_private;
 
         return $this;
@@ -760,9 +739,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsRecurringEvent($is_recurring_event)
     {
-        if (is_null($is_recurring_event)) {
-            throw new \InvalidArgumentException('non-nullable is_recurring_event cannot be null');
-        }
         $this->container['is_recurring_event'] = $is_recurring_event;
 
         return $this;
@@ -787,9 +763,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAgendaItemCategory($linked_agenda_item_category)
     {
-        if (is_null($linked_agenda_item_category)) {
-            throw new \InvalidArgumentException('non-nullable linked_agenda_item_category cannot be null');
-        }
         $this->container['linked_agenda_item_category'] = $linked_agenda_item_category;
 
         return $this;
@@ -814,9 +787,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignments($linked_assignments)
     {
-        if (is_null($linked_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignments cannot be null');
-        }
         $this->container['linked_assignments'] = $linked_assignments;
 
         return $this;
@@ -841,9 +811,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployees($linked_employees)
     {
-        if (is_null($linked_employees)) {
-            throw new \InvalidArgumentException('non-nullable linked_employees cannot be null');
-        }
         $this->container['linked_employees'] = $linked_employees;
 
         return $this;
@@ -868,9 +835,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -895,9 +859,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocation($location)
     {
-        if (is_null($location)) {
-            throw new \InvalidArgumentException('non-nullable location cannot be null');
-        }
         $this->container['location'] = $location;
 
         return $this;
@@ -922,9 +883,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGeoLocation($geo_location)
     {
-        if (is_null($geo_location)) {
-            throw new \InvalidArgumentException('non-nullable geo_location cannot be null');
-        }
         $this->container['geo_location'] = $geo_location;
 
         return $this;
@@ -949,9 +907,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinutesBeforeReminder($minutes_before_reminder)
     {
-        if (is_null($minutes_before_reminder)) {
-            throw new \InvalidArgumentException('non-nullable minutes_before_reminder cannot be null');
-        }
         $this->container['minutes_before_reminder'] = $minutes_before_reminder;
 
         return $this;
@@ -976,9 +931,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;
@@ -1003,9 +955,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriority($priority)
     {
-        if (is_null($priority)) {
-            throw new \InvalidArgumentException('non-nullable priority cannot be null');
-        }
         $this->container['priority'] = $priority;
 
         return $this;
@@ -1030,9 +979,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRecurrencePattern($recurrence_pattern)
     {
-        if (is_null($recurrence_pattern)) {
-            throw new \InvalidArgumentException('non-nullable recurrence_pattern cannot be null');
-        }
         $this->container['recurrence_pattern'] = $recurrence_pattern;
 
         return $this;
@@ -1057,9 +1003,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStartDateTime($start_date_time)
     {
-        if (is_null($start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable start_date_time cannot be null');
-        }
         $this->container['start_date_time'] = $start_date_time;
 
         return $this;
@@ -1084,13 +1027,10 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
-        if ((mb_strlen($subject) > 250)) {
+        if ($subject !== null && (mb_strlen($subject) > 250)) {
             throw new \InvalidArgumentException('invalid length for $subject when calling AgendaItem., must be smaller than or equal to 250.');
         }
-        if ((mb_strlen($subject) < 0)) {
+        if ($subject !== null && (mb_strlen($subject) < 0)) {
             throw new \InvalidArgumentException('invalid length for $subject when calling AgendaItem., must be bigger than or equal to 0.');
         }
 
@@ -1118,9 +1058,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTimeMarker($time_marker)
     {
-        if (is_null($time_marker)) {
-            throw new \InvalidArgumentException('non-nullable time_marker cannot be null');
-        }
         $this->container['time_marker'] = $time_marker;
 
         return $this;
@@ -1145,9 +1082,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUseReminder($use_reminder)
     {
-        if (is_null($use_reminder)) {
-            throw new \InvalidArgumentException('non-nullable use_reminder cannot be null');
-        }
         $this->container['use_reminder'] = $use_reminder;
 
         return $this;
@@ -1172,9 +1106,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUtcDateTimeToExcludeAtParent($utc_date_time_to_exclude_at_parent)
     {
-        if (is_null($utc_date_time_to_exclude_at_parent)) {
-            throw new \InvalidArgumentException('non-nullable utc_date_time_to_exclude_at_parent cannot be null');
-        }
         $this->container['utc_date_time_to_exclude_at_parent'] = $utc_date_time_to_exclude_at_parent;
 
         return $this;
@@ -1199,9 +1130,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReadOnly($read_only)
     {
-        if (is_null($read_only)) {
-            throw new \InvalidArgumentException('non-nullable read_only cannot be null');
-        }
         $this->container['read_only'] = $read_only;
 
         return $this;
@@ -1226,9 +1154,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedOffice($linked_office)
     {
-        if (is_null($linked_office)) {
-            throw new \InvalidArgumentException('non-nullable linked_office cannot be null');
-        }
         $this->container['linked_office'] = $linked_office;
 
         return $this;
@@ -1253,9 +1178,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1280,9 +1202,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1307,9 +1226,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1334,9 +1250,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1361,9 +1274,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1388,9 +1298,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1415,9 +1322,6 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1442,11 +1346,7 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling AgendaItem., must be bigger than or equal to 1.');
         }
 

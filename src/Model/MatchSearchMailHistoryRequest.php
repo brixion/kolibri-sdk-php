@@ -362,11 +362,7 @@ class MatchSearchMailHistoryRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setSearchAssignmentId($search_assignment_id)
     {
-        if (is_null($search_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable search_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($search_assignment_id) < 1)) {
+        if ($search_assignment_id !== null && (mb_strlen($search_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $search_assignment_id when calling MatchSearchMailHistoryRequest., must be bigger than or equal to 1.');
         }
 
@@ -394,9 +390,6 @@ class MatchSearchMailHistoryRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -421,9 +414,6 @@ class MatchSearchMailHistoryRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -448,14 +438,10 @@ class MatchSearchMailHistoryRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling MatchSearchMailHistoryRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling MatchSearchMailHistoryRequest., must be bigger than or equal to 0.');
         }
 
@@ -483,14 +469,10 @@ class MatchSearchMailHistoryRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling MatchSearchMailHistoryRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling MatchSearchMailHistoryRequest., must be bigger than or equal to 0.');
         }
 
@@ -518,13 +500,10 @@ class MatchSearchMailHistoryRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling MatchSearchMailHistoryRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling MatchSearchMailHistoryRequest., must be bigger than or equal to 0.');
         }
 

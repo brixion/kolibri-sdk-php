@@ -284,9 +284,6 @@ class AgendaItemsSingleItemResponse implements ModelInterface, ArrayAccess, \Jso
      */
     public function setAgendaItem($agenda_item)
     {
-        if (is_null($agenda_item)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item cannot be null');
-        }
         $this->container['agenda_item'] = $agenda_item;
 
         return $this;

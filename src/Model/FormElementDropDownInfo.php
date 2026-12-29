@@ -291,9 +291,6 @@ class FormElementDropDownInfo implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDropDownOptions($drop_down_options)
     {
-        if (is_null($drop_down_options)) {
-            throw new \InvalidArgumentException('non-nullable drop_down_options cannot be null');
-        }
         $this->container['drop_down_options'] = $drop_down_options;
 
         return $this;
@@ -318,9 +315,6 @@ class FormElementDropDownInfo implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setSelectedIndex($selected_index)
     {
-        if (is_null($selected_index)) {
-            throw new \InvalidArgumentException('non-nullable selected_index cannot be null');
-        }
         $this->container['selected_index'] = $selected_index;
 
         return $this;

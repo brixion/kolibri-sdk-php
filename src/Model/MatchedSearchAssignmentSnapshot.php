@@ -365,9 +365,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setOfferType($offer_type)
     {
-        if (is_null($offer_type)) {
-            throw new \InvalidArgumentException('non-nullable offer_type cannot be null');
-        }
         $this->container['offer_type'] = $offer_type;
 
         return $this;
@@ -392,9 +389,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setDateTimeAssignment($date_time_assignment)
     {
-        if (is_null($date_time_assignment)) {
-            throw new \InvalidArgumentException('non-nullable date_time_assignment cannot be null');
-        }
         $this->container['date_time_assignment'] = $date_time_assignment;
 
         return $this;
@@ -419,9 +413,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -446,9 +437,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -473,9 +461,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setMatchMailPeriod($match_mail_period)
     {
-        if (is_null($match_mail_period)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_period cannot be null');
-        }
         $this->container['match_mail_period'] = $match_mail_period;
 
         return $this;
@@ -500,9 +485,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -527,9 +509,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -554,9 +533,6 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setIsPaid($is_paid)
     {
-        if (is_null($is_paid)) {
-            throw new \InvalidArgumentException('non-nullable is_paid cannot be null');
-        }
         $this->container['is_paid'] = $is_paid;
 
         return $this;
@@ -581,11 +557,7 @@ class MatchedSearchAssignmentSnapshot implements ModelInterface, ArrayAccess, \J
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling MatchedSearchAssignmentSnapshot., must be bigger than or equal to 1.');
         }
 

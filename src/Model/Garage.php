@@ -326,9 +326,6 @@ class Garage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAmenities($amenities)
     {
-        if (is_null($amenities)) {
-            throw new \InvalidArgumentException('non-nullable amenities cannot be null');
-        }
         $this->container['amenities'] = $amenities;
 
         return $this;
@@ -353,9 +350,6 @@ class Garage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCapacity($capacity)
     {
-        if (is_null($capacity)) {
-            throw new \InvalidArgumentException('non-nullable capacity cannot be null');
-        }
         $this->container['capacity'] = $capacity;
 
         return $this;
@@ -380,9 +374,6 @@ class Garage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGarageType($garage_type)
     {
-        if (is_null($garage_type)) {
-            throw new \InvalidArgumentException('non-nullable garage_type cannot be null');
-        }
         $this->container['garage_type'] = $garage_type;
 
         return $this;
@@ -407,9 +398,6 @@ class Garage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInsulationTypes($insulation_types)
     {
-        if (is_null($insulation_types)) {
-            throw new \InvalidArgumentException('non-nullable insulation_types cannot be null');
-        }
         $this->container['insulation_types'] = $insulation_types;
 
         return $this;
@@ -434,9 +422,6 @@ class Garage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -461,9 +446,6 @@ class Garage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSize($size)
     {
-        if (is_null($size)) {
-            throw new \InvalidArgumentException('non-nullable size cannot be null');
-        }
         $this->container['size'] = $size;
 
         return $this;
@@ -488,9 +470,6 @@ class Garage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;

@@ -335,9 +335,6 @@ class PublicationEventDetails implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -362,9 +359,6 @@ class PublicationEventDetails implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setGroup($group)
     {
-        if (is_null($group)) {
-            throw new \InvalidArgumentException('non-nullable group cannot be null');
-        }
         $this->container['group'] = $group;
 
         return $this;
@@ -389,9 +383,6 @@ class PublicationEventDetails implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setTypeOfAssignment($type_of_assignment)
     {
-        if (is_null($type_of_assignment)) {
-            throw new \InvalidArgumentException('non-nullable type_of_assignment cannot be null');
-        }
         $this->container['type_of_assignment'] = $type_of_assignment;
 
         return $this;
@@ -416,11 +407,7 @@ class PublicationEventDetails implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setAssignmentid($assignmentid)
     {
-        if (is_null($assignmentid)) {
-            throw new \InvalidArgumentException('non-nullable assignmentid cannot be null');
-        }
-
-        if ((mb_strlen($assignmentid) < 1)) {
+        if ($assignmentid !== null && (mb_strlen($assignmentid) < 1)) {
             throw new \InvalidArgumentException('invalid length for $assignmentid when calling PublicationEventDetails., must be bigger than or equal to 1.');
         }
 
@@ -448,9 +435,6 @@ class PublicationEventDetails implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -475,9 +459,6 @@ class PublicationEventDetails implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setMsg($msg)
     {
-        if (is_null($msg)) {
-            throw new \InvalidArgumentException('non-nullable msg cannot be null');
-        }
         $this->container['msg'] = $msg;
 
         return $this;

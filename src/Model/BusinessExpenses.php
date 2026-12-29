@@ -312,9 +312,6 @@ class BusinessExpenses implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLandConsolidationRent($land_consolidation_rent)
     {
-        if (is_null($land_consolidation_rent)) {
-            throw new \InvalidArgumentException('non-nullable land_consolidation_rent cannot be null');
-        }
         $this->container['land_consolidation_rent'] = $land_consolidation_rent;
 
         return $this;
@@ -339,9 +336,6 @@ class BusinessExpenses implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOZbBusinessShare($o_zb_business_share)
     {
-        if (is_null($o_zb_business_share)) {
-            throw new \InvalidArgumentException('non-nullable o_zb_business_share cannot be null');
-        }
         $this->container['o_zb_business_share'] = $o_zb_business_share;
 
         return $this;
@@ -366,9 +360,6 @@ class BusinessExpenses implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOZbOccupiersShare($o_zb_occupiers_share)
     {
-        if (is_null($o_zb_occupiers_share)) {
-            throw new \InvalidArgumentException('non-nullable o_zb_occupiers_share cannot be null');
-        }
         $this->container['o_zb_occupiers_share'] = $o_zb_occupiers_share;
 
         return $this;
@@ -393,9 +384,6 @@ class BusinessExpenses implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSewerageCharges($sewerage_charges)
     {
-        if (is_null($sewerage_charges)) {
-            throw new \InvalidArgumentException('non-nullable sewerage_charges cannot be null');
-        }
         $this->container['sewerage_charges'] = $sewerage_charges;
 
         return $this;
@@ -420,9 +408,6 @@ class BusinessExpenses implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWaterAuthorityCharges($water_authority_charges)
     {
-        if (is_null($water_authority_charges)) {
-            throw new \InvalidArgumentException('non-nullable water_authority_charges cannot be null');
-        }
         $this->container['water_authority_charges'] = $water_authority_charges;
 
         return $this;

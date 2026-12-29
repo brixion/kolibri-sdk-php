@@ -287,9 +287,6 @@ class CommunicationLogsSaveRequest implements ModelInterface, ArrayAccess, \Json
      */
     public function setCommunicationLog($communication_log)
     {
-        if (is_null($communication_log)) {
-            throw new \InvalidArgumentException('non-nullable communication_log cannot be null');
-        }
         $this->container['communication_log'] = $communication_log;
 
         return $this;

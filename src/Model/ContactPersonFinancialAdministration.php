@@ -305,9 +305,6 @@ class ContactPersonFinancialAdministration implements ModelInterface, ArrayAcces
      */
     public function setDebtorNumber($debtor_number)
     {
-        if (is_null($debtor_number)) {
-            throw new \InvalidArgumentException('non-nullable debtor_number cannot be null');
-        }
         $this->container['debtor_number'] = $debtor_number;
 
         return $this;
@@ -332,9 +329,6 @@ class ContactPersonFinancialAdministration implements ModelInterface, ArrayAcces
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -359,11 +353,7 @@ class ContactPersonFinancialAdministration implements ModelInterface, ArrayAcces
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ContactPersonFinancialAdministration., must be bigger than or equal to 1.');
         }
 

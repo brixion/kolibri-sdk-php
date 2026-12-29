@@ -284,9 +284,6 @@ class AgendaItemCategoriesSingleItemResponse implements ModelInterface, ArrayAcc
      */
     public function setAgendaItemCategory($agenda_item_category)
     {
-        if (is_null($agenda_item_category)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item_category cannot be null');
-        }
         $this->container['agenda_item_category'] = $agenda_item_category;
 
         return $this;

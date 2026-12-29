@@ -291,11 +291,7 @@ class DocumentSessionsDefineNewRequest implements ModelInterface, ArrayAccess, \
      */
     public function setDocumentTemplateId($document_template_id)
     {
-        if (is_null($document_template_id)) {
-            throw new \InvalidArgumentException('non-nullable document_template_id cannot be null');
-        }
-
-        if ((mb_strlen($document_template_id) < 1)) {
+        if ($document_template_id !== null && (mb_strlen($document_template_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $document_template_id when calling DocumentSessionsDefineNewRequest., must be bigger than or equal to 1.');
         }
 

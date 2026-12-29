@@ -305,9 +305,6 @@ class BankAccount implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryIso2($country_iso2)
     {
-        if (is_null($country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2 cannot be null');
-        }
         $this->container['country_iso2'] = $country_iso2;
 
         return $this;
@@ -332,9 +329,6 @@ class BankAccount implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocalityName($locality_name)
     {
-        if (is_null($locality_name)) {
-            throw new \InvalidArgumentException('non-nullable locality_name cannot be null');
-        }
         $this->container['locality_name'] = $locality_name;
 
         return $this;
@@ -359,9 +353,6 @@ class BankAccount implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -386,9 +377,6 @@ class BankAccount implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNumber($number)
     {
-        if (is_null($number)) {
-            throw new \InvalidArgumentException('non-nullable number cannot be null');
-        }
         $this->container['number'] = $number;
 
         return $this;

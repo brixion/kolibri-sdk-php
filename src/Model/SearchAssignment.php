@@ -879,9 +879,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateAssignment($date_assignment)
     {
-        if (is_null($date_assignment)) {
-            throw new \InvalidArgumentException('non-nullable date_assignment cannot be null');
-        }
         $this->container['date_assignment'] = $date_assignment;
 
         return $this;
@@ -906,9 +903,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocations($locations)
     {
-        if (is_null($locations)) {
-            throw new \InvalidArgumentException('non-nullable locations cannot be null');
-        }
         $this->container['locations'] = $locations;
 
         return $this;
@@ -933,9 +927,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSendEmailStartDate($send_email_start_date)
     {
-        if (is_null($send_email_start_date)) {
-            throw new \InvalidArgumentException('non-nullable send_email_start_date cannot be null');
-        }
         $this->container['send_email_start_date'] = $send_email_start_date;
 
         return $this;
@@ -960,9 +951,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSendEmailEndDate($send_email_end_date)
     {
-        if (is_null($send_email_end_date)) {
-            throw new \InvalidArgumentException('non-nullable send_email_end_date cannot be null');
-        }
         $this->container['send_email_end_date'] = $send_email_end_date;
 
         return $this;
@@ -987,9 +975,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMatchMailTrigger($match_mail_trigger)
     {
-        if (is_null($match_mail_trigger)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_trigger cannot be null');
-        }
         $this->container['match_mail_trigger'] = $match_mail_trigger;
 
         return $this;
@@ -1014,9 +999,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMatchMailPeriod($match_mail_period)
     {
-        if (is_null($match_mail_period)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_period cannot be null');
-        }
         $this->container['match_mail_period'] = $match_mail_period;
 
         return $this;
@@ -1041,9 +1023,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentPhase($assignment_phase)
     {
-        if (is_null($assignment_phase)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phase cannot be null');
-        }
         $this->container['assignment_phase'] = $assignment_phase;
 
         return $this;
@@ -1068,9 +1047,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentSource($assignment_source)
     {
-        if (is_null($assignment_source)) {
-            throw new \InvalidArgumentException('non-nullable assignment_source cannot be null');
-        }
         $this->container['assignment_source'] = $assignment_source;
 
         return $this;
@@ -1095,9 +1071,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentSourceOtherDescription($assignment_source_other_description)
     {
-        if (is_null($assignment_source_other_description)) {
-            throw new \InvalidArgumentException('non-nullable assignment_source_other_description cannot be null');
-        }
         $this->container['assignment_source_other_description'] = $assignment_source_other_description;
 
         return $this;
@@ -1122,9 +1095,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInternalMemo($internal_memo)
     {
-        if (is_null($internal_memo)) {
-            throw new \InvalidArgumentException('non-nullable internal_memo cannot be null');
-        }
         $this->container['internal_memo'] = $internal_memo;
 
         return $this;
@@ -1149,9 +1119,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -1176,9 +1143,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setForeignId($foreign_id)
     {
-        if (is_null($foreign_id)) {
-            throw new \InvalidArgumentException('non-nullable foreign_id cannot be null');
-        }
         $this->container['foreign_id'] = $foreign_id;
 
         return $this;
@@ -1203,9 +1167,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOrigin($origin)
     {
-        if (is_null($origin)) {
-            throw new \InvalidArgumentException('non-nullable origin cannot be null');
-        }
         $this->container['origin'] = $origin;
 
         return $this;
@@ -1230,9 +1191,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOriginOwnerId($origin_owner_id)
     {
-        if (is_null($origin_owner_id)) {
-            throw new \InvalidArgumentException('non-nullable origin_owner_id cannot be null');
-        }
         $this->container['origin_owner_id'] = $origin_owner_id;
 
         return $this;
@@ -1257,9 +1215,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOriginId($origin_id)
     {
-        if (is_null($origin_id)) {
-            throw new \InvalidArgumentException('non-nullable origin_id cannot be null');
-        }
         $this->container['origin_id'] = $origin_id;
 
         return $this;
@@ -1284,9 +1239,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setForeignMemberId($foreign_member_id)
     {
-        if (is_null($foreign_member_id)) {
-            throw new \InvalidArgumentException('non-nullable foreign_member_id cannot be null');
-        }
         $this->container['foreign_member_id'] = $foreign_member_id;
 
         return $this;
@@ -1311,9 +1263,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOriginMemberId($origin_member_id)
     {
-        if (is_null($origin_member_id)) {
-            throw new \InvalidArgumentException('non-nullable origin_member_id cannot be null');
-        }
         $this->container['origin_member_id'] = $origin_member_id;
 
         return $this;
@@ -1338,9 +1287,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -1365,9 +1311,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -1392,9 +1335,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypesPart($types_part)
     {
-        if (is_null($types_part)) {
-            throw new \InvalidArgumentException('non-nullable types_part cannot be null');
-        }
         $this->container['types_part'] = $types_part;
 
         return $this;
@@ -1419,9 +1359,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBuildingCharacteristics($building_characteristics)
     {
-        if (is_null($building_characteristics)) {
-            throw new \InvalidArgumentException('non-nullable building_characteristics cannot be null');
-        }
         $this->container['building_characteristics'] = $building_characteristics;
 
         return $this;
@@ -1446,9 +1383,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApartmentTypes($apartment_types)
     {
-        if (is_null($apartment_types)) {
-            throw new \InvalidArgumentException('non-nullable apartment_types cannot be null');
-        }
         $this->container['apartment_types'] = $apartment_types;
 
         return $this;
@@ -1473,9 +1407,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApartmentCharacteristics($apartment_characteristics)
     {
-        if (is_null($apartment_characteristics)) {
-            throw new \InvalidArgumentException('non-nullable apartment_characteristics cannot be null');
-        }
         $this->container['apartment_characteristics'] = $apartment_characteristics;
 
         return $this;
@@ -1500,9 +1431,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeParking($type_parking)
     {
-        if (is_null($type_parking)) {
-            throw new \InvalidArgumentException('non-nullable type_parking cannot be null');
-        }
         $this->container['type_parking'] = $type_parking;
 
         return $this;
@@ -1527,9 +1455,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypesPartOther($types_part_other)
     {
-        if (is_null($types_part_other)) {
-            throw new \InvalidArgumentException('non-nullable types_part_other cannot be null');
-        }
         $this->container['types_part_other'] = $types_part_other;
 
         return $this;
@@ -1554,9 +1479,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypesBog($types_bog)
     {
-        if (is_null($types_bog)) {
-            throw new \InvalidArgumentException('non-nullable types_bog cannot be null');
-        }
         $this->container['types_bog'] = $types_bog;
 
         return $this;
@@ -1581,9 +1503,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubTypesBog($sub_types_bog)
     {
-        if (is_null($sub_types_bog)) {
-            throw new \InvalidArgumentException('non-nullable sub_types_bog cannot be null');
-        }
         $this->container['sub_types_bog'] = $sub_types_bog;
 
         return $this;
@@ -1608,9 +1527,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypesAlv($types_alv)
     {
-        if (is_null($types_alv)) {
-            throw new \InvalidArgumentException('non-nullable types_alv cannot be null');
-        }
         $this->container['types_alv'] = $types_alv;
 
         return $this;
@@ -1635,9 +1551,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypesAlvOther($types_alv_other)
     {
-        if (is_null($types_alv_other)) {
-            throw new \InvalidArgumentException('non-nullable types_alv_other cannot be null');
-        }
         $this->container['types_alv_other'] = $types_alv_other;
 
         return $this;
@@ -1662,9 +1575,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOfferType($offer_type)
     {
-        if (is_null($offer_type)) {
-            throw new \InvalidArgumentException('non-nullable offer_type cannot be null');
-        }
         $this->container['offer_type'] = $offer_type;
 
         return $this;
@@ -1689,9 +1599,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriceStart($price_start)
     {
-        if (is_null($price_start)) {
-            throw new \InvalidArgumentException('non-nullable price_start cannot be null');
-        }
         $this->container['price_start'] = $price_start;
 
         return $this;
@@ -1716,9 +1623,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriceEnd($price_end)
     {
-        if (is_null($price_end)) {
-            throw new \InvalidArgumentException('non-nullable price_end cannot be null');
-        }
         $this->container['price_end'] = $price_end;
 
         return $this;
@@ -1743,9 +1647,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConstructionType($construction_type)
     {
-        if (is_null($construction_type)) {
-            throw new \InvalidArgumentException('non-nullable construction_type cannot be null');
-        }
         $this->container['construction_type'] = $construction_type;
 
         return $this;
@@ -1770,9 +1671,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConstructionYearBegin($construction_year_begin)
     {
-        if (is_null($construction_year_begin)) {
-            throw new \InvalidArgumentException('non-nullable construction_year_begin cannot be null');
-        }
         $this->container['construction_year_begin'] = $construction_year_begin;
 
         return $this;
@@ -1797,9 +1695,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConstructionYearEnd($construction_year_end)
     {
-        if (is_null($construction_year_end)) {
-            throw new \InvalidArgumentException('non-nullable construction_year_end cannot be null');
-        }
         $this->container['construction_year_end'] = $construction_year_end;
 
         return $this;
@@ -1824,9 +1719,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocationPlaces($location_places)
     {
-        if (is_null($location_places)) {
-            throw new \InvalidArgumentException('non-nullable location_places cannot be null');
-        }
         $this->container['location_places'] = $location_places;
 
         return $this;
@@ -1851,9 +1743,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOrientationMainGarden($orientation_main_garden)
     {
-        if (is_null($orientation_main_garden)) {
-            throw new \InvalidArgumentException('non-nullable orientation_main_garden cannot be null');
-        }
         $this->container['orientation_main_garden'] = $orientation_main_garden;
 
         return $this;
@@ -1878,9 +1767,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAvailableFrom($available_from)
     {
-        if (is_null($available_from)) {
-            throw new \InvalidArgumentException('non-nullable available_from cannot be null');
-        }
         $this->container['available_from'] = $available_from;
 
         return $this;
@@ -1905,9 +1791,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinEnergyClass($min_energy_class)
     {
-        if (is_null($min_energy_class)) {
-            throw new \InvalidArgumentException('non-nullable min_energy_class cannot be null');
-        }
         $this->container['min_energy_class'] = $min_energy_class;
 
         return $this;
@@ -1932,9 +1815,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMeasurementUnit($measurement_unit)
     {
-        if (is_null($measurement_unit)) {
-            throw new \InvalidArgumentException('non-nullable measurement_unit cannot be null');
-        }
         $this->container['measurement_unit'] = $measurement_unit;
 
         return $this;
@@ -1959,9 +1839,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsoCurrencyCode($iso_currency_code)
     {
-        if (is_null($iso_currency_code)) {
-            throw new \InvalidArgumentException('non-nullable iso_currency_code cannot be null');
-        }
         $this->container['iso_currency_code'] = $iso_currency_code;
 
         return $this;
@@ -1986,9 +1863,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustBeRecentlyModified($must_be_recently_modified)
     {
-        if (is_null($must_be_recently_modified)) {
-            throw new \InvalidArgumentException('non-nullable must_be_recently_modified cannot be null');
-        }
         $this->container['must_be_recently_modified'] = $must_be_recently_modified;
 
         return $this;
@@ -2013,9 +1887,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustBeNewOnMarket($must_be_new_on_market)
     {
-        if (is_null($must_be_new_on_market)) {
-            throw new \InvalidArgumentException('non-nullable must_be_new_on_market cannot be null');
-        }
         $this->container['must_be_new_on_market'] = $must_be_new_on_market;
 
         return $this;
@@ -2040,9 +1911,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustBeTopper($must_be_topper)
     {
-        if (is_null($must_be_topper)) {
-            throw new \InvalidArgumentException('non-nullable must_be_topper cannot be null');
-        }
         $this->container['must_be_topper'] = $must_be_topper;
 
         return $this;
@@ -2067,9 +1935,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustBeSpecial($must_be_special)
     {
-        if (is_null($must_be_special)) {
-            throw new \InvalidArgumentException('non-nullable must_be_special cannot be null');
-        }
         $this->container['must_be_special'] = $must_be_special;
 
         return $this;
@@ -2094,9 +1959,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustHaveOpenHouse($must_have_open_house)
     {
-        if (is_null($must_have_open_house)) {
-            throw new \InvalidArgumentException('non-nullable must_have_open_house cannot be null');
-        }
         $this->container['must_have_open_house'] = $must_have_open_house;
 
         return $this;
@@ -2121,9 +1983,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinLivableArea($min_livable_area)
     {
-        if (is_null($min_livable_area)) {
-            throw new \InvalidArgumentException('non-nullable min_livable_area cannot be null');
-        }
         $this->container['min_livable_area'] = $min_livable_area;
 
         return $this;
@@ -2148,9 +2007,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxLivableArea($max_livable_area)
     {
-        if (is_null($max_livable_area)) {
-            throw new \InvalidArgumentException('non-nullable max_livable_area cannot be null');
-        }
         $this->container['max_livable_area'] = $max_livable_area;
 
         return $this;
@@ -2175,9 +2031,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinBuildableArea($min_buildable_area)
     {
-        if (is_null($min_buildable_area)) {
-            throw new \InvalidArgumentException('non-nullable min_buildable_area cannot be null');
-        }
         $this->container['min_buildable_area'] = $min_buildable_area;
 
         return $this;
@@ -2202,9 +2055,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxBuildableArea($max_buildable_area)
     {
-        if (is_null($max_buildable_area)) {
-            throw new \InvalidArgumentException('non-nullable max_buildable_area cannot be null');
-        }
         $this->container['max_buildable_area'] = $max_buildable_area;
 
         return $this;
@@ -2229,9 +2079,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinGardenArea($min_garden_area)
     {
-        if (is_null($min_garden_area)) {
-            throw new \InvalidArgumentException('non-nullable min_garden_area cannot be null');
-        }
         $this->container['min_garden_area'] = $min_garden_area;
 
         return $this;
@@ -2256,9 +2103,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxGardenArea($max_garden_area)
     {
-        if (is_null($max_garden_area)) {
-            throw new \InvalidArgumentException('non-nullable max_garden_area cannot be null');
-        }
         $this->container['max_garden_area'] = $max_garden_area;
 
         return $this;
@@ -2283,9 +2127,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinNrOfRooms($min_nr_of_rooms)
     {
-        if (is_null($min_nr_of_rooms)) {
-            throw new \InvalidArgumentException('non-nullable min_nr_of_rooms cannot be null');
-        }
         $this->container['min_nr_of_rooms'] = $min_nr_of_rooms;
 
         return $this;
@@ -2310,9 +2151,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxNrOfRooms($max_nr_of_rooms)
     {
-        if (is_null($max_nr_of_rooms)) {
-            throw new \InvalidArgumentException('non-nullable max_nr_of_rooms cannot be null');
-        }
         $this->container['max_nr_of_rooms'] = $max_nr_of_rooms;
 
         return $this;
@@ -2337,9 +2175,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinNrOfBathrooms($min_nr_of_bathrooms)
     {
-        if (is_null($min_nr_of_bathrooms)) {
-            throw new \InvalidArgumentException('non-nullable min_nr_of_bathrooms cannot be null');
-        }
         $this->container['min_nr_of_bathrooms'] = $min_nr_of_bathrooms;
 
         return $this;
@@ -2364,9 +2199,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxNrOfBathrooms($max_nr_of_bathrooms)
     {
-        if (is_null($max_nr_of_bathrooms)) {
-            throw new \InvalidArgumentException('non-nullable max_nr_of_bathrooms cannot be null');
-        }
         $this->container['max_nr_of_bathrooms'] = $max_nr_of_bathrooms;
 
         return $this;
@@ -2391,9 +2223,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinNrOfBedrooms($min_nr_of_bedrooms)
     {
-        if (is_null($min_nr_of_bedrooms)) {
-            throw new \InvalidArgumentException('non-nullable min_nr_of_bedrooms cannot be null');
-        }
         $this->container['min_nr_of_bedrooms'] = $min_nr_of_bedrooms;
 
         return $this;
@@ -2418,9 +2247,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxNrOfBedrooms($max_nr_of_bedrooms)
     {
-        if (is_null($max_nr_of_bedrooms)) {
-            throw new \InvalidArgumentException('non-nullable max_nr_of_bedrooms cannot be null');
-        }
         $this->container['max_nr_of_bedrooms'] = $max_nr_of_bedrooms;
 
         return $this;
@@ -2445,9 +2271,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinParkingCapacity($min_parking_capacity)
     {
-        if (is_null($min_parking_capacity)) {
-            throw new \InvalidArgumentException('non-nullable min_parking_capacity cannot be null');
-        }
         $this->container['min_parking_capacity'] = $min_parking_capacity;
 
         return $this;
@@ -2472,9 +2295,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxParkingCapacity($max_parking_capacity)
     {
-        if (is_null($max_parking_capacity)) {
-            throw new \InvalidArgumentException('non-nullable max_parking_capacity cannot be null');
-        }
         $this->container['max_parking_capacity'] = $max_parking_capacity;
 
         return $this;
@@ -2499,9 +2319,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustBeQualifiedForSeniors($must_be_qualified_for_seniors)
     {
-        if (is_null($must_be_qualified_for_seniors)) {
-            throw new \InvalidArgumentException('non-nullable must_be_qualified_for_seniors cannot be null');
-        }
         $this->container['must_be_qualified_for_seniors'] = $must_be_qualified_for_seniors;
 
         return $this;
@@ -2526,9 +2343,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxEnergyClass($max_energy_class)
     {
-        if (is_null($max_energy_class)) {
-            throw new \InvalidArgumentException('non-nullable max_energy_class cannot be null');
-        }
         $this->container['max_energy_class'] = $max_energy_class;
 
         return $this;
@@ -2553,9 +2367,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinConditionInside($min_condition_inside)
     {
-        if (is_null($min_condition_inside)) {
-            throw new \InvalidArgumentException('non-nullable min_condition_inside cannot be null');
-        }
         $this->container['min_condition_inside'] = $min_condition_inside;
 
         return $this;
@@ -2580,9 +2391,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxConditionInside($max_condition_inside)
     {
-        if (is_null($max_condition_inside)) {
-            throw new \InvalidArgumentException('non-nullable max_condition_inside cannot be null');
-        }
         $this->container['max_condition_inside'] = $max_condition_inside;
 
         return $this;
@@ -2607,9 +2415,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinConditionOutside($min_condition_outside)
     {
-        if (is_null($min_condition_outside)) {
-            throw new \InvalidArgumentException('non-nullable min_condition_outside cannot be null');
-        }
         $this->container['min_condition_outside'] = $min_condition_outside;
 
         return $this;
@@ -2634,9 +2439,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxConditionOutside($max_condition_outside)
     {
-        if (is_null($max_condition_outside)) {
-            throw new \InvalidArgumentException('non-nullable max_condition_outside cannot be null');
-        }
         $this->container['max_condition_outside'] = $max_condition_outside;
 
         return $this;
@@ -2661,9 +2463,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustBeOnTopFloor($must_be_on_top_floor)
     {
-        if (is_null($must_be_on_top_floor)) {
-            throw new \InvalidArgumentException('non-nullable must_be_on_top_floor cannot be null');
-        }
         $this->container['must_be_on_top_floor'] = $must_be_on_top_floor;
 
         return $this;
@@ -2688,9 +2487,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMustBeOnGroundFloor($must_be_on_ground_floor)
     {
-        if (is_null($must_be_on_ground_floor)) {
-            throw new \InvalidArgumentException('non-nullable must_be_on_ground_floor cannot be null');
-        }
         $this->container['must_be_on_ground_floor'] = $must_be_on_ground_floor;
 
         return $this;
@@ -2715,9 +2511,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFacilities($facilities)
     {
-        if (is_null($facilities)) {
-            throw new \InvalidArgumentException('non-nullable facilities cannot be null');
-        }
         $this->container['facilities'] = $facilities;
 
         return $this;
@@ -2742,9 +2535,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPeculiarities($peculiarities)
     {
-        if (is_null($peculiarities)) {
-            throw new \InvalidArgumentException('non-nullable peculiarities cannot be null');
-        }
         $this->container['peculiarities'] = $peculiarities;
 
         return $this;
@@ -2769,9 +2559,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseSorts($house_sorts)
     {
-        if (is_null($house_sorts)) {
-            throw new \InvalidArgumentException('non-nullable house_sorts cannot be null');
-        }
         $this->container['house_sorts'] = $house_sorts;
 
         return $this;
@@ -2796,9 +2583,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseTypes($house_types)
     {
-        if (is_null($house_types)) {
-            throw new \InvalidArgumentException('non-nullable house_types cannot be null');
-        }
         $this->container['house_types'] = $house_types;
 
         return $this;
@@ -2823,9 +2607,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFurnishing($furnishing)
     {
-        if (is_null($furnishing)) {
-            throw new \InvalidArgumentException('non-nullable furnishing cannot be null');
-        }
         $this->container['furnishing'] = $furnishing;
 
         return $this;
@@ -2850,9 +2631,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsPaid($is_paid)
     {
-        if (is_null($is_paid)) {
-            throw new \InvalidArgumentException('non-nullable is_paid cannot be null');
-        }
         $this->container['is_paid'] = $is_paid;
 
         return $this;
@@ -2877,9 +2655,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -2904,9 +2679,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -2931,9 +2703,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -2958,9 +2727,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -2985,9 +2751,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -3012,9 +2775,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -3039,9 +2799,6 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -3066,11 +2823,7 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling SearchAssignment., must be bigger than or equal to 1.');
         }
 

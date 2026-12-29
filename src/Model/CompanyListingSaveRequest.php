@@ -287,9 +287,6 @@ class CompanyListingSaveRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setCompanyListing($company_listing)
     {
-        if (is_null($company_listing)) {
-            throw new \InvalidArgumentException('non-nullable company_listing cannot be null');
-        }
         $this->container['company_listing'] = $company_listing;
 
         return $this;

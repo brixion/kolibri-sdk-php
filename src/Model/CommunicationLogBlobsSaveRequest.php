@@ -287,9 +287,6 @@ class CommunicationLogBlobsSaveRequest implements ModelInterface, ArrayAccess, \
      */
     public function setCommunicationLogBlob($communication_log_blob)
     {
-        if (is_null($communication_log_blob)) {
-            throw new \InvalidArgumentException('non-nullable communication_log_blob cannot be null');
-        }
         $this->container['communication_log_blob'] = $communication_log_blob;
 
         return $this;

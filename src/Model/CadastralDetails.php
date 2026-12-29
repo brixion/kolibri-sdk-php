@@ -375,9 +375,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCadastralLotSize($cadastral_lot_size)
     {
-        if (is_null($cadastral_lot_size)) {
-            throw new \InvalidArgumentException('non-nullable cadastral_lot_size cannot be null');
-        }
         $this->container['cadastral_lot_size'] = $cadastral_lot_size;
 
         return $this;
@@ -402,9 +399,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndexNumber($index_number)
     {
-        if (is_null($index_number)) {
-            throw new \InvalidArgumentException('non-nullable index_number cannot be null');
-        }
         $this->container['index_number'] = $index_number;
 
         return $this;
@@ -429,9 +423,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationEstimatedSize($indication_estimated_size)
     {
-        if (is_null($indication_estimated_size)) {
-            throw new \InvalidArgumentException('non-nullable indication_estimated_size cannot be null');
-        }
         $this->container['indication_estimated_size'] = $indication_estimated_size;
 
         return $this;
@@ -456,9 +447,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLetter($letter)
     {
-        if (is_null($letter)) {
-            throw new \InvalidArgumentException('non-nullable letter cannot be null');
-        }
         $this->container['letter'] = $letter;
 
         return $this;
@@ -483,9 +471,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMunicipalCode($municipal_code)
     {
-        if (is_null($municipal_code)) {
-            throw new \InvalidArgumentException('non-nullable municipal_code cannot be null');
-        }
         $this->container['municipal_code'] = $municipal_code;
 
         return $this;
@@ -510,9 +495,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMunicipality($municipality)
     {
-        if (is_null($municipality)) {
-            throw new \InvalidArgumentException('non-nullable municipality cannot be null');
-        }
         $this->container['municipality'] = $municipality;
 
         return $this;
@@ -537,9 +519,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParcel($parcel)
     {
-        if (is_null($parcel)) {
-            throw new \InvalidArgumentException('non-nullable parcel cannot be null');
-        }
         $this->container['parcel'] = $parcel;
 
         return $this;
@@ -564,9 +543,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReferenceNumber($reference_number)
     {
-        if (is_null($reference_number)) {
-            throw new \InvalidArgumentException('non-nullable reference_number cannot be null');
-        }
         $this->container['reference_number'] = $reference_number;
 
         return $this;
@@ -591,9 +567,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSection($section)
     {
-        if (is_null($section)) {
-            throw new \InvalidArgumentException('non-nullable section cannot be null');
-        }
         $this->container['section'] = $section;
 
         return $this;
@@ -618,9 +591,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setShare($share)
     {
-        if (is_null($share)) {
-            throw new \InvalidArgumentException('non-nullable share cannot be null');
-        }
         $this->container['share'] = $share;
 
         return $this;
@@ -645,9 +615,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSurface($surface)
     {
-        if (is_null($surface)) {
-            throw new \InvalidArgumentException('non-nullable surface cannot be null');
-        }
         $this->container['surface'] = $surface;
 
         return $this;
@@ -672,9 +639,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSurfaceByDivision($surface_by_division)
     {
-        if (is_null($surface_by_division)) {
-            throw new \InvalidArgumentException('non-nullable surface_by_division cannot be null');
-        }
         $this->container['surface_by_division'] = $surface_by_division;
 
         return $this;
@@ -699,9 +663,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setXCoordinate($x_coordinate)
     {
-        if (is_null($x_coordinate)) {
-            throw new \InvalidArgumentException('non-nullable x_coordinate cannot be null');
-        }
         $this->container['x_coordinate'] = $x_coordinate;
 
         return $this;
@@ -726,9 +687,6 @@ class CadastralDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setYCoordinate($y_coordinate)
     {
-        if (is_null($y_coordinate)) {
-            throw new \InvalidArgumentException('non-nullable y_coordinate cannot be null');
-        }
         $this->container['y_coordinate'] = $y_coordinate;
 
         return $this;

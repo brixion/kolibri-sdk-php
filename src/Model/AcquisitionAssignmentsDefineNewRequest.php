@@ -335,11 +335,7 @@ class AcquisitionAssignmentsDefineNewRequest implements ModelInterface, ArrayAcc
      */
     public function setEmployeeId($employee_id)
     {
-        if (is_null($employee_id)) {
-            throw new \InvalidArgumentException('non-nullable employee_id cannot be null');
-        }
-
-        if ((mb_strlen($employee_id) < 1)) {
+        if ($employee_id !== null && (mb_strlen($employee_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $employee_id when calling AcquisitionAssignmentsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -367,9 +363,6 @@ class AcquisitionAssignmentsDefineNewRequest implements ModelInterface, ArrayAcc
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -394,9 +387,6 @@ class AcquisitionAssignmentsDefineNewRequest implements ModelInterface, ArrayAcc
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -421,11 +411,7 @@ class AcquisitionAssignmentsDefineNewRequest implements ModelInterface, ArrayAcc
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
-
-        if ((mb_strlen($office_id) < 1)) {
+        if ($office_id !== null && (mb_strlen($office_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $office_id when calling AcquisitionAssignmentsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -453,9 +439,6 @@ class AcquisitionAssignmentsDefineNewRequest implements ModelInterface, ArrayAcc
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;

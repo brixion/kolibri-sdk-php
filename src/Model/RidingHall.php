@@ -315,9 +315,6 @@ class RidingHall implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasCanteen($has_canteen)
     {
-        if (is_null($has_canteen)) {
-            throw new \InvalidArgumentException('non-nullable has_canteen cannot be null');
-        }
         $this->container['has_canteen'] = $has_canteen;
 
         return $this;
@@ -342,9 +339,6 @@ class RidingHall implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSurface($surface)
     {
-        if (is_null($surface)) {
-            throw new \InvalidArgumentException('non-nullable surface cannot be null');
-        }
         $this->container['surface'] = $surface;
 
         return $this;
@@ -369,10 +363,7 @@ class RidingHall implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
-        if ((mb_strlen($description) > 200)) {
+        if ($description !== null && (mb_strlen($description) > 200)) {
             throw new \InvalidArgumentException('invalid length for $description when calling RidingHall., must be smaller than or equal to 200.');
         }
 
@@ -400,9 +391,6 @@ class RidingHall implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBuildingYear($building_year)
     {
-        if (is_null($building_year)) {
-            throw new \InvalidArgumentException('non-nullable building_year cannot be null');
-        }
         $this->container['building_year'] = $building_year;
 
         return $this;

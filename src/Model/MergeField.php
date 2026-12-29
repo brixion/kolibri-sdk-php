@@ -318,9 +318,6 @@ class MergeField implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMergeFieldValue($merge_field_value)
     {
-        if (is_null($merge_field_value)) {
-            throw new \InvalidArgumentException('non-nullable merge_field_value cannot be null');
-        }
         $this->container['merge_field_value'] = $merge_field_value;
 
         return $this;
@@ -345,9 +342,6 @@ class MergeField implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -372,9 +366,6 @@ class MergeField implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -399,9 +390,6 @@ class MergeField implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCategory($category)
     {
-        if (is_null($category)) {
-            throw new \InvalidArgumentException('non-nullable category cannot be null');
-        }
         $this->container['category'] = $category;
 
         return $this;
@@ -426,9 +414,6 @@ class MergeField implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCategoryDisplayName($category_display_name)
     {
-        if (is_null($category_display_name)) {
-            throw new \InvalidArgumentException('non-nullable category_display_name cannot be null');
-        }
         $this->container['category_display_name'] = $category_display_name;
 
         return $this;

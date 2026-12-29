@@ -287,9 +287,6 @@ class ContactCompaniesSaveRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setContactCompany($contact_company)
     {
-        if (is_null($contact_company)) {
-            throw new \InvalidArgumentException('non-nullable contact_company cannot be null');
-        }
         $this->container['contact_company'] = $contact_company;
 
         return $this;

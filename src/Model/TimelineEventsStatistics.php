@@ -317,9 +317,6 @@ class TimelineEventsStatistics implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFutureCount($future_count)
     {
-        if (is_null($future_count)) {
-            throw new \InvalidArgumentException('non-nullable future_count cannot be null');
-        }
         $this->container['future_count'] = $future_count;
 
         return $this;
@@ -344,9 +341,6 @@ class TimelineEventsStatistics implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setNoDateCount($no_date_count)
     {
-        if (is_null($no_date_count)) {
-            throw new \InvalidArgumentException('non-nullable no_date_count cannot be null');
-        }
         $this->container['no_date_count'] = $no_date_count;
 
         return $this;
@@ -371,9 +365,6 @@ class TimelineEventsStatistics implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setPastCount($past_count)
     {
-        if (is_null($past_count)) {
-            throw new \InvalidArgumentException('non-nullable past_count cannot be null');
-        }
         $this->container['past_count'] = $past_count;
 
         return $this;
@@ -398,9 +389,6 @@ class TimelineEventsStatistics implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTodayCount($today_count)
     {
-        if (is_null($today_count)) {
-            throw new \InvalidArgumentException('non-nullable today_count cannot be null');
-        }
         $this->container['today_count'] = $today_count;
 
         return $this;

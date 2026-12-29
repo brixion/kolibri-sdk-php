@@ -305,11 +305,7 @@ class GenericAssignmentCategoriesMoveRequest implements ModelInterface, ArrayAcc
      */
     public function setOldCategoryId($old_category_id)
     {
-        if (is_null($old_category_id)) {
-            throw new \InvalidArgumentException('non-nullable old_category_id cannot be null');
-        }
-
-        if ((mb_strlen($old_category_id) < 1)) {
+        if ($old_category_id !== null && (mb_strlen($old_category_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $old_category_id when calling GenericAssignmentCategoriesMoveRequest., must be bigger than or equal to 1.');
         }
 
@@ -337,11 +333,7 @@ class GenericAssignmentCategoriesMoveRequest implements ModelInterface, ArrayAcc
      */
     public function setNewCategoryId($new_category_id)
     {
-        if (is_null($new_category_id)) {
-            throw new \InvalidArgumentException('non-nullable new_category_id cannot be null');
-        }
-
-        if ((mb_strlen($new_category_id) < 1)) {
+        if ($new_category_id !== null && (mb_strlen($new_category_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $new_category_id when calling GenericAssignmentCategoriesMoveRequest., must be bigger than or equal to 1.');
         }
 

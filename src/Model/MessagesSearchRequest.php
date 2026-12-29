@@ -386,9 +386,6 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setFilterByMessageTypes($filter_by_message_types)
     {
-        if (is_null($filter_by_message_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_message_types cannot be null');
-        }
         $this->container['filter_by_message_types'] = $filter_by_message_types;
 
         return $this;
@@ -413,9 +410,6 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -440,9 +434,6 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -467,9 +458,6 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMinDateTimeCreated($min_date_time_created)
     {
-        if (is_null($min_date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable min_date_time_created cannot be null');
-        }
         $this->container['min_date_time_created'] = $min_date_time_created;
 
         return $this;
@@ -494,9 +482,6 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMaxDateTimeCreated($max_date_time_created)
     {
-        if (is_null($max_date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable max_date_time_created cannot be null');
-        }
         $this->container['max_date_time_created'] = $max_date_time_created;
 
         return $this;
@@ -521,9 +506,6 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -548,9 +530,6 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -575,14 +554,10 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling MessagesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling MessagesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -610,14 +585,10 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling MessagesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling MessagesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -645,13 +616,10 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling MessagesSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling MessagesSearchRequest., must be bigger than or equal to 0.');
         }
 

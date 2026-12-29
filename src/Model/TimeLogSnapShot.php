@@ -353,9 +353,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -380,9 +377,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStartDateTime($start_date_time)
     {
-        if (is_null($start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable start_date_time cannot be null');
-        }
         $this->container['start_date_time'] = $start_date_time;
 
         return $this;
@@ -407,9 +401,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDateTime($end_date_time)
     {
-        if (is_null($end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable end_date_time cannot be null');
-        }
         $this->container['end_date_time'] = $end_date_time;
 
         return $this;
@@ -434,9 +425,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignments($linked_assignments)
     {
-        if (is_null($linked_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignments cannot be null');
-        }
         $this->container['linked_assignments'] = $linked_assignments;
 
         return $this;
@@ -461,9 +449,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployees($linked_employees)
     {
-        if (is_null($linked_employees)) {
-            throw new \InvalidArgumentException('non-nullable linked_employees cannot be null');
-        }
         $this->container['linked_employees'] = $linked_employees;
 
         return $this;
@@ -488,9 +473,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -515,9 +497,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -542,9 +521,6 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -569,11 +545,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling TimeLogSnapShot., must be bigger than or equal to 1.');
         }
 

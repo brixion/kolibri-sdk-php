@@ -474,9 +474,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAutoPublishAvailable($auto_publish_available)
     {
-        if (is_null($auto_publish_available)) {
-            throw new \InvalidArgumentException('non-nullable auto_publish_available cannot be null');
-        }
         $this->container['auto_publish_available'] = $auto_publish_available;
 
         return $this;
@@ -501,9 +498,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCategory($category)
     {
-        if (is_null($category)) {
-            throw new \InvalidArgumentException('non-nullable category cannot be null');
-        }
         $this->container['category'] = $category;
 
         return $this;
@@ -528,9 +522,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsAutoPublish($is_auto_publish)
     {
-        if (is_null($is_auto_publish)) {
-            throw new \InvalidArgumentException('non-nullable is_auto_publish cannot be null');
-        }
         $this->container['is_auto_publish'] = $is_auto_publish;
 
         return $this;
@@ -555,9 +546,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsFavorite($is_favorite)
     {
-        if (is_null($is_favorite)) {
-            throw new \InvalidArgumentException('non-nullable is_favorite cannot be null');
-        }
         $this->container['is_favorite'] = $is_favorite;
 
         return $this;
@@ -582,9 +570,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsPaid($is_paid)
     {
-        if (is_null($is_paid)) {
-            throw new \InvalidArgumentException('non-nullable is_paid cannot be null');
-        }
         $this->container['is_paid'] = $is_paid;
 
         return $this;
@@ -609,9 +594,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setManualPublishAvailable($manual_publish_available)
     {
-        if (is_null($manual_publish_available)) {
-            throw new \InvalidArgumentException('non-nullable manual_publish_available cannot be null');
-        }
         $this->container['manual_publish_available'] = $manual_publish_available;
 
         return $this;
@@ -636,9 +618,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerDescription($media_partner_description)
     {
-        if (is_null($media_partner_description)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_description cannot be null');
-        }
         $this->container['media_partner_description'] = $media_partner_description;
 
         return $this;
@@ -663,9 +642,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerId($media_partner_id)
     {
-        if (is_null($media_partner_id)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_id cannot be null');
-        }
         $this->container['media_partner_id'] = $media_partner_id;
 
         return $this;
@@ -690,9 +666,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerLogoUrl($media_partner_logo_url)
     {
-        if (is_null($media_partner_logo_url)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_logo_url cannot be null');
-        }
         $this->container['media_partner_logo_url'] = $media_partner_logo_url;
 
         return $this;
@@ -717,9 +690,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerName($media_partner_name)
     {
-        if (is_null($media_partner_name)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_name cannot be null');
-        }
         $this->container['media_partner_name'] = $media_partner_name;
 
         return $this;
@@ -744,9 +714,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerWebsiteUrl($media_partner_website_url)
     {
-        if (is_null($media_partner_website_url)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_website_url cannot be null');
-        }
         $this->container['media_partner_website_url'] = $media_partner_website_url;
 
         return $this;
@@ -771,9 +738,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPublicationCount($publication_count)
     {
-        if (is_null($publication_count)) {
-            throw new \InvalidArgumentException('non-nullable publication_count cannot be null');
-        }
         $this->container['publication_count'] = $publication_count;
 
         return $this;
@@ -798,9 +762,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -825,9 +786,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStatusMessage($status_message)
     {
-        if (is_null($status_message)) {
-            throw new \InvalidArgumentException('non-nullable status_message cannot be null');
-        }
         $this->container['status_message'] = $status_message;
 
         return $this;
@@ -852,9 +810,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -879,9 +834,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -906,9 +858,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -933,9 +882,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -960,9 +906,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -987,9 +930,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1014,9 +954,6 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1041,11 +978,7 @@ class MediaContract implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling MediaContract., must be bigger than or equal to 1.');
         }
 

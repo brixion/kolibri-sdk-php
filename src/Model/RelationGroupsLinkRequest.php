@@ -305,11 +305,7 @@ class RelationGroupsLinkRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setRelationGroupId($relation_group_id)
     {
-        if (is_null($relation_group_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_group_id cannot be null');
-        }
-
-        if ((mb_strlen($relation_group_id) < 1)) {
+        if ($relation_group_id !== null && (mb_strlen($relation_group_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $relation_group_id when calling RelationGroupsLinkRequest., must be bigger than or equal to 1.');
         }
 
@@ -337,11 +333,7 @@ class RelationGroupsLinkRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setRelationId($relation_id)
     {
-        if (is_null($relation_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_id cannot be null');
-        }
-
-        if ((mb_strlen($relation_id) < 1)) {
+        if ($relation_id !== null && (mb_strlen($relation_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $relation_id when calling RelationGroupsLinkRequest., must be bigger than or equal to 1.');
         }
 

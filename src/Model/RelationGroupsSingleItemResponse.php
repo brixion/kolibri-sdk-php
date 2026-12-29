@@ -284,9 +284,6 @@ class RelationGroupsSingleItemResponse implements ModelInterface, ArrayAccess, \
      */
     public function setRelationGroup($relation_group)
     {
-        if (is_null($relation_group)) {
-            throw new \InvalidArgumentException('non-nullable relation_group cannot be null');
-        }
         $this->container['relation_group'] = $relation_group;
 
         return $this;

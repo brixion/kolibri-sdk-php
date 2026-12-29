@@ -435,9 +435,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -462,9 +459,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCreatedById($created_by_id)
     {
-        if (is_null($created_by_id)) {
-            throw new \InvalidArgumentException('non-nullable created_by_id cannot be null');
-        }
         $this->container['created_by_id'] = $created_by_id;
 
         return $this;
@@ -489,9 +483,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -516,9 +507,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -543,9 +531,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPurpose($purpose)
     {
-        if (is_null($purpose)) {
-            throw new \InvalidArgumentException('non-nullable purpose cannot be null');
-        }
         $this->container['purpose'] = $purpose;
 
         return $this;
@@ -570,9 +555,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceTotalAmount($invoice_total_amount)
     {
-        if (is_null($invoice_total_amount)) {
-            throw new \InvalidArgumentException('non-nullable invoice_total_amount cannot be null');
-        }
         $this->container['invoice_total_amount'] = $invoice_total_amount;
 
         return $this;
@@ -597,9 +579,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -624,9 +603,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -651,9 +627,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -678,9 +651,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDueDate($due_date)
     {
-        if (is_null($due_date)) {
-            throw new \InvalidArgumentException('non-nullable due_date cannot be null');
-        }
         $this->container['due_date'] = $due_date;
 
         return $this;
@@ -705,9 +675,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceDate($invoice_date)
     {
-        if (is_null($invoice_date)) {
-            throw new \InvalidArgumentException('non-nullable invoice_date cannot be null');
-        }
         $this->container['invoice_date'] = $invoice_date;
 
         return $this;
@@ -732,9 +699,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -759,9 +723,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -786,9 +747,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -813,9 +771,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -840,9 +795,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -867,9 +819,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCurrency($currency)
     {
-        if (is_null($currency)) {
-            throw new \InvalidArgumentException('non-nullable currency cannot be null');
-        }
         $this->container['currency'] = $currency;
 
         return $this;
@@ -894,9 +843,6 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsOverdue($is_overdue)
     {
-        if (is_null($is_overdue)) {
-            throw new \InvalidArgumentException('non-nullable is_overdue cannot be null');
-        }
         $this->container['is_overdue'] = $is_overdue;
 
         return $this;
@@ -921,11 +867,7 @@ class InvoiceSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling InvoiceSnapShot., must be bigger than or equal to 1.');
         }
 

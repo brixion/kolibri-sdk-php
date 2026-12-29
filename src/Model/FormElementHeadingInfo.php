@@ -284,9 +284,6 @@ class FormElementHeadingInfo implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTitle($title)
     {
-        if (is_null($title)) {
-            throw new \InvalidArgumentException('non-nullable title cannot be null');
-        }
         $this->container['title'] = $title;
 
         return $this;

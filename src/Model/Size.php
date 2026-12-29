@@ -326,9 +326,6 @@ class Size implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setArea($area)
     {
-        if (is_null($area)) {
-            throw new \InvalidArgumentException('non-nullable area cannot be null');
-        }
         $this->container['area'] = $area;
 
         return $this;
@@ -353,9 +350,6 @@ class Size implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHeight($height)
     {
-        if (is_null($height)) {
-            throw new \InvalidArgumentException('non-nullable height cannot be null');
-        }
         $this->container['height'] = $height;
 
         return $this;
@@ -380,9 +374,6 @@ class Size implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLength($length)
     {
-        if (is_null($length)) {
-            throw new \InvalidArgumentException('non-nullable length cannot be null');
-        }
         $this->container['length'] = $length;
 
         return $this;
@@ -407,9 +398,6 @@ class Size implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitOfMeasurement($unit_of_measurement)
     {
-        if (is_null($unit_of_measurement)) {
-            throw new \InvalidArgumentException('non-nullable unit_of_measurement cannot be null');
-        }
         $this->container['unit_of_measurement'] = $unit_of_measurement;
 
         return $this;
@@ -434,9 +422,6 @@ class Size implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitOfVolume($unit_of_volume)
     {
-        if (is_null($unit_of_volume)) {
-            throw new \InvalidArgumentException('non-nullable unit_of_volume cannot be null');
-        }
         $this->container['unit_of_volume'] = $unit_of_volume;
 
         return $this;
@@ -461,9 +446,6 @@ class Size implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVolume($volume)
     {
-        if (is_null($volume)) {
-            throw new \InvalidArgumentException('non-nullable volume cannot be null');
-        }
         $this->container['volume'] = $volume;
 
         return $this;
@@ -488,9 +470,6 @@ class Size implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWidth($width)
     {
-        if (is_null($width)) {
-            throw new \InvalidArgumentException('non-nullable width cannot be null');
-        }
         $this->container['width'] = $width;
 
         return $this;

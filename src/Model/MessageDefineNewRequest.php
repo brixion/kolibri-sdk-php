@@ -315,9 +315,6 @@ class MessageDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setMessageType($message_type)
     {
-        if (is_null($message_type)) {
-            throw new \InvalidArgumentException('non-nullable message_type cannot be null');
-        }
         $this->container['message_type'] = $message_type;
 
         return $this;
@@ -342,9 +339,6 @@ class MessageDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setRecipientVenumCompanyId($recipient_venum_company_id)
     {
-        if (is_null($recipient_venum_company_id)) {
-            throw new \InvalidArgumentException('non-nullable recipient_venum_company_id cannot be null');
-        }
         $this->container['recipient_venum_company_id'] = $recipient_venum_company_id;
 
         return $this;
@@ -369,9 +363,6 @@ class MessageDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedAssignmentId($linked_assignment_id)
     {
-        if (is_null($linked_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment_id cannot be null');
-        }
         $this->container['linked_assignment_id'] = $linked_assignment_id;
 
         return $this;
@@ -396,9 +387,6 @@ class MessageDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedRelationId($linked_relation_id)
     {
-        if (is_null($linked_relation_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_relation_id cannot be null');
-        }
         $this->container['linked_relation_id'] = $linked_relation_id;
 
         return $this;
@@ -423,9 +411,6 @@ class MessageDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedMediaContractId($linked_media_contract_id)
     {
-        if (is_null($linked_media_contract_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_media_contract_id cannot be null');
-        }
         $this->container['linked_media_contract_id'] = $linked_media_contract_id;
 
         return $this;

@@ -284,9 +284,6 @@ class ProjectAssignmentsSingleItemResponse implements ModelInterface, ArrayAcces
      */
     public function setProjectAssignment($project_assignment)
     {
-        if (is_null($project_assignment)) {
-            throw new \InvalidArgumentException('non-nullable project_assignment cannot be null');
-        }
         $this->container['project_assignment'] = $project_assignment;
 
         return $this;

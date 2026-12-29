@@ -284,9 +284,6 @@ class PhotoBlobSaveResponse implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setPhotoBlob($photo_blob)
     {
-        if (is_null($photo_blob)) {
-            throw new \InvalidArgumentException('non-nullable photo_blob cannot be null');
-        }
         $this->container['photo_blob'] = $photo_blob;
 
         return $this;

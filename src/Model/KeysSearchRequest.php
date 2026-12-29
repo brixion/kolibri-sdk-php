@@ -323,9 +323,6 @@ class KeysSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAvailableFilter($available_filter)
     {
-        if (is_null($available_filter)) {
-            throw new \InvalidArgumentException('non-nullable available_filter cannot be null');
-        }
         $this->container['available_filter'] = $available_filter;
 
         return $this;
@@ -350,14 +347,10 @@ class KeysSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling KeysSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling KeysSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -385,14 +378,10 @@ class KeysSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling KeysSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling KeysSearchRequest., must be bigger than or equal to 0.');
         }
 

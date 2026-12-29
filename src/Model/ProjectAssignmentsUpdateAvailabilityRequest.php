@@ -329,9 +329,6 @@ class ProjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arr
      */
     public function setAvailableSettings($available_settings)
     {
-        if (is_null($available_settings)) {
-            throw new \InvalidArgumentException('non-nullable available_settings cannot be null');
-        }
         $this->container['available_settings'] = $available_settings;
 
         return $this;
@@ -356,9 +353,6 @@ class ProjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arr
      */
     public function setHideOnFundaUntil($hide_on_funda_until)
     {
-        if (is_null($hide_on_funda_until)) {
-            throw new \InvalidArgumentException('non-nullable hide_on_funda_until cannot be null');
-        }
         $this->container['hide_on_funda_until'] = $hide_on_funda_until;
 
         return $this;
@@ -383,11 +377,7 @@ class ProjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arr
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ProjectAssignmentsUpdateAvailabilityRequest., must be bigger than or equal to 1.');
         }
 
@@ -415,9 +405,6 @@ class ProjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arr
      */
     public function setUpdateAvailabilityAction($update_availability_action)
     {
-        if (is_null($update_availability_action)) {
-            throw new \InvalidArgumentException('non-nullable update_availability_action cannot be null');
-        }
         $this->container['update_availability_action'] = $update_availability_action;
 
         return $this;
@@ -442,9 +429,6 @@ class ProjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arr
      */
     public function setRentedSettings($rented_settings)
     {
-        if (is_null($rented_settings)) {
-            throw new \InvalidArgumentException('non-nullable rented_settings cannot be null');
-        }
         $this->container['rented_settings'] = $rented_settings;
 
         return $this;
@@ -469,9 +453,6 @@ class ProjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arr
      */
     public function setSoldSettings($sold_settings)
     {
-        if (is_null($sold_settings)) {
-            throw new \InvalidArgumentException('non-nullable sold_settings cannot be null');
-        }
         $this->container['sold_settings'] = $sold_settings;
 
         return $this;

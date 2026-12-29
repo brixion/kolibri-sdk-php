@@ -284,9 +284,6 @@ class TemplateDefinitionMergeFieldSearchResponse implements ModelInterface, Arra
      */
     public function setMergeFields($merge_fields)
     {
-        if (is_null($merge_fields)) {
-            throw new \InvalidArgumentException('non-nullable merge_fields cannot be null');
-        }
         $this->container['merge_fields'] = $merge_fields;
 
         return $this;

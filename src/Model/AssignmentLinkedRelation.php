@@ -291,9 +291,6 @@ class AssignmentLinkedRelation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setLinkedRelation($linked_relation)
     {
-        if (is_null($linked_relation)) {
-            throw new \InvalidArgumentException('non-nullable linked_relation cannot be null');
-        }
         $this->container['linked_relation'] = $linked_relation;
 
         return $this;
@@ -318,9 +315,6 @@ class AssignmentLinkedRelation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setRoleOfRelation($role_of_relation)
     {
-        if (is_null($role_of_relation)) {
-            throw new \InvalidArgumentException('non-nullable role_of_relation cannot be null');
-        }
         $this->container['role_of_relation'] = $role_of_relation;
 
         return $this;

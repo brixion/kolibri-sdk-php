@@ -298,9 +298,6 @@ class DefaultFolderTreeFolderEntity implements ModelInterface, ArrayAccess, \Jso
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -325,9 +322,6 @@ class DefaultFolderTreeFolderEntity implements ModelInterface, ArrayAccess, \Jso
      */
     public function setKey($key)
     {
-        if (is_null($key)) {
-            throw new \InvalidArgumentException('non-nullable key cannot be null');
-        }
         $this->container['key'] = $key;
 
         return $this;
@@ -352,9 +346,6 @@ class DefaultFolderTreeFolderEntity implements ModelInterface, ArrayAccess, \Jso
      */
     public function setFolders($folders)
     {
-        if (is_null($folders)) {
-            throw new \InvalidArgumentException('non-nullable folders cannot be null');
-        }
         $this->container['folders'] = $folders;
 
         return $this;

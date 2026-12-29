@@ -314,9 +314,6 @@ class FurnishingOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAvailableForSearchProfile($available_for_search_profile)
     {
-        if (is_null($available_for_search_profile)) {
-            throw new \InvalidArgumentException('non-nullable available_for_search_profile cannot be null');
-        }
         $this->container['available_for_search_profile'] = $available_for_search_profile;
 
         return $this;
@@ -341,9 +338,6 @@ class FurnishingOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -368,9 +362,6 @@ class FurnishingOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -395,9 +386,6 @@ class FurnishingOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

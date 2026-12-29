@@ -431,9 +431,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setCategoryIds($category_ids)
     {
-        if (is_null($category_ids)) {
-            throw new \InvalidArgumentException('non-nullable category_ids cannot be null');
-        }
         $this->container['category_ids'] = $category_ids;
 
         return $this;
@@ -458,9 +455,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDelegateFilter($delegate_filter)
     {
-        if (is_null($delegate_filter)) {
-            throw new \InvalidArgumentException('non-nullable delegate_filter cannot be null');
-        }
         $this->container['delegate_filter'] = $delegate_filter;
 
         return $this;
@@ -485,9 +479,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setEmployeeId($employee_id)
     {
-        if (is_null($employee_id)) {
-            throw new \InvalidArgumentException('non-nullable employee_id cannot be null');
-        }
         $this->container['employee_id'] = $employee_id;
 
         return $this;
@@ -512,9 +503,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setEmployeeIds($employee_ids)
     {
-        if (is_null($employee_ids)) {
-            throw new \InvalidArgumentException('non-nullable employee_ids cannot be null');
-        }
         $this->container['employee_ids'] = $employee_ids;
 
         return $this;
@@ -539,9 +527,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIncludeStatistics($include_statistics)
     {
-        if (is_null($include_statistics)) {
-            throw new \InvalidArgumentException('non-nullable include_statistics cannot be null');
-        }
         $this->container['include_statistics'] = $include_statistics;
 
         return $this;
@@ -566,9 +551,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -593,9 +575,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setStatusFilter($status_filter)
     {
-        if (is_null($status_filter)) {
-            throw new \InvalidArgumentException('non-nullable status_filter cannot be null');
-        }
         $this->container['status_filter'] = $status_filter;
 
         return $this;
@@ -620,9 +599,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTaskId($task_id)
     {
-        if (is_null($task_id)) {
-            throw new \InvalidArgumentException('non-nullable task_id cannot be null');
-        }
         $this->container['task_id'] = $task_id;
 
         return $this;
@@ -647,9 +623,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -674,9 +647,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTaskIds($task_ids)
     {
-        if (is_null($task_ids)) {
-            throw new \InvalidArgumentException('non-nullable task_ids cannot be null');
-        }
         $this->container['task_ids'] = $task_ids;
 
         return $this;
@@ -701,9 +671,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPriorities($priorities)
     {
-        if (is_null($priorities)) {
-            throw new \InvalidArgumentException('non-nullable priorities cannot be null');
-        }
         $this->container['priorities'] = $priorities;
 
         return $this;
@@ -728,9 +695,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -755,9 +719,6 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -782,14 +743,10 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling TasksSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling TasksSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -817,14 +774,10 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling TasksSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling TasksSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -852,13 +805,10 @@ class TasksSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling TasksSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling TasksSearchRequest., must be bigger than or equal to 0.');
         }
 

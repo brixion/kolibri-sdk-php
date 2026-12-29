@@ -284,9 +284,6 @@ class BatchDownloadRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setBatchItems($batch_items)
     {
-        if (is_null($batch_items)) {
-            throw new \InvalidArgumentException('non-nullable batch_items cannot be null');
-        }
         $this->container['batch_items'] = $batch_items;
 
         return $this;

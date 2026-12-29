@@ -606,9 +606,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAssignmentIds($assignment_ids)
     {
-        if (is_null($assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable assignment_ids cannot be null');
-        }
         $this->container['assignment_ids'] = $assignment_ids;
 
         return $this;
@@ -633,9 +630,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAssignmentPhases($assignment_phases)
     {
-        if (is_null($assignment_phases)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phases cannot be null');
-        }
         $this->container['assignment_phases'] = $assignment_phases;
 
         return $this;
@@ -660,9 +654,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAvailabiltyStatuses($availabilty_statuses)
     {
-        if (is_null($availabilty_statuses)) {
-            throw new \InvalidArgumentException('non-nullable availabilty_statuses cannot be null');
-        }
         $this->container['availabilty_statuses'] = $availabilty_statuses;
 
         return $this;
@@ -687,9 +678,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setCountryCode($country_code)
     {
-        if (is_null($country_code)) {
-            throw new \InvalidArgumentException('non-nullable country_code cannot be null');
-        }
         $this->container['country_code'] = $country_code;
 
         return $this;
@@ -714,9 +702,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setEmployeeIds($employee_ids)
     {
-        if (is_null($employee_ids)) {
-            throw new \InvalidArgumentException('non-nullable employee_ids cannot be null');
-        }
         $this->container['employee_ids'] = $employee_ids;
 
         return $this;
@@ -741,9 +726,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByAssignmentTypes($filter_by_assignment_types)
     {
-        if (is_null($filter_by_assignment_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_assignment_types cannot be null');
-        }
         $this->container['filter_by_assignment_types'] = $filter_by_assignment_types;
 
         return $this;
@@ -768,9 +750,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByRealEstateGroups($filter_by_real_estate_groups)
     {
-        if (is_null($filter_by_real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_real_estate_groups cannot be null');
-        }
         $this->container['filter_by_real_estate_groups'] = $filter_by_real_estate_groups;
 
         return $this;
@@ -795,9 +774,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -822,9 +798,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -849,9 +822,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIncludeStatistics($include_statistics)
     {
-        if (is_null($include_statistics)) {
-            throw new \InvalidArgumentException('non-nullable include_statistics cannot be null');
-        }
         $this->container['include_statistics'] = $include_statistics;
 
         return $this;
@@ -876,9 +846,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setListingTypes($listing_types)
     {
-        if (is_null($listing_types)) {
-            throw new \InvalidArgumentException('non-nullable listing_types cannot be null');
-        }
         $this->container['listing_types'] = $listing_types;
 
         return $this;
@@ -903,9 +870,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setLocalities($localities)
     {
-        if (is_null($localities)) {
-            throw new \InvalidArgumentException('non-nullable localities cannot be null');
-        }
         $this->container['localities'] = $localities;
 
         return $this;
@@ -930,9 +894,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setOfficeIds($office_ids)
     {
-        if (is_null($office_ids)) {
-            throw new \InvalidArgumentException('non-nullable office_ids cannot be null');
-        }
         $this->container['office_ids'] = $office_ids;
 
         return $this;
@@ -957,9 +918,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -984,9 +942,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setRelationIds($relation_ids)
     {
-        if (is_null($relation_ids)) {
-            throw new \InvalidArgumentException('non-nullable relation_ids cannot be null');
-        }
         $this->container['relation_ids'] = $relation_ids;
 
         return $this;
@@ -1011,9 +966,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -1038,13 +990,10 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling AssignmentsSearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling AssignmentsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -1072,9 +1021,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByProjectAssignmentIds($filter_by_project_assignment_ids)
     {
-        if (is_null($filter_by_project_assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_project_assignment_ids cannot be null');
-        }
         $this->container['filter_by_project_assignment_ids'] = $filter_by_project_assignment_ids;
 
         return $this;
@@ -1099,9 +1045,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByObjectTypeAssignmentIds($filter_by_object_type_assignment_ids)
     {
-        if (is_null($filter_by_object_type_assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_object_type_assignment_ids cannot be null');
-        }
         $this->container['filter_by_object_type_assignment_ids'] = $filter_by_object_type_assignment_ids;
 
         return $this;
@@ -1126,9 +1069,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByAcquisitionAssignmentIds($filter_by_acquisition_assignment_ids)
     {
-        if (is_null($filter_by_acquisition_assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_acquisition_assignment_ids cannot be null');
-        }
         $this->container['filter_by_acquisition_assignment_ids'] = $filter_by_acquisition_assignment_ids;
 
         return $this;
@@ -1153,9 +1093,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIgnoreOldVersions($ignore_old_versions)
     {
-        if (is_null($ignore_old_versions)) {
-            throw new \InvalidArgumentException('non-nullable ignore_old_versions cannot be null');
-        }
         $this->container['ignore_old_versions'] = $ignore_old_versions;
 
         return $this;
@@ -1180,9 +1117,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setHasKey($has_key)
     {
-        if (is_null($has_key)) {
-            throw new \InvalidArgumentException('non-nullable has_key cannot be null');
-        }
         $this->container['has_key'] = $has_key;
 
         return $this;
@@ -1207,9 +1141,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByKeyNumbers($filter_by_key_numbers)
     {
-        if (is_null($filter_by_key_numbers)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_key_numbers cannot be null');
-        }
         $this->container['filter_by_key_numbers'] = $filter_by_key_numbers;
 
         return $this;
@@ -1234,9 +1165,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByFurnishings($filter_by_furnishings)
     {
-        if (is_null($filter_by_furnishings)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_furnishings cannot be null');
-        }
         $this->container['filter_by_furnishings'] = $filter_by_furnishings;
 
         return $this;
@@ -1261,9 +1189,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByMinPrice($filter_by_min_price)
     {
-        if (is_null($filter_by_min_price)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_min_price cannot be null');
-        }
         $this->container['filter_by_min_price'] = $filter_by_min_price;
 
         return $this;
@@ -1288,9 +1213,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByMaxPrice($filter_by_max_price)
     {
-        if (is_null($filter_by_max_price)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_max_price cannot be null');
-        }
         $this->container['filter_by_max_price'] = $filter_by_max_price;
 
         return $this;
@@ -1315,9 +1237,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByNumberOfBedroomsMin($filter_by_number_of_bedrooms_min)
     {
-        if (is_null($filter_by_number_of_bedrooms_min)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_number_of_bedrooms_min cannot be null');
-        }
         $this->container['filter_by_number_of_bedrooms_min'] = $filter_by_number_of_bedrooms_min;
 
         return $this;
@@ -1342,9 +1261,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByNumberOfBedroomsMax($filter_by_number_of_bedrooms_max)
     {
-        if (is_null($filter_by_number_of_bedrooms_max)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_number_of_bedrooms_max cannot be null');
-        }
         $this->container['filter_by_number_of_bedrooms_max'] = $filter_by_number_of_bedrooms_max;
 
         return $this;
@@ -1369,9 +1285,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIsCancelled($is_cancelled)
     {
-        if (is_null($is_cancelled)) {
-            throw new \InvalidArgumentException('non-nullable is_cancelled cannot be null');
-        }
         $this->container['is_cancelled'] = $is_cancelled;
 
         return $this;
@@ -1396,9 +1309,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAcquisitionStatuses($acquisition_statuses)
     {
-        if (is_null($acquisition_statuses)) {
-            throw new \InvalidArgumentException('non-nullable acquisition_statuses cannot be null');
-        }
         $this->container['acquisition_statuses'] = $acquisition_statuses;
 
         return $this;
@@ -1423,9 +1333,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAvailableFromMin($available_from_min)
     {
-        if (is_null($available_from_min)) {
-            throw new \InvalidArgumentException('non-nullable available_from_min cannot be null');
-        }
         $this->container['available_from_min'] = $available_from_min;
 
         return $this;
@@ -1450,9 +1357,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAvailableFromMax($available_from_max)
     {
-        if (is_null($available_from_max)) {
-            throw new \InvalidArgumentException('non-nullable available_from_max cannot be null');
-        }
         $this->container['available_from_max'] = $available_from_max;
 
         return $this;
@@ -1477,9 +1381,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAvailableUntilMin($available_until_min)
     {
-        if (is_null($available_until_min)) {
-            throw new \InvalidArgumentException('non-nullable available_until_min cannot be null');
-        }
         $this->container['available_until_min'] = $available_until_min;
 
         return $this;
@@ -1504,9 +1405,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAvailableUntilMax($available_until_max)
     {
-        if (is_null($available_until_max)) {
-            throw new \InvalidArgumentException('non-nullable available_until_max cannot be null');
-        }
         $this->container['available_until_max'] = $available_until_max;
 
         return $this;
@@ -1531,9 +1429,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -1558,9 +1453,6 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -1585,14 +1477,10 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling AssignmentsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling AssignmentsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -1620,14 +1508,10 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling AssignmentsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling AssignmentsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -1655,13 +1539,10 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling AssignmentsSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling AssignmentsSearchRequest., must be bigger than or equal to 0.');
         }
 

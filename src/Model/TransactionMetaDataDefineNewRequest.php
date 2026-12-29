@@ -291,11 +291,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
      */
     public function setAssignmentId($assignment_id)
     {
-        if (is_null($assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($assignment_id) < 1)) {
+        if ($assignment_id !== null && (mb_strlen($assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $assignment_id when calling TransactionMetaDataDefineNewRequest., must be bigger than or equal to 1.');
         }
 

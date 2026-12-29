@@ -322,11 +322,7 @@ class ObjectTypeAssignmentUnlinkRelationRequest implements ModelInterface, Array
      */
     public function setRelationId($relation_id)
     {
-        if (is_null($relation_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_id cannot be null');
-        }
-
-        if ((mb_strlen($relation_id) < 1)) {
+        if ($relation_id !== null && (mb_strlen($relation_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $relation_id when calling ObjectTypeAssignmentUnlinkRelationRequest., must be bigger than or equal to 1.');
         }
 
@@ -354,9 +350,6 @@ class ObjectTypeAssignmentUnlinkRelationRequest implements ModelInterface, Array
      */
     public function setRelationType($relation_type)
     {
-        if (is_null($relation_type)) {
-            throw new \InvalidArgumentException('non-nullable relation_type cannot be null');
-        }
         $this->container['relation_type'] = $relation_type;
 
         return $this;
@@ -381,11 +374,7 @@ class ObjectTypeAssignmentUnlinkRelationRequest implements ModelInterface, Array
      */
     public function setObjectTypeAssignmentId($object_type_assignment_id)
     {
-        if (is_null($object_type_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable object_type_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($object_type_assignment_id) < 1)) {
+        if ($object_type_assignment_id !== null && (mb_strlen($object_type_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $object_type_assignment_id when calling ObjectTypeAssignmentUnlinkRelationRequest., must be bigger than or equal to 1.');
         }
 
@@ -413,9 +402,6 @@ class ObjectTypeAssignmentUnlinkRelationRequest implements ModelInterface, Array
      */
     public function setRelationRole($relation_role)
     {
-        if (is_null($relation_role)) {
-            throw new \InvalidArgumentException('non-nullable relation_role cannot be null');
-        }
         $this->container['relation_role'] = $relation_role;
 
         return $this;

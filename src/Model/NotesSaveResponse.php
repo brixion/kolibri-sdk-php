@@ -284,9 +284,6 @@ class NotesSaveResponse implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setNoteSnapShot($note_snap_shot)
     {
-        if (is_null($note_snap_shot)) {
-            throw new \InvalidArgumentException('non-nullable note_snap_shot cannot be null');
-        }
         $this->container['note_snap_shot'] = $note_snap_shot;
 
         return $this;

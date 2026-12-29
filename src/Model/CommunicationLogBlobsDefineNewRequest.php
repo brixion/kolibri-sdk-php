@@ -326,11 +326,7 @@ class CommunicationLogBlobsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setCommunicationLogId($communication_log_id)
     {
-        if (is_null($communication_log_id)) {
-            throw new \InvalidArgumentException('non-nullable communication_log_id cannot be null');
-        }
-
-        if ((mb_strlen($communication_log_id) < 1)) {
+        if ($communication_log_id !== null && (mb_strlen($communication_log_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $communication_log_id when calling CommunicationLogBlobsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -358,11 +354,7 @@ class CommunicationLogBlobsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
-
-        if ((mb_strlen($file_name) < 1)) {
+        if ($file_name !== null && (mb_strlen($file_name) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_name when calling CommunicationLogBlobsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -390,11 +382,7 @@ class CommunicationLogBlobsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
-
-        if ((mb_strlen($file_extension) < 1)) {
+        if ($file_extension !== null && (mb_strlen($file_extension) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_extension when calling CommunicationLogBlobsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -422,9 +410,6 @@ class CommunicationLogBlobsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setContentId($content_id)
     {
-        if (is_null($content_id)) {
-            throw new \InvalidArgumentException('non-nullable content_id cannot be null');
-        }
         $this->container['content_id'] = $content_id;
 
         return $this;

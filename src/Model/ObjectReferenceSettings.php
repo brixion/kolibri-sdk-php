@@ -302,10 +302,7 @@ class ObjectReferenceSettings implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setPrefix($prefix)
     {
-        if (is_null($prefix)) {
-            throw new \InvalidArgumentException('non-nullable prefix cannot be null');
-        }
-        if ((mb_strlen($prefix) > 50)) {
+        if ($prefix !== null && (mb_strlen($prefix) > 50)) {
             throw new \InvalidArgumentException('invalid length for $prefix when calling ObjectReferenceSettings., must be smaller than or equal to 50.');
         }
 
@@ -333,9 +330,6 @@ class ObjectReferenceSettings implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setNextNumber($next_number)
     {
-        if (is_null($next_number)) {
-            throw new \InvalidArgumentException('non-nullable next_number cannot be null');
-        }
         $this->container['next_number'] = $next_number;
 
         return $this;
@@ -360,9 +354,6 @@ class ObjectReferenceSettings implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setFixedNumberWidth($fixed_number_width)
     {
-        if (is_null($fixed_number_width)) {
-            throw new \InvalidArgumentException('non-nullable fixed_number_width cannot be null');
-        }
         $this->container['fixed_number_width'] = $fixed_number_width;
 
         return $this;

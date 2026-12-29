@@ -284,9 +284,6 @@ class ProjectAssignmentsUpdateAvailabilityRentedSettings implements ModelInterfa
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;

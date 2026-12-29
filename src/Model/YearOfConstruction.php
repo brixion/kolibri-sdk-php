@@ -305,9 +305,6 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setConstructionYear($construction_year)
     {
-        if (is_null($construction_year)) {
-            throw new \InvalidArgumentException('non-nullable construction_year cannot be null');
-        }
         $this->container['construction_year'] = $construction_year;
 
         return $this;
@@ -332,9 +329,6 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -359,9 +353,6 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsUnderConstruction($is_under_construction)
     {
-        if (is_null($is_under_construction)) {
-            throw new \InvalidArgumentException('non-nullable is_under_construction cannot be null');
-        }
         $this->container['is_under_construction'] = $is_under_construction;
 
         return $this;
@@ -386,9 +377,6 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPeriod($period)
     {
-        if (is_null($period)) {
-            throw new \InvalidArgumentException('non-nullable period cannot be null');
-        }
         $this->container['period'] = $period;
 
         return $this;

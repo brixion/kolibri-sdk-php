@@ -327,9 +327,6 @@ class AcquisitionObjectAssignmentsDefineNewRequest implements ModelInterface, Ar
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -354,9 +351,6 @@ class AcquisitionObjectAssignmentsDefineNewRequest implements ModelInterface, Ar
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -381,9 +375,6 @@ class AcquisitionObjectAssignmentsDefineNewRequest implements ModelInterface, Ar
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -408,9 +399,6 @@ class AcquisitionObjectAssignmentsDefineNewRequest implements ModelInterface, Ar
      */
     public function setListingType($listing_type)
     {
-        if (is_null($listing_type)) {
-            throw new \InvalidArgumentException('non-nullable listing_type cannot be null');
-        }
         $this->container['listing_type'] = $listing_type;
 
         return $this;
@@ -435,9 +423,6 @@ class AcquisitionObjectAssignmentsDefineNewRequest implements ModelInterface, Ar
      */
     public function setLinkedAcquisitionAssignment($linked_acquisition_assignment)
     {
-        if (is_null($linked_acquisition_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_acquisition_assignment cannot be null');
-        }
         $this->container['linked_acquisition_assignment'] = $linked_acquisition_assignment;
 
         return $this;

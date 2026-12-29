@@ -564,9 +564,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDefaultLanguage($default_language)
     {
-        if (is_null($default_language)) {
-            throw new \InvalidArgumentException('non-nullable default_language cannot be null');
-        }
         $this->container['default_language'] = $default_language;
 
         return $this;
@@ -591,9 +588,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnabledAssignmentTypes($enabled_assignment_types)
     {
-        if (is_null($enabled_assignment_types)) {
-            throw new \InvalidArgumentException('non-nullable enabled_assignment_types cannot be null');
-        }
         $this->container['enabled_assignment_types'] = $enabled_assignment_types;
 
         return $this;
@@ -618,9 +612,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnabledLanguages($enabled_languages)
     {
-        if (is_null($enabled_languages)) {
-            throw new \InvalidArgumentException('non-nullable enabled_languages cannot be null');
-        }
         $this->container['enabled_languages'] = $enabled_languages;
 
         return $this;
@@ -645,9 +636,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnabledRealEstateGroups($enabled_real_estate_groups)
     {
-        if (is_null($enabled_real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable enabled_real_estate_groups cannot be null');
-        }
         $this->container['enabled_real_estate_groups'] = $enabled_real_estate_groups;
 
         return $this;
@@ -672,9 +660,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExchangeEnabled($exchange_enabled)
     {
-        if (is_null($exchange_enabled)) {
-            throw new \InvalidArgumentException('non-nullable exchange_enabled cannot be null');
-        }
         $this->container['exchange_enabled'] = $exchange_enabled;
 
         return $this;
@@ -699,9 +684,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasBackofficeCompany($has_backoffice_company)
     {
-        if (is_null($has_backoffice_company)) {
-            throw new \InvalidArgumentException('non-nullable has_backoffice_company cannot be null');
-        }
         $this->container['has_backoffice_company'] = $has_backoffice_company;
 
         return $this;
@@ -726,9 +708,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsBackofficeCompany($is_backoffice_company)
     {
-        if (is_null($is_backoffice_company)) {
-            throw new \InvalidArgumentException('non-nullable is_backoffice_company cannot be null');
-        }
         $this->container['is_backoffice_company'] = $is_backoffice_company;
 
         return $this;
@@ -753,9 +732,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setShowHideOnFundaOption($show_hide_on_funda_option)
     {
-        if (is_null($show_hide_on_funda_option)) {
-            throw new \InvalidArgumentException('non-nullable show_hide_on_funda_option cannot be null');
-        }
         $this->container['show_hide_on_funda_option'] = $show_hide_on_funda_option;
 
         return $this;
@@ -780,9 +756,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHousenetEnabled($housenet_enabled)
     {
-        if (is_null($housenet_enabled)) {
-            throw new \InvalidArgumentException('non-nullable housenet_enabled cannot be null');
-        }
         $this->container['housenet_enabled'] = $housenet_enabled;
 
         return $this;
@@ -807,9 +780,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHousenetContentTokenRootIds($housenet_content_token_root_ids)
     {
-        if (is_null($housenet_content_token_root_ids)) {
-            throw new \InvalidArgumentException('non-nullable housenet_content_token_root_ids cannot be null');
-        }
         $this->container['housenet_content_token_root_ids'] = $housenet_content_token_root_ids;
 
         return $this;
@@ -834,9 +804,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHousenetSsoToken($housenet_sso_token)
     {
-        if (is_null($housenet_sso_token)) {
-            throw new \InvalidArgumentException('non-nullable housenet_sso_token cannot be null');
-        }
         $this->container['housenet_sso_token'] = $housenet_sso_token;
 
         return $this;
@@ -861,9 +828,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHousenetSsoUsername($housenet_sso_username)
     {
-        if (is_null($housenet_sso_username)) {
-            throw new \InvalidArgumentException('non-nullable housenet_sso_username cannot be null');
-        }
         $this->container['housenet_sso_username'] = $housenet_sso_username;
 
         return $this;
@@ -888,9 +852,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReminderNotificationSettings($reminder_notification_settings)
     {
-        if (is_null($reminder_notification_settings)) {
-            throw new \InvalidArgumentException('non-nullable reminder_notification_settings cannot be null');
-        }
         $this->container['reminder_notification_settings'] = $reminder_notification_settings;
 
         return $this;
@@ -915,9 +876,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMatchMailSettings($match_mail_settings)
     {
-        if (is_null($match_mail_settings)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_settings cannot be null');
-        }
         $this->container['match_mail_settings'] = $match_mail_settings;
 
         return $this;
@@ -942,9 +900,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setObjectReferenceSettings($object_reference_settings)
     {
-        if (is_null($object_reference_settings)) {
-            throw new \InvalidArgumentException('non-nullable object_reference_settings cannot be null');
-        }
         $this->container['object_reference_settings'] = $object_reference_settings;
 
         return $this;
@@ -969,9 +924,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAcquisitionReferenceSettings($acquisition_reference_settings)
     {
-        if (is_null($acquisition_reference_settings)) {
-            throw new \InvalidArgumentException('non-nullable acquisition_reference_settings cannot be null');
-        }
         $this->container['acquisition_reference_settings'] = $acquisition_reference_settings;
 
         return $this;
@@ -996,9 +948,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGenericReferenceSettings($generic_reference_settings)
     {
-        if (is_null($generic_reference_settings)) {
-            throw new \InvalidArgumentException('non-nullable generic_reference_settings cannot be null');
-        }
         $this->container['generic_reference_settings'] = $generic_reference_settings;
 
         return $this;
@@ -1023,9 +972,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCustomCompanySettings($custom_company_settings)
     {
-        if (is_null($custom_company_settings)) {
-            throw new \InvalidArgumentException('non-nullable custom_company_settings cannot be null');
-        }
         $this->container['custom_company_settings'] = $custom_company_settings;
 
         return $this;
@@ -1050,9 +996,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnableHideHouseNumberForObjectAssignmentsOption($enable_hide_house_number_for_object_assignments_option)
     {
-        if (is_null($enable_hide_house_number_for_object_assignments_option)) {
-            throw new \InvalidArgumentException('non-nullable enable_hide_house_number_for_object_assignments_option cannot be null');
-        }
         $this->container['enable_hide_house_number_for_object_assignments_option'] = $enable_hide_house_number_for_object_assignments_option;
 
         return $this;
@@ -1077,9 +1020,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHideHouseNumberForObjectAssignmentsByDefault($hide_house_number_for_object_assignments_by_default)
     {
-        if (is_null($hide_house_number_for_object_assignments_by_default)) {
-            throw new \InvalidArgumentException('non-nullable hide_house_number_for_object_assignments_by_default cannot be null');
-        }
         $this->container['hide_house_number_for_object_assignments_by_default'] = $hide_house_number_for_object_assignments_by_default;
 
         return $this;
@@ -1104,9 +1044,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnableHideAddressForObjectAssignmentsOption($enable_hide_address_for_object_assignments_option)
     {
-        if (is_null($enable_hide_address_for_object_assignments_option)) {
-            throw new \InvalidArgumentException('non-nullable enable_hide_address_for_object_assignments_option cannot be null');
-        }
         $this->container['enable_hide_address_for_object_assignments_option'] = $enable_hide_address_for_object_assignments_option;
 
         return $this;
@@ -1131,9 +1068,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHideAddressForObjectAssignmentsByDefault($hide_address_for_object_assignments_by_default)
     {
-        if (is_null($hide_address_for_object_assignments_by_default)) {
-            throw new \InvalidArgumentException('non-nullable hide_address_for_object_assignments_by_default cannot be null');
-        }
         $this->container['hide_address_for_object_assignments_by_default'] = $hide_address_for_object_assignments_by_default;
 
         return $this;
@@ -1158,9 +1092,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnableHidePriceForObjectAssignmentsOption($enable_hide_price_for_object_assignments_option)
     {
-        if (is_null($enable_hide_price_for_object_assignments_option)) {
-            throw new \InvalidArgumentException('non-nullable enable_hide_price_for_object_assignments_option cannot be null');
-        }
         $this->container['enable_hide_price_for_object_assignments_option'] = $enable_hide_price_for_object_assignments_option;
 
         return $this;
@@ -1185,9 +1116,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHidePriceForObjectAssignmentsByDefault($hide_price_for_object_assignments_by_default)
     {
-        if (is_null($hide_price_for_object_assignments_by_default)) {
-            throw new \InvalidArgumentException('non-nullable hide_price_for_object_assignments_by_default cannot be null');
-        }
         $this->container['hide_price_for_object_assignments_by_default'] = $hide_price_for_object_assignments_by_default;
 
         return $this;
@@ -1212,9 +1140,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGroupId($group_id)
     {
-        if (is_null($group_id)) {
-            throw new \InvalidArgumentException('non-nullable group_id cannot be null');
-        }
         $this->container['group_id'] = $group_id;
 
         return $this;
@@ -1239,9 +1164,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGroupName($group_name)
     {
-        if (is_null($group_name)) {
-            throw new \InvalidArgumentException('non-nullable group_name cannot be null');
-        }
         $this->container['group_name'] = $group_name;
 
         return $this;
@@ -1266,9 +1188,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsDemo($is_demo)
     {
-        if (is_null($is_demo)) {
-            throw new \InvalidArgumentException('non-nullable is_demo cannot be null');
-        }
         $this->container['is_demo'] = $is_demo;
 
         return $this;
@@ -1293,9 +1212,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDocumentSettings($document_settings)
     {
-        if (is_null($document_settings)) {
-            throw new \InvalidArgumentException('non-nullable document_settings cannot be null');
-        }
         $this->container['document_settings'] = $document_settings;
 
         return $this;
@@ -1320,9 +1236,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSmsFromFieldShortCompanyName($sms_from_field_short_company_name)
     {
-        if (is_null($sms_from_field_short_company_name)) {
-            throw new \InvalidArgumentException('non-nullable sms_from_field_short_company_name cannot be null');
-        }
         $this->container['sms_from_field_short_company_name'] = $sms_from_field_short_company_name;
 
         return $this;
@@ -1347,9 +1260,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1374,9 +1284,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1401,9 +1308,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1428,9 +1332,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1455,9 +1356,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1482,9 +1380,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1509,9 +1404,6 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1536,11 +1428,7 @@ class CompanySettings implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling CompanySettings., must be bigger than or equal to 1.');
         }
 

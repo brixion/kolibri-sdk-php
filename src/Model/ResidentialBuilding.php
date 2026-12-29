@@ -312,9 +312,6 @@ class ResidentialBuilding implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setEffectiveArea($effective_area)
     {
-        if (is_null($effective_area)) {
-            throw new \InvalidArgumentException('non-nullable effective_area cannot be null');
-        }
         $this->container['effective_area'] = $effective_area;
 
         return $this;
@@ -339,9 +336,6 @@ class ResidentialBuilding implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setRevenuePerYear($revenue_per_year)
     {
-        if (is_null($revenue_per_year)) {
-            throw new \InvalidArgumentException('non-nullable revenue_per_year cannot be null');
-        }
         $this->container['revenue_per_year'] = $revenue_per_year;
 
         return $this;
@@ -366,9 +360,6 @@ class ResidentialBuilding implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setCountOfVacantHousingUnits($count_of_vacant_housing_units)
     {
-        if (is_null($count_of_vacant_housing_units)) {
-            throw new \InvalidArgumentException('non-nullable count_of_vacant_housing_units cannot be null');
-        }
         $this->container['count_of_vacant_housing_units'] = $count_of_vacant_housing_units;
 
         return $this;
@@ -393,9 +384,6 @@ class ResidentialBuilding implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setBuildingType($building_type)
     {
-        if (is_null($building_type)) {
-            throw new \InvalidArgumentException('non-nullable building_type cannot be null');
-        }
         $this->container['building_type'] = $building_type;
 
         return $this;
@@ -420,9 +408,6 @@ class ResidentialBuilding implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setHasResidentialBuilding($has_residential_building)
     {
-        if (is_null($has_residential_building)) {
-            throw new \InvalidArgumentException('non-nullable has_residential_building cannot be null');
-        }
         $this->container['has_residential_building'] = $has_residential_building;
 
         return $this;

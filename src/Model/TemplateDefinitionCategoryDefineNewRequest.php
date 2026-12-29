@@ -287,9 +287,6 @@ class TemplateDefinitionCategoryDefineNewRequest implements ModelInterface, Arra
      */
     public function setCategoryType($category_type)
     {
-        if (is_null($category_type)) {
-            throw new \InvalidArgumentException('non-nullable category_type cannot be null');
-        }
         $this->container['category_type'] = $category_type;
 
         return $this;

@@ -421,9 +421,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setRentPrice($rent_price)
     {
-        if (is_null($rent_price)) {
-            throw new \InvalidArgumentException('non-nullable rent_price cannot be null');
-        }
         $this->container['rent_price'] = $rent_price;
 
         return $this;
@@ -448,9 +445,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setSalePrice($sale_price)
     {
-        if (is_null($sale_price)) {
-            throw new \InvalidArgumentException('non-nullable sale_price cannot be null');
-        }
         $this->container['sale_price'] = $sale_price;
 
         return $this;
@@ -475,9 +469,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -502,9 +493,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -529,9 +517,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -556,9 +541,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -583,9 +565,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setCountryCode($country_code)
     {
-        if (is_null($country_code)) {
-            throw new \InvalidArgumentException('non-nullable country_code cannot be null');
-        }
         $this->container['country_code'] = $country_code;
 
         return $this;
@@ -610,9 +589,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setAssignmentPhase($assignment_phase)
     {
-        if (is_null($assignment_phase)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phase cannot be null');
-        }
         $this->container['assignment_phase'] = $assignment_phase;
 
         return $this;
@@ -637,9 +613,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setAvailabilityStatus($availability_status)
     {
-        if (is_null($availability_status)) {
-            throw new \InvalidArgumentException('non-nullable availability_status cannot be null');
-        }
         $this->container['availability_status'] = $availability_status;
 
         return $this;
@@ -664,9 +637,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setListingType($listing_type)
     {
-        if (is_null($listing_type)) {
-            throw new \InvalidArgumentException('non-nullable listing_type cannot be null');
-        }
         $this->container['listing_type'] = $listing_type;
 
         return $this;
@@ -691,9 +661,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setPhoto1Url($photo1_url)
     {
-        if (is_null($photo1_url)) {
-            throw new \InvalidArgumentException('non-nullable photo1_url cannot be null');
-        }
         $this->container['photo1_url'] = $photo1_url;
 
         return $this;
@@ -718,9 +685,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setPhoto2Url($photo2_url)
     {
-        if (is_null($photo2_url)) {
-            throw new \InvalidArgumentException('non-nullable photo2_url cannot be null');
-        }
         $this->container['photo2_url'] = $photo2_url;
 
         return $this;
@@ -745,9 +709,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setPhoto3Url($photo3_url)
     {
-        if (is_null($photo3_url)) {
-            throw new \InvalidArgumentException('non-nullable photo3_url cannot be null');
-        }
         $this->container['photo3_url'] = $photo3_url;
 
         return $this;
@@ -772,9 +733,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setSaleCondition($sale_condition)
     {
-        if (is_null($sale_condition)) {
-            throw new \InvalidArgumentException('non-nullable sale_condition cannot be null');
-        }
         $this->container['sale_condition'] = $sale_condition;
 
         return $this;
@@ -799,9 +757,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -826,9 +781,6 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setOriginType($origin_type)
     {
-        if (is_null($origin_type)) {
-            throw new \InvalidArgumentException('non-nullable origin_type cannot be null');
-        }
         $this->container['origin_type'] = $origin_type;
 
         return $this;
@@ -853,11 +805,7 @@ class MatchedPropertySnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling MatchedPropertySnapShot., must be bigger than or equal to 1.');
         }
 

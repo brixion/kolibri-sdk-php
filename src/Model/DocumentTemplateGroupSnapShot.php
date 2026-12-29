@@ -327,9 +327,6 @@ class DocumentTemplateGroupSnapShot implements ModelInterface, ArrayAccess, \Jso
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -354,9 +351,6 @@ class DocumentTemplateGroupSnapShot implements ModelInterface, ArrayAccess, \Jso
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -381,9 +375,6 @@ class DocumentTemplateGroupSnapShot implements ModelInterface, ArrayAccess, \Jso
      */
     public function setGroupId($group_id)
     {
-        if (is_null($group_id)) {
-            throw new \InvalidArgumentException('non-nullable group_id cannot be null');
-        }
         $this->container['group_id'] = $group_id;
 
         return $this;
@@ -408,9 +399,6 @@ class DocumentTemplateGroupSnapShot implements ModelInterface, ArrayAccess, \Jso
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -435,9 +423,6 @@ class DocumentTemplateGroupSnapShot implements ModelInterface, ArrayAccess, \Jso
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;

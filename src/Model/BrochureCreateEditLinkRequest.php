@@ -305,11 +305,7 @@ class BrochureCreateEditLinkRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setObjectAssignmentId($object_assignment_id)
     {
-        if (is_null($object_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable object_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($object_assignment_id) < 1)) {
+        if ($object_assignment_id !== null && (mb_strlen($object_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $object_assignment_id when calling BrochureCreateEditLinkRequest., must be bigger than or equal to 1.');
         }
 
@@ -337,11 +333,7 @@ class BrochureCreateEditLinkRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setBrochureId($brochure_id)
     {
-        if (is_null($brochure_id)) {
-            throw new \InvalidArgumentException('non-nullable brochure_id cannot be null');
-        }
-
-        if ((mb_strlen($brochure_id) < 1)) {
+        if ($brochure_id !== null && (mb_strlen($brochure_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $brochure_id when calling BrochureCreateEditLinkRequest., must be bigger than or equal to 1.');
         }
 

@@ -310,14 +310,10 @@ class GeoAdminAreaLevel1SearchRequest implements ModelInterface, ArrayAccess, \J
      */
     public function setCountryId($country_id)
     {
-        if (is_null($country_id)) {
-            throw new \InvalidArgumentException('non-nullable country_id cannot be null');
-        }
-
-        if (($country_id > 1000)) {
+        if ($country_id !== null && ($country_id > 1000)) {
             throw new \InvalidArgumentException('invalid value for $country_id when calling GeoAdminAreaLevel1SearchRequest., must be smaller than or equal to 1000.');
         }
-        if (($country_id < 0)) {
+        if ($country_id !== null && ($country_id < 0)) {
             throw new \InvalidArgumentException('invalid value for $country_id when calling GeoAdminAreaLevel1SearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -345,13 +341,10 @@ class GeoAdminAreaLevel1SearchRequest implements ModelInterface, ArrayAccess, \J
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling GeoAdminAreaLevel1SearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling GeoAdminAreaLevel1SearchRequest., must be bigger than or equal to 0.');
         }
 

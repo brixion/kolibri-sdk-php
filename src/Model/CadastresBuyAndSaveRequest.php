@@ -362,9 +362,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setApartmentRightSerialNumber($apartment_right_serial_number)
     {
-        if (is_null($apartment_right_serial_number)) {
-            throw new \InvalidArgumentException('non-nullable apartment_right_serial_number cannot be null');
-        }
         $this->container['apartment_right_serial_number'] = $apartment_right_serial_number;
 
         return $this;
@@ -389,13 +386,10 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setCountryIso2($country_iso2)
     {
-        if (is_null($country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2 cannot be null');
-        }
-        if ((mb_strlen($country_iso2) > 2)) {
+        if ($country_iso2 !== null && (mb_strlen($country_iso2) > 2)) {
             throw new \InvalidArgumentException('invalid length for $country_iso2 when calling CadastresBuyAndSaveRequest., must be smaller than or equal to 2.');
         }
-        if ((mb_strlen($country_iso2) < 2)) {
+        if ($country_iso2 !== null && (mb_strlen($country_iso2) < 2)) {
             throw new \InvalidArgumentException('invalid length for $country_iso2 when calling CadastresBuyAndSaveRequest., must be bigger than or equal to 2.');
         }
 
@@ -423,9 +417,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setHouseNumber($house_number)
     {
-        if (is_null($house_number)) {
-            throw new \InvalidArgumentException('non-nullable house_number cannot be null');
-        }
         $this->container['house_number'] = $house_number;
 
         return $this;
@@ -450,9 +441,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setHouseNumberPostfix($house_number_postfix)
     {
-        if (is_null($house_number_postfix)) {
-            throw new \InvalidArgumentException('non-nullable house_number_postfix cannot be null');
-        }
         $this->container['house_number_postfix'] = $house_number_postfix;
 
         return $this;
@@ -477,9 +465,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setMunicipalityId($municipality_id)
     {
-        if (is_null($municipality_id)) {
-            throw new \InvalidArgumentException('non-nullable municipality_id cannot be null');
-        }
         $this->container['municipality_id'] = $municipality_id;
 
         return $this;
@@ -504,9 +489,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setMunicipalityName($municipality_name)
     {
-        if (is_null($municipality_name)) {
-            throw new \InvalidArgumentException('non-nullable municipality_name cannot be null');
-        }
         $this->container['municipality_name'] = $municipality_name;
 
         return $this;
@@ -531,9 +513,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setParcelNumber($parcel_number)
     {
-        if (is_null($parcel_number)) {
-            throw new \InvalidArgumentException('non-nullable parcel_number cannot be null');
-        }
         $this->container['parcel_number'] = $parcel_number;
 
         return $this;
@@ -558,9 +537,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -585,9 +561,6 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setSectionNumber($section_number)
     {
-        if (is_null($section_number)) {
-            throw new \InvalidArgumentException('non-nullable section_number cannot be null');
-        }
         $this->container['section_number'] = $section_number;
 
         return $this;

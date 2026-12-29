@@ -336,9 +336,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAtticOptions($attic_options)
     {
-        if (is_null($attic_options)) {
-            throw new \InvalidArgumentException('non-nullable attic_options cannot be null');
-        }
         $this->container['attic_options'] = $attic_options;
 
         return $this;
@@ -363,9 +360,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -390,9 +384,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFloorNumber($floor_number)
     {
-        if (is_null($floor_number)) {
-            throw new \InvalidArgumentException('non-nullable floor_number cannot be null');
-        }
         $this->container['floor_number'] = $floor_number;
 
         return $this;
@@ -417,9 +408,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFloorType($floor_type)
     {
-        if (is_null($floor_type)) {
-            throw new \InvalidArgumentException('non-nullable floor_type cannot be null');
-        }
         $this->container['floor_type'] = $floor_type;
 
         return $this;
@@ -444,9 +432,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -471,9 +456,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNumberOfBedrooms($number_of_bedrooms)
     {
-        if (is_null($number_of_bedrooms)) {
-            throw new \InvalidArgumentException('non-nullable number_of_bedrooms cannot be null');
-        }
         $this->container['number_of_bedrooms'] = $number_of_bedrooms;
 
         return $this;
@@ -498,9 +480,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNumberOfSpaces($number_of_spaces)
     {
-        if (is_null($number_of_spaces)) {
-            throw new \InvalidArgumentException('non-nullable number_of_spaces cannot be null');
-        }
         $this->container['number_of_spaces'] = $number_of_spaces;
 
         return $this;
@@ -525,9 +504,6 @@ class Floor implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSpaces($spaces)
     {
-        if (is_null($spaces)) {
-            throw new \InvalidArgumentException('non-nullable spaces cannot be null');
-        }
         $this->container['spaces'] = $spaces;
 
         return $this;

@@ -298,9 +298,6 @@ class LeaseTerm implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsApplicable($is_applicable)
     {
-        if (is_null($is_applicable)) {
-            throw new \InvalidArgumentException('non-nullable is_applicable cannot be null');
-        }
         $this->container['is_applicable'] = $is_applicable;
 
         return $this;
@@ -325,9 +322,6 @@ class LeaseTerm implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNumberOfUnits($number_of_units)
     {
-        if (is_null($number_of_units)) {
-            throw new \InvalidArgumentException('non-nullable number_of_units cannot be null');
-        }
         $this->container['number_of_units'] = $number_of_units;
 
         return $this;
@@ -352,9 +346,6 @@ class LeaseTerm implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnit($unit)
     {
-        if (is_null($unit)) {
-            throw new \InvalidArgumentException('non-nullable unit cannot be null');
-        }
         $this->container['unit'] = $unit;
 
         return $this;

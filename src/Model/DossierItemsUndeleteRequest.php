@@ -297,9 +297,6 @@ class DossierItemsUndeleteRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -324,9 +321,6 @@ class DossierItemsUndeleteRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;

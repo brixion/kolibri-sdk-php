@@ -375,9 +375,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBalconyType($balcony_type)
     {
-        if (is_null($balcony_type)) {
-            throw new \InvalidArgumentException('non-nullable balcony_type cannot be null');
-        }
         $this->container['balcony_type'] = $balcony_type;
 
         return $this;
@@ -402,9 +399,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBathroomFacilities($bathroom_facilities)
     {
-        if (is_null($bathroom_facilities)) {
-            throw new \InvalidArgumentException('non-nullable bathroom_facilities cannot be null');
-        }
         $this->container['bathroom_facilities'] = $bathroom_facilities;
 
         return $this;
@@ -429,9 +423,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -456,9 +447,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasStairway($has_stairway)
     {
-        if (is_null($has_stairway)) {
-            throw new \InvalidArgumentException('non-nullable has_stairway cannot be null');
-        }
         $this->container['has_stairway'] = $has_stairway;
 
         return $this;
@@ -483,9 +471,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsRenewed($is_renewed)
     {
-        if (is_null($is_renewed)) {
-            throw new \InvalidArgumentException('non-nullable is_renewed cannot be null');
-        }
         $this->container['is_renewed'] = $is_renewed;
 
         return $this;
@@ -510,9 +495,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKitchenType($kitchen_type)
     {
-        if (is_null($kitchen_type)) {
-            throw new \InvalidArgumentException('non-nullable kitchen_type cannot be null');
-        }
         $this->container['kitchen_type'] = $kitchen_type;
 
         return $this;
@@ -537,9 +519,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLivingRoomTypes($living_room_types)
     {
-        if (is_null($living_room_types)) {
-            throw new \InvalidArgumentException('non-nullable living_room_types cannot be null');
-        }
         $this->container['living_room_types'] = $living_room_types;
 
         return $this;
@@ -564,9 +543,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConstructionYear($construction_year)
     {
-        if (is_null($construction_year)) {
-            throw new \InvalidArgumentException('non-nullable construction_year cannot be null');
-        }
         $this->container['construction_year'] = $construction_year;
 
         return $this;
@@ -591,9 +567,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKitchenFacilities($kitchen_facilities)
     {
-        if (is_null($kitchen_facilities)) {
-            throw new \InvalidArgumentException('non-nullable kitchen_facilities cannot be null');
-        }
         $this->container['kitchen_facilities'] = $kitchen_facilities;
 
         return $this;
@@ -618,9 +591,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -645,9 +615,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOrientation($orientation)
     {
-        if (is_null($orientation)) {
-            throw new \InvalidArgumentException('non-nullable orientation cannot be null');
-        }
         $this->container['orientation'] = $orientation;
 
         return $this;
@@ -672,9 +639,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSize($size)
     {
-        if (is_null($size)) {
-            throw new \InvalidArgumentException('non-nullable size cannot be null');
-        }
         $this->container['size'] = $size;
 
         return $this;
@@ -699,9 +663,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStove($stove)
     {
-        if (is_null($stove)) {
-            throw new \InvalidArgumentException('non-nullable stove cannot be null');
-        }
         $this->container['stove'] = $stove;
 
         return $this;
@@ -726,9 +687,6 @@ class Space implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;

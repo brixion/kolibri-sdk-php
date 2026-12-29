@@ -291,9 +291,6 @@ class FeatureCategory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFeatures($features)
     {
-        if (is_null($features)) {
-            throw new \InvalidArgumentException('non-nullable features cannot be null');
-        }
         $this->container['features'] = $features;
 
         return $this;
@@ -318,9 +315,6 @@ class FeatureCategory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;

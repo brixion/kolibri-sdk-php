@@ -499,9 +499,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentCity($assignment_city)
     {
-        if (is_null($assignment_city)) {
-            throw new \InvalidArgumentException('non-nullable assignment_city cannot be null');
-        }
         $this->container['assignment_city'] = $assignment_city;
 
         return $this;
@@ -526,9 +523,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentHouseNumber($assignment_house_number)
     {
-        if (is_null($assignment_house_number)) {
-            throw new \InvalidArgumentException('non-nullable assignment_house_number cannot be null');
-        }
         $this->container['assignment_house_number'] = $assignment_house_number;
 
         return $this;
@@ -553,9 +547,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentStreetName($assignment_street_name)
     {
-        if (is_null($assignment_street_name)) {
-            throw new \InvalidArgumentException('non-nullable assignment_street_name cannot be null');
-        }
         $this->container['assignment_street_name'] = $assignment_street_name;
 
         return $this;
@@ -580,9 +571,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCity($city)
     {
-        if (is_null($city)) {
-            throw new \InvalidArgumentException('non-nullable city cannot be null');
-        }
         $this->container['city'] = $city;
 
         return $this;
@@ -607,9 +595,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -634,9 +619,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -661,9 +643,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailAddress($email_address)
     {
-        if (is_null($email_address)) {
-            throw new \InvalidArgumentException('non-nullable email_address cannot be null');
-        }
         $this->container['email_address'] = $email_address;
 
         return $this;
@@ -688,9 +667,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFirstName($first_name)
     {
-        if (is_null($first_name)) {
-            throw new \InvalidArgumentException('non-nullable first_name cannot be null');
-        }
         $this->container['first_name'] = $first_name;
 
         return $this;
@@ -715,9 +691,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGender($gender)
     {
-        if (is_null($gender)) {
-            throw new \InvalidArgumentException('non-nullable gender cannot be null');
-        }
         $this->container['gender'] = $gender;
 
         return $this;
@@ -742,9 +715,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasBeenRead($has_been_read)
     {
-        if (is_null($has_been_read)) {
-            throw new \InvalidArgumentException('non-nullable has_been_read cannot be null');
-        }
         $this->container['has_been_read'] = $has_been_read;
 
         return $this;
@@ -769,9 +739,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumber($house_number)
     {
-        if (is_null($house_number)) {
-            throw new \InvalidArgumentException('non-nullable house_number cannot be null');
-        }
         $this->container['house_number'] = $house_number;
 
         return $this;
@@ -796,9 +763,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInfoUrl($info_url)
     {
-        if (is_null($info_url)) {
-            throw new \InvalidArgumentException('non-nullable info_url cannot be null');
-        }
         $this->container['info_url'] = $info_url;
 
         return $this;
@@ -823,9 +787,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLastName($last_name)
     {
-        if (is_null($last_name)) {
-            throw new \InvalidArgumentException('non-nullable last_name cannot be null');
-        }
         $this->container['last_name'] = $last_name;
 
         return $this;
@@ -850,9 +811,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -877,9 +835,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelation($linked_relation)
     {
-        if (is_null($linked_relation)) {
-            throw new \InvalidArgumentException('non-nullable linked_relation cannot be null');
-        }
         $this->container['linked_relation'] = $linked_relation;
 
         return $this;
@@ -904,9 +859,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedMediaContract($linked_media_contract)
     {
-        if (is_null($linked_media_contract)) {
-            throw new \InvalidArgumentException('non-nullable linked_media_contract cannot be null');
-        }
         $this->container['linked_media_contract'] = $linked_media_contract;
 
         return $this;
@@ -931,9 +883,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedSearchAssignment($linked_search_assignment)
     {
-        if (is_null($linked_search_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_search_assignment cannot be null');
-        }
         $this->container['linked_search_assignment'] = $linked_search_assignment;
 
         return $this;
@@ -958,9 +907,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -985,9 +931,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1012,9 +955,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMessageType($message_type)
     {
-        if (is_null($message_type)) {
-            throw new \InvalidArgumentException('non-nullable message_type cannot be null');
-        }
         $this->container['message_type'] = $message_type;
 
         return $this;
@@ -1039,9 +979,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMobilePhoneNumber($mobile_phone_number)
     {
-        if (is_null($mobile_phone_number)) {
-            throw new \InvalidArgumentException('non-nullable mobile_phone_number cannot be null');
-        }
         $this->container['mobile_phone_number'] = $mobile_phone_number;
 
         return $this;
@@ -1066,9 +1003,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumber($phone_number)
     {
-        if (is_null($phone_number)) {
-            throw new \InvalidArgumentException('non-nullable phone_number cannot be null');
-        }
         $this->container['phone_number'] = $phone_number;
 
         return $this;
@@ -1093,9 +1027,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -1120,9 +1051,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1147,9 +1075,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRegion($region)
     {
-        if (is_null($region)) {
-            throw new \InvalidArgumentException('non-nullable region cannot be null');
-        }
         $this->container['region'] = $region;
 
         return $this;
@@ -1174,9 +1099,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSender($sender)
     {
-        if (is_null($sender)) {
-            throw new \InvalidArgumentException('non-nullable sender cannot be null');
-        }
         $this->container['sender'] = $sender;
 
         return $this;
@@ -1201,9 +1123,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreetName($street_name)
     {
-        if (is_null($street_name)) {
-            throw new \InvalidArgumentException('non-nullable street_name cannot be null');
-        }
         $this->container['street_name'] = $street_name;
 
         return $this;
@@ -1228,9 +1147,6 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -1255,11 +1171,7 @@ class MessageSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling MessageSnapShot., must be bigger than or equal to 1.');
         }
 

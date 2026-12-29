@@ -329,9 +329,6 @@ class ContactLinksSaveRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsPartnerLink($is_partner_link)
     {
-        if (is_null($is_partner_link)) {
-            throw new \InvalidArgumentException('non-nullable is_partner_link cannot be null');
-        }
         $this->container['is_partner_link'] = $is_partner_link;
 
         return $this;
@@ -356,9 +353,6 @@ class ContactLinksSaveRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkDescription($link_description)
     {
-        if (is_null($link_description)) {
-            throw new \InvalidArgumentException('non-nullable link_description cannot be null');
-        }
         $this->container['link_description'] = $link_description;
 
         return $this;
@@ -383,9 +377,6 @@ class ContactLinksSaveRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkType($link_type)
     {
-        if (is_null($link_type)) {
-            throw new \InvalidArgumentException('non-nullable link_type cannot be null');
-        }
         $this->container['link_type'] = $link_type;
 
         return $this;
@@ -410,11 +401,7 @@ class ContactLinksSaveRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setSourceRelationId($source_relation_id)
     {
-        if (is_null($source_relation_id)) {
-            throw new \InvalidArgumentException('non-nullable source_relation_id cannot be null');
-        }
-
-        if ((mb_strlen($source_relation_id) < 1)) {
+        if ($source_relation_id !== null && (mb_strlen($source_relation_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $source_relation_id when calling ContactLinksSaveRequest., must be bigger than or equal to 1.');
         }
 
@@ -442,11 +429,7 @@ class ContactLinksSaveRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setTargetRelationId($target_relation_id)
     {
-        if (is_null($target_relation_id)) {
-            throw new \InvalidArgumentException('non-nullable target_relation_id cannot be null');
-        }
-
-        if ((mb_strlen($target_relation_id) < 1)) {
+        if ($target_relation_id !== null && (mb_strlen($target_relation_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $target_relation_id when calling ContactLinksSaveRequest., must be bigger than or equal to 1.');
         }
 

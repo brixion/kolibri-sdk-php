@@ -314,9 +314,6 @@ class AgendaStandardDurationOption implements ModelInterface, ArrayAccess, \Json
      */
     public function setDurationInMinutes($duration_in_minutes)
     {
-        if (is_null($duration_in_minutes)) {
-            throw new \InvalidArgumentException('non-nullable duration_in_minutes cannot be null');
-        }
         $this->container['duration_in_minutes'] = $duration_in_minutes;
 
         return $this;
@@ -341,9 +338,6 @@ class AgendaStandardDurationOption implements ModelInterface, ArrayAccess, \Json
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -368,9 +362,6 @@ class AgendaStandardDurationOption implements ModelInterface, ArrayAccess, \Json
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -395,9 +386,6 @@ class AgendaStandardDurationOption implements ModelInterface, ArrayAccess, \Json
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

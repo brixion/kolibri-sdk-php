@@ -284,9 +284,6 @@ class MediaContractSingleItemResponse implements ModelInterface, ArrayAccess, \J
      */
     public function setMediaContract($media_contract)
     {
-        if (is_null($media_contract)) {
-            throw new \InvalidArgumentException('non-nullable media_contract cannot be null');
-        }
         $this->container['media_contract'] = $media_contract;
 
         return $this;

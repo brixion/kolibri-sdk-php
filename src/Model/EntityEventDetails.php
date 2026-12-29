@@ -318,9 +318,6 @@ class EntityEventDetails implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setActionType($action_type)
     {
-        if (is_null($action_type)) {
-            throw new \InvalidArgumentException('non-nullable action_type cannot be null');
-        }
         $this->container['action_type'] = $action_type;
 
         return $this;
@@ -345,9 +342,6 @@ class EntityEventDetails implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setEntityType($entity_type)
     {
-        if (is_null($entity_type)) {
-            throw new \InvalidArgumentException('non-nullable entity_type cannot be null');
-        }
         $this->container['entity_type'] = $entity_type;
 
         return $this;
@@ -372,11 +366,7 @@ class EntityEventDetails implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling EntityEventDetails., must be bigger than or equal to 1.');
         }
 
@@ -404,9 +394,6 @@ class EntityEventDetails implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setModDate($mod_date)
     {
-        if (is_null($mod_date)) {
-            throw new \InvalidArgumentException('non-nullable mod_date cannot be null');
-        }
         $this->container['mod_date'] = $mod_date;
 
         return $this;

@@ -284,9 +284,6 @@ class DefaultFolderTreesSingleItemResponse implements ModelInterface, ArrayAcces
      */
     public function setDefaultFolderTree($default_folder_tree)
     {
-        if (is_null($default_folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable default_folder_tree cannot be null');
-        }
         $this->container['default_folder_tree'] = $default_folder_tree;
 
         return $this;

@@ -329,9 +329,6 @@ class AROSimpleDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setActionType($action_type)
     {
-        if (is_null($action_type)) {
-            throw new \InvalidArgumentException('non-nullable action_type cannot be null');
-        }
         $this->container['action_type'] = $action_type;
 
         return $this;
@@ -356,9 +353,6 @@ class AROSimpleDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setStartDateTime($start_date_time)
     {
-        if (is_null($start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable start_date_time cannot be null');
-        }
         $this->container['start_date_time'] = $start_date_time;
 
         return $this;
@@ -383,9 +377,6 @@ class AROSimpleDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setEndDateTime($end_date_time)
     {
-        if (is_null($end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable end_date_time cannot be null');
-        }
         $this->container['end_date_time'] = $end_date_time;
 
         return $this;
@@ -410,9 +401,6 @@ class AROSimpleDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setLinkedAssignmentId($linked_assignment_id)
     {
-        if (is_null($linked_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment_id cannot be null');
-        }
         $this->container['linked_assignment_id'] = $linked_assignment_id;
 
         return $this;
@@ -437,9 +425,6 @@ class AROSimpleDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setLinkedContactPersonId($linked_contact_person_id)
     {
-        if (is_null($linked_contact_person_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_contact_person_id cannot be null');
-        }
         $this->container['linked_contact_person_id'] = $linked_contact_person_id;
 
         return $this;
@@ -464,9 +449,6 @@ class AROSimpleDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setLinkedContactCompanyId($linked_contact_company_id)
     {
-        if (is_null($linked_contact_company_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_contact_company_id cannot be null');
-        }
         $this->container['linked_contact_company_id'] = $linked_contact_company_id;
 
         return $this;
@@ -491,9 +473,6 @@ class AROSimpleDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setLinkedMessageId($linked_message_id)
     {
-        if (is_null($linked_message_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_message_id cannot be null');
-        }
         $this->container['linked_message_id'] = $linked_message_id;
 
         return $this;

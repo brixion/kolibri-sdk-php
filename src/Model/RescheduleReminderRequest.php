@@ -301,11 +301,7 @@ class RescheduleReminderRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling RescheduleReminderRequest., must be bigger than or equal to 1.');
         }
 
@@ -333,9 +329,6 @@ class RescheduleReminderRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setMinutesToPostpone($minutes_to_postpone)
     {
-        if (is_null($minutes_to_postpone)) {
-            throw new \InvalidArgumentException('non-nullable minutes_to_postpone cannot be null');
-        }
         $this->container['minutes_to_postpone'] = $minutes_to_postpone;
 
         return $this;

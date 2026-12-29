@@ -287,9 +287,6 @@ class TimeLogsDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;

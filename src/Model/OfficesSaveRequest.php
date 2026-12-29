@@ -287,9 +287,6 @@ class OfficesSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setOffice($office)
     {
-        if (is_null($office)) {
-            throw new \InvalidArgumentException('non-nullable office cannot be null');
-        }
         $this->container['office'] = $office;
 
         return $this;

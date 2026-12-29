@@ -328,9 +328,6 @@ class AgendaItemsDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -355,9 +352,6 @@ class AgendaItemsDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAllDayEvent($all_day_event)
     {
-        if (is_null($all_day_event)) {
-            throw new \InvalidArgumentException('non-nullable all_day_event cannot be null');
-        }
         $this->container['all_day_event'] = $all_day_event;
 
         return $this;
@@ -382,9 +376,6 @@ class AgendaItemsDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setEndDateTime($end_date_time)
     {
-        if (is_null($end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable end_date_time cannot be null');
-        }
         $this->container['end_date_time'] = $end_date_time;
 
         return $this;
@@ -409,9 +400,6 @@ class AgendaItemsDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedEmployeeIds($linked_employee_ids)
     {
-        if (is_null($linked_employee_ids)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee_ids cannot be null');
-        }
         $this->container['linked_employee_ids'] = $linked_employee_ids;
 
         return $this;
@@ -436,9 +424,6 @@ class AgendaItemsDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStartDateTime($start_date_time)
     {
-        if (is_null($start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable start_date_time cannot be null');
-        }
         $this->container['start_date_time'] = $start_date_time;
 
         return $this;
@@ -463,9 +448,6 @@ class AgendaItemsDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedOfficeId($linked_office_id)
     {
-        if (is_null($linked_office_id)) {
-            throw new \InvalidArgumentException('non-nullable linked_office_id cannot be null');
-        }
         $this->container['linked_office_id'] = $linked_office_id;
 
         return $this;
