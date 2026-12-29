@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri;
 
-use GuzzleHttp\Exception\RequestException;
 use GuzzleHttp\Promise\Create;
 use GuzzleHttp\Promise\PromiseInterface;
 use Psr\Http\Message\RequestInterface;
@@ -41,9 +40,8 @@ final class AccessTokenMiddleware
                 function ($reason) use ($handler, $request, $options) {
                     if (
                         empty($options[self::RETRY_OPTION])
-                        && $reason instanceof RequestException
-                        && $reason->hasResponse()
-                        && $reason->getResponse()->getStatusCode() === 401
+                        && $reason instanceof \Throwable
+                        && ApiException::responseFrom($reason)?->getStatusCode() === 401
                     ) {
                         $options[self::RETRY_OPTION] = true;
                         $request = $this->withAuthorization($request, true);
