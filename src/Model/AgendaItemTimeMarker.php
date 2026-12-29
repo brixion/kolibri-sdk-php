@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AgendaItemTimeMarker.
  *
  *
  */
-class AgendaItemTimeMarker
+enum AgendaItemTimeMarker: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NONE = 'None';
+    case NONE = 'None';
 
-    public const BUSY = 'Busy';
+    case BUSY = 'Busy';
 
-    public const FREE = 'Free';
+    case FREE = 'Free';
 
-    public const OUT_OF_OFFICE = 'OutOfOffice';
+    case OUT_OF_OFFICE = 'OutOfOffice';
 
-    public const TENTATIVE = 'Tentative';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NONE,
-            self::BUSY,
-            self::FREE,
-            self::OUT_OF_OFFICE,
-            self::TENTATIVE,
-        ];
-    }
+    case TENTATIVE = 'Tentative';
 }

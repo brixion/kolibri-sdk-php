@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * KitchenFacility.
  *
  *
  */
-class KitchenFacility
+enum KitchenFacility: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const BUILT_IN_EQUIPMENT = 'BuiltInEquipment';
+    case BUILT_IN_EQUIPMENT = 'BuiltInEquipment';
 
-    public const COOKING_ISLAND = 'CookingIsland';
+    case COOKING_ISLAND = 'CookingIsland';
 
-    public const RINSE_ISLAND = 'RinseIsland';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::BUILT_IN_EQUIPMENT,
-            self::COOKING_ISLAND,
-            self::RINSE_ISLAND,
-        ];
-    }
+    case RINSE_ISLAND = 'RinseIsland';
 }

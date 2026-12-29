@@ -9,82 +9,48 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ApartmentCharacteristic.
  *
  *
  */
-class ApartmentCharacteristic
+enum ApartmentCharacteristic: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SERVICE_FLAT = 'ServiceFlat';
+    case SERVICE_FLAT = 'ServiceFlat';
 
-    public const COMMON_APARTMENT = 'CommonApartment';
+    case COMMON_APARTMENT = 'CommonApartment';
 
-    public const CORRIDOR_FLAT = 'CorridorFlat';
+    case CORRIDOR_FLAT = 'CorridorFlat';
 
-    public const BELETAGE = 'Beletage';
+    case BELETAGE = 'Beletage';
 
-    public const BASEMENT = 'Basement';
+    case BASEMENT = 'Basement';
 
-    public const DOUBLE_UPPER_HOUSE = 'DoubleUpperHouse';
+    case DOUBLE_UPPER_HOUSE = 'DoubleUpperHouse';
 
-    public const NURSERY_FLAT = 'NurseryFlat';
+    case NURSERY_FLAT = 'NurseryFlat';
 
-    public const PENTHOUSE = 'Penthouse';
+    case PENTHOUSE = 'Penthouse';
 
-    public const DUPLEX = 'Duplex';
+    case DUPLEX = 'Duplex';
 
-    public const TRIPLEX = 'Triplex';
+    case TRIPLEX = 'Triplex';
 
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const KAVLASHVILI = 'Kavlashvili';
+    case KAVLASHVILI = 'Kavlashvili';
 
-    public const LVOVI = 'Lvovi';
+    case LVOVI = 'Lvovi';
 
-    public const KHRUSHOVI = 'Khrushovi';
+    case KHRUSHOVI = 'Khrushovi';
 
-    public const TUKHARELI = 'Tukhareli';
+    case TUKHARELI = 'Tukhareli';
 
-    public const CHEKHURI = 'Chekhuri';
+    case CHEKHURI = 'Chekhuri';
 
-    public const KALAKURI = 'Kalakuri';
+    case KALAKURI = 'Kalakuri';
 
-    public const MOSCOW = 'Moscow';
+    case MOSCOW = 'Moscow';
 
-    public const NONSTANDARD = 'Nonstandard';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SERVICE_FLAT,
-            self::COMMON_APARTMENT,
-            self::CORRIDOR_FLAT,
-            self::BELETAGE,
-            self::BASEMENT,
-            self::DOUBLE_UPPER_HOUSE,
-            self::NURSERY_FLAT,
-            self::PENTHOUSE,
-            self::DUPLEX,
-            self::TRIPLEX,
-            self::OTHER,
-            self::KAVLASHVILI,
-            self::LVOVI,
-            self::KHRUSHOVI,
-            self::TUKHARELI,
-            self::CHEKHURI,
-            self::KALAKURI,
-            self::MOSCOW,
-            self::NONSTANDARD,
-        ];
-    }
+    case NONSTANDARD = 'Nonstandard';
 }

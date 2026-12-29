@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AgriculturalSubtypeOther.
  *
  *
  */
-class AgriculturalSubtypeOther
+enum AgriculturalSubtypeOther: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SHEEP_FARM = 'SheepFarm';
+    case SHEEP_FARM = 'SheepFarm';
 
-    public const GOAT_FARM = 'GoatFarm';
+    case GOAT_FARM = 'GoatFarm';
 
-    public const WORMS_FARM = 'WormsFarm';
+    case WORMS_FARM = 'WormsFarm';
 
-    public const EEL_FARM = 'EelFarm';
+    case EEL_FARM = 'EelFarm';
 
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const FISHERY = 'Fishery';
+    case FISHERY = 'Fishery';
 
-    public const LOT = 'Lot';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SHEEP_FARM,
-            self::GOAT_FARM,
-            self::WORMS_FARM,
-            self::EEL_FARM,
-            self::OTHER,
-            self::FISHERY,
-            self::LOT,
-        ];
-    }
+    case LOT = 'Lot';
 }

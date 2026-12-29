@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * NoteOrderByField.
  *
  *
  */
-class NoteOrderByField
+enum NoteOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CREATION_DATE_TIME = 'CreationDateTime';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CREATION_DATE_TIME,
-        ];
-    }
+    case CREATION_DATE_TIME = 'CreationDateTime';
 }

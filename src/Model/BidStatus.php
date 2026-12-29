@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BidStatus.
  *
  *
  */
-class BidStatus
+enum BidStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ACTIVE = 'Active';
+    case ACTIVE = 'Active';
 
-    public const DENIED = 'Denied';
+    case DENIED = 'Denied';
 
-    public const EXPIRED = 'Expired';
+    case EXPIRED = 'Expired';
 
-    public const ACCEPTED = 'Accepted';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ACTIVE,
-            self::DENIED,
-            self::EXPIRED,
-            self::ACCEPTED,
-        ];
-    }
+    case ACCEPTED = 'Accepted';
 }

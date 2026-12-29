@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TypeOfFloor.
  *
  *
  */
-class TypeOfFloor
+enum TypeOfFloor: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const WOOD = 'Wood';
+    case WOOD = 'Wood';
 
-    public const CONCRETE = 'Concrete';
+    case CONCRETE = 'Concrete';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::WOOD,
-            self::CONCRETE,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

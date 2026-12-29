@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AppraisalCertification.
  *
  *
  */
-class AppraisalCertification
+enum AppraisalCertification: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const UNKNOWN = 'Unknown';
+    case UNKNOWN = 'Unknown';
 
-    public const SCVM = 'Scvm';
+    case SCVM = 'Scvm';
 
-    public const VAST_GOED_CERT = 'VastGoedCert';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::UNKNOWN,
-            self::SCVM,
-            self::VAST_GOED_CERT,
-        ];
-    }
+    case VAST_GOED_CERT = 'VastGoedCert';
 }

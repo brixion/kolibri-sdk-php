@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TemplateDefinitionCategoryType.
  *
  *
  */
-class TemplateDefinitionCategoryType
+enum TemplateDefinitionCategoryType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const EMAIL_SIGNATURE = 'EmailSignature';
+    case EMAIL_SIGNATURE = 'EmailSignature';
 
-    public const EMAIL_TEMPLATE = 'EmailTemplate';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::EMAIL_SIGNATURE,
-            self::EMAIL_TEMPLATE,
-        ];
-    }
+    case EMAIL_TEMPLATE = 'EmailTemplate';
 }

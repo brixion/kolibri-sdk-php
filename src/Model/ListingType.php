@@ -9,142 +9,88 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ListingType.
  *
  *
  */
-class ListingType
+enum ListingType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const HOUSE = 'House';
+    case HOUSE = 'House';
 
-    public const APARTMENT = 'Apartment';
+    case APARTMENT = 'Apartment';
 
-    public const PARKING = 'Parking';
+    case PARKING = 'Parking';
 
-    public const PLOT = 'Plot';
+    case PLOT = 'Plot';
 
-    public const SUMMER_COTTAGE = 'SummerCottage';
+    case SUMMER_COTTAGE = 'SummerCottage';
 
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const PRODUCTION_HALL = 'ProductionHall';
+    case PRODUCTION_HALL = 'ProductionHall';
 
-    public const OUTDOOR_AREA = 'OutdoorArea';
+    case OUTDOOR_AREA = 'OutdoorArea';
 
-    public const HOTEL_RESTAURANT_CAFE = 'HotelRestaurantCafe';
+    case HOTEL_RESTAURANT_CAFE = 'HotelRestaurantCafe';
 
-    public const OFFICE = 'Office';
+    case OFFICE = 'Office';
 
-    public const LOT = 'Lot';
+    case LOT = 'Lot';
 
-    public const PRACTICE_SPACE = 'PracticeSpace';
+    case PRACTICE_SPACE = 'PracticeSpace';
 
-    public const RETAIL_SPACE = 'RetailSpace';
+    case RETAIL_SPACE = 'RetailSpace';
 
-    public const WAREHOUSE = 'Warehouse';
+    case WAREHOUSE = 'Warehouse';
 
-    public const WAREHOUSE_PRODUCTION = 'WarehouseProduction';
+    case WAREHOUSE_PRODUCTION = 'WarehouseProduction';
 
-    public const SERVICES = 'Services';
+    case SERVICES = 'Services';
 
-    public const GARAGE = 'Garage';
+    case GARAGE = 'Garage';
 
-    public const ARABLE_COMPANY = 'ArableCompany';
+    case ARABLE_COMPANY = 'ArableCompany';
 
-    public const LOOSE_SOIL = 'LooseSoil';
+    case LOOSE_SOIL = 'LooseSoil';
 
-    public const DAIRY_FARMING_COMPANY = 'DairyFarmingCompany';
+    case DAIRY_FARMING_COMPANY = 'DairyFarmingCompany';
 
-    public const POULTRY_COMPANY = 'PoultryCompany';
+    case POULTRY_COMPANY = 'PoultryCompany';
 
-    public const HORSES_COMPANY = 'HorsesCompany';
+    case HORSES_COMPANY = 'HorsesCompany';
 
-    public const PRODUCTION_RIGHTS = 'ProductionRights';
+    case PRODUCTION_RIGHTS = 'ProductionRights';
 
-    public const HORTICULTURAL = 'Horticultural';
+    case HORTICULTURAL = 'Horticultural';
 
-    public const PIG_HOLDING = 'PigHolding';
+    case PIG_HOLDING = 'PigHolding';
 
-    public const VEAL_CALVES_FARMING = 'VealCalvesFarming';
+    case VEAL_CALVES_FARMING = 'VealCalvesFarming';
 
-    public const AGRICULTURAL_HOUSE = 'AgriculturalHouse';
+    case AGRICULTURAL_HOUSE = 'AgriculturalHouse';
 
-    public const CATTLE_FARMING = 'CattleFarming';
+    case CATTLE_FARMING = 'CattleFarming';
 
-    public const BUSINESS_SPACE = 'BusinessSpace';
+    case BUSINESS_SPACE = 'BusinessSpace';
 
-    public const AMMONIAC = 'Ammoniac';
+    case AMMONIAC = 'Ammoniac';
 
-    public const AVEBE_SHARES = 'AvebeShares';
+    case AVEBE_SHARES = 'AvebeShares';
 
-    public const BEET_QUOTA = 'BeetQuota';
+    case BEET_QUOTA = 'BeetQuota';
 
-    public const MILK_QUOTA = 'MilkQuota';
+    case MILK_QUOTA = 'MilkQuota';
 
-    public const POULTRY_RIGHTS = 'PoultryRights';
+    case POULTRY_RIGHTS = 'PoultryRights';
 
-    public const PAYMENT_ENTITLEMENTS = 'PaymentEntitlements';
+    case PAYMENT_ENTITLEMENTS = 'PaymentEntitlements';
 
-    public const PIG_RIGHTS = 'PigRights';
+    case PIG_RIGHTS = 'PigRights';
 
-    public const LEISURE = 'Leisure';
+    case LEISURE = 'Leisure';
 
-    public const INVESTMENT = 'Investment';
+    case INVESTMENT = 'Investment';
 
-    public const SOCIAL_PROPERTY = 'SocialProperty';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::HOUSE,
-            self::APARTMENT,
-            self::PARKING,
-            self::PLOT,
-            self::SUMMER_COTTAGE,
-            self::OTHER,
-            self::PRODUCTION_HALL,
-            self::OUTDOOR_AREA,
-            self::HOTEL_RESTAURANT_CAFE,
-            self::OFFICE,
-            self::LOT,
-            self::PRACTICE_SPACE,
-            self::RETAIL_SPACE,
-            self::WAREHOUSE,
-            self::WAREHOUSE_PRODUCTION,
-            self::SERVICES,
-            self::GARAGE,
-            self::ARABLE_COMPANY,
-            self::LOOSE_SOIL,
-            self::DAIRY_FARMING_COMPANY,
-            self::POULTRY_COMPANY,
-            self::HORSES_COMPANY,
-            self::PRODUCTION_RIGHTS,
-            self::HORTICULTURAL,
-            self::PIG_HOLDING,
-            self::VEAL_CALVES_FARMING,
-            self::AGRICULTURAL_HOUSE,
-            self::CATTLE_FARMING,
-            self::BUSINESS_SPACE,
-            self::AMMONIAC,
-            self::AVEBE_SHARES,
-            self::BEET_QUOTA,
-            self::MILK_QUOTA,
-            self::POULTRY_RIGHTS,
-            self::PAYMENT_ENTITLEMENTS,
-            self::PIG_RIGHTS,
-            self::LEISURE,
-            self::INVESTMENT,
-            self::SOCIAL_PROPERTY,
-        ];
-    }
+    case SOCIAL_PROPERTY = 'SocialProperty';
 }

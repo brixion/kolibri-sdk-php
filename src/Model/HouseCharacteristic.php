@@ -9,58 +9,32 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HouseCharacteristic.
  *
  *
  */
-class HouseCharacteristic
+enum HouseCharacteristic: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DIKE_HOUSE = 'DikeHouse';
+    case DIKE_HOUSE = 'DikeHouse';
 
-    public const SPLIT_LEVEL_HOUSE = 'SplitLevelHouse';
+    case SPLIT_LEVEL_HOUSE = 'SplitLevelHouse';
 
-    public const DRIVE_IN_HOUSE = 'DriveInHouse';
+    case DRIVE_IN_HOUSE = 'DriveInHouse';
 
-    public const SEMI_BUNGALOW = 'SemiBungalow';
+    case SEMI_BUNGALOW = 'SemiBungalow';
 
-    public const PATIO_HOUSE = 'PatioHouse';
+    case PATIO_HOUSE = 'PatioHouse';
 
-    public const PILE_HOUSE = 'PileHouse';
+    case PILE_HOUSE = 'PileHouse';
 
-    public const COURTYARD_HOUSE = 'CourtyardHouse';
+    case COURTYARD_HOUSE = 'CourtyardHouse';
 
-    public const BUSINESS_SERVICE_HOUSE = 'BusinessServiceHouse';
+    case BUSINESS_SERVICE_HOUSE = 'BusinessServiceHouse';
 
-    public const WATER_HOUSE = 'WaterHouse';
+    case WATER_HOUSE = 'WaterHouse';
 
-    public const WIND_WATER_MILL = 'WindWaterMill';
+    case WIND_WATER_MILL = 'WindWaterMill';
 
-    public const QUADRANT_HOUSE = 'QuadrantHouse';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DIKE_HOUSE,
-            self::SPLIT_LEVEL_HOUSE,
-            self::DRIVE_IN_HOUSE,
-            self::SEMI_BUNGALOW,
-            self::PATIO_HOUSE,
-            self::PILE_HOUSE,
-            self::COURTYARD_HOUSE,
-            self::BUSINESS_SERVICE_HOUSE,
-            self::WATER_HOUSE,
-            self::WIND_WATER_MILL,
-            self::QUADRANT_HOUSE,
-        ];
-    }
+    case QUADRANT_HOUSE = 'QuadrantHouse';
 }

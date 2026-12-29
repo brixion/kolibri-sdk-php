@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ListOfGoodsType.
  *
  *
  */
-class ListOfGoodsType
+enum ListOfGoodsType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CATEGORY = 'Category';
+    case CATEGORY = 'Category';
 
-    public const ITEM = 'Item';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CATEGORY,
-            self::ITEM,
-        ];
-    }
+    case ITEM = 'Item';
 }

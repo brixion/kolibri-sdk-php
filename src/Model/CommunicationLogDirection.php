@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CommunicationLogDirection.
  *
  *
  */
-class CommunicationLogDirection
+enum CommunicationLogDirection: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const UNKNOWN = 'Unknown';
+    case UNKNOWN = 'Unknown';
 
-    public const INCOMING = 'Incoming';
+    case INCOMING = 'Incoming';
 
-    public const OUTGOING = 'Outgoing';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::UNKNOWN,
-            self::INCOMING,
-            self::OUTGOING,
-        ];
-    }
+    case OUTGOING = 'Outgoing';
 }

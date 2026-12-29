@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BalconyType.
  *
  *
  */
-class BalconyType
+enum BalconyType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CLOSED_BALCONY = 'ClosedBalcony';
+    case CLOSED_BALCONY = 'ClosedBalcony';
 
-    public const GLAZED_BALCONY = 'GlazedBalcony';
+    case GLAZED_BALCONY = 'GlazedBalcony';
 
-    public const FRENCH_BALCONY = 'FrenchBalcony';
+    case FRENCH_BALCONY = 'FrenchBalcony';
 
-    public const BALCONY = 'Balcony';
+    case BALCONY = 'Balcony';
 
-    public const TERRACE = 'Terrace';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CLOSED_BALCONY,
-            self::GLAZED_BALCONY,
-            self::FRENCH_BALCONY,
-            self::BALCONY,
-            self::TERRACE,
-        ];
-    }
+    case TERRACE = 'Terrace';
 }

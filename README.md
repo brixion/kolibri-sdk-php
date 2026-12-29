@@ -73,6 +73,18 @@ $configuration = Configuration::live();
 $configuration->setAccessToken($auth->getAccessToken());
 ```
 
+### Enums
+
+Fixed value lists are native PHP enums:
+
+```php
+use Brixion\Kolibri\Model\Gender;
+
+$person->setGender(Gender::FEMALE);
+$person->getGender()->value; // 'Female'
+Gender::tryFrom('Male');     // Gender::MALE
+```
+
 ## Namespaces
 
 | Namespace | Contents |

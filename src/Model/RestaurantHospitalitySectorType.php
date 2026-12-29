@@ -9,49 +9,26 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RestaurantHospitalitySectorType.
  *
  *
  */
-class RestaurantHospitalitySectorType
+enum RestaurantHospitalitySectorType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CONGRESS_HALL = 'CongressHall';
+    case CONGRESS_HALL = 'CongressHall';
 
-    public const RESTAURANT_PARTY_CENTER = 'RestaurantPartyCenter';
+    case RESTAURANT_PARTY_CENTER = 'RestaurantPartyCenter';
 
-    public const PANCAKE_HOUSE = 'PancakeHouse';
+    case PANCAKE_HOUSE = 'PancakeHouse';
 
-    public const CHINESE_INDIAN_RESTAURANT = 'ChineseIndianRestaurant';
+    case CHINESE_INDIAN_RESTAURANT = 'ChineseIndianRestaurant';
 
-    public const LUXURY_RESTAURANT = 'LuxuryRestaurant';
+    case LUXURY_RESTAURANT = 'LuxuryRestaurant';
 
-    public const CAFE_RESTAURANT = 'CafeRestaurant';
+    case CAFE_RESTAURANT = 'CafeRestaurant';
 
-    public const ROADHOUSE = 'Roadhouse';
+    case ROADHOUSE = 'Roadhouse';
 
-    public const RESTAURANT = 'Restaurant';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CONGRESS_HALL,
-            self::RESTAURANT_PARTY_CENTER,
-            self::PANCAKE_HOUSE,
-            self::CHINESE_INDIAN_RESTAURANT,
-            self::LUXURY_RESTAURANT,
-            self::CAFE_RESTAURANT,
-            self::ROADHOUSE,
-            self::RESTAURANT,
-        ];
-    }
+    case RESTAURANT = 'Restaurant';
 }

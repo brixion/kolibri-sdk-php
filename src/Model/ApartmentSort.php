@@ -9,67 +9,38 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ApartmentSort.
  *
  *
  */
-class ApartmentSort
+enum ApartmentSort: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const UPSTAIRS_APARTMENT = 'UpstairsApartment';
+    case UPSTAIRS_APARTMENT = 'UpstairsApartment';
 
-    public const GROUND_FLOOR_APARTMENT = 'GroundFloorApartment';
+    case GROUND_FLOOR_APARTMENT = 'GroundFloorApartment';
 
-    public const MAISONETTE = 'Maisonette';
+    case MAISONETTE = 'Maisonette';
 
-    public const GALLERY_FLAT = 'GalleryFlat';
+    case GALLERY_FLAT = 'GalleryFlat';
 
-    public const PORTICO_FLAT = 'PorticoFlat';
+    case PORTICO_FLAT = 'PorticoFlat';
 
-    public const UPSTAIRS_GROUND_FLOOR_APARTMENT = 'UpstairsGroundFloorApartment';
+    case UPSTAIRS_GROUND_FLOOR_APARTMENT = 'UpstairsGroundFloorApartment';
 
-    public const PENTHOUSE = 'Penthouse';
+    case PENTHOUSE = 'Penthouse';
 
-    public const PORCH_APARTMENT = 'PorchApartment';
+    case PORCH_APARTMENT = 'PorchApartment';
 
-    public const STUDENT_ROOM = 'StudentRoom';
+    case STUDENT_ROOM = 'StudentRoom';
 
-    public const DOUBLE_GROUND_FLOOR_APARTMENT = 'DoubleGroundFloorApartment';
+    case DOUBLE_GROUND_FLOOR_APARTMENT = 'DoubleGroundFloorApartment';
 
-    public const MEZZANINE = 'Mezzanine';
+    case MEZZANINE = 'Mezzanine';
 
-    public const MODERN_APARTMENT = 'ModernApartment';
+    case MODERN_APARTMENT = 'ModernApartment';
 
-    public const SOVIET_STYLE_APARTMENT = 'SovietStyleApartment';
+    case SOVIET_STYLE_APARTMENT = 'SovietStyleApartment';
 
-    public const ITALIAN_YARD_APARTMENT = 'ItalianYardApartment';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::UPSTAIRS_APARTMENT,
-            self::GROUND_FLOOR_APARTMENT,
-            self::MAISONETTE,
-            self::GALLERY_FLAT,
-            self::PORTICO_FLAT,
-            self::UPSTAIRS_GROUND_FLOOR_APARTMENT,
-            self::PENTHOUSE,
-            self::PORCH_APARTMENT,
-            self::STUDENT_ROOM,
-            self::DOUBLE_GROUND_FLOOR_APARTMENT,
-            self::MEZZANINE,
-            self::MODERN_APARTMENT,
-            self::SOVIET_STYLE_APARTMENT,
-            self::ITALIAN_YARD_APARTMENT,
-        ];
-    }
+    case ITALIAN_YARD_APARTMENT = 'ItalianYardApartment';
 }

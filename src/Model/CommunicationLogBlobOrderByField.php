@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CommunicationLogBlobOrderByField.
  *
  * Order communicationLogBlob search results by the field indicated by CommunicationLogBlobOrderByField.
  */
-class CommunicationLogBlobOrderByField
+enum CommunicationLogBlobOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FILE_NAME = 'FileName';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FILE_NAME,
-        ];
-    }
+    case FILE_NAME = 'FileName';
 }

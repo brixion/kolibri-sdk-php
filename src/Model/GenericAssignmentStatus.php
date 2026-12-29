@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * GenericAssignmentStatus.
  *
  *
  */
-class GenericAssignmentStatus
+enum GenericAssignmentStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ACTIVE = 'Active';
+    case ACTIVE = 'Active';
 
-    public const NOT_STARTED = 'NotStarted';
+    case NOT_STARTED = 'NotStarted';
 
-    public const POSTPONED = 'Postponed';
+    case POSTPONED = 'Postponed';
 
-    public const PENDING = 'Pending';
+    case PENDING = 'Pending';
 
-    public const EXECUTED = 'Executed';
+    case EXECUTED = 'Executed';
 
-    public const CANCELLED = 'Cancelled';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ACTIVE,
-            self::NOT_STARTED,
-            self::POSTPONED,
-            self::PENDING,
-            self::EXECUTED,
-            self::CANCELLED,
-        ];
-    }
+    case CANCELLED = 'Cancelled';
 }

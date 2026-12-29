@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BidType.
  *
  *
  */
-class BidType
+enum BidType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INCOMING = 'Incoming';
+    case INCOMING = 'Incoming';
 
-    public const OUTGOING = 'Outgoing';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INCOMING,
-            self::OUTGOING,
-        ];
-    }
+    case OUTGOING = 'Outgoing';
 }

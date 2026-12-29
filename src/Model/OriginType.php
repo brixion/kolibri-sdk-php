@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * OriginType.
  *
  *
  */
-class OriginType
+enum OriginType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const VENUM = 'Venum';
+    case VENUM = 'Venum';
 
-    public const EXCHANGE = 'Exchange';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::VENUM,
-            self::EXCHANGE,
-        ];
-    }
+    case EXCHANGE = 'Exchange';
 }

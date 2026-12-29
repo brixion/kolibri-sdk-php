@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PriceHistoryEvent.
  *
  *
  */
-class PriceHistoryEvent
+enum PriceHistoryEvent: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const REGISTERED = 'Registered';
+    case REGISTERED = 'Registered';
 
-    public const CHANGED = 'Changed';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::REGISTERED,
-            self::CHANGED,
-        ];
-    }
+    case CHANGED = 'Changed';
 }

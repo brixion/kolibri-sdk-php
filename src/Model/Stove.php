@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Stove.
  *
  *
  */
-class Stove
+enum Stove: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ELECTRIC = 'Electric';
+    case ELECTRIC = 'Electric';
 
-    public const GAS = 'Gas';
+    case GAS = 'Gas';
 
-    public const WOOD = 'Wood';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ELECTRIC,
-            self::GAS,
-            self::WOOD,
-        ];
-    }
+    case WOOD = 'Wood';
 }

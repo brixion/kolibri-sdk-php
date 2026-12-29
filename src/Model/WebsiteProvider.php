@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * WebsiteProvider.
  *
  *
  */
-class WebsiteProvider
+enum WebsiteProvider: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const HOUSENET3 = 'Housenet3';
+    case HOUSENET3 = 'Housenet3';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::HOUSENET3,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

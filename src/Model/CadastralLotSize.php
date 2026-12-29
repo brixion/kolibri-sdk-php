@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CadastralLotSize.
  *
  *
  */
-class CadastralLotSize
+enum CadastralLotSize: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PERPETUAL_LEASE = 'PerpetualLease';
+    case PERPETUAL_LEASE = 'PerpetualLease';
 
-    public const CONDOMINIUM = 'Condominium';
+    case CONDOMINIUM = 'Condominium';
 
-    public const MEMBERSHIP_RIGHTS = 'MembershipRights';
+    case MEMBERSHIP_RIGHTS = 'MembershipRights';
 
-    public const ENTIRE_LOT = 'EntireLot';
+    case ENTIRE_LOT = 'EntireLot';
 
-    public const PARTIAL_LOT = 'PartialLot';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PERPETUAL_LEASE,
-            self::CONDOMINIUM,
-            self::MEMBERSHIP_RIGHTS,
-            self::ENTIRE_LOT,
-            self::PARTIAL_LOT,
-        ];
-    }
+    case PARTIAL_LOT = 'PartialLot';
 }

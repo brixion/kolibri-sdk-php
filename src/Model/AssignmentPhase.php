@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AssignmentPhase.
  *
  *
  */
-class AssignmentPhase
+enum AssignmentPhase: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CONCEPT = 'Concept';
+    case CONCEPT = 'Concept';
 
-    public const INITIATED = 'Initiated';
+    case INITIATED = 'Initiated';
 
-    public const COMPLETED = 'Completed';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CONCEPT,
-            self::INITIATED,
-            self::COMPLETED,
-        ];
-    }
+    case COMPLETED = 'Completed';
 }

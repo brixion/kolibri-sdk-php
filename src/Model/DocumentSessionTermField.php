@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * DocumentSessionTermField.
  *
  * Search for a text in one of the fields indicated by the TermField.
  */
-class DocumentSessionTermField
+enum DocumentSessionTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NAME = 'Name';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NAME,
-        ];
-    }
+    case NAME = 'Name';
 }

@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CommissionPaidBy.
  *
  *
  */
-class CommissionPaidBy
+enum CommissionPaidBy: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OWNER = 'Owner';
+    case OWNER = 'Owner';
 
-    public const CUSTOMER = 'Customer';
+    case CUSTOMER = 'Customer';
 
-    public const OWNER_AND_CUSTOMER = 'OwnerAndCustomer';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OWNER,
-            self::CUSTOMER,
-            self::OWNER_AND_CUSTOMER,
-        ];
-    }
+    case OWNER_AND_CUSTOMER = 'OwnerAndCustomer';
 }

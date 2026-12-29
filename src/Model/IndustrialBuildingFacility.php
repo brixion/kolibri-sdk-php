@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * IndustrialBuildingFacility.
  *
  *
  */
-class IndustrialBuildingFacility
+enum IndustrialBuildingFacility: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SKYLIGHTS = 'Skylights';
+    case SKYLIGHTS = 'Skylights';
 
-    public const LOADING_DOCKS = 'LoadingDocks';
+    case LOADING_DOCKS = 'LoadingDocks';
 
-    public const OVERHEAD_DOORS = 'OverheadDoors';
+    case OVERHEAD_DOORS = 'OverheadDoors';
 
-    public const POWER_FLOW = 'PowerFlow';
+    case POWER_FLOW = 'PowerFlow';
 
-    public const CONCRETE_FLOOR = 'ConcreteFloor';
+    case CONCRETE_FLOOR = 'ConcreteFloor';
 
-    public const SPRINKLER = 'Sprinkler';
+    case SPRINKLER = 'Sprinkler';
 
-    public const HEATER = 'Heater';
+    case HEATER = 'Heater';
 
-    public const TOILET = 'Toilet';
+    case TOILET = 'Toilet';
 
-    public const PANTRY = 'Pantry';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SKYLIGHTS,
-            self::LOADING_DOCKS,
-            self::OVERHEAD_DOORS,
-            self::POWER_FLOW,
-            self::CONCRETE_FLOOR,
-            self::SPRINKLER,
-            self::HEATER,
-            self::TOILET,
-            self::PANTRY,
-        ];
-    }
+    case PANTRY = 'Pantry';
 }

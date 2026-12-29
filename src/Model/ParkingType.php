@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ParkingType.
  *
  *
  */
-class ParkingType
+enum ParkingType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const GARAGE = 'Garage';
+    case GARAGE = 'Garage';
 
-    public const INDOOR_GARAGE = 'IndoorGarage';
+    case INDOOR_GARAGE = 'IndoorGarage';
 
-    public const PARKING_CELLAR = 'ParkingCellar';
+    case PARKING_CELLAR = 'ParkingCellar';
 
-    public const PARKING_SPACE = 'ParkingSpace';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::GARAGE,
-            self::INDOOR_GARAGE,
-            self::PARKING_CELLAR,
-            self::PARKING_SPACE,
-        ];
-    }
+    case PARKING_SPACE = 'ParkingSpace';
 }

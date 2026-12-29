@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HorseTroughLocation.
  *
  *
  */
-class HorseTroughLocation
+enum HorseTroughLocation: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INDOOR = 'Indoor';
+    case INDOOR = 'Indoor';
 
-    public const OUTDOOR = 'Outdoor';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INDOOR,
-            self::OUTDOOR,
-        ];
-    }
+    case OUTDOOR = 'Outdoor';
 }

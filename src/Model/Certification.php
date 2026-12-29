@@ -9,79 +9,46 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Certification.
  *
  *
  */
-class Certification
+enum Certification: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ADAPTED_PROPERTY = 'AdaptedProperty';
+    case ADAPTED_PROPERTY = 'AdaptedProperty';
 
-    public const POLICE = 'Police';
+    case POLICE = 'Police';
 
-    public const FIRE_SAFETY = 'FireSafety';
+    case FIRE_SAFETY = 'FireSafety';
 
-    public const GENERAL_HOME_INSPECTION = 'GeneralHomeInspection';
+    case GENERAL_HOME_INSPECTION = 'GeneralHomeInspection';
 
-    public const ENERGY_PERFORMANCE_CERTIFICATE = 'EnergyPerformanceCertificate';
+    case ENERGY_PERFORMANCE_CERTIFICATE = 'EnergyPerformanceCertificate';
 
-    public const BUILDING_INSPECTION = 'BuildingInspection';
+    case BUILDING_INSPECTION = 'BuildingInspection';
 
-    public const HOME_WARRANTY = 'HomeWarranty';
+    case HOME_WARRANTY = 'HomeWarranty';
 
-    public const HOME_WARRANTY_CERTIFICATE = 'HomeWarrantyCertificate';
+    case HOME_WARRANTY_CERTIFICATE = 'HomeWarrantyCertificate';
 
-    public const SECURITY = 'Security';
+    case SECURITY = 'Security';
 
-    public const CERTIFICATE_OF_OCCUPANCY = 'CertificateOfOccupancy';
+    case CERTIFICATE_OF_OCCUPANCY = 'CertificateOfOccupancy';
 
-    public const ENERGY_LABEL = 'EnergyLabel';
+    case ENERGY_LABEL = 'EnergyLabel';
 
-    public const NEIGHBORHOOD_WATCH = 'NeighborhoodWatch';
+    case NEIGHBORHOOD_WATCH = 'NeighborhoodWatch';
 
-    public const STAIRWELL_LOCKED = 'StairwellLocked';
+    case STAIRWELL_LOCKED = 'StairwellLocked';
 
-    public const SECURITY_GUARD = 'SecurityGuard';
+    case SECURITY_GUARD = 'SecurityGuard';
 
-    public const SECURITY_SYSTEM = 'SecuritySystem';
+    case SECURITY_SYSTEM = 'SecuritySystem';
 
-    public const SECURITY_DOOR = 'SecurityDoor';
+    case SECURITY_DOOR = 'SecurityDoor';
 
-    public const VIDEO_CAMERA = 'VideoCamera';
+    case VIDEO_CAMERA = 'VideoCamera';
 
-    public const MEASUREMENT_CERTIFICATE = 'MeasurementCertificate';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ADAPTED_PROPERTY,
-            self::POLICE,
-            self::FIRE_SAFETY,
-            self::GENERAL_HOME_INSPECTION,
-            self::ENERGY_PERFORMANCE_CERTIFICATE,
-            self::BUILDING_INSPECTION,
-            self::HOME_WARRANTY,
-            self::HOME_WARRANTY_CERTIFICATE,
-            self::SECURITY,
-            self::CERTIFICATE_OF_OCCUPANCY,
-            self::ENERGY_LABEL,
-            self::NEIGHBORHOOD_WATCH,
-            self::STAIRWELL_LOCKED,
-            self::SECURITY_GUARD,
-            self::SECURITY_SYSTEM,
-            self::SECURITY_DOOR,
-            self::VIDEO_CAMERA,
-            self::MEASUREMENT_CERTIFICATE,
-        ];
-    }
+    case MEASUREMENT_CERTIFICATE = 'MeasurementCertificate';
 }

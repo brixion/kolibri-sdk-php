@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * StorageRoomType.
  *
  *
  */
-class StorageRoomType
+enum StorageRoomType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ATTACHED_STONE = 'AttachedStone';
+    case ATTACHED_STONE = 'AttachedStone';
 
-    public const ATTACHED_WOOD = 'AttachedWood';
+    case ATTACHED_WOOD = 'AttachedWood';
 
-    public const DETACHED_STONE = 'DetachedStone';
+    case DETACHED_STONE = 'DetachedStone';
 
-    public const DETACHED_WOOD = 'DetachedWood';
+    case DETACHED_WOOD = 'DetachedWood';
 
-    public const INDOOR = 'Indoor';
+    case INDOOR = 'Indoor';
 
-    public const BOX = 'Box';
+    case BOX = 'Box';
 
-    public const FREESTANDING_PLASTIC = 'FreestandingPlastic';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ATTACHED_STONE,
-            self::ATTACHED_WOOD,
-            self::DETACHED_STONE,
-            self::DETACHED_WOOD,
-            self::INDOOR,
-            self::BOX,
-            self::FREESTANDING_PLASTIC,
-        ];
-    }
+    case FREESTANDING_PLASTIC = 'FreestandingPlastic';
 }

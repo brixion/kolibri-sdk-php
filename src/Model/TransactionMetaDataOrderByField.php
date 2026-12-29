@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TransactionMetaDataOrderByField.
  *
  *
  */
-class TransactionMetaDataOrderByField
+enum TransactionMetaDataOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const _DEFAULT = 'Default';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::_DEFAULT,
-        ];
-    }
+    case _DEFAULT = 'Default';
 }

@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Drainage.
  *
  *
  */
-class Drainage
+enum Drainage: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DOWNSPOUT_AFVOER = 'DownspoutAfvoer';
+    case DOWNSPOUT_AFVOER = 'DownspoutAfvoer';
 
-    public const FRANSE_DRAIN = 'FranseDrain';
+    case FRANSE_DRAIN = 'FranseDrain';
 
-    public const HELLING_TYPE = 'HellingType';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DOWNSPOUT_AFVOER,
-            self::FRANSE_DRAIN,
-            self::HELLING_TYPE,
-        ];
-    }
+    case HELLING_TYPE = 'HellingType';
 }

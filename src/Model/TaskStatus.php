@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TaskStatus.
  *
  *
  */
-class TaskStatus
+enum TaskStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NOT_STARTED = 'NotStarted';
+    case NOT_STARTED = 'NotStarted';
 
-    public const IN_PROGRESS = 'InProgress';
+    case IN_PROGRESS = 'InProgress';
 
-    public const WAITING = 'Waiting';
+    case WAITING = 'Waiting';
 
-    public const DEFERRED = 'Deferred';
+    case DEFERRED = 'Deferred';
 
-    public const COMPLETED = 'Completed';
+    case COMPLETED = 'Completed';
 
-    public const CANCELED = 'Canceled';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NOT_STARTED,
-            self::IN_PROGRESS,
-            self::WAITING,
-            self::DEFERRED,
-            self::COMPLETED,
-            self::CANCELED,
-        ];
-    }
+    case CANCELED = 'Canceled';
 }

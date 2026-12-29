@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Furnishing.
  *
  *
  */
-class Furnishing
+enum Furnishing: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FURNISHED = 'Furnished';
+    case FURNISHED = 'Furnished';
 
-    public const UPHOLSTERED = 'Upholstered';
+    case UPHOLSTERED = 'Upholstered';
 
-    public const AS_SHELL = 'AsShell';
+    case AS_SHELL = 'AsShell';
 
-    public const OPTION_FOR_FURNISHED = 'OptionForFurnished';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FURNISHED,
-            self::UPHOLSTERED,
-            self::AS_SHELL,
-            self::OPTION_FOR_FURNISHED,
-        ];
-    }
+    case OPTION_FOR_FURNISHED = 'OptionForFurnished';
 }

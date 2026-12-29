@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * LeisureType.
  *
  *
  */
-class LeisureType
+enum LeisureType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CAMPING = 'Camping';
+    case CAMPING = 'Camping';
 
-    public const BUNGALOW_PARK = 'BungalowPark';
+    case BUNGALOW_PARK = 'BungalowPark';
 
-    public const DAY_RECRIATION = 'DayRecriation';
+    case DAY_RECRIATION = 'DayRecriation';
 
-    public const WELLNESS = 'Wellness';
+    case WELLNESS = 'Wellness';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CAMPING,
-            self::BUNGALOW_PARK,
-            self::DAY_RECRIATION,
-            self::WELLNESS,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

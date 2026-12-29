@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ActiveFilter.
  *
  *
  */
-class ActiveFilter
+enum ActiveFilter: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ACTIVE_OR_INACTIVE = 'ActiveOrInactive';
+    case ACTIVE_OR_INACTIVE = 'ActiveOrInactive';
 
-    public const ACTIVE_ONLY = 'ActiveOnly';
+    case ACTIVE_ONLY = 'ActiveOnly';
 
-    public const INACTIVE_ONLY = 'InactiveOnly';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ACTIVE_OR_INACTIVE,
-            self::ACTIVE_ONLY,
-            self::INACTIVE_ONLY,
-        ];
-    }
+    case INACTIVE_ONLY = 'InactiveOnly';
 }

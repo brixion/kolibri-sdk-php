@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * GroundUsage.
  *
  *
  */
-class GroundUsage
+enum GroundUsage: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ASPARAGUS = 'Asparagus';
+    case ASPARAGUS = 'Asparagus';
 
-    public const FORESTLAND = 'Forestland';
+    case FORESTLAND = 'Forestland';
 
-    public const AGRICULTURAL_FARMLAND = 'AgriculturalFarmland';
+    case AGRICULTURAL_FARMLAND = 'AgriculturalFarmland';
 
-    public const FRUIT = 'Fruit';
+    case FRUIT = 'Fruit';
 
-    public const GRASSLAND = 'Grassland';
+    case GRASSLAND = 'Grassland';
 
-    public const NURSERY = 'Nursery';
+    case NURSERY = 'Nursery';
 
-    public const HORTICULTURE = 'Horticulture';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ASPARAGUS,
-            self::FORESTLAND,
-            self::AGRICULTURAL_FARMLAND,
-            self::FRUIT,
-            self::GRASSLAND,
-            self::NURSERY,
-            self::HORTICULTURE,
-        ];
-    }
+    case HORTICULTURE = 'Horticulture';
 }

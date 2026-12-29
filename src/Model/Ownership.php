@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Ownership.
  *
  *
  */
-class Ownership
+enum Ownership: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PROPERTY = 'Property';
+    case PROPERTY = 'Property';
 
-    public const RENT = 'Rent';
+    case RENT = 'Rent';
 
-    public const LEASE = 'Lease';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PROPERTY,
-            self::RENT,
-            self::LEASE,
-        ];
-    }
+    case LEASE = 'Lease';
 }

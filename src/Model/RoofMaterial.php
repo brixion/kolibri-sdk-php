@@ -9,73 +9,42 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RoofMaterial.
  *
  *
  */
-class RoofMaterial
+enum RoofMaterial: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LEISTEEN = 'Leisteen';
+    case LEISTEEN = 'Leisteen';
 
-    public const CANE = 'Cane';
+    case CANE = 'Cane';
 
-    public const ASBESTOS = 'Asbestos';
+    case ASBESTOS = 'Asbestos';
 
-    public const PLASTIC = 'Plastic';
+    case PLASTIC = 'Plastic';
 
-    public const TILES = 'Tiles';
+    case TILES = 'Tiles';
 
-    public const BITUMINOUS_ROOFING = 'BituminousRoofing';
+    case BITUMINOUS_ROOFING = 'BituminousRoofing';
 
-    public const METAL = 'Metal';
+    case METAL = 'Metal';
 
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const CERAMIC = 'Ceramic';
+    case CERAMIC = 'Ceramic';
 
-    public const SLATE = 'Slate';
+    case SLATE = 'Slate';
 
-    public const TINPLATE = 'Tinplate';
+    case TINPLATE = 'Tinplate';
 
-    public const ROLLED_MATERIAL = 'RolledMaterial';
+    case ROLLED_MATERIAL = 'RolledMaterial';
 
-    public const STONE = 'Stone';
+    case STONE = 'Stone';
 
-    public const LATH = 'Lath';
+    case LATH = 'Lath';
 
-    public const PVC = 'PVC';
+    case PVC = 'PVC';
 
-    public const GALVANIZED = 'Galvanized';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LEISTEEN,
-            self::CANE,
-            self::ASBESTOS,
-            self::PLASTIC,
-            self::TILES,
-            self::BITUMINOUS_ROOFING,
-            self::METAL,
-            self::OTHER,
-            self::CERAMIC,
-            self::SLATE,
-            self::TINPLATE,
-            self::ROLLED_MATERIAL,
-            self::STONE,
-            self::LATH,
-            self::PVC,
-            self::GALVANIZED,
-        ];
-    }
+    case GALVANIZED = 'Galvanized';
 }

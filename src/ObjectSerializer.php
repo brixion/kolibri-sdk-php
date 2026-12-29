@@ -47,6 +47,10 @@ class ObjectSerializer
             return $data;
         }
 
+        if ($data instanceof \BackedEnum) {
+            return $data->value;
+        }
+
         if ($data instanceof \DateTimeInterface) {
             return ($format === 'date') ? $data->format('Y-m-d') : $data->format(self::$dateTimeFormat);
         }
@@ -65,16 +69,8 @@ class ObjectSerializer
                 foreach ($data::attributeTypes() as $property => $attributeType) {
                     $getter = $data::getters()[$property];
                     $value = $data->$getter();
-                    if ($value !== null && !in_array($attributeType, ['\DateTime', '\SplFileObject', 'array', 'bool', 'boolean', 'byte', 'float', 'int', 'integer', 'mixed', 'number', 'object', 'string', 'void'], true)) {
-                        $callable = [$attributeType, 'getAllowableEnumValues'];
-                        if (is_callable($callable)) {
-                            /** array $callable */
-                            $allowedEnumTypes = $callable();
-                            if (!in_array($value, $allowedEnumTypes, true)) {
-                                $imploded = implode("', '", $allowedEnumTypes);
-                                throw new \InvalidArgumentException("Invalid value for enum '$attributeType', must be one of: '$imploded'");
-                            }
-                        }
+                    if ($value !== null && enum_exists($attributeType)) {
+                        $value = self::toEnum($value, $attributeType);
                     }
                     if (($data::isNullable($property) && $data->isNullableSetToNull($property)) || $value !== null) {
                         $values[$data::attributeMap()[$property]] = self::sanitizeForSerialization($value, $attributeType, $formats[$property]);
@@ -89,6 +85,44 @@ class ObjectSerializer
         } else {
             return (string) $data;
         }
+    }
+
+    /**
+     * Converts a raw value to a case of the given enum.
+     *
+     * @param mixed                     $value
+     * @param class-string<\UnitEnum> $class
+     */
+    private static function toEnum($value, string $class): \BackedEnum
+    {
+        if ($value instanceof $class && $value instanceof \BackedEnum) {
+            return $value;
+        }
+
+        $case = is_string($value) && is_subclass_of($class, \BackedEnum::class) ? $class::tryFrom($value) : null;
+
+        if ($case === null) {
+            throw new \InvalidArgumentException(sprintf(
+                "Invalid value '%s' for enum '%s', must be one of: '%s'",
+                self::enumValue($value),
+                $class,
+                implode("', '", array_map(self::enumValue(...), $class::cases())),
+            ));
+        }
+
+        return $case;
+    }
+
+    /**
+     * @param mixed $value
+     */
+    private static function enumValue($value): string
+    {
+        if ($value instanceof \BackedEnum) {
+            return (string) $value->value;
+        }
+
+        return is_scalar($value) ? (string) $value : get_debug_type($value);
     }
 
     /**
@@ -128,7 +162,7 @@ class ObjectSerializer
      * Take value and turn it into a string suitable for inclusion in
      * the path, by url-encoding.
      *
-     * @param string|\DateTimeInterface $value a string which will be part of the path
+     * @param string|\DateTimeInterface|\BackedEnum $value a string which will be part of the path
      *
      * @return string the serialized object
      */
@@ -205,6 +239,12 @@ class ObjectSerializer
         bool $explode = true,
         bool $required = true,
     ): array {
+
+        if ($value instanceof \BackedEnum) {
+            $value = $value->value;
+        } elseif (is_array($value)) {
+            $value = array_map(static fn($item) => $item instanceof \BackedEnum ? $item->value : $item, $value);
+        }
 
         # Check if we should omit this parameter from the query. This should only happen when:
         #  - Parameter is NOT required; AND
@@ -337,6 +377,8 @@ class ObjectSerializer
     {
         if ($value instanceof \DateTimeInterface) { // datetime in ISO8601 format
             return $value->format(self::$dateTimeFormat);
+        } elseif ($value instanceof \BackedEnum) {
+            return (string) $value->value;
         } elseif (is_bool($value)) {
             return $value ? 'true' : 'false';
         } else {
@@ -487,12 +529,8 @@ class ObjectSerializer
         }
 
 
-        if (method_exists($class, 'getAllowableEnumValues')) {
-            if (!in_array($data, $class::getAllowableEnumValues(), true)) {
-                $imploded = implode("', '", $class::getAllowableEnumValues());
-                throw new \InvalidArgumentException("Invalid value for enum '$class', must be one of: '$imploded'");
-            }
-            return $data;
+        if (enum_exists($class)) {
+            return self::toEnum($data, $class);
         } else {
             $data = is_string($data) ? json_decode($data) : $data;
 

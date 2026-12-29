@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TypeAlvOther.
  *
  *
  */
-class TypeAlvOther
+enum TypeAlvOther: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SHEEP = 'Sheep';
+    case SHEEP = 'Sheep';
 
-    public const GOATS = 'Goats';
+    case GOATS = 'Goats';
 
-    public const WORMS = 'Worms';
+    case WORMS = 'Worms';
 
-    public const EEL = 'Eel';
+    case EEL = 'Eel';
 
-    public const FISH = 'Fish';
+    case FISH = 'Fish';
 
-    public const BUILDING_PLOT = 'BuildingPlot';
+    case BUILDING_PLOT = 'BuildingPlot';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SHEEP,
-            self::GOATS,
-            self::WORMS,
-            self::EEL,
-            self::FISH,
-            self::BUILDING_PLOT,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

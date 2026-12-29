@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * FloorType.
  *
  *
  */
-class FloorType
+enum FloorType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const GROUND_FLOOR = 'GroundFloor';
+    case GROUND_FLOOR = 'GroundFloor';
 
-    public const BASEMENT = 'Basement';
+    case BASEMENT = 'Basement';
 
-    public const FLOOR = 'Floor';
+    case FLOOR = 'Floor';
 
-    public const ATTIC = 'Attic';
+    case ATTIC = 'Attic';
 
-    public const TOP_FLOOR = 'TopFloor';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::GROUND_FLOOR,
-            self::BASEMENT,
-            self::FLOOR,
-            self::ATTIC,
-            self::TOP_FLOOR,
-        ];
-    }
+    case TOP_FLOOR = 'TopFloor';
 }

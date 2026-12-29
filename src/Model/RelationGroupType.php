@@ -9,49 +9,26 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RelationGroupType.
  *
  *
  */
-class RelationGroupType
+enum RelationGroupType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const USER_DEFINED = 'UserDefined';
+    case USER_DEFINED = 'UserDefined';
 
-    public const HOUSE_HUNTERS = 'HouseHunters';
+    case HOUSE_HUNTERS = 'HouseHunters';
 
-    public const WEBSITE_VISITORS = 'WebsiteVisitors';
+    case WEBSITE_VISITORS = 'WebsiteVisitors';
 
-    public const NOTARIES = 'Notaries';
+    case NOTARIES = 'Notaries';
 
-    public const TENANTS = 'Tenants';
+    case TENANTS = 'Tenants';
 
-    public const PURCHASERS = 'Purchasers';
+    case PURCHASERS = 'Purchasers';
 
-    public const LESSORS = 'Lessors';
+    case LESSORS = 'Lessors';
 
-    public const VENDORS = 'Vendors';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::USER_DEFINED,
-            self::HOUSE_HUNTERS,
-            self::WEBSITE_VISITORS,
-            self::NOTARIES,
-            self::TENANTS,
-            self::PURCHASERS,
-            self::LESSORS,
-            self::VENDORS,
-        ];
-    }
+    case VENDORS = 'Vendors';
 }

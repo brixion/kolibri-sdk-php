@@ -9,55 +9,30 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ConditionType.
  *
  *
  */
-class ConditionType
+enum ConditionType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ESSENTIAL_REPAIRS_DONE = 'EssentialRepairsDone';
+    case ESSENTIAL_REPAIRS_DONE = 'EssentialRepairsDone';
 
-    public const FOUNDATION = 'Foundation';
+    case FOUNDATION = 'Foundation';
 
-    public const FRAMEWORK = 'Framework';
+    case FRAMEWORK = 'Framework';
 
-    public const NEEDS_RENOVATION = 'NeedsRenovation';
+    case NEEDS_RENOVATION = 'NeedsRenovation';
 
-    public const NEEDS_DECORATION = 'NeedsDecoration';
+    case NEEDS_DECORATION = 'NeedsDecoration';
 
-    public const NEW_BUILDING = 'NewBuilding';
+    case NEW_BUILDING = 'NewBuilding';
 
-    public const NEWLY_DECORATED = 'NewlyDecorated';
+    case NEWLY_DECORATED = 'NewlyDecorated';
 
-    public const READY = 'Ready';
+    case READY = 'Ready';
 
-    public const RENOVATED = 'Renovated';
+    case RENOVATED = 'Renovated';
 
-    public const UNDER_CONSTRUCTION = 'UnderConstruction';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ESSENTIAL_REPAIRS_DONE,
-            self::FOUNDATION,
-            self::FRAMEWORK,
-            self::NEEDS_RENOVATION,
-            self::NEEDS_DECORATION,
-            self::NEW_BUILDING,
-            self::NEWLY_DECORATED,
-            self::READY,
-            self::RENOVATED,
-            self::UNDER_CONSTRUCTION,
-        ];
-    }
+    case UNDER_CONSTRUCTION = 'UnderConstruction';
 }

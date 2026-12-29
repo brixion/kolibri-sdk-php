@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MediaPartnerCategory.
  *
  *
  */
-class MediaPartnerCategory
+enum MediaPartnerCategory: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const PORTAL = 'Portal';
+    case PORTAL = 'Portal';
 
-    public const PRINTING = 'Printing';
+    case PRINTING = 'Printing';
 
-    public const PHOTO_AND_VIDEO = 'PhotoAndVideo';
+    case PHOTO_AND_VIDEO = 'PhotoAndVideo';
 
-    public const PRESENTATION_COLUMN = 'PresentationColumn';
+    case PRESENTATION_COLUMN = 'PresentationColumn';
 
-    public const MAPS = 'Maps';
+    case MAPS = 'Maps';
 
-    public const SOCIAL_MEDIA = 'SocialMedia';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OTHER,
-            self::PORTAL,
-            self::PRINTING,
-            self::PHOTO_AND_VIDEO,
-            self::PRESENTATION_COLUMN,
-            self::MAPS,
-            self::SOCIAL_MEDIA,
-        ];
-    }
+    case SOCIAL_MEDIA = 'SocialMedia';
 }

@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MediaContractPublicationMethod.
  *
  *
  */
-class MediaContractPublicationMethod
+enum MediaContractPublicationMethod: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const AUTO = 'Auto';
+    case AUTO = 'Auto';
 
-    public const MANUAL = 'Manual';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::AUTO,
-            self::MANUAL,
-        ];
-    }
+    case MANUAL = 'Manual';
 }

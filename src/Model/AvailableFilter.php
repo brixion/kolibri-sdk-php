@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AvailableFilter.
  *
  *
  */
-class AvailableFilter
+enum AvailableFilter: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const AVAILABLE = 'Available';
+    case AVAILABLE = 'Available';
 
-    public const IN_USE = 'InUse';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::AVAILABLE,
-            self::IN_USE,
-        ];
-    }
+    case IN_USE = 'InUse';
 }

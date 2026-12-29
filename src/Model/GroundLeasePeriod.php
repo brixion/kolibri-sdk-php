@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * GroundLeasePeriod.
  *
  *
  */
-class GroundLeasePeriod
+enum GroundLeasePeriod: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PERMANENT = 'Permanent';
+    case PERMANENT = 'Permanent';
 
-    public const TEMPORARY = 'Temporary';
+    case TEMPORARY = 'Temporary';
 
-    public const ONGOING = 'Ongoing';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PERMANENT,
-            self::TEMPORARY,
-            self::ONGOING,
-        ];
-    }
+    case ONGOING = 'Ongoing';
 }

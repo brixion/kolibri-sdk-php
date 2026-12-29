@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TimeLogOrderByField.
  *
  * Order timeLog search results by the field indicated by TimeLogOrderByField.
  */
-class TimeLogOrderByField
+enum TimeLogOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DEFAULT_ORDER = 'DefaultOrder';
+    case DEFAULT_ORDER = 'DefaultOrder';
 
-    public const START_DATE = 'StartDate';
+    case START_DATE = 'StartDate';
 
-    public const END_DATE = 'EndDate';
+    case END_DATE = 'EndDate';
 
-    public const DURATION = 'Duration';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DEFAULT_ORDER,
-            self::START_DATE,
-            self::END_DATE,
-            self::DURATION,
-        ];
-    }
+    case DURATION = 'Duration';
 }

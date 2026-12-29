@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SocialPropertyFacilityType.
  *
  *
  */
-class SocialPropertyFacilityType
+enum SocialPropertyFacilityType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FIRE_DETECTION_SYSTEM_CONNECTED_TO_COMMUNICATIONS_ROOM = 'FireDetectionSystemConnectedToCommunicationsRoom';
+    case FIRE_DETECTION_SYSTEM_CONNECTED_TO_COMMUNICATIONS_ROOM = 'FireDetectionSystemConnectedToCommunicationsRoom';
 
-    public const PRIVATE_PARKING = 'PrivateParking';
+    case PRIVATE_PARKING = 'PrivateParking';
 
-    public const ELEVATOR = 'Elevator';
+    case ELEVATOR = 'Elevator';
 
-    public const SWIMMING_POOL = 'SwimmingPool';
+    case SWIMMING_POOL = 'SwimmingPool';
 
-    public const OUTDOOR_SPACE = 'OutdoorSpace';
+    case OUTDOOR_SPACE = 'OutdoorSpace';
 
-    public const DAY_NURSERY = 'DayNursery';
+    case DAY_NURSERY = 'DayNursery';
 
-    public const OUT_OF_SCHOOL_CARE = 'OutOfSchoolCare';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FIRE_DETECTION_SYSTEM_CONNECTED_TO_COMMUNICATIONS_ROOM,
-            self::PRIVATE_PARKING,
-            self::ELEVATOR,
-            self::SWIMMING_POOL,
-            self::OUTDOOR_SPACE,
-            self::DAY_NURSERY,
-            self::OUT_OF_SCHOOL_CARE,
-        ];
-    }
+    case OUT_OF_SCHOOL_CARE = 'OutOfSchoolCare';
 }

@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TaskDelegateFilter.
  *
  * Search for a text in one of the fields indicated by the TaskTermField.
  */
-class TaskDelegateFilter
+enum TaskDelegateFilter: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ASSIGNED_TO_ME = 'AssignedToMe';
+    case ASSIGNED_TO_ME = 'AssignedToMe';
 
-    public const DELEGATED = 'Delegated';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ASSIGNED_TO_ME,
-            self::DELEGATED,
-        ];
-    }
+    case DELEGATED = 'Delegated';
 }

@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SortOrder.
  *
  *
  */
-class SortOrder
+enum SortOrder: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ASCENDING = 'Ascending';
+    case ASCENDING = 'Ascending';
 
-    public const DESCENDING = 'Descending';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ASCENDING,
-            self::DESCENDING,
-        ];
-    }
+    case DESCENDING = 'Descending';
 }

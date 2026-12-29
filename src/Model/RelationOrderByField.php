@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RelationOrderByField.
  *
  * Order relation search results by the field indicated by RelationOrderByField.
  */
-class RelationOrderByField
+enum RelationOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DATE_TIME_CREATED = 'DateTimeCreated';
+    case DATE_TIME_CREATED = 'DateTimeCreated';
 
-    public const DISPLAY_NAME = 'DisplayName';
+    case DISPLAY_NAME = 'DisplayName';
 
-    public const UPCOMING_BIRTHDAY = 'UpcomingBirthday';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DATE_TIME_CREATED,
-            self::DISPLAY_NAME,
-            self::UPCOMING_BIRTHDAY,
-        ];
-    }
+    case UPCOMING_BIRTHDAY = 'UpcomingBirthday';
 }

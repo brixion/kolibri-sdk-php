@@ -9,67 +9,38 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AlvBuildingPlotDestination.
  *
  *
  */
-class AlvBuildingPlotDestination
+enum AlvBuildingPlotDestination: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ARABLE_FARM = 'ArableFarm';
+    case ARABLE_FARM = 'ArableFarm';
 
-    public const TREE_NURSERY = 'TreeNursery';
+    case TREE_NURSERY = 'TreeNursery';
 
-    public const MUSHROOM_CULTIVATION_COMPANY = 'MushroomCultivationCompany';
+    case MUSHROOM_CULTIVATION_COMPANY = 'MushroomCultivationCompany';
 
-    public const GOAT_BUSINESS = 'GoatBusiness';
+    case GOAT_BUSINESS = 'GoatBusiness';
 
-    public const GREENHOUSE_HORTICULTURE_COMPANY = 'GreenhouseHorticultureCompany';
+    case GREENHOUSE_HORTICULTURE_COMPANY = 'GreenhouseHorticultureCompany';
 
-    public const MANEGE_OR_PENSION_STORAGE = 'ManegeOrPensionStorage';
+    case MANEGE_OR_PENSION_STORAGE = 'ManegeOrPensionStorage';
 
-    public const DAIRY_FARM = 'DairyFarm';
+    case DAIRY_FARM = 'DairyFarm';
 
-    public const HORSE_FARMING = 'HorseFarming';
+    case HORSE_FARMING = 'HorseFarming';
 
-    public const SHEEP_BUSINESS = 'SheepBusiness';
+    case SHEEP_BUSINESS = 'SheepBusiness';
 
-    public const PIG_FARMING = 'PigFarming';
+    case PIG_FARMING = 'PigFarming';
 
-    public const VEAL_CALF_HOLDING = 'VealCalfHolding';
+    case VEAL_CALF_HOLDING = 'VealCalfHolding';
 
-    public const BEEF_BULL_COMPANY = 'BeefBullCompany';
+    case BEEF_BULL_COMPANY = 'BeefBullCompany';
 
-    public const OPEN_GROUND_HORTICULTURE = 'OpenGroundHorticulture';
+    case OPEN_GROUND_HORTICULTURE = 'OpenGroundHorticulture';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ARABLE_FARM,
-            self::TREE_NURSERY,
-            self::MUSHROOM_CULTIVATION_COMPANY,
-            self::GOAT_BUSINESS,
-            self::GREENHOUSE_HORTICULTURE_COMPANY,
-            self::MANEGE_OR_PENSION_STORAGE,
-            self::DAIRY_FARM,
-            self::HORSE_FARMING,
-            self::SHEEP_BUSINESS,
-            self::PIG_FARMING,
-            self::VEAL_CALF_HOLDING,
-            self::BEEF_BULL_COMPANY,
-            self::OPEN_GROUND_HORTICULTURE,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

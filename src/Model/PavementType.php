@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PavementType.
  *
  *
  */
-class PavementType
+enum PavementType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const BITUMEN = 'Bitumen';
+    case BITUMEN = 'Bitumen';
 
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const PAVERS = 'Pavers';
+    case PAVERS = 'Pavers';
 
-    public const SLABS = 'Slabs';
+    case SLABS = 'Slabs';
 
-    public const STELCON_CONCRETE_SLABS = 'StelconConcreteSlabs';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::BITUMEN,
-            self::OTHER,
-            self::PAVERS,
-            self::SLABS,
-            self::STELCON_CONCRETE_SLABS,
-        ];
-    }
+    case STELCON_CONCRETE_SLABS = 'StelconConcreteSlabs';
 }

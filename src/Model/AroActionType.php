@@ -9,67 +9,38 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AroActionType.
  *
  *
  */
-class AroActionType
+enum AroActionType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const UNKNOWN = 'UNKNOWN';
+    case UNKNOWN = 'UNKNOWN';
 
-    public const APPOINTMENT = 'APPOINTMENT';
+    case APPOINTMENT = 'APPOINTMENT';
 
-    public const TASK = 'TASK';
+    case TASK = 'TASK';
 
-    public const ELSLABEL = 'ELSLABEL';
+    case ELSLABEL = 'ELSLABEL';
 
-    public const EMAIL = 'EMAIL';
+    case EMAIL = 'EMAIL';
 
-    public const SMS = 'SMS';
+    case SMS = 'SMS';
 
-    public const MATCHMAIL = 'MATCHMAIL';
+    case MATCHMAIL = 'MATCHMAIL';
 
-    public const SEARCHPROFILE = 'SEARCHPROFILE';
+    case SEARCHPROFILE = 'SEARCHPROFILE';
 
-    public const TAXATION = 'TAXATION';
+    case TAXATION = 'TAXATION';
 
-    public const CONTACTME = 'CONTACTME';
+    case CONTACTME = 'CONTACTME';
 
-    public const WEBSITE = 'WEBSITE';
+    case WEBSITE = 'WEBSITE';
 
-    public const INVOICE = 'INVOICE';
+    case INVOICE = 'INVOICE';
 
-    public const RELOCATION = 'RELOCATION';
+    case RELOCATION = 'RELOCATION';
 
-    public const KEYNRCHANGE = 'KEYNRCHANGE';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::UNKNOWN,
-            self::APPOINTMENT,
-            self::TASK,
-            self::ELSLABEL,
-            self::EMAIL,
-            self::SMS,
-            self::MATCHMAIL,
-            self::SEARCHPROFILE,
-            self::TAXATION,
-            self::CONTACTME,
-            self::WEBSITE,
-            self::INVOICE,
-            self::RELOCATION,
-            self::KEYNRCHANGE,
-        ];
-    }
+    case KEYNRCHANGE = 'KEYNRCHANGE';
 }

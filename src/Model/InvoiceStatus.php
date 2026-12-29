@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * InvoiceStatus.
  *
  *
  */
-class InvoiceStatus
+enum InvoiceStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DRAFT = 'Draft';
+    case DRAFT = 'Draft';
 
-    public const OPEN = 'Open';
+    case OPEN = 'Open';
 
-    public const OPEN_FIRST_REMINDER = 'OpenFirstReminder';
+    case OPEN_FIRST_REMINDER = 'OpenFirstReminder';
 
-    public const OPEN_SECOND_REMINDER = 'OpenSecondReminder';
+    case OPEN_SECOND_REMINDER = 'OpenSecondReminder';
 
-    public const OPEN_COLLECTION_AGENCY = 'OpenCollectionAgency';
+    case OPEN_COLLECTION_AGENCY = 'OpenCollectionAgency';
 
-    public const PAID = 'Paid';
+    case PAID = 'Paid';
 
-    public const NOTARY = 'Notary';
+    case NOTARY = 'Notary';
 
-    public const OPEN_PAYMENT_ARRANGEMENT = 'OpenPaymentArrangement';
+    case OPEN_PAYMENT_ARRANGEMENT = 'OpenPaymentArrangement';
 
-    public const CREDITED = 'Credited';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DRAFT,
-            self::OPEN,
-            self::OPEN_FIRST_REMINDER,
-            self::OPEN_SECOND_REMINDER,
-            self::OPEN_COLLECTION_AGENCY,
-            self::PAID,
-            self::NOTARY,
-            self::OPEN_PAYMENT_ARRANGEMENT,
-            self::CREDITED,
-        ];
-    }
+    case CREDITED = 'Credited';
 }

@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BusinessPartnerTermField.
  *
  * Search for a text in one of the fields indicated by the BusinessPartnerTerm.
  */
-class BusinessPartnerTermField
+enum BusinessPartnerTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DISPLAY_NAME = 'DisplayName';
+    case DISPLAY_NAME = 'DisplayName';
 
-    public const STREET_NAME_AND_NUMBER = 'StreetNameAndNumber';
+    case STREET_NAME_AND_NUMBER = 'StreetNameAndNumber';
 
-    public const POSTAL_CODE = 'PostalCode';
+    case POSTAL_CODE = 'PostalCode';
 
-    public const LOCALITY = 'Locality';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DISPLAY_NAME,
-            self::STREET_NAME_AND_NUMBER,
-            self::POSTAL_CODE,
-            self::LOCALITY,
-        ];
-    }
+    case LOCALITY = 'Locality';
 }

@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AirTreatment.
  *
  *
  */
-class AirTreatment
+enum AirTreatment: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const AC = 'AC';
+    case AC = 'AC';
 
-    public const MECHANICAL_VENTILATION = 'MechanicalVentilation';
+    case MECHANICAL_VENTILATION = 'MechanicalVentilation';
 
-    public const TOP_COOLING = 'TopCooling';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::AC,
-            self::MECHANICAL_VENTILATION,
-            self::TOP_COOLING,
-        ];
-    }
+    case TOP_COOLING = 'TopCooling';
 }

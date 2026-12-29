@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EventPublicationType.
  *
  *
  */
-class EventPublicationType
+enum EventPublicationType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SUCCESS = 'Success';
+    case SUCCESS = 'Success';
 
-    public const ERROR = 'Error';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SUCCESS,
-            self::ERROR,
-        ];
-    }
+    case ERROR = 'Error';
 }

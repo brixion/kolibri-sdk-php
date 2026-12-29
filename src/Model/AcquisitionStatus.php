@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AcquisitionStatus.
  *
  *
  */
-class AcquisitionStatus
+enum AcquisitionStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const _NEW = 'New';
+    case _NEW = 'New';
 
-    public const UNDER_NEGOCIATION = 'UnderNegociation';
+    case UNDER_NEGOCIATION = 'UnderNegociation';
 
-    public const DISSOLVED = 'Dissolved';
+    case DISSOLVED = 'Dissolved';
 
-    public const PURCHASED = 'Purchased';
+    case PURCHASED = 'Purchased';
 
-    public const RENTED = 'Rented';
+    case RENTED = 'Rented';
 
-    public const CANCELED = 'Canceled';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::_NEW,
-            self::UNDER_NEGOCIATION,
-            self::DISSOLVED,
-            self::PURCHASED,
-            self::RENTED,
-            self::CANCELED,
-        ];
-    }
+    case CANCELED = 'Canceled';
 }

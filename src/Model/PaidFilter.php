@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PaidFilter.
  *
  *
  */
-class PaidFilter
+enum PaidFilter: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PAID_OR_NOT_PAID = 'PaidOrNotPaid';
+    case PAID_OR_NOT_PAID = 'PaidOrNotPaid';
 
-    public const NOT_PAID_ONLY = 'NotPaidOnly';
+    case NOT_PAID_ONLY = 'NotPaidOnly';
 
-    public const PAID_ONLY = 'PaidOnly';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PAID_OR_NOT_PAID,
-            self::NOT_PAID_ONLY,
-            self::PAID_ONLY,
-        ];
-    }
+    case PAID_ONLY = 'PaidOnly';
 }

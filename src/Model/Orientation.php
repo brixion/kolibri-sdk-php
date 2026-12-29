@@ -9,49 +9,26 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Orientation.
  *
  *
  */
-class Orientation
+enum Orientation: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NORTH = 'North';
+    case NORTH = 'North';
 
-    public const NORTH_EAST = 'NorthEast';
+    case NORTH_EAST = 'NorthEast';
 
-    public const EAST = 'East';
+    case EAST = 'East';
 
-    public const SOUTH_EAST = 'SouthEast';
+    case SOUTH_EAST = 'SouthEast';
 
-    public const SOUTH = 'South';
+    case SOUTH = 'South';
 
-    public const SOUTH_WEST = 'SouthWest';
+    case SOUTH_WEST = 'SouthWest';
 
-    public const WEST = 'West';
+    case WEST = 'West';
 
-    public const NORTH_WEST = 'NorthWest';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NORTH,
-            self::NORTH_EAST,
-            self::EAST,
-            self::SOUTH_EAST,
-            self::SOUTH,
-            self::SOUTH_WEST,
-            self::WEST,
-            self::NORTH_WEST,
-        ];
-    }
+    case NORTH_WEST = 'NorthWest';
 }

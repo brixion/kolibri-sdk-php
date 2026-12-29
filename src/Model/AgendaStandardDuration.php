@@ -9,58 +9,32 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AgendaStandardDuration.
  *
  *
  */
-class AgendaStandardDuration
+enum AgendaStandardDuration: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FIFTEEN_MINUTES = 'FifteenMinutes';
+    case FIFTEEN_MINUTES = 'FifteenMinutes';
 
-    public const THIRTY_MINUTES = 'ThirtyMinutes';
+    case THIRTY_MINUTES = 'ThirtyMinutes';
 
-    public const FORTY_FIVE_MINUTES = 'FortyFiveMinutes';
+    case FORTY_FIVE_MINUTES = 'FortyFiveMinutes';
 
-    public const ONE_HOUR = 'OneHour';
+    case ONE_HOUR = 'OneHour';
 
-    public const ONE_AND_A_HALF_HOURS = 'OneAndAHalfHours';
+    case ONE_AND_A_HALF_HOURS = 'OneAndAHalfHours';
 
-    public const TWO_HOURS = 'TwoHours';
+    case TWO_HOURS = 'TwoHours';
 
-    public const THREE_HOURS = 'ThreeHours';
+    case THREE_HOURS = 'ThreeHours';
 
-    public const FOUR_HOURS = 'FourHours';
+    case FOUR_HOURS = 'FourHours';
 
-    public const ALL_DAY = 'AllDay';
+    case ALL_DAY = 'AllDay';
 
-    public const FIVE_MINUTES = 'FiveMinutes';
+    case FIVE_MINUTES = 'FiveMinutes';
 
-    public const TEN_MINUTES = 'TenMinutes';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FIFTEEN_MINUTES,
-            self::THIRTY_MINUTES,
-            self::FORTY_FIVE_MINUTES,
-            self::ONE_HOUR,
-            self::ONE_AND_A_HALF_HOURS,
-            self::TWO_HOURS,
-            self::THREE_HOURS,
-            self::FOUR_HOURS,
-            self::ALL_DAY,
-            self::FIVE_MINUTES,
-            self::TEN_MINUTES,
-        ];
-    }
+    case TEN_MINUTES = 'TenMinutes';
 }

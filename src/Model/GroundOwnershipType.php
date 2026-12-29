@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * GroundOwnershipType.
  *
  *
  */
-class GroundOwnershipType
+enum GroundOwnershipType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OWN_LAND = 'OwnLand';
+    case OWN_LAND = 'OwnLand';
 
-    public const LEASEHOLD_WITHOUT_PROPERTY_ALLOWANCE = 'LeaseholdWithoutPropertyAllowance';
+    case LEASEHOLD_WITHOUT_PROPERTY_ALLOWANCE = 'LeaseholdWithoutPropertyAllowance';
 
-    public const LEASEHOLD_WITH_PROPERTY_ALLOWANCE = 'LeaseholdWithPropertyAllowance';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OWN_LAND,
-            self::LEASEHOLD_WITHOUT_PROPERTY_ALLOWANCE,
-            self::LEASEHOLD_WITH_PROPERTY_ALLOWANCE,
-        ];
-    }
+    case LEASEHOLD_WITH_PROPERTY_ALLOWANCE = 'LeaseholdWithPropertyAllowance';
 }

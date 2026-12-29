@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * NoteTermField.
  *
  *
  */
-class NoteTermField
+enum NoteTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DESCRIPTION = 'Description';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DESCRIPTION,
-        ];
-    }
+    case DESCRIPTION = 'Description';
 }

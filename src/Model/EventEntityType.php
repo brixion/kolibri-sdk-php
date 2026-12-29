@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EventEntityType.
  *
  *
  */
-class EventEntityType
+enum EventEntityType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ADDED = 'Added';
+    case ADDED = 'Added';
 
-    public const UPDATED = 'Updated';
+    case UPDATED = 'Updated';
 
-    public const DELETED = 'Deleted';
+    case DELETED = 'Deleted';
 
-    public const UNDELETED = 'Undeleted';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ADDED,
-            self::UPDATED,
-            self::DELETED,
-            self::UNDELETED,
-        ];
-    }
+    case UNDELETED = 'Undeleted';
 }

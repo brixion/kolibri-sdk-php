@@ -9,61 +9,34 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * InvestmentType.
  *
  *
  */
-class InvestmentType
+enum InvestmentType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const RETAIL = 'Retail';
+    case RETAIL = 'Retail';
 
-    public const OFFICE = 'Office';
+    case OFFICE = 'Office';
 
-    public const BUSINESS = 'Business';
+    case BUSINESS = 'Business';
 
-    public const HOTEL_RESTAURANT_CAFE = 'HotelRestaurantCafe';
+    case HOTEL_RESTAURANT_CAFE = 'HotelRestaurantCafe';
 
-    public const LEISURE = 'Leisure';
+    case LEISURE = 'Leisure';
 
-    public const SOCIAL_PROPERTY = 'SocialProperty';
+    case SOCIAL_PROPERTY = 'SocialProperty';
 
-    public const RESIDENTIAL = 'Residential';
+    case RESIDENTIAL = 'Residential';
 
-    public const LOT = 'Lot';
+    case LOT = 'Lot';
 
-    public const LOOSE_SOIL = 'LooseSoil';
+    case LOOSE_SOIL = 'LooseSoil';
 
-    public const OUTDOOR_AREA = 'OutdoorArea';
+    case OUTDOOR_AREA = 'OutdoorArea';
 
-    public const AGRICULTURAL = 'Agricultural';
+    case AGRICULTURAL = 'Agricultural';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::RETAIL,
-            self::OFFICE,
-            self::BUSINESS,
-            self::HOTEL_RESTAURANT_CAFE,
-            self::LEISURE,
-            self::SOCIAL_PROPERTY,
-            self::RESIDENTIAL,
-            self::LOT,
-            self::LOOSE_SOIL,
-            self::OUTDOOR_AREA,
-            self::AGRICULTURAL,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

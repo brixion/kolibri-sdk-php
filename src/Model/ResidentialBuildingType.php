@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ResidentialBuildingType.
  *
  *
  */
-class ResidentialBuildingType
+enum ResidentialBuildingType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const APARTMENT = 'Apartment';
+    case APARTMENT = 'Apartment';
 
-    public const HOUSE = 'House';
+    case HOUSE = 'House';
 
-    public const APARTMENT_COMPLEX = 'ApartmentComplex';
+    case APARTMENT_COMPLEX = 'ApartmentComplex';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::APARTMENT,
-            self::HOUSE,
-            self::APARTMENT_COMPLEX,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

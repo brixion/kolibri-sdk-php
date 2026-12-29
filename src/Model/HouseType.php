@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HouseType.
  *
  *
  */
-class HouseType
+enum HouseType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DETACHED_HOUSE = 'DetachedHouse';
+    case DETACHED_HOUSE = 'DetachedHouse';
 
-    public const LINKED_HOUSE = 'LinkedHouse';
+    case LINKED_HOUSE = 'LinkedHouse';
 
-    public const SEMI_DETACHED_HOUSE_ONE_ROOF = 'SemiDetachedHouseOneRoof';
+    case SEMI_DETACHED_HOUSE_ONE_ROOF = 'SemiDetachedHouseOneRoof';
 
-    public const ROW_HOUSE_MIDDLE = 'RowHouseMiddle';
+    case ROW_HOUSE_MIDDLE = 'RowHouseMiddle';
 
-    public const ROW_HOUSE_CORNER = 'RowHouseCorner';
+    case ROW_HOUSE_CORNER = 'RowHouseCorner';
 
-    public const ROW_HOUSE_END = 'RowHouseEnd';
+    case ROW_HOUSE_END = 'RowHouseEnd';
 
-    public const SEMI_DETACHED_HOUSE = 'SemiDetachedHouse';
+    case SEMI_DETACHED_HOUSE = 'SemiDetachedHouse';
 
-    public const SEMI_DETACHED_LINKED_HOUSE_ONE_ROOF = 'SemiDetachedLinkedHouseOneRoof';
+    case SEMI_DETACHED_LINKED_HOUSE_ONE_ROOF = 'SemiDetachedLinkedHouseOneRoof';
 
-    public const OFFSET_HOUSE = 'OffsetHouse';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DETACHED_HOUSE,
-            self::LINKED_HOUSE,
-            self::SEMI_DETACHED_HOUSE_ONE_ROOF,
-            self::ROW_HOUSE_MIDDLE,
-            self::ROW_HOUSE_CORNER,
-            self::ROW_HOUSE_END,
-            self::SEMI_DETACHED_HOUSE,
-            self::SEMI_DETACHED_LINKED_HOUSE_ONE_ROOF,
-            self::OFFSET_HOUSE,
-        ];
-    }
+    case OFFSET_HOUSE = 'OffsetHouse';
 }
