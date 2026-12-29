@@ -343,7 +343,7 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
         $this->setIfExists('filter_by_relation_group_ids', $data ?? [], null);
         $this->setIfExists('filter_by_relation_types', $data ?? [], null);
         $this->setIfExists('include_statistics', $data ?? [], null);
-        $this->setIfExists('include_back_office_employees', $data ?? [], false);
+        $this->setIfExists('include_back_office_employees', $data ?? [], null);
         $this->setIfExists('order_by', $data ?? [], null);
         $this->setIfExists('relation_id', $data ?? [], null);
         $this->setIfExists('term_fields', $data ?? [], null);

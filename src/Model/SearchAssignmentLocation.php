@@ -304,7 +304,7 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
         $this->setIfExists('country_iso2', $data ?? [], null);
         $this->setIfExists('radius', $data ?? [], null);
         $this->setIfExists('geo_location', $data ?? [], null);
-        $this->setIfExists('display_name', $data ?? [], '');
+        $this->setIfExists('display_name', $data ?? [], null);
     }
 
     /**
