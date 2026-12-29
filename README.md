@@ -48,6 +48,9 @@ $kolibri = Kolibri::live(
 
 Tokens refresh automatically before expiry. On HTTP 401 the client refreshes once and retries.
 
+API calls time out after 30 seconds. Pass `apiTimeout` to `Kolibri::live()` or
+`Kolibri::sandbox()` to change that, for example for large uploads.
+
 ### Lower-level usage
 
 ```php

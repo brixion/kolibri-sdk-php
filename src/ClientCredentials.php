@@ -32,6 +32,10 @@ final class ClientCredentials
 
     private int $expiresAt = 0;
 
+    /**
+     * @param float $timeout    Seconds to wait for the token endpoint
+     * @param float $apiTimeout Seconds to wait for an API call, 0 to wait indefinitely
+     */
     public function __construct(
         string $clientId,
         string $clientSecret,
@@ -39,6 +43,7 @@ final class ClientCredentials
         ?string $scope = null,
         ?ClientInterface $httpClient = null,
         private float $timeout = 5.0,
+        private float $apiTimeout = 30.0,
     ) {
         $this->clientId = $clientId;
         $this->clientSecret = $clientSecret;
@@ -52,14 +57,14 @@ final class ClientCredentials
         ]);
     }
 
-    public static function sandbox(string $clientId, string $clientSecret, ?string $scope = null): self
+    public static function sandbox(string $clientId, string $clientSecret, ?string $scope = null, float $apiTimeout = 30.0): self
     {
-        return new self($clientId, $clientSecret, false, $scope);
+        return new self($clientId, $clientSecret, false, $scope, apiTimeout: $apiTimeout);
     }
 
-    public static function live(string $clientId, string $clientSecret, ?string $scope = null): self
+    public static function live(string $clientId, string $clientSecret, ?string $scope = null, float $apiTimeout = 30.0): self
     {
-        return new self($clientId, $clientSecret, true, $scope);
+        return new self($clientId, $clientSecret, true, $scope, apiTimeout: $apiTimeout);
     }
 
     public function isLive(): bool
@@ -135,7 +140,7 @@ final class ClientCredentials
         return new Client([
             'handler' => $stack,
             'base_uri' => rtrim($this->live ? Configuration::HOST_LIVE : Configuration::HOST_SANDBOX, '/') . '/',
-            'timeout' => $this->timeout,
+            'timeout' => $this->apiTimeout,
         ]);
     }
 }
