@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypePARTOtherOption.
@@ -36,7 +35,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $attributeTypes = [
         'display_name' => 'string',
         'id' => 'int',
-        'value' => '\Brixion\Kolibri\Model\TypePARTOther'
+        'value' => '\Brixion\Kolibri\Model\TypePARTOther',
     ];
 
     /**
@@ -49,7 +48,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $attributeFormats = [
         'display_name' => null,
         'id' => 'int32',
-        'value' => null
+        'value' => null,
     ];
 
     /**
@@ -60,7 +59,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static array $nullables = [
         'display_name' => false,
         'id' => false,
-        'value' => false
+        'value' => false,
     ];
 
     /**
@@ -151,7 +150,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $attributeMap = [
         'display_name' => 'displayName',
         'id' => 'id',
-        'value' => 'value'
+        'value' => 'value',
     ];
 
     /**
@@ -162,7 +161,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $setters = [
         'display_name' => 'setDisplayName',
         'id' => 'setId',
-        'value' => 'setValue'
+        'value' => 'setValue',
     ];
 
     /**
@@ -173,7 +172,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     protected static $getters = [
         'display_name' => 'getDisplayName',
         'id' => 'getId',
-        'value' => 'getValue'
+        'value' => 'getValue',
     ];
 
     /**
@@ -430,7 +429,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -442,7 +441,7 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -456,5 +455,3 @@ class TypePARTOtherOption implements ModelInterface, ArrayAccess, \JsonSerializa
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

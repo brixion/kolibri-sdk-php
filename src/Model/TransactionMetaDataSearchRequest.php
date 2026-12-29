@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TransactionMetaDataSearchRequest.
@@ -41,7 +40,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
         'order' => '\Brixion\Kolibri\Model\SortOrder',
         'skip' => 'int',
         'take' => 'int',
-        'term' => 'string'
+        'term' => 'string',
     ];
 
     /**
@@ -59,7 +58,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
         'order' => null,
         'skip' => 'int32',
         'take' => 'int32',
-        'term' => null
+        'term' => null,
     ];
 
     /**
@@ -75,7 +74,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
         'order' => false,
         'skip' => false,
         'take' => false,
-        'term' => false
+        'term' => false,
     ];
 
     /**
@@ -171,7 +170,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
         'order' => 'order',
         'skip' => 'skip',
         'take' => 'take',
-        'term' => 'term'
+        'term' => 'term',
     ];
 
     /**
@@ -187,7 +186,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
         'order' => 'setOrder',
         'skip' => 'setSkip',
         'take' => 'setTake',
-        'term' => 'setTerm'
+        'term' => 'setTerm',
     ];
 
     /**
@@ -203,7 +202,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
         'order' => 'getOrder',
         'skip' => 'getSkip',
         'take' => 'getTake',
-        'term' => 'getTerm'
+        'term' => 'getTerm',
     ];
 
     /**
@@ -656,7 +655,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -668,7 +667,7 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -682,5 +681,3 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

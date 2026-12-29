@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UserDetails.
@@ -35,7 +34,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
       */
     protected static $attributeTypes = [
         'id' => 'string',
-        'name' => 'string'
+        'name' => 'string',
     ];
 
     /**
@@ -47,7 +46,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
       */
     protected static $attributeFormats = [
         'id' => 'guid',
-        'name' => null
+        'name' => null,
     ];
 
     /**
@@ -57,7 +56,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
       */
     protected static array $nullables = [
         'id' => false,
-        'name' => false
+        'name' => false,
     ];
 
     /**
@@ -147,7 +146,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     protected static $attributeMap = [
         'id' => 'id',
-        'name' => 'name'
+        'name' => 'name',
     ];
 
     /**
@@ -157,7 +156,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     protected static $setters = [
         'id' => 'setId',
-        'name' => 'setName'
+        'name' => 'setName',
     ];
 
     /**
@@ -167,7 +166,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     protected static $getters = [
         'id' => 'getId',
-        'name' => 'getName'
+        'name' => 'getName',
     ];
 
     /**
@@ -402,7 +401,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -414,7 +413,7 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -428,5 +427,3 @@ class UserDetails implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

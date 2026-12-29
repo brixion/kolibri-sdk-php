@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypeOfParkingFacility.
  *
- * 
+ *
  */
 class TypeOfParkingFacility
 {
@@ -45,9 +45,7 @@ class TypeOfParkingFacility
             self::CAR_PARK,
             self::PERMIT_PARKING,
             self::ON_OWN_TERRAIN,
-            self::ON_CLOSED_GROUND
+            self::ON_CLOSED_GROUND,
         ];
     }
 }
-
-

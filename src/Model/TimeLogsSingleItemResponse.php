@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TimeLogsSingleItemResponse.
@@ -34,7 +33,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
       * @var string[]
       */
     protected static $attributeTypes = [
-        'time_log' => '\Brixion\Kolibri\Model\TimeLog'
+        'time_log' => '\Brixion\Kolibri\Model\TimeLog',
     ];
 
     /**
@@ -45,7 +44,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
       * @psalm-var array<string, string|null>
       */
     protected static $attributeFormats = [
-        'time_log' => null
+        'time_log' => null,
     ];
 
     /**
@@ -54,7 +53,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
       * @var boolean[]
       */
     protected static array $nullables = [
-        'time_log' => false
+        'time_log' => false,
     ];
 
     /**
@@ -143,7 +142,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
      * @var string[]
      */
     protected static $attributeMap = [
-        'time_log' => 'timeLog'
+        'time_log' => 'timeLog',
     ];
 
     /**
@@ -152,7 +151,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
      * @var string[]
      */
     protected static $setters = [
-        'time_log' => 'setTimeLog'
+        'time_log' => 'setTimeLog',
     ];
 
     /**
@@ -161,7 +160,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
      * @var string[]
      */
     protected static $getters = [
-        'time_log' => 'getTimeLog'
+        'time_log' => 'getTimeLog',
     ];
 
     /**
@@ -356,7 +355,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -368,7 +367,7 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -382,5 +381,3 @@ class TimeLogsSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

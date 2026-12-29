@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * VideoBlob.
@@ -47,7 +46,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         'md5_hash' => 'string',
         'name' => 'string',
         'url_original' => 'string',
-        'url_preview' => 'string'
+        'url_preview' => 'string',
     ];
 
     /**
@@ -71,7 +70,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         'md5_hash' => null,
         'name' => null,
         'url_original' => null,
-        'url_preview' => null
+        'url_preview' => null,
     ];
 
     /**
@@ -93,7 +92,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         'md5_hash' => false,
         'name' => false,
         'url_original' => false,
-        'url_preview' => false
+        'url_preview' => false,
     ];
 
     /**
@@ -195,7 +194,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         'md5_hash' => 'md5Hash',
         'name' => 'name',
         'url_original' => 'urlOriginal',
-        'url_preview' => 'urlPreview'
+        'url_preview' => 'urlPreview',
     ];
 
     /**
@@ -217,7 +216,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         'md5_hash' => 'setMd5Hash',
         'name' => 'setName',
         'url_original' => 'setUrlOriginal',
-        'url_preview' => 'setUrlPreview'
+        'url_preview' => 'setUrlPreview',
     ];
 
     /**
@@ -239,7 +238,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         'md5_hash' => 'getMd5Hash',
         'name' => 'getName',
         'url_original' => 'getUrlOriginal',
-        'url_preview' => 'getUrlPreview'
+        'url_preview' => 'getUrlPreview',
     ];
 
     /**
@@ -807,7 +806,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -819,7 +818,7 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -833,5 +832,3 @@ class VideoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

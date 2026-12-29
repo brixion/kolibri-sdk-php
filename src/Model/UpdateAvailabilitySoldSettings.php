@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UpdateAvailabilitySoldSettings.
@@ -42,7 +41,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
         'linked_applicants' => '\Brixion\Kolibri\Model\LinkedRelation[]',
         'linked_notaries' => '\Brixion\Kolibri\Model\LinkedRelation[]',
         'transaction_price' => 'float',
-        'is_sale_and_lease_back' => 'bool'
+        'is_sale_and_lease_back' => 'bool',
     ];
 
     /**
@@ -61,7 +60,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
         'linked_applicants' => null,
         'linked_notaries' => null,
         'transaction_price' => 'decimal',
-        'is_sale_and_lease_back' => null
+        'is_sale_and_lease_back' => null,
     ];
 
     /**
@@ -78,7 +77,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
         'linked_applicants' => false,
         'linked_notaries' => false,
         'transaction_price' => false,
-        'is_sale_and_lease_back' => false
+        'is_sale_and_lease_back' => false,
     ];
 
     /**
@@ -175,7 +174,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
         'linked_applicants' => 'linkedApplicants',
         'linked_notaries' => 'linkedNotaries',
         'transaction_price' => 'transactionPrice',
-        'is_sale_and_lease_back' => 'isSaleAndLeaseBack'
+        'is_sale_and_lease_back' => 'isSaleAndLeaseBack',
     ];
 
     /**
@@ -192,7 +191,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
         'linked_applicants' => 'setLinkedApplicants',
         'linked_notaries' => 'setLinkedNotaries',
         'transaction_price' => 'setTransactionPrice',
-        'is_sale_and_lease_back' => 'setIsSaleAndLeaseBack'
+        'is_sale_and_lease_back' => 'setIsSaleAndLeaseBack',
     ];
 
     /**
@@ -209,7 +208,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
         'linked_applicants' => 'getLinkedApplicants',
         'linked_notaries' => 'getLinkedNotaries',
         'transaction_price' => 'getTransactionPrice',
-        'is_sale_and_lease_back' => 'getIsSaleAndLeaseBack'
+        'is_sale_and_lease_back' => 'getIsSaleAndLeaseBack',
     ];
 
     /**
@@ -634,7 +633,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -646,7 +645,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -660,5 +659,3 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

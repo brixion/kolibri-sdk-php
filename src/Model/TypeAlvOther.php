@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypeAlvOther.
  *
- * 
+ *
  */
 class TypeAlvOther
 {
@@ -48,9 +48,7 @@ class TypeAlvOther
             self::EEL,
             self::FISH,
             self::BUILDING_PLOT,
-            self::OTHER
+            self::OTHER,
         ];
     }
 }
-
-

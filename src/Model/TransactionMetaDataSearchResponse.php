@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TransactionMetaDataSearchResponse.
@@ -36,7 +35,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     protected static $attributeTypes = [
         'result_count' => 'int',
         'results' => '\Brixion\Kolibri\Model\TransactionMetaDataSnapShot[]',
-        'total_results' => 'int'
+        'total_results' => 'int',
     ];
 
     /**
@@ -49,7 +48,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     protected static $attributeFormats = [
         'result_count' => 'int32',
         'results' => null,
-        'total_results' => 'int32'
+        'total_results' => 'int32',
     ];
 
     /**
@@ -60,7 +59,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     protected static array $nullables = [
         'result_count' => false,
         'results' => false,
-        'total_results' => false
+        'total_results' => false,
     ];
 
     /**
@@ -151,7 +150,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     protected static $attributeMap = [
         'result_count' => 'resultCount',
         'results' => 'results',
-        'total_results' => 'totalResults'
+        'total_results' => 'totalResults',
     ];
 
     /**
@@ -162,7 +161,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     protected static $setters = [
         'result_count' => 'setResultCount',
         'results' => 'setResults',
-        'total_results' => 'setTotalResults'
+        'total_results' => 'setTotalResults',
     ];
 
     /**
@@ -173,7 +172,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     protected static $getters = [
         'result_count' => 'getResultCount',
         'results' => 'getResults',
-        'total_results' => 'getTotalResults'
+        'total_results' => 'getTotalResults',
     ];
 
     /**
@@ -430,7 +429,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -442,7 +441,7 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -456,5 +455,3 @@ class TransactionMetaDataSearchResponse implements ModelInterface, ArrayAccess, 
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

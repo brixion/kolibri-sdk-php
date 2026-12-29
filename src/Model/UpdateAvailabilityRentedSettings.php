@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UpdateAvailabilityRentedSettings.
@@ -40,7 +39,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
         'date_sign_deed' => '\DateTime',
         'linked_applicants' => '\Brixion\Kolibri\Model\LinkedRelation[]',
         'transaction_price' => 'float',
-        'is_vacancy_law' => 'bool'
+        'is_vacancy_law' => 'bool',
     ];
 
     /**
@@ -57,7 +56,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
         'date_sign_deed' => 'date-time',
         'linked_applicants' => null,
         'transaction_price' => 'decimal',
-        'is_vacancy_law' => null
+        'is_vacancy_law' => null,
     ];
 
     /**
@@ -72,7 +71,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
         'date_sign_deed' => false,
         'linked_applicants' => false,
         'transaction_price' => false,
-        'is_vacancy_law' => false
+        'is_vacancy_law' => false,
     ];
 
     /**
@@ -167,7 +166,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
         'date_sign_deed' => 'dateSignDeed',
         'linked_applicants' => 'linkedApplicants',
         'transaction_price' => 'transactionPrice',
-        'is_vacancy_law' => 'isVacancyLaw'
+        'is_vacancy_law' => 'isVacancyLaw',
     ];
 
     /**
@@ -182,7 +181,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
         'date_sign_deed' => 'setDateSignDeed',
         'linked_applicants' => 'setLinkedApplicants',
         'transaction_price' => 'setTransactionPrice',
-        'is_vacancy_law' => 'setIsVacancyLaw'
+        'is_vacancy_law' => 'setIsVacancyLaw',
     ];
 
     /**
@@ -197,7 +196,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
         'date_sign_deed' => 'getDateSignDeed',
         'linked_applicants' => 'getLinkedApplicants',
         'transaction_price' => 'getTransactionPrice',
-        'is_vacancy_law' => 'getIsVacancyLaw'
+        'is_vacancy_law' => 'getIsVacancyLaw',
     ];
 
     /**
@@ -566,7 +565,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -578,7 +577,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -592,5 +591,3 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

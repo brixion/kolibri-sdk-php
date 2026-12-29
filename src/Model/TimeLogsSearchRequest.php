@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TimeLogsSearchRequest.
@@ -45,7 +44,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'order' => '\Brixion\Kolibri\Model\SortOrder',
         'skip' => 'int',
         'take' => 'int',
-        'term' => 'string'
+        'term' => 'string',
     ];
 
     /**
@@ -67,7 +66,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'order' => null,
         'skip' => 'int32',
         'take' => 'int32',
-        'term' => null
+        'term' => null,
     ];
 
     /**
@@ -87,7 +86,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'order' => false,
         'skip' => false,
         'take' => false,
-        'term' => false
+        'term' => false,
     ];
 
     /**
@@ -187,7 +186,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'order' => 'order',
         'skip' => 'skip',
         'take' => 'take',
-        'term' => 'term'
+        'term' => 'term',
     ];
 
     /**
@@ -207,7 +206,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'order' => 'setOrder',
         'skip' => 'setSkip',
         'take' => 'setTake',
-        'term' => 'setTerm'
+        'term' => 'setTerm',
     ];
 
     /**
@@ -227,7 +226,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         'order' => 'getOrder',
         'skip' => 'getSkip',
         'take' => 'getTake',
-        'term' => 'getTerm'
+        'term' => 'getTerm',
     ];
 
     /**
@@ -792,7 +791,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -804,7 +803,7 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -818,5 +817,3 @@ class TimeLogsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

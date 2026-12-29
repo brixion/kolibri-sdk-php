@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * WorksAtRealEstateAgency.
@@ -36,7 +35,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     protected static $attributeTypes = [
         'id' => 'string',
         'real_estate_agency_id' => 'string',
-        'role' => '\Brixion\Kolibri\Model\EmployeeRole'
+        'role' => '\Brixion\Kolibri\Model\EmployeeRole',
     ];
 
     /**
@@ -49,7 +48,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     protected static $attributeFormats = [
         'id' => 'guid',
         'real_estate_agency_id' => 'guid',
-        'role' => null
+        'role' => null,
     ];
 
     /**
@@ -60,7 +59,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     protected static array $nullables = [
         'id' => false,
         'real_estate_agency_id' => false,
-        'role' => false
+        'role' => false,
     ];
 
     /**
@@ -151,7 +150,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     protected static $attributeMap = [
         'id' => 'id',
         'real_estate_agency_id' => 'realEstateAgencyId',
-        'role' => 'role'
+        'role' => 'role',
     ];
 
     /**
@@ -162,7 +161,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     protected static $setters = [
         'id' => 'setId',
         'real_estate_agency_id' => 'setRealEstateAgencyId',
-        'role' => 'setRole'
+        'role' => 'setRole',
     ];
 
     /**
@@ -173,7 +172,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     protected static $getters = [
         'id' => 'getId',
         'real_estate_agency_id' => 'getRealEstateAgencyId',
-        'role' => 'getRole'
+        'role' => 'getRole',
     ];
 
     /**
@@ -430,7 +429,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -442,7 +441,7 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -456,5 +455,3 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-
