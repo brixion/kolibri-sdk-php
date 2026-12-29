@@ -50,9 +50,9 @@ class Configuration
     protected $accessTokenProvider = null;
 
     /**
-     * Boolean format for query string serialization.
+     * Boolean format for query string serialization. Kolibri rejects 0 and 1.
      */
-    protected string $booleanFormatForQueryString = self::BOOLEAN_FORMAT_INT;
+    protected string $booleanFormatForQueryString = self::BOOLEAN_FORMAT_STRING;
 
     /**
      * Username for HTTP basic authentication.
