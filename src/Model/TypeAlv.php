@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypeAlv.
  *
- * 
+ *
  */
 class TypeAlv
 {
@@ -63,9 +63,7 @@ class TypeAlv
             self::DAIRY_FARMING,
             self::LOOSE_SOIL,
             self::TILLAGE_FARM,
-            self::HORSE_FARM
+            self::HORSE_FARM,
         ];
     }
 }
-
-

@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypeAlvOtherOption.
@@ -36,7 +35,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     protected static $attributeTypes = [
         'display_name' => 'string',
         'id' => 'int',
-        'value' => '\Brixion\Kolibri\Model\TypeAlvOther'
+        'value' => '\Brixion\Kolibri\Model\TypeAlvOther',
     ];
 
     /**
@@ -49,7 +48,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     protected static $attributeFormats = [
         'display_name' => null,
         'id' => 'int32',
-        'value' => null
+        'value' => null,
     ];
 
     /**
@@ -60,7 +59,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     protected static array $nullables = [
         'display_name' => false,
         'id' => false,
-        'value' => false
+        'value' => false,
     ];
 
     /**
@@ -151,7 +150,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     protected static $attributeMap = [
         'display_name' => 'displayName',
         'id' => 'id',
-        'value' => 'value'
+        'value' => 'value',
     ];
 
     /**
@@ -162,7 +161,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     protected static $setters = [
         'display_name' => 'setDisplayName',
         'id' => 'setId',
-        'value' => 'setValue'
+        'value' => 'setValue',
     ];
 
     /**
@@ -173,7 +172,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     protected static $getters = [
         'display_name' => 'getDisplayName',
         'id' => 'getId',
-        'value' => 'getValue'
+        'value' => 'getValue',
     ];
 
     /**
@@ -430,7 +429,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -442,7 +441,7 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -456,5 +455,3 @@ class TypeAlvOtherOption implements ModelInterface, ArrayAccess, \JsonSerializab
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

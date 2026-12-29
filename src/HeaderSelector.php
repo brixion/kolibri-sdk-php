@@ -86,8 +86,8 @@ class HeaderSelector
     /**
     * Select all items from a list containing a JSON mime type
     *
-    * @param array $mimeList
-    * @return array
+    * @param string[] $mimeList
+    * @return string[]
     */
     private function selectJsonMimeList(array $mimeList): array
     {
@@ -151,7 +151,7 @@ class HeaderSelector
      *
      * @param string $header "Accept" Header
      *
-     * @return array with the header and its weight
+     * @return array{header: string, weight: int} the header and its weight
      */
     private function getHeaderAndWeight(string $header): array
     {
@@ -159,7 +159,7 @@ class HeaderSelector
         if (preg_match('/(.*);\s*q=(1(?:\.0+)?|0\.\d+)$/', $header, $outputArray) === 1) {
             $headerData = [
                 'header' => $outputArray[1],
-                'weight' => (int) ($outputArray[2] * 1000),
+                'weight' => (int) ((float) $outputArray[2] * 1000),
             ];
         } else {
             $headerData = [
@@ -172,12 +172,12 @@ class HeaderSelector
     }
 
     /**
-     * @param array[] $headers
-     * @param float   $currentWeight
-     * @param bool    $hasMoreThan28Headers
+     * @param array<int, array{header: string, weight: int}> $headers
+     * @param int  $currentWeight
+     * @param bool $hasMoreThan28Headers
      * @return string[] array of adjusted "Accept" headers
      */
-    private function adjustWeight(array $headers, float &$currentWeight, bool $hasMoreThan28Headers): array
+    private function adjustWeight(array $headers, int &$currentWeight, bool $hasMoreThan28Headers): array
     {
         usort($headers, function (array $a, array $b) {
             return $b['weight'] - $a['weight'];
@@ -245,6 +245,6 @@ class HeaderSelector
             return $currentWeight - 1;
         }
 
-        return $currentWeight - 10 ** floor(log10($currentWeight - 1));
+        return $currentWeight - (int) (10 ** floor(log10($currentWeight - 1)));
     }
 }

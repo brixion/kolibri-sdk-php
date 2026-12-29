@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * VersionResponse.
@@ -39,7 +38,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'major' => 'int',
         'minor' => 'int',
         'revision' => 'int',
-        'version' => 'string'
+        'version' => 'string',
     ];
 
     /**
@@ -55,7 +54,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'major' => 'int32',
         'minor' => 'int32',
         'revision' => 'int32',
-        'version' => null
+        'version' => null,
     ];
 
     /**
@@ -69,7 +68,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'major' => false,
         'minor' => false,
         'revision' => false,
-        'version' => false
+        'version' => false,
     ];
 
     /**
@@ -163,7 +162,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'major' => 'major',
         'minor' => 'minor',
         'revision' => 'revision',
-        'version' => 'version'
+        'version' => 'version',
     ];
 
     /**
@@ -177,7 +176,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'major' => 'setMajor',
         'minor' => 'setMinor',
         'revision' => 'setRevision',
-        'version' => 'setVersion'
+        'version' => 'setVersion',
     ];
 
     /**
@@ -191,7 +190,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'major' => 'getMajor',
         'minor' => 'getMinor',
         'revision' => 'getRevision',
-        'version' => 'getVersion'
+        'version' => 'getVersion',
     ];
 
     /**
@@ -538,7 +537,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -550,7 +549,7 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -564,5 +563,3 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

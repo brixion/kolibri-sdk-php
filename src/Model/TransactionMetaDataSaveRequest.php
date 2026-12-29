@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TransactionMetaDataSaveRequest.
@@ -34,7 +33,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
       * @var string[]
       */
     protected static $attributeTypes = [
-        'transaction_meta_data' => '\Brixion\Kolibri\Model\TransactionMetaData'
+        'transaction_meta_data' => '\Brixion\Kolibri\Model\TransactionMetaData',
     ];
 
     /**
@@ -45,7 +44,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
       * @psalm-var array<string, string|null>
       */
     protected static $attributeFormats = [
-        'transaction_meta_data' => null
+        'transaction_meta_data' => null,
     ];
 
     /**
@@ -54,7 +53,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
       * @var boolean[]
       */
     protected static array $nullables = [
-        'transaction_meta_data' => false
+        'transaction_meta_data' => false,
     ];
 
     /**
@@ -143,7 +142,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
      * @var string[]
      */
     protected static $attributeMap = [
-        'transaction_meta_data' => 'transactionMetaData'
+        'transaction_meta_data' => 'transactionMetaData',
     ];
 
     /**
@@ -152,7 +151,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
      * @var string[]
      */
     protected static $setters = [
-        'transaction_meta_data' => 'setTransactionMetaData'
+        'transaction_meta_data' => 'setTransactionMetaData',
     ];
 
     /**
@@ -161,7 +160,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
      * @var string[]
      */
     protected static $getters = [
-        'transaction_meta_data' => 'getTransactionMetaData'
+        'transaction_meta_data' => 'getTransactionMetaData',
     ];
 
     /**
@@ -359,7 +358,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -371,7 +370,7 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -385,5 +384,3 @@ class TransactionMetaDataSaveRequest implements ModelInterface, ArrayAccess, \Js
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

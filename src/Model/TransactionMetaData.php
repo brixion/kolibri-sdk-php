@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TransactionMetaData.
@@ -55,7 +54,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
         'linked_created_by' => '\Brixion\Kolibri\Model\LinkedEmployee',
         'linked_modified_by' => '\Brixion\Kolibri\Model\LinkedEmployee',
         'real_estate_agency_id' => 'string',
-        'id' => 'string'
+        'id' => 'string',
     ];
 
     /**
@@ -87,7 +86,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
         'linked_created_by' => null,
         'linked_modified_by' => null,
         'real_estate_agency_id' => 'guid',
-        'id' => 'guid'
+        'id' => 'guid',
     ];
 
     /**
@@ -117,7 +116,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
         'linked_created_by' => false,
         'linked_modified_by' => false,
         'real_estate_agency_id' => false,
-        'id' => false
+        'id' => false,
     ];
 
     /**
@@ -227,7 +226,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
         'linked_created_by' => 'linkedCreatedBy',
         'linked_modified_by' => 'linkedModifiedBy',
         'real_estate_agency_id' => 'realEstateAgencyId',
-        'id' => 'id'
+        'id' => 'id',
     ];
 
     /**
@@ -257,7 +256,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
         'linked_created_by' => 'setLinkedCreatedBy',
         'linked_modified_by' => 'setLinkedModifiedBy',
         'real_estate_agency_id' => 'setRealEstateAgencyId',
-        'id' => 'setId'
+        'id' => 'setId',
     ];
 
     /**
@@ -287,7 +286,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
         'linked_created_by' => 'getLinkedCreatedBy',
         'linked_modified_by' => 'getLinkedModifiedBy',
         'real_estate_agency_id' => 'getRealEstateAgencyId',
-        'id' => 'getId'
+        'id' => 'getId',
     ];
 
     /**
@@ -1126,7 +1125,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -1138,7 +1137,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -1152,5 +1151,3 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

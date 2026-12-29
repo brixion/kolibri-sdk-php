@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UpdateAvailabilityAvailableSettings.
@@ -34,7 +33,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
       * @var string[]
       */
     protected static $attributeTypes = [
-        'linked_vendors' => '\Brixion\Kolibri\Model\LinkedRelation[]'
+        'linked_vendors' => '\Brixion\Kolibri\Model\LinkedRelation[]',
     ];
 
     /**
@@ -45,7 +44,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
       * @psalm-var array<string, string|null>
       */
     protected static $attributeFormats = [
-        'linked_vendors' => null
+        'linked_vendors' => null,
     ];
 
     /**
@@ -54,7 +53,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
       * @var boolean[]
       */
     protected static array $nullables = [
-        'linked_vendors' => false
+        'linked_vendors' => false,
     ];
 
     /**
@@ -143,7 +142,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
      * @var string[]
      */
     protected static $attributeMap = [
-        'linked_vendors' => 'linkedVendors'
+        'linked_vendors' => 'linkedVendors',
     ];
 
     /**
@@ -152,7 +151,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
      * @var string[]
      */
     protected static $setters = [
-        'linked_vendors' => 'setLinkedVendors'
+        'linked_vendors' => 'setLinkedVendors',
     ];
 
     /**
@@ -161,7 +160,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
      * @var string[]
      */
     protected static $getters = [
-        'linked_vendors' => 'getLinkedVendors'
+        'linked_vendors' => 'getLinkedVendors',
     ];
 
     /**
@@ -356,7 +355,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -368,7 +367,7 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -382,5 +381,3 @@ class UpdateAvailabilityAvailableSettings implements ModelInterface, ArrayAccess
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypeOfBusinessLaw.
  *
- * 
+ *
  */
 class TypeOfBusinessLaw
 {
@@ -63,9 +63,7 @@ class TypeOfBusinessLaw
             self::INDUSTRY_LIMITATION,
             self::CATEGRING_ALLOWED,
             self::SELF_INTEREST,
-            self::CLEARED
+            self::CLEARED,
         ];
     }
 }
-
-

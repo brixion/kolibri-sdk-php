@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypeBOG.
  *
- * 
+ *
  */
 class TypeBOG
 {
@@ -72,9 +72,7 @@ class TypeBOG
             self::OUTDOOR_AREA,
             self::BUSINESS_HALL,
             self::OTHER,
-            self::PRACTIC_AREA
+            self::PRACTIC_AREA,
         ];
     }
 }
-
-

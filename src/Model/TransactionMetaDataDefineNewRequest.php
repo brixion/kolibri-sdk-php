@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TransactionMetaDataDefineNewRequest.
@@ -34,7 +33,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
       * @var string[]
       */
     protected static $attributeTypes = [
-        'assignment_id' => 'string'
+        'assignment_id' => 'string',
     ];
 
     /**
@@ -45,7 +44,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
       * @psalm-var array<string, string|null>
       */
     protected static $attributeFormats = [
-        'assignment_id' => 'guid'
+        'assignment_id' => 'guid',
     ];
 
     /**
@@ -54,7 +53,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
       * @var boolean[]
       */
     protected static array $nullables = [
-        'assignment_id' => false
+        'assignment_id' => false,
     ];
 
     /**
@@ -143,7 +142,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
      * @var string[]
      */
     protected static $attributeMap = [
-        'assignment_id' => 'assignmentId'
+        'assignment_id' => 'assignmentId',
     ];
 
     /**
@@ -152,7 +151,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
      * @var string[]
      */
     protected static $setters = [
-        'assignment_id' => 'setAssignmentId'
+        'assignment_id' => 'setAssignmentId',
     ];
 
     /**
@@ -161,7 +160,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
      * @var string[]
      */
     protected static $getters = [
-        'assignment_id' => 'getAssignmentId'
+        'assignment_id' => 'getAssignmentId',
     ];
 
     /**
@@ -368,7 +367,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -380,7 +379,7 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -394,5 +393,3 @@ class TransactionMetaDataDefineNewRequest implements ModelInterface, ArrayAccess
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

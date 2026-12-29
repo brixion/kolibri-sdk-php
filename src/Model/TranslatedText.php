@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TranslatedText.
@@ -35,7 +34,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
       */
     protected static $attributeTypes = [
         'language' => '\Brixion\Kolibri\Model\Language',
-        'text' => 'string'
+        'text' => 'string',
     ];
 
     /**
@@ -47,7 +46,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
       */
     protected static $attributeFormats = [
         'language' => null,
-        'text' => null
+        'text' => null,
     ];
 
     /**
@@ -57,7 +56,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
       */
     protected static array $nullables = [
         'language' => false,
-        'text' => false
+        'text' => false,
     ];
 
     /**
@@ -147,7 +146,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     protected static $attributeMap = [
         'language' => 'language',
-        'text' => 'text'
+        'text' => 'text',
     ];
 
     /**
@@ -157,7 +156,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     protected static $setters = [
         'language' => 'setLanguage',
-        'text' => 'setText'
+        'text' => 'setText',
     ];
 
     /**
@@ -167,7 +166,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     protected static $getters = [
         'language' => 'getLanguage',
-        'text' => 'getText'
+        'text' => 'getText',
     ];
 
     /**
@@ -393,7 +392,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -405,7 +404,7 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -419,5 +418,3 @@ class TranslatedText implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * WeekStats.
@@ -38,7 +37,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
         'week_nr' => 'int',
         'sale_commission_total' => 'float',
         'rent_commission_total' => 'float',
-        'nr_of_transactions' => 'int'
+        'nr_of_transactions' => 'int',
     ];
 
     /**
@@ -53,7 +52,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
         'week_nr' => 'int32',
         'sale_commission_total' => 'decimal',
         'rent_commission_total' => 'decimal',
-        'nr_of_transactions' => 'int32'
+        'nr_of_transactions' => 'int32',
     ];
 
     /**
@@ -66,7 +65,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
         'week_nr' => false,
         'sale_commission_total' => false,
         'rent_commission_total' => false,
-        'nr_of_transactions' => false
+        'nr_of_transactions' => false,
     ];
 
     /**
@@ -159,7 +158,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
         'week_nr' => 'weekNr',
         'sale_commission_total' => 'saleCommissionTotal',
         'rent_commission_total' => 'rentCommissionTotal',
-        'nr_of_transactions' => 'nrOfTransactions'
+        'nr_of_transactions' => 'nrOfTransactions',
     ];
 
     /**
@@ -172,7 +171,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
         'week_nr' => 'setWeekNr',
         'sale_commission_total' => 'setSaleCommissionTotal',
         'rent_commission_total' => 'setRentCommissionTotal',
-        'nr_of_transactions' => 'setNrOfTransactions'
+        'nr_of_transactions' => 'setNrOfTransactions',
     ];
 
     /**
@@ -185,7 +184,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
         'week_nr' => 'getWeekNr',
         'sale_commission_total' => 'getSaleCommissionTotal',
         'rent_commission_total' => 'getRentCommissionTotal',
-        'nr_of_transactions' => 'getNrOfTransactions'
+        'nr_of_transactions' => 'getNrOfTransactions',
     ];
 
     /**
@@ -507,7 +506,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -519,7 +518,7 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -533,5 +532,3 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

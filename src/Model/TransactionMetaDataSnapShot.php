@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TransactionMetaDataSnapShot.
@@ -40,7 +39,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
         'linked_modified_by' => '\Brixion\Kolibri\Model\LinkedEmployee',
         'is_active' => 'bool',
         'linked_assignment' => '\Brixion\Kolibri\Model\LinkedAssignment',
-        'id' => 'string'
+        'id' => 'string',
     ];
 
     /**
@@ -57,7 +56,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
         'linked_modified_by' => null,
         'is_active' => null,
         'linked_assignment' => null,
-        'id' => 'guid'
+        'id' => 'guid',
     ];
 
     /**
@@ -72,7 +71,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
         'linked_modified_by' => false,
         'is_active' => false,
         'linked_assignment' => false,
-        'id' => false
+        'id' => false,
     ];
 
     /**
@@ -167,7 +166,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
         'linked_modified_by' => 'linkedModifiedBy',
         'is_active' => 'isActive',
         'linked_assignment' => 'linkedAssignment',
-        'id' => 'id'
+        'id' => 'id',
     ];
 
     /**
@@ -182,7 +181,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
         'linked_modified_by' => 'setLinkedModifiedBy',
         'is_active' => 'setIsActive',
         'linked_assignment' => 'setLinkedAssignment',
-        'id' => 'setId'
+        'id' => 'setId',
     ];
 
     /**
@@ -197,7 +196,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
         'linked_modified_by' => 'getLinkedModifiedBy',
         'is_active' => 'getIsActive',
         'linked_assignment' => 'getLinkedAssignment',
-        'id' => 'getId'
+        'id' => 'getId',
     ];
 
     /**
@@ -581,7 +580,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -593,7 +592,7 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -607,5 +606,3 @@ class TransactionMetaDataSnapShot implements ModelInterface, ArrayAccess, \JsonS
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-
