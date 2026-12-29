@@ -454,7 +454,7 @@ class MatchMailSettings implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets collegial_listings_authorised_until
      *
-     * @param \DateTime|null $collegial_listings_authorised_until collegial_listings_authorised_until
+     * @param \DateTimeInterface|null $collegial_listings_authorised_until collegial_listings_authorised_until
      *
      * @return self
      */

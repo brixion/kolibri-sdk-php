@@ -873,7 +873,7 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_assignment
      *
-     * @param \DateTime|null $date_assignment date_assignment
+     * @param \DateTimeInterface|null $date_assignment date_assignment
      *
      * @return self
      */
@@ -927,7 +927,7 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets send_email_start_date
      *
-     * @param \DateTime|null $send_email_start_date send_email_start_date
+     * @param \DateTimeInterface|null $send_email_start_date send_email_start_date
      *
      * @return self
      */
@@ -954,7 +954,7 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets send_email_end_date
      *
-     * @param \DateTime|null $send_email_end_date send_email_end_date
+     * @param \DateTimeInterface|null $send_email_end_date send_email_end_date
      *
      * @return self
      */
@@ -1872,7 +1872,7 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets available_from
      *
-     * @param \DateTime|null $available_from available_from
+     * @param \DateTimeInterface|null $available_from available_from
      *
      * @return self
      */
@@ -2871,7 +2871,7 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -2898,7 +2898,7 @@ class SearchAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

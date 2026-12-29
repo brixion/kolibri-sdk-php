@@ -291,7 +291,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
     /**
      * Sets withdrawn_date_time
      *
-     * @param \DateTime $withdrawn_date_time withdrawn_date_time
+     * @param \DateTimeInterface $withdrawn_date_time withdrawn_date_time
      *
      * @return self
      */

@@ -583,7 +583,7 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_of_birth
      *
-     * @param \DateTime|null $date_of_birth date_of_birth
+     * @param \DateTimeInterface|null $date_of_birth date_of_birth
      *
      * @return self
      */
@@ -610,7 +610,7 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -637,7 +637,7 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */
@@ -934,7 +934,7 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets last_contact
      *
-     * @param \DateTime|null $last_contact last_contact
+     * @param \DateTimeInterface|null $last_contact last_contact
      *
      * @return self
      */
@@ -1393,7 +1393,7 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets upcoming_birthday
      *
-     * @param \DateTime|null $upcoming_birthday upcoming_birthday
+     * @param \DateTimeInterface|null $upcoming_birthday upcoming_birthday
      *
      * @return self
      */

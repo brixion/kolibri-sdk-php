@@ -691,7 +691,7 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
     /**
      * Sets min_date_time_created
      *
-     * @param \DateTime|null $min_date_time_created Filter by items created at or after the minimum datetime created.
+     * @param \DateTimeInterface|null $min_date_time_created Filter by items created at or after the minimum datetime created.
      *
      * @return self
      */
@@ -718,7 +718,7 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
     /**
      * Sets max_date_time_created
      *
-     * @param \DateTime|null $max_date_time_created Filter by items created at or before the given maximum datetime created.
+     * @param \DateTimeInterface|null $max_date_time_created Filter by items created at or before the given maximum datetime created.
      *
      * @return self
      */
@@ -745,7 +745,7 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
     /**
      * Sets min_date_time_modified
      *
-     * @param \DateTime|null $min_date_time_modified Filter by items created at or after the minimum datetime modified.
+     * @param \DateTimeInterface|null $min_date_time_modified Filter by items created at or after the minimum datetime modified.
      *
      * @return self
      */
@@ -772,7 +772,7 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
     /**
      * Sets max_date_time_modified
      *
-     * @param \DateTime|null $max_date_time_modified Filter by items modified at or before the given maximum datetime modified.
+     * @param \DateTimeInterface|null $max_date_time_modified Filter by items modified at or before the given maximum datetime modified.
      *
      * @return self
      */

@@ -366,7 +366,7 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time
      *
-     * @param \DateTime $date_time date_time
+     * @param \DateTimeInterface $date_time date_time
      *
      * @return self
      */

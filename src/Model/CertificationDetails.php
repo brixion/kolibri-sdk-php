@@ -349,7 +349,7 @@ class CertificationDetails implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets date
      *
-     * @param \DateTime|null $date date
+     * @param \DateTimeInterface|null $date date
      *
      * @return self
      */

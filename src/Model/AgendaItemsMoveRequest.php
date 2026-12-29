@@ -340,7 +340,7 @@ class AgendaItemsMoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
     /**
      * Sets end_date_time
      *
-     * @param \DateTime|null $end_date_time end_date_time
+     * @param \DateTimeInterface|null $end_date_time end_date_time
      *
      * @return self
      */
@@ -426,7 +426,7 @@ class AgendaItemsMoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
     /**
      * Sets start_date_time
      *
-     * @param \DateTime|null $start_date_time start_date_time
+     * @param \DateTimeInterface|null $start_date_time start_date_time
      *
      * @return self
      */

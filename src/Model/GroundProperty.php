@@ -292,7 +292,7 @@ class GroundProperty implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date
      *
-     * @param \DateTime|null $end_date end_date
+     * @param \DateTimeInterface|null $end_date end_date
      *
      * @return self
      */

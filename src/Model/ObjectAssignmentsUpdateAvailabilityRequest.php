@@ -357,7 +357,7 @@ class ObjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arra
     /**
      * Sets hide_on_funda_until
      *
-     * @param \DateTime|null $hide_on_funda_until Publish this assignment to Tiara, but hide it for Funda for a while. Only used when UpdateAvailabilityAction is 'ToAvailable'. Ignored for all other UpdateAvailabilityAction.
+     * @param \DateTimeInterface|null $hide_on_funda_until Publish this assignment to Tiara, but hide it for Funda for a while. Only used when UpdateAvailabilityAction is 'ToAvailable'. Ignored for all other UpdateAvailabilityAction.
      *
      * @return self
      */

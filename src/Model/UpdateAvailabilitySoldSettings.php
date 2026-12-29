@@ -340,7 +340,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets date_of_transfer
      *
-     * @param \DateTime|null $date_of_transfer In Dutch: Datum transport.
+     * @param \DateTimeInterface|null $date_of_transfer In Dutch: Datum transport.
      *
      * @return self
      */
@@ -367,7 +367,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets date_reservation
      *
-     * @param \DateTime|null $date_reservation In Dutch: Datum voorbehoud.
+     * @param \DateTimeInterface|null $date_reservation In Dutch: Datum voorbehoud.
      *
      * @return self
      */
@@ -394,7 +394,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets date_agreement
      *
-     * @param \DateTime|null $date_agreement date_agreement
+     * @param \DateTimeInterface|null $date_agreement date_agreement
      *
      * @return self
      */
@@ -421,7 +421,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets date_sold
      *
-     * @param \DateTime $date_sold date_sold
+     * @param \DateTimeInterface $date_sold date_sold
      *
      * @return self
      */
@@ -448,7 +448,7 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
     /**
      * Sets end_date_bank_warranty
      *
-     * @param \DateTime|null $end_date_bank_warranty In Dutch: Einddatum bankgarantie.
+     * @param \DateTimeInterface|null $end_date_bank_warranty In Dutch: Einddatum bankgarantie.
      *
      * @return self
      */

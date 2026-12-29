@@ -600,7 +600,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets start_date_time
      *
-     * @param \DateTime $start_date_time The startdatetime of the task or agenda item.
+     * @param \DateTimeInterface $start_date_time The startdatetime of the task or agenda item.
      *
      * @return self
      */
@@ -627,7 +627,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets reminder_time
      *
-     * @param \DateTime $reminder_time The time the reminder should be shown.
+     * @param \DateTimeInterface $reminder_time The time the reminder should be shown.
      *
      * @return self
      */
@@ -789,7 +789,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date_time
      *
-     * @param \DateTime $end_date_time end_date_time
+     * @param \DateTimeInterface $end_date_time end_date_time
      *
      * @return self
      */

@@ -535,7 +535,7 @@ class PublicationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets date_time_confirmed
      *
-     * @param \DateTime|null $date_time_confirmed date_time_confirmed
+     * @param \DateTimeInterface|null $date_time_confirmed date_time_confirmed
      *
      * @return self
      */
@@ -562,7 +562,7 @@ class PublicationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets date_time_created
      *
-     * @param \DateTime|null $date_time_created date_time_created
+     * @param \DateTimeInterface|null $date_time_created date_time_created
      *
      * @return self
      */
@@ -589,7 +589,7 @@ class PublicationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime|null $date_time_modified date_time_modified
+     * @param \DateTimeInterface|null $date_time_modified date_time_modified
      *
      * @return self
      */

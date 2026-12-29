@@ -514,7 +514,7 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets max_date_time
      *
-     * @param \DateTime|null $max_date_time Don't return timeline events with a date after this given maximum date value.
+     * @param \DateTimeInterface|null $max_date_time Don't return timeline events with a date after this given maximum date value.
      *
      * @return self
      */
@@ -541,7 +541,7 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets min_date_time
      *
-     * @param \DateTime|null $min_date_time Don't return timeline events with a date before this given minimum date value.
+     * @param \DateTimeInterface|null $min_date_time Don't return timeline events with a date before this given minimum date value.
      *
      * @return self
      */

@@ -407,7 +407,7 @@ class TemplateDefinitionCategorySnapShot implements ModelInterface, ArrayAccess,
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -434,7 +434,7 @@ class TemplateDefinitionCategorySnapShot implements ModelInterface, ArrayAccess,
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

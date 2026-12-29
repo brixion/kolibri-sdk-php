@@ -1812,7 +1812,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets building_type_start
      *
-     * @param \DateTime|null $building_type_start building_type_start
+     * @param \DateTimeInterface|null $building_type_start building_type_start
      *
      * @return self
      */
@@ -1920,7 +1920,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets delivery_start
      *
-     * @param \DateTime|null $delivery_start delivery_start
+     * @param \DateTimeInterface|null $delivery_start delivery_start
      *
      * @return self
      */
@@ -2217,7 +2217,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets sale_start
      *
-     * @param \DateTime|null $sale_start sale_start
+     * @param \DateTimeInterface|null $sale_start sale_start
      *
      * @return self
      */
@@ -4354,7 +4354,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets end_date_publication
      *
-     * @param \DateTime|null $end_date_publication end_date_publication
+     * @param \DateTimeInterface|null $end_date_publication end_date_publication
      *
      * @return self
      */
@@ -4543,7 +4543,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets hide_on_funda_until
      *
-     * @param \DateTime|null $hide_on_funda_until hide_on_funda_until
+     * @param \DateTimeInterface|null $hide_on_funda_until hide_on_funda_until
      *
      * @return self
      */
@@ -4717,7 +4717,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets mls_release_date
      *
-     * @param \DateTime|null $mls_release_date mls_release_date
+     * @param \DateTimeInterface|null $mls_release_date mls_release_date
      *
      * @return self
      */
@@ -5770,7 +5770,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets mandate_date_time
      *
-     * @param \DateTime|null $mandate_date_time mandate_date_time
+     * @param \DateTimeInterface|null $mandate_date_time mandate_date_time
      *
      * @return self
      */
@@ -6391,7 +6391,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets withdrawn_date_time
      *
-     * @param \DateTime|null $withdrawn_date_time withdrawn_date_time
+     * @param \DateTimeInterface|null $withdrawn_date_time withdrawn_date_time
      *
      * @return self
      */
@@ -6445,7 +6445,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -6472,7 +6472,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */
