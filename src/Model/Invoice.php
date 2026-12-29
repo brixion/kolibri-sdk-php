@@ -909,7 +909,7 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets due_date
      *
-     * @param \DateTime|null $due_date due_date
+     * @param \DateTimeInterface|null $due_date due_date
      *
      * @return self
      */
@@ -1024,7 +1024,7 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets invoice_date
      *
-     * @param \DateTime $invoice_date invoice_date
+     * @param \DateTimeInterface $invoice_date invoice_date
      *
      * @return self
      */
@@ -1510,7 +1510,7 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -1537,7 +1537,7 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

@@ -374,7 +374,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets start_date_time
      *
-     * @param \DateTime $start_date_time start_date_time
+     * @param \DateTimeInterface $start_date_time start_date_time
      *
      * @return self
      */
@@ -401,7 +401,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date_time
      *
-     * @param \DateTime $end_date_time end_date_time
+     * @param \DateTimeInterface $end_date_time end_date_time
      *
      * @return self
      */

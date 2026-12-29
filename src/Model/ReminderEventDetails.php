@@ -332,7 +332,7 @@ class ReminderEventDetails implements ModelInterface, ArrayAccess, \JsonSerializ
     /**
      * Sets start
      *
-     * @param \DateTime $start The DateTime value is the start datetime of the task/agendaitem.
+     * @param \DateTimeInterface $start The DateTime value is the start datetime of the task/agendaitem.
      *
      * @return self
      */

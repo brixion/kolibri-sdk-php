@@ -519,7 +519,7 @@ class Task implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets completed_date
      *
-     * @param \DateTime|null $completed_date completed_date
+     * @param \DateTimeInterface|null $completed_date completed_date
      *
      * @return self
      */
@@ -600,7 +600,7 @@ class Task implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date
      *
-     * @param \DateTime|null $end_date end_date
+     * @param \DateTimeInterface|null $end_date end_date
      *
      * @return self
      */
@@ -843,7 +843,7 @@ class Task implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets start_date
      *
-     * @param \DateTime|null $start_date start_date
+     * @param \DateTimeInterface|null $start_date start_date
      *
      * @return self
      */
@@ -951,7 +951,7 @@ class Task implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -978,7 +978,7 @@ class Task implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

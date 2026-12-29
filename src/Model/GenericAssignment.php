@@ -528,7 +528,7 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets start_date_time
      *
-     * @param \DateTime|null $start_date_time start_date_time
+     * @param \DateTimeInterface|null $start_date_time start_date_time
      *
      * @return self
      */
@@ -555,7 +555,7 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets end_date_time
      *
-     * @param \DateTime|null $end_date_time end_date_time
+     * @param \DateTimeInterface|null $end_date_time end_date_time
      *
      * @return self
      */
@@ -863,7 +863,7 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -890,7 +890,7 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

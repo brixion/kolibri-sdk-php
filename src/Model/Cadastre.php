@@ -736,7 +736,7 @@ class Cadastre implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets retrieved_on
      *
-     * @param \DateTime|null $retrieved_on retrieved_on
+     * @param \DateTimeInterface|null $retrieved_on retrieved_on
      *
      * @return self
      */
@@ -763,7 +763,7 @@ class Cadastre implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -790,7 +790,7 @@ class Cadastre implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

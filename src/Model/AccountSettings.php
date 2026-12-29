@@ -469,7 +469,7 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets accepted_terms_on
      *
-     * @param \DateTime|null $accepted_terms_on accepted_terms_on
+     * @param \DateTimeInterface|null $accepted_terms_on accepted_terms_on
      *
      * @return self
      */
@@ -523,7 +523,7 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets seen_contact_form_on
      *
-     * @param \DateTime|null $seen_contact_form_on seen_contact_form_on
+     * @param \DateTimeInterface|null $seen_contact_form_on seen_contact_form_on
      *
      * @return self
      */
@@ -550,7 +550,7 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets seen_whats_new_banner_on
      *
-     * @param \DateTime|null $seen_whats_new_banner_on seen_whats_new_banner_on
+     * @param \DateTimeInterface|null $seen_whats_new_banner_on seen_whats_new_banner_on
      *
      * @return self
      */
@@ -658,7 +658,7 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -685,7 +685,7 @@ class AccountSettings implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

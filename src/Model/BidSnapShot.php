@@ -405,7 +405,7 @@ class BidSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets bid_date_time
      *
-     * @param \DateTime $bid_date_time bid_date_time
+     * @param \DateTimeInterface $bid_date_time bid_date_time
      *
      * @return self
      */
@@ -432,7 +432,7 @@ class BidSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets valid_until
      *
-     * @param \DateTime|null $valid_until valid_until
+     * @param \DateTimeInterface|null $valid_until valid_until
      *
      * @return self
      */
@@ -729,7 +729,7 @@ class BidSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets accepted_date_time
      *
-     * @param \DateTime|null $accepted_date_time accepted_date_time
+     * @param \DateTimeInterface|null $accepted_date_time accepted_date_time
      *
      * @return self
      */
@@ -756,7 +756,7 @@ class BidSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets denied_date_time
      *
-     * @param \DateTime|null $denied_date_time denied_date_time
+     * @param \DateTimeInterface|null $denied_date_time denied_date_time
      *
      * @return self
      */

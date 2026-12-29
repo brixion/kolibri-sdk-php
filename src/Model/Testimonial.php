@@ -350,7 +350,7 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_off_market
      *
-     * @param \DateTime|null $date_time_off_market date_time_off_market
+     * @param \DateTimeInterface|null $date_time_off_market date_time_off_market
      *
      * @return self
      */
@@ -377,7 +377,7 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_on_market
      *
-     * @param \DateTime|null $date_time_on_market date_time_on_market
+     * @param \DateTimeInterface|null $date_time_on_market date_time_on_market
      *
      * @return self
      */
@@ -485,7 +485,7 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets show_from
      *
-     * @param \DateTime|null $show_from show_from
+     * @param \DateTimeInterface|null $show_from show_from
      *
      * @return self
      */
@@ -539,7 +539,7 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets show_until
      *
-     * @param \DateTime|null $show_until show_until
+     * @param \DateTimeInterface|null $show_until show_until
      *
      * @return self
      */

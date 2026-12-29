@@ -883,7 +883,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets date_rented_reservation
      *
-     * @param \DateTime|null $date_rented_reservation date_rented_reservation
+     * @param \DateTimeInterface|null $date_rented_reservation date_rented_reservation
      *
      * @return self
      */
@@ -910,7 +910,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets date_sold
      *
-     * @param \DateTime|null $date_sold date_sold
+     * @param \DateTimeInterface|null $date_sold date_sold
      *
      * @return self
      */
@@ -937,7 +937,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets date_sold_reservation
      *
-     * @param \DateTime|null $date_sold_reservation date_sold_reservation
+     * @param \DateTimeInterface|null $date_sold_reservation date_sold_reservation
      *
      * @return self
      */
@@ -964,7 +964,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets date_transfer
      *
-     * @param \DateTime|null $date_transfer date_transfer
+     * @param \DateTimeInterface|null $date_transfer date_transfer
      *
      * @return self
      */
@@ -1504,7 +1504,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets mandate_date_time
      *
-     * @param \DateTime|null $mandate_date_time mandate_date_time
+     * @param \DateTimeInterface|null $mandate_date_time mandate_date_time
      *
      * @return self
      */
@@ -1855,7 +1855,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets rented_from
      *
-     * @param \DateTime|null $rented_from rented_from
+     * @param \DateTimeInterface|null $rented_from rented_from
      *
      * @return self
      */
@@ -2287,7 +2287,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets withdrawn_date_time
      *
-     * @param \DateTime|null $withdrawn_date_time withdrawn_date_time
+     * @param \DateTimeInterface|null $withdrawn_date_time withdrawn_date_time
      *
      * @return self
      */
@@ -2341,7 +2341,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -2422,7 +2422,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */
@@ -2638,7 +2638,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets available_from
      *
-     * @param \DateTime|null $available_from available_from
+     * @param \DateTimeInterface|null $available_from available_from
      *
      * @return self
      */
@@ -2665,7 +2665,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets available_until
      *
-     * @param \DateTime|null $available_until available_until
+     * @param \DateTimeInterface|null $available_until available_until
      *
      * @return self
      */

@@ -350,7 +350,7 @@ class ProjectAssignmentsUpdateAvailabilityRequest implements ModelInterface, Arr
     /**
      * Sets hide_on_funda_until
      *
-     * @param \DateTime|null $hide_on_funda_until Publish this assignment to Tiara, but hide it for Funda for a while.
+     * @param \DateTimeInterface|null $hide_on_funda_until Publish this assignment to Tiara, but hide it for Funda for a while.
      *
      * @return self
      */

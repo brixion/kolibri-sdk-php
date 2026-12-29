@@ -1417,7 +1417,7 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Sets available_from_min
      *
-     * @param \DateTime|null $available_from_min Return rent assignments with an availability from date higher than the provided date time value.
+     * @param \DateTimeInterface|null $available_from_min Return rent assignments with an availability from date higher than the provided date time value.
      *
      * @return self
      */
@@ -1444,7 +1444,7 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Sets available_from_max
      *
-     * @param \DateTime|null $available_from_max Return rent assignments with an availability from date lower than the provided date time value.
+     * @param \DateTimeInterface|null $available_from_max Return rent assignments with an availability from date lower than the provided date time value.
      *
      * @return self
      */
@@ -1471,7 +1471,7 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Sets available_until_min
      *
-     * @param \DateTime|null $available_until_min Return rent assignments with an availability until date higher than the provided date time value.
+     * @param \DateTimeInterface|null $available_until_min Return rent assignments with an availability until date higher than the provided date time value.
      *
      * @return self
      */
@@ -1498,7 +1498,7 @@ class AssignmentsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Sets available_until_max
      *
-     * @param \DateTime|null $available_until_max Return rent assignments with an availability until date lower than the provided date time value.
+     * @param \DateTimeInterface|null $available_until_max Return rent assignments with an availability until date lower than the provided date time value.
      *
      * @return self
      */

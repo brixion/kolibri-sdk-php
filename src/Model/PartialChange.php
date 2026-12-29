@@ -285,7 +285,7 @@ class PartialChange implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime|null $date_time_modified date_time_modified
+     * @param \DateTimeInterface|null $date_time_modified date_time_modified
      *
      * @return self
      */

@@ -619,7 +619,7 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date_time
      *
-     * @param \DateTime $end_date_time end_date_time
+     * @param \DateTimeInterface $end_date_time end_date_time
      *
      * @return self
      */
@@ -646,7 +646,7 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets exception_dates
      *
-     * @param \DateTime[]|null $exception_dates exception_dates
+     * @param \DateTimeInterface[]|null $exception_dates exception_dates
      *
      * @return self
      */
@@ -1051,7 +1051,7 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets start_date_time
      *
-     * @param \DateTime $start_date_time start_date_time
+     * @param \DateTimeInterface $start_date_time start_date_time
      *
      * @return self
      */
@@ -1166,7 +1166,7 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets utc_date_time_to_exclude_at_parent
      *
-     * @param \DateTime|null $utc_date_time_to_exclude_at_parent utc_date_time_to_exclude_at_parent
+     * @param \DateTimeInterface|null $utc_date_time_to_exclude_at_parent utc_date_time_to_exclude_at_parent
      *
      * @return self
      */
@@ -1247,7 +1247,7 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -1274,7 +1274,7 @@ class AgendaItem implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

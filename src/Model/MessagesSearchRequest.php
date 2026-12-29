@@ -461,7 +461,7 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets min_date_time_created
      *
-     * @param \DateTime|null $min_date_time_created Filter by items created at or after the minimum datetime created.
+     * @param \DateTimeInterface|null $min_date_time_created Filter by items created at or after the minimum datetime created.
      *
      * @return self
      */
@@ -488,7 +488,7 @@ class MessagesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets max_date_time_created
      *
-     * @param \DateTime|null $max_date_time_created Filter by items created at or before the given maximum datetime created.
+     * @param \DateTimeInterface|null $max_date_time_created Filter by items created at or before the given maximum datetime created.
      *
      * @return self
      */

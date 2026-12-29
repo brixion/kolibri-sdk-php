@@ -755,7 +755,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date
      *
-     * @param \DateTime|null $date date
+     * @param \DateTimeInterface|null $date date
      *
      * @return self
      */
@@ -782,7 +782,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -809,7 +809,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */
@@ -836,7 +836,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date
      *
-     * @param \DateTime|null $end_date end_date
+     * @param \DateTimeInterface|null $end_date end_date
      *
      * @return self
      */
@@ -1430,7 +1430,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets bid_date_time
      *
-     * @param \DateTime|null $bid_date_time bid_date_time
+     * @param \DateTimeInterface|null $bid_date_time bid_date_time
      *
      * @return self
      */
@@ -1457,7 +1457,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets bid_valid_until
      *
-     * @param \DateTime|null $bid_valid_until bid_valid_until
+     * @param \DateTimeInterface|null $bid_valid_until bid_valid_until
      *
      * @return self
      */
@@ -1484,7 +1484,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets denied_date_time
      *
-     * @param \DateTime|null $denied_date_time denied_date_time
+     * @param \DateTimeInterface|null $denied_date_time denied_date_time
      *
      * @return self
      */
@@ -1511,7 +1511,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets accepted_date_time
      *
-     * @param \DateTime|null $accepted_date_time accepted_date_time
+     * @param \DateTimeInterface|null $accepted_date_time accepted_date_time
      *
      * @return self
      */

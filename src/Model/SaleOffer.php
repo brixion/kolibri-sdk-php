@@ -677,7 +677,7 @@ class SaleOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets agreement_date
      *
-     * @param \DateTime|null $agreement_date agreement_date
+     * @param \DateTimeInterface|null $agreement_date agreement_date
      *
      * @return self
      */
@@ -758,7 +758,7 @@ class SaleOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_auction
      *
-     * @param \DateTime|null $date_auction date_auction
+     * @param \DateTimeInterface|null $date_auction date_auction
      *
      * @return self
      */
@@ -785,7 +785,7 @@ class SaleOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_reservation
      *
-     * @param \DateTime|null $date_reservation date_reservation
+     * @param \DateTimeInterface|null $date_reservation date_reservation
      *
      * @return self
      */
@@ -812,7 +812,7 @@ class SaleOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_sold
      *
-     * @param \DateTime|null $date_sold date_sold
+     * @param \DateTimeInterface|null $date_sold date_sold
      *
      * @return self
      */
@@ -839,7 +839,7 @@ class SaleOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_transfer
      *
-     * @param \DateTime|null $date_transfer date_transfer
+     * @param \DateTimeInterface|null $date_transfer date_transfer
      *
      * @return self
      */
@@ -920,7 +920,7 @@ class SaleOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date_bank_warranty
      *
-     * @param \DateTime|null $end_date_bank_warranty end_date_bank_warranty
+     * @param \DateTimeInterface|null $end_date_bank_warranty end_date_bank_warranty
      *
      * @return self
      */

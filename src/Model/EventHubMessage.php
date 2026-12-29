@@ -439,7 +439,7 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets stamp
      *
-     * @param \DateTime $stamp stamp
+     * @param \DateTimeInterface $stamp stamp
      *
      * @return self
      */

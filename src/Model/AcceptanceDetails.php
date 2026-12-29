@@ -319,7 +319,7 @@ class AcceptanceDetails implements ModelInterface, ArrayAccess, \JsonSerializabl
     /**
      * Sets date
      *
-     * @param \DateTime|null $date date
+     * @param \DateTimeInterface|null $date date
      *
      * @return self
      */

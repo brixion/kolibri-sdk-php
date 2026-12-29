@@ -383,7 +383,7 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets bought_out_until
      *
-     * @param \DateTime|null $bought_out_until bought_out_until
+     * @param \DateTimeInterface|null $bought_out_until bought_out_until
      *
      * @return self
      */
@@ -437,7 +437,7 @@ class OwnershipDetails implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date
      *
-     * @param \DateTime|null $end_date end_date
+     * @param \DateTimeInterface|null $end_date end_date
      *
      * @return self
      */

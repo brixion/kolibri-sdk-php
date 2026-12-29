@@ -326,7 +326,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
     /**
      * Sets date_rented_from
      *
-     * @param \DateTime $date_rented_from date_rented_from
+     * @param \DateTimeInterface $date_rented_from date_rented_from
      *
      * @return self
      */
@@ -353,7 +353,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
     /**
      * Sets date_rented_until
      *
-     * @param \DateTime|null $date_rented_until date_rented_until
+     * @param \DateTimeInterface|null $date_rented_until date_rented_until
      *
      * @return self
      */
@@ -380,7 +380,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
     /**
      * Sets date_reservation
      *
-     * @param \DateTime|null $date_reservation date_reservation
+     * @param \DateTimeInterface|null $date_reservation date_reservation
      *
      * @return self
      */
@@ -407,7 +407,7 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
     /**
      * Sets date_sign_deed
      *
-     * @param \DateTime|null $date_sign_deed date_sign_deed
+     * @param \DateTimeInterface|null $date_sign_deed date_sign_deed
      *
      * @return self
      */
