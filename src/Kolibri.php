@@ -85,14 +85,14 @@ final class Kolibri
         $this->httpClient = $auth->createHttpClient();
     }
 
-    public static function sandbox(string $clientId, string $clientSecret, ?string $scope = null): self
+    public static function sandbox(string $clientId, string $clientSecret, ?string $scope = null, float $apiTimeout = 30.0): self
     {
-        return new self(ClientCredentials::sandbox($clientId, $clientSecret, $scope));
+        return new self(ClientCredentials::sandbox($clientId, $clientSecret, $scope, $apiTimeout));
     }
 
-    public static function live(string $clientId, string $clientSecret, ?string $scope = null): self
+    public static function live(string $clientId, string $clientSecret, ?string $scope = null, float $apiTimeout = 30.0): self
     {
-        return new self(ClientCredentials::live($clientId, $clientSecret, $scope));
+        return new self(ClientCredentials::live($clientId, $clientSecret, $scope, $apiTimeout));
     }
 
     public static function fromCredentials(ClientCredentials $auth): self
