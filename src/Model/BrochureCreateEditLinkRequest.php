@@ -260,14 +260,14 @@ class BrochureCreateEditLinkRequest implements ModelInterface, ArrayAccess, \Jso
         if ($this->container['object_assignment_id'] === null) {
             $invalidProperties[] = "'object_assignment_id' can't be null";
         }
-        if ((mb_strlen($this->container['object_assignment_id']) < 1)) {
+        if ($this->container['object_assignment_id'] !== null && (mb_strlen($this->container['object_assignment_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'object_assignment_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['brochure_id'] === null) {
             $invalidProperties[] = "'brochure_id' can't be null";
         }
-        if ((mb_strlen($this->container['brochure_id']) < 1)) {
+        if ($this->container['brochure_id'] !== null && (mb_strlen($this->container['brochure_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'brochure_id', the character length must be bigger than or equal to 1.";
         }
 

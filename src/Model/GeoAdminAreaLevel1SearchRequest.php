@@ -260,11 +260,11 @@ class GeoAdminAreaLevel1SearchRequest implements ModelInterface, ArrayAccess, \J
         if ($this->container['country_id'] === null) {
             $invalidProperties[] = "'country_id' can't be null";
         }
-        if (($this->container['country_id'] > 1000)) {
+        if ($this->container['country_id'] !== null && ($this->container['country_id'] > 1000)) {
             $invalidProperties[] = "invalid value for 'country_id', must be smaller than or equal to 1000.";
         }
 
-        if (($this->container['country_id'] < 0)) {
+        if ($this->container['country_id'] !== null && ($this->container['country_id'] < 0)) {
             $invalidProperties[] = "invalid value for 'country_id', must be bigger than or equal to 0.";
         }
 

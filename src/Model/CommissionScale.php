@@ -267,21 +267,21 @@ class CommissionScale implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['transaction_price_min'] === null) {
             $invalidProperties[] = "'transaction_price_min' can't be null";
         }
-        if (($this->container['transaction_price_min'] < 0)) {
+        if ($this->container['transaction_price_min'] !== null && ($this->container['transaction_price_min'] < 0)) {
             $invalidProperties[] = "invalid value for 'transaction_price_min', must be bigger than or equal to 0.";
         }
 
         if ($this->container['transaction_price_max'] === null) {
             $invalidProperties[] = "'transaction_price_max' can't be null";
         }
-        if (($this->container['transaction_price_max'] < 0)) {
+        if ($this->container['transaction_price_max'] !== null && ($this->container['transaction_price_max'] < 0)) {
             $invalidProperties[] = "invalid value for 'transaction_price_max', must be bigger than or equal to 0.";
         }
 
         if ($this->container['commission_percentage'] === null) {
             $invalidProperties[] = "'commission_percentage' can't be null";
         }
-        if (($this->container['commission_percentage'] < 0)) {
+        if ($this->container['commission_percentage'] !== null && ($this->container['commission_percentage'] < 0)) {
             $invalidProperties[] = "invalid value for 'commission_percentage', must be bigger than or equal to 0.";
         }
 

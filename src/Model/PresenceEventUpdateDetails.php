@@ -263,7 +263,7 @@ class PresenceEventUpdateDetails implements ModelInterface, ArrayAccess, \JsonSe
         if ($this->container['entity_id'] === null) {
             $invalidProperties[] = "'entity_id' can't be null";
         }
-        if ((mb_strlen($this->container['entity_id']) < 1)) {
+        if ($this->container['entity_id'] !== null && (mb_strlen($this->container['entity_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'entity_id', the character length must be bigger than or equal to 1.";
         }
 

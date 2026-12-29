@@ -274,33 +274,33 @@ class CadastresBuyAndSaveMunicipalitiesRequest implements ModelInterface, ArrayA
         if ($this->container['country_iso2'] === null) {
             $invalidProperties[] = "'country_iso2' can't be null";
         }
-        if ((mb_strlen($this->container['country_iso2']) > 2)) {
+        if ($this->container['country_iso2'] !== null && (mb_strlen($this->container['country_iso2']) > 2)) {
             $invalidProperties[] = "invalid value for 'country_iso2', the character length must be smaller than or equal to 2.";
         }
 
-        if ((mb_strlen($this->container['country_iso2']) < 2)) {
+        if ($this->container['country_iso2'] !== null && (mb_strlen($this->container['country_iso2']) < 2)) {
             $invalidProperties[] = "invalid value for 'country_iso2', the character length must be bigger than or equal to 2.";
         }
 
         if ($this->container['skip'] === null) {
             $invalidProperties[] = "'skip' can't be null";
         }
-        if (($this->container['skip'] > 2147483647)) {
+        if ($this->container['skip'] !== null && ($this->container['skip'] > 2147483647)) {
             $invalidProperties[] = "invalid value for 'skip', must be smaller than or equal to 2147483647.";
         }
 
-        if (($this->container['skip'] < 0)) {
+        if ($this->container['skip'] !== null && ($this->container['skip'] < 0)) {
             $invalidProperties[] = "invalid value for 'skip', must be bigger than or equal to 0.";
         }
 
         if ($this->container['take'] === null) {
             $invalidProperties[] = "'take' can't be null";
         }
-        if (($this->container['take'] > 2147483647)) {
+        if ($this->container['take'] !== null && ($this->container['take'] > 2147483647)) {
             $invalidProperties[] = "invalid value for 'take', must be smaller than or equal to 2147483647.";
         }
 
-        if (($this->container['take'] < 0)) {
+        if ($this->container['take'] !== null && ($this->container['take'] < 0)) {
             $invalidProperties[] = "invalid value for 'take', must be bigger than or equal to 0.";
         }
 

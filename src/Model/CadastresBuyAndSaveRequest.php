@@ -314,11 +314,11 @@ class CadastresBuyAndSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
         if ($this->container['country_iso2'] === null) {
             $invalidProperties[] = "'country_iso2' can't be null";
         }
-        if ((mb_strlen($this->container['country_iso2']) > 2)) {
+        if ($this->container['country_iso2'] !== null && (mb_strlen($this->container['country_iso2']) > 2)) {
             $invalidProperties[] = "invalid value for 'country_iso2', the character length must be smaller than or equal to 2.";
         }
 
-        if ((mb_strlen($this->container['country_iso2']) < 2)) {
+        if ($this->container['country_iso2'] !== null && (mb_strlen($this->container['country_iso2']) < 2)) {
             $invalidProperties[] = "invalid value for 'country_iso2', the character length must be bigger than or equal to 2.";
         }
 

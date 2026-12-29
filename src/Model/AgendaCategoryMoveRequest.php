@@ -260,14 +260,14 @@ class AgendaCategoryMoveRequest implements ModelInterface, ArrayAccess, \JsonSer
         if ($this->container['old_category_id'] === null) {
             $invalidProperties[] = "'old_category_id' can't be null";
         }
-        if ((mb_strlen($this->container['old_category_id']) < 1)) {
+        if ($this->container['old_category_id'] !== null && (mb_strlen($this->container['old_category_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'old_category_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['new_category_id'] === null) {
             $invalidProperties[] = "'new_category_id' can't be null";
         }
-        if ((mb_strlen($this->container['new_category_id']) < 1)) {
+        if ($this->container['new_category_id'] !== null && (mb_strlen($this->container['new_category_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'new_category_id', the character length must be bigger than or equal to 1.";
         }
 

@@ -337,7 +337,7 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
         if ($this->container['communication_log_id'] === null) {
             $invalidProperties[] = "'communication_log_id' can't be null";
         }
-        if ((mb_strlen($this->container['communication_log_id']) < 1)) {
+        if ($this->container['communication_log_id'] !== null && (mb_strlen($this->container['communication_log_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'communication_log_id', the character length must be bigger than or equal to 1.";
         }
 
@@ -347,21 +347,21 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
         if ($this->container['file_name'] === null) {
             $invalidProperties[] = "'file_name' can't be null";
         }
-        if ((mb_strlen($this->container['file_name']) < 1)) {
+        if ($this->container['file_name'] !== null && (mb_strlen($this->container['file_name']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_name', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['file_extension'] === null) {
             $invalidProperties[] = "'file_extension' can't be null";
         }
-        if ((mb_strlen($this->container['file_extension']) < 1)) {
+        if ($this->container['file_extension'] !== null && (mb_strlen($this->container['file_extension']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_extension', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
         }
-        if ((mb_strlen($this->container['id']) < 1)) {
+        if ($this->container['id'] !== null && (mb_strlen($this->container['id']) < 1)) {
             $invalidProperties[] = "invalid value for 'id', the character length must be bigger than or equal to 1.";
         }
 

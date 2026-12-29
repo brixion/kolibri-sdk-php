@@ -309,14 +309,14 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
         if ($this->container['branding_settings_id'] === null) {
             $invalidProperties[] = "'branding_settings_id' can't be null";
         }
-        if ((mb_strlen($this->container['branding_settings_id']) < 1)) {
+        if ($this->container['branding_settings_id'] !== null && (mb_strlen($this->container['branding_settings_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'branding_settings_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['office_id'] === null) {
             $invalidProperties[] = "'office_id' can't be null";
         }
-        if ((mb_strlen($this->container['office_id']) < 1)) {
+        if ($this->container['office_id'] !== null && (mb_strlen($this->container['office_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'office_id', the character length must be bigger than or equal to 1.";
         }
 
@@ -335,7 +335,7 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
         }
-        if ((mb_strlen($this->container['id']) < 1)) {
+        if ($this->container['id'] !== null && (mb_strlen($this->container['id']) < 1)) {
             $invalidProperties[] = "invalid value for 'id', the character length must be bigger than or equal to 1.";
         }
 

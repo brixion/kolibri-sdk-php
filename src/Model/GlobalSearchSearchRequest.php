@@ -298,11 +298,11 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
         if ($this->container['take_per_type'] === null) {
             $invalidProperties[] = "'take_per_type' can't be null";
         }
-        if (($this->container['take_per_type'] > 2147483647)) {
+        if ($this->container['take_per_type'] !== null && ($this->container['take_per_type'] > 2147483647)) {
             $invalidProperties[] = "invalid value for 'take_per_type', must be smaller than or equal to 2147483647.";
         }
 
-        if (($this->container['take_per_type'] < 0)) {
+        if ($this->container['take_per_type'] !== null && ($this->container['take_per_type'] < 0)) {
             $invalidProperties[] = "invalid value for 'take_per_type', must be bigger than or equal to 0.";
         }
 

@@ -284,14 +284,14 @@ class ContactLinksSaveRequest implements ModelInterface, ArrayAccess, \JsonSeria
         if ($this->container['source_relation_id'] === null) {
             $invalidProperties[] = "'source_relation_id' can't be null";
         }
-        if ((mb_strlen($this->container['source_relation_id']) < 1)) {
+        if ($this->container['source_relation_id'] !== null && (mb_strlen($this->container['source_relation_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'source_relation_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['target_relation_id'] === null) {
             $invalidProperties[] = "'target_relation_id' can't be null";
         }
-        if ((mb_strlen($this->container['target_relation_id']) < 1)) {
+        if ($this->container['target_relation_id'] !== null && (mb_strlen($this->container['target_relation_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'target_relation_id', the character length must be bigger than or equal to 1.";
         }
 

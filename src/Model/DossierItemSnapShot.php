@@ -357,21 +357,21 @@ class DossierItemSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
         if ($this->container['file_data_id'] === null) {
             $invalidProperties[] = "'file_data_id' can't be null";
         }
-        if ((mb_strlen($this->container['file_data_id']) < 1)) {
+        if ($this->container['file_data_id'] !== null && (mb_strlen($this->container['file_data_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_data_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['file_extension'] === null) {
             $invalidProperties[] = "'file_extension' can't be null";
         }
-        if ((mb_strlen($this->container['file_extension']) < 1)) {
+        if ($this->container['file_extension'] !== null && (mb_strlen($this->container['file_extension']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_extension', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['file_name'] === null) {
             $invalidProperties[] = "'file_name' can't be null";
         }
-        if ((mb_strlen($this->container['file_name']) < 1)) {
+        if ($this->container['file_name'] !== null && (mb_strlen($this->container['file_name']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_name', the character length must be bigger than or equal to 1.";
         }
 
@@ -381,21 +381,21 @@ class DossierItemSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
         }
-        if ((mb_strlen($this->container['id']) < 1)) {
+        if ($this->container['id'] !== null && (mb_strlen($this->container['id']) < 1)) {
             $invalidProperties[] = "invalid value for 'id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['parent_id'] === null) {
             $invalidProperties[] = "'parent_id' can't be null";
         }
-        if ((mb_strlen($this->container['parent_id']) < 1)) {
+        if ($this->container['parent_id'] !== null && (mb_strlen($this->container['parent_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'parent_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['real_estate_agency_id'] === null) {
             $invalidProperties[] = "'real_estate_agency_id' can't be null";
         }
-        if ((mb_strlen($this->container['real_estate_agency_id']) < 1)) {
+        if ($this->container['real_estate_agency_id'] !== null && (mb_strlen($this->container['real_estate_agency_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'real_estate_agency_id', the character length must be bigger than or equal to 1.";
         }
 

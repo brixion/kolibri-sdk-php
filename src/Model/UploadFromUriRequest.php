@@ -274,7 +274,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         if ($this->container['uri'] === null) {
             $invalidProperties[] = "'uri' can't be null";
         }
-        if ((mb_strlen($this->container['uri']) < 1)) {
+        if ($this->container['uri'] !== null && (mb_strlen($this->container['uri']) < 1)) {
             $invalidProperties[] = "invalid value for 'uri', the character length must be bigger than or equal to 1.";
         }
 
