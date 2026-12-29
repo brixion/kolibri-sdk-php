@@ -67,6 +67,23 @@ final class ClientCredentials
         return new self($clientId, $clientSecret, true, $scope, apiTimeout: $apiTimeout);
     }
 
+    /**
+     * Keeps the client secret and access token out of var_dump() and print_r().
+     *
+     * @return array<string, mixed>
+     */
+    public function __debugInfo(): array
+    {
+        return [
+            'clientId' => $this->clientId,
+            'clientSecret' => '***',
+            'live' => $this->live,
+            'scope' => $this->scope,
+            'accessToken' => $this->accessToken === null ? null : '***',
+            'expiresAt' => $this->expiresAt,
+        ];
+    }
+
     public function isLive(): bool
     {
         return $this->live;
