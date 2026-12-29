@@ -7,7 +7,6 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri;
 
 use GuzzleHttp\Psr7\Utils;
@@ -25,6 +24,8 @@ class ObjectSerializer
      * Change the date format
      *
      * @param string $format   the new date format to use
+     *
+     * @return void
      */
     public static function setDateTimeFormat($format)
     {
@@ -38,7 +39,7 @@ class ObjectSerializer
      * @param string|null $type   the attribute type of the data
      * @param string|null $format the format of the attribute type of the data
      *
-     * @return scalar|object|array|null serialized form of $data
+     * @return scalar|object|array<mixed>|null serialized form of $data
      */
     public static function sanitizeForSerialization($data, $type = null, $format = null)
     {
@@ -80,13 +81,13 @@ class ObjectSerializer
                     }
                 }
             } else {
-                foreach($data as $property => $value) {
+                foreach ($data as $property => $value) {
                     $values[$property] = self::sanitizeForSerialization($value);
                 }
             }
-            return (object)$values;
+            return (object) $values;
         } else {
-            return (string)$data;
+            return (string) $data;
         }
     }
 
@@ -116,7 +117,9 @@ class ObjectSerializer
      */
     public static function sanitizeTimestamp($timestamp)
     {
-        if (!is_string($timestamp)) return $timestamp;
+        if (!is_string($timestamp)) {
+            return $timestamp;
+        }
 
         return preg_replace('/(:\d{2}.\d{6})\d*/', '$1', $timestamp);
     }
@@ -166,16 +169,16 @@ class ObjectSerializer
             case 'float':
                 return $value !== 0 && $value !== 0.0;
 
-            # For boolean values, '' is considered empty
+                # For boolean values, '' is considered empty
             case 'bool':
             case 'boolean':
                 return !in_array($value, [false, 0], true);
 
-            # For string values, '' is considered empty.
+                # For string values, '' is considered empty.
             case 'string':
                 return $value === '';
 
-            # For all the other types, any value at this point can be considered empty.
+                # For all the other types, any value at this point can be considered empty.
             default:
                 return true;
         }
@@ -192,7 +195,7 @@ class ObjectSerializer
      * @param bool   $explode     Parameter explode option
      * @param bool   $required    Whether query param is required or not
      *
-     * @return array
+     * @return array<mixed>
      */
     public static function toQueryValue(
         $value,
@@ -200,7 +203,7 @@ class ObjectSerializer
         string $openApiType = 'string',
         string $style = 'form',
         bool $explode = true,
-        bool $required = true
+        bool $required = true,
     ): array {
 
         # Check if we should omit this parameter from the query. This should only happen when:
@@ -216,17 +219,19 @@ class ObjectSerializer
         }
 
         # Handle DateTime objects in query
-        if($openApiType === "\\DateTime" && $value instanceof \DateTime) {
+        if ($openApiType === "\\DateTime" && $value instanceof \DateTime) {
             return ["{$paramName}" => $value->format(self::$dateTimeFormat)];
         }
 
         $query = [];
-        $value = (in_array($openApiType, ['object', 'array'], true)) ? (array)$value : $value;
+        $value = (in_array($openApiType, ['object', 'array'], true)) ? (array) $value : $value;
 
         // since \GuzzleHttp\Psr7\Query::build fails with nested arrays
         // need to flatten array first
         $flattenArray = function ($arr, $name, &$result = []) use (&$flattenArray, $style, $explode) {
-            if (!is_array($arr)) return $arr;
+            if (!is_array($arr)) {
+                return $arr;
+            }
 
             foreach ($arr as $k => $v) {
                 $prop = ($style === 'deepObject') ? $prop = "{$name}[{$k}]" : $k;
@@ -260,7 +265,7 @@ class ObjectSerializer
         }
 
         // handle style in serializeCollection
-        $query[$paramName] = ($explode) ? $value : self::serializeCollection((array)$value, $style);
+        $query[$paramName] = ($explode) ? $value : self::serializeCollection((array) $value, $style);
 
         return $query;
     }
@@ -324,7 +329,7 @@ class ObjectSerializer
      * If it's a datetime object, format it in ISO8601
      * If it's a boolean, convert it to "true" or "false".
      *
-     * @param float|int|bool|\DateTime $value the value of the parameter
+     * @param float|int|string|bool|\DateTime $value the value of the parameter
      *
      * @return string the header string
      */
@@ -342,7 +347,7 @@ class ObjectSerializer
     /**
      * Serialize an array to a string.
      *
-     * @param array  $collection                 collection to serialize to a string
+     * @param array<mixed>  $collection                 collection to serialize to a string
      * @param string $style                      the format use for serialization (csv,
      * ssv, tsv, pipes, multi)
      * @param bool   $allowCollectionFormatMulti allow collection format to be a multidimensional array
@@ -383,7 +388,7 @@ class ObjectSerializer
      * @param string   $class         class name is passed as a string
      * @param string[]|null $httpHeaders   HTTP headers
      *
-     * @return object|array|null a single or an array of $class instances
+     * @return object|array<mixed>|null a single or an array of $class instances
      */
     public static function deserialize($data, $class, $httpHeaders = null)
     {
@@ -492,7 +497,7 @@ class ObjectSerializer
             $data = is_string($data) ? json_decode($data) : $data;
 
             if (is_array($data)) {
-                $data = (object)$data;
+                $data = (object) $data;
             }
 
             // If a discriminator is defined and points to a valid subclass, use it.
@@ -540,7 +545,7 @@ class ObjectSerializer
     * The function is copied from https://github.com/guzzle/psr7/blob/a243f80a1ca7fe8ceed4deee17f12c1930efe662/src/Query.php#L59-L112
     * with a modification which is described in https://github.com/guzzle/psr7/pull/603
     *
-    * @param array     $params              Query string parameters.
+    * @param array<mixed>     $params              Query string parameters.
     * @param int|false $encoding            Set to false to not encode, PHP_QUERY_RFC3986
     *                                       to encode using RFC3986, or PHP_QUERY_RFC1738
     *                                       to encode using RFC1738.
@@ -564,8 +569,12 @@ class ObjectSerializer
         }
 
         $castBool = Configuration::BOOLEAN_FORMAT_INT == Configuration::getDefaultConfiguration()->getBooleanFormatForQueryString()
-            ? function ($v) { return (int) $v; }
-            : function ($v) { return $v ? 'true' : 'false'; };
+            ? function ($v) {
+                return (int) $v;
+            }
+        : function ($v) {
+            return $v ? 'true' : 'false';
+        };
 
         $qs = '';
         foreach ($params as $k => $v) {
@@ -574,7 +583,7 @@ class ObjectSerializer
                 $qs .= $k;
                 $v = is_bool($v) ? $castBool($v) : $v;
                 if ($v !== null) {
-                    $qs .= '='.$encoder((string) $v);
+                    $qs .= '=' . $encoder((string) $v);
                 }
                 $qs .= '&';
             } else {
@@ -582,7 +591,7 @@ class ObjectSerializer
                     $qs .= $k;
                     $vv = is_bool($vv) ? $castBool($vv) : $vv;
                     if ($vv !== null) {
-                        $qs .= '='.$encoder((string) $vv);
+                        $qs .= '=' . $encoder((string) $vv);
                     }
                     $qs .= '&';
                 }

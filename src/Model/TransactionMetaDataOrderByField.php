@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TransactionMetaDataOrderByField.
  *
- * 
+ *
  */
 class TransactionMetaDataOrderByField
 {
@@ -30,9 +30,7 @@ class TransactionMetaDataOrderByField
     public static function getAllowableEnumValues()
     {
         return [
-            self::_DEFAULT
+            self::_DEFAULT,
         ];
     }
 }
-
-

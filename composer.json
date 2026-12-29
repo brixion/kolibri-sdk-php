@@ -47,7 +47,7 @@
     },
     "scripts": {
         "test": "phpunit",
-        "analyse": "php -d memory_limit=512M vendor/bin/phpstan analyse --configuration=phpstan.neon",
+        "analyse": "php -d memory_limit=2G vendor/bin/phpstan analyse --configuration=phpstan.neon",
         "cs:check": "php-cs-fixer fix --dry-run --diff",
         "cs:fix": "php-cs-fixer fix"
     },

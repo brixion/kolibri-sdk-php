@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TypeCodeHouse.
  *
- * 
+ *
  */
 class TypeCodeHouse
 {
@@ -324,9 +324,7 @@ class TypeCodeHouse
             self::K_DOWNSTAIRS_HOUSE,
             self::K_CORRIDOR_FLAT,
             self::K_GALLERY_FLAT,
-            self::K_SERVICE_FLAT
+            self::K_SERVICE_FLAT,
         ];
     }
 }
-
-

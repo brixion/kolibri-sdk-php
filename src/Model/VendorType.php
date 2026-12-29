@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * VendorType.
  *
- * 
+ *
  */
 class VendorType
 {
@@ -39,9 +39,7 @@ class VendorType
             self::SELLER,
             self::VENDOR,
             self::PROVIDER,
-            self::CLIENT
+            self::CLIENT,
         ];
     }
 }
-
-

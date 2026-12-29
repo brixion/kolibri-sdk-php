@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UpdateAvailabilityWithdrawnSettings.
@@ -35,7 +34,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
       */
     protected static $attributeTypes = [
         'withdrawn_date_time' => '\DateTime',
-        'withdraw_reason' => '\Brixion\Kolibri\Model\WithdrawReason'
+        'withdraw_reason' => '\Brixion\Kolibri\Model\WithdrawReason',
     ];
 
     /**
@@ -47,7 +46,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
       */
     protected static $attributeFormats = [
         'withdrawn_date_time' => 'date-time',
-        'withdraw_reason' => null
+        'withdraw_reason' => null,
     ];
 
     /**
@@ -57,7 +56,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
       */
     protected static array $nullables = [
         'withdrawn_date_time' => false,
-        'withdraw_reason' => false
+        'withdraw_reason' => false,
     ];
 
     /**
@@ -147,7 +146,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
      */
     protected static $attributeMap = [
         'withdrawn_date_time' => 'withdrawnDateTime',
-        'withdraw_reason' => 'withdrawReason'
+        'withdraw_reason' => 'withdrawReason',
     ];
 
     /**
@@ -157,7 +156,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
      */
     protected static $setters = [
         'withdrawn_date_time' => 'setWithdrawnDateTime',
-        'withdraw_reason' => 'setWithdrawReason'
+        'withdraw_reason' => 'setWithdrawReason',
     ];
 
     /**
@@ -167,7 +166,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
      */
     protected static $getters = [
         'withdrawn_date_time' => 'getWithdrawnDateTime',
-        'withdraw_reason' => 'getWithdrawReason'
+        'withdraw_reason' => 'getWithdrawReason',
     ];
 
     /**
@@ -396,7 +395,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -408,7 +407,7 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -422,5 +421,3 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

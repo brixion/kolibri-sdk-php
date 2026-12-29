@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * ValuationOfImmovablePropertyAct.
@@ -35,7 +34,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
       */
     protected static $attributeTypes = [
         'date_of_issue' => '\DateTime',
-        'value' => 'float'
+        'value' => 'float',
     ];
 
     /**
@@ -47,7 +46,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
       */
     protected static $attributeFormats = [
         'date_of_issue' => 'date-time',
-        'value' => 'decimal'
+        'value' => 'decimal',
     ];
 
     /**
@@ -57,7 +56,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
       */
     protected static array $nullables = [
         'date_of_issue' => false,
-        'value' => false
+        'value' => false,
     ];
 
     /**
@@ -147,7 +146,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
      */
     protected static $attributeMap = [
         'date_of_issue' => 'dateOfIssue',
-        'value' => 'value'
+        'value' => 'value',
     ];
 
     /**
@@ -157,7 +156,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
      */
     protected static $setters = [
         'date_of_issue' => 'setDateOfIssue',
-        'value' => 'setValue'
+        'value' => 'setValue',
     ];
 
     /**
@@ -167,7 +166,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
      */
     protected static $getters = [
         'date_of_issue' => 'getDateOfIssue',
-        'value' => 'getValue'
+        'value' => 'getValue',
     ];
 
     /**
@@ -390,7 +389,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -402,7 +401,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -416,5 +415,3 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

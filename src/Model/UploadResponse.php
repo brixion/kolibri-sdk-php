@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UploadResponse.
@@ -48,7 +47,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'success' => 'bool',
         'thumb_url' => 'string',
         'url' => 'string',
-        'width' => 'int'
+        'width' => 'int',
     ];
 
     /**
@@ -73,7 +72,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'success' => null,
         'thumb_url' => null,
         'url' => null,
-        'width' => 'int32'
+        'width' => 'int32',
     ];
 
     /**
@@ -96,7 +95,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'success' => false,
         'thumb_url' => false,
         'url' => false,
-        'width' => false
+        'width' => false,
     ];
 
     /**
@@ -199,7 +198,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'success' => 'success',
         'thumb_url' => 'thumbUrl',
         'url' => 'url',
-        'width' => 'width'
+        'width' => 'width',
     ];
 
     /**
@@ -222,7 +221,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'success' => 'setSuccess',
         'thumb_url' => 'setThumbUrl',
         'url' => 'setUrl',
-        'width' => 'setWidth'
+        'width' => 'setWidth',
     ];
 
     /**
@@ -245,7 +244,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         'success' => 'getSuccess',
         'thumb_url' => 'getThumbUrl',
         'url' => 'getUrl',
-        'width' => 'getWidth'
+        'width' => 'getWidth',
     ];
 
     /**
@@ -853,7 +852,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -865,7 +864,7 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -879,5 +878,3 @@ class UploadResponse implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

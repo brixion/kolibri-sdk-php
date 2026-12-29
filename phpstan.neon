@@ -4,3 +4,32 @@ parameters:
         - src/
         - tests/
     treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+        # The API clients and models are generated from the OpenAPI document. These rules
+        # only flag redundant code and loose array types in that generated code. Everything
+        # else, such as calls to unknown methods, is still reported.
+        -
+            identifiers:
+                - argument.type
+                - booleanAnd.alwaysFalse
+                - closure.unusedUse
+                - function.alreadyNarrowedType
+                - identical.alwaysFalse
+                - identical.alwaysTrue
+                - if.alwaysFalse
+                - isset.variable
+                - missingType.iterableValue
+                - notIdentical.alwaysFalse
+                - notIdentical.alwaysTrue
+                - nullCoalesce.expr
+                - smaller.alwaysFalse
+            path: src/Api/*
+        -
+            identifiers:
+                - booleanAnd.alwaysFalse
+                - constructor.unusedParameter
+                - method.childParameterType
+                - method.unused
+                - missingType.iterableValue
+                - smaller.alwaysFalse
+            path: src/Model/*

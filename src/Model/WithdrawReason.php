@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * WithdrawReason.
  *
- * 
+ *
  */
 class WithdrawReason
 {
@@ -63,9 +63,7 @@ class WithdrawReason
             self::WITHDRAWN_FROM_AUCTION,
             self::SELLER_CONTINUES_TO_INHABIT,
             self::OBJECT_REGISTERED_TWICE,
-            self::ASSIGNMENT_TERMINATED_BY_REALTOR
+            self::ASSIGNMENT_TERMINATED_BY_REALTOR,
         ];
     }
 }
-
-

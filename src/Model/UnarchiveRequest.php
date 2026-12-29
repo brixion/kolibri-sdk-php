@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UnarchiveRequest.
@@ -34,7 +33,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
       * @var string[]
       */
     protected static $attributeTypes = [
-        'id' => 'string'
+        'id' => 'string',
     ];
 
     /**
@@ -45,7 +44,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
       * @psalm-var array<string, string|null>
       */
     protected static $attributeFormats = [
-        'id' => 'guid'
+        'id' => 'guid',
     ];
 
     /**
@@ -54,7 +53,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
       * @var boolean[]
       */
     protected static array $nullables = [
-        'id' => false
+        'id' => false,
     ];
 
     /**
@@ -143,7 +142,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      * @var string[]
      */
     protected static $attributeMap = [
-        'id' => 'id'
+        'id' => 'id',
     ];
 
     /**
@@ -152,7 +151,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      * @var string[]
      */
     protected static $setters = [
-        'id' => 'setId'
+        'id' => 'setId',
     ];
 
     /**
@@ -161,7 +160,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      * @var string[]
      */
     protected static $getters = [
-        'id' => 'getId'
+        'id' => 'getId',
     ];
 
     /**
@@ -368,7 +367,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -380,7 +379,7 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -394,5 +393,3 @@ class UnarchiveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

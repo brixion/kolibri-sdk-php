@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * WaitingTime.
  *
- * 
+ *
  */
 class WaitingTime
 {
@@ -42,9 +42,7 @@ class WaitingTime
             self::HALF_YEAR,
             self::IN_CONSULTATION,
             self::YEAR,
-            self::QUARTER
+            self::QUARTER,
         ];
     }
 }
-
-

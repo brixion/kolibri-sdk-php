@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UserData.
@@ -51,7 +50,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
         'object_house_number' => 'string',
         'object_city' => 'string',
         'day_parts' => '\Brixion\Kolibri\Model\DayPartDayType[]',
-        'is_collaboration_assignment' => 'bool'
+        'is_collaboration_assignment' => 'bool',
     ];
 
     /**
@@ -79,7 +78,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
         'object_house_number' => null,
         'object_city' => null,
         'day_parts' => null,
-        'is_collaboration_assignment' => null
+        'is_collaboration_assignment' => null,
     ];
 
     /**
@@ -105,7 +104,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
         'object_house_number' => false,
         'object_city' => false,
         'day_parts' => false,
-        'is_collaboration_assignment' => false
+        'is_collaboration_assignment' => false,
     ];
 
     /**
@@ -211,7 +210,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
         'object_house_number' => 'objectHouseNumber',
         'object_city' => 'objectCity',
         'day_parts' => 'dayParts',
-        'is_collaboration_assignment' => 'isCollaborationAssignment'
+        'is_collaboration_assignment' => 'isCollaborationAssignment',
     ];
 
     /**
@@ -237,7 +236,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
         'object_house_number' => 'setObjectHouseNumber',
         'object_city' => 'setObjectCity',
         'day_parts' => 'setDayParts',
-        'is_collaboration_assignment' => 'setIsCollaborationAssignment'
+        'is_collaboration_assignment' => 'setIsCollaborationAssignment',
     ];
 
     /**
@@ -263,7 +262,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
         'object_house_number' => 'getObjectHouseNumber',
         'object_city' => 'getObjectCity',
         'day_parts' => 'getDayParts',
-        'is_collaboration_assignment' => 'getIsCollaborationAssignment'
+        'is_collaboration_assignment' => 'getIsCollaborationAssignment',
     ];
 
     /**
@@ -934,7 +933,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -946,7 +945,7 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -960,5 +959,3 @@ class UserData implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

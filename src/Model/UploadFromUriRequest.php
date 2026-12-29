@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * UploadFromUriRequest.
@@ -37,7 +36,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'uri' => 'string',
         'is_private' => 'bool',
         'file_name' => 'string',
-        'file_extension' => 'string'
+        'file_extension' => 'string',
     ];
 
     /**
@@ -51,7 +50,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'uri' => 'uri',
         'is_private' => null,
         'file_name' => null,
-        'file_extension' => null
+        'file_extension' => null,
     ];
 
     /**
@@ -63,7 +62,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'uri' => false,
         'is_private' => false,
         'file_name' => false,
-        'file_extension' => false
+        'file_extension' => false,
     ];
 
     /**
@@ -155,7 +154,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'uri' => 'uri',
         'is_private' => 'isPrivate',
         'file_name' => 'fileName',
-        'file_extension' => 'fileExtension'
+        'file_extension' => 'fileExtension',
     ];
 
     /**
@@ -167,7 +166,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'uri' => 'setUri',
         'is_private' => 'setIsPrivate',
         'file_name' => 'setFileName',
-        'file_extension' => 'setFileExtension'
+        'file_extension' => 'setFileExtension',
     ];
 
     /**
@@ -179,7 +178,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         'uri' => 'getUri',
         'is_private' => 'getIsPrivate',
         'file_name' => 'getFileName',
-        'file_extension' => 'getFileExtension'
+        'file_extension' => 'getFileExtension',
     ];
 
     /**
@@ -473,7 +472,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -485,7 +484,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -499,5 +498,3 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

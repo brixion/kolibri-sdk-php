@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * TimeLogSnapShot.
@@ -42,7 +41,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         'linked_relations' => '\Brixion\Kolibri\Model\LinkedRelation[]',
         'linked_created_by' => '\Brixion\Kolibri\Model\LinkedEmployee',
         'linked_modified_by' => '\Brixion\Kolibri\Model\LinkedEmployee',
-        'id' => 'string'
+        'id' => 'string',
     ];
 
     /**
@@ -61,7 +60,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         'linked_relations' => null,
         'linked_created_by' => null,
         'linked_modified_by' => null,
-        'id' => 'guid'
+        'id' => 'guid',
     ];
 
     /**
@@ -78,7 +77,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         'linked_relations' => false,
         'linked_created_by' => false,
         'linked_modified_by' => false,
-        'id' => false
+        'id' => false,
     ];
 
     /**
@@ -175,7 +174,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         'linked_relations' => 'linkedRelations',
         'linked_created_by' => 'linkedCreatedBy',
         'linked_modified_by' => 'linkedModifiedBy',
-        'id' => 'id'
+        'id' => 'id',
     ];
 
     /**
@@ -192,7 +191,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         'linked_relations' => 'setLinkedRelations',
         'linked_created_by' => 'setLinkedCreatedBy',
         'linked_modified_by' => 'setLinkedModifiedBy',
-        'id' => 'setId'
+        'id' => 'setId',
     ];
 
     /**
@@ -209,7 +208,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         'linked_relations' => 'getLinkedRelations',
         'linked_created_by' => 'getLinkedCreatedBy',
         'linked_modified_by' => 'getLinkedModifiedBy',
-        'id' => 'getId'
+        'id' => 'getId',
     ];
 
     /**
@@ -646,7 +645,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -658,7 +657,7 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -672,5 +671,3 @@ class TimeLogSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-

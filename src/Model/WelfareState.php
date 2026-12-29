@@ -7,14 +7,14 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
-use \Brixion\Kolibri\ObjectSerializer;
+
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * WelfareState.
  *
- * 
+ *
  */
 class WelfareState
 {
@@ -45,9 +45,7 @@ class WelfareState
             self::B1,
             self::B2,
             self::C1,
-            self::C2
+            self::C2,
         ];
     }
 }
-
-

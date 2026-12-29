@@ -7,11 +7,10 @@ declare(strict_types=1);
  * API document version: 4.1.1245.0
  */
 
-
 namespace Brixion\Kolibri\Model;
 
-use \ArrayAccess;
-use \Brixion\Kolibri\ObjectSerializer;
+use ArrayAccess;
+use Brixion\Kolibri\ObjectSerializer;
 
 /**
  * YearOfConstruction.
@@ -37,7 +36,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
         'construction_year' => 'int',
         'description' => '\Brixion\Kolibri\Model\TranslatedText[]',
         'is_under_construction' => 'bool',
-        'period' => '\Brixion\Kolibri\Model\ConstructionPeriod'
+        'period' => '\Brixion\Kolibri\Model\ConstructionPeriod',
     ];
 
     /**
@@ -51,7 +50,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
         'construction_year' => 'int32',
         'description' => null,
         'is_under_construction' => null,
-        'period' => null
+        'period' => null,
     ];
 
     /**
@@ -63,7 +62,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
         'construction_year' => false,
         'description' => false,
         'is_under_construction' => false,
-        'period' => false
+        'period' => false,
     ];
 
     /**
@@ -155,7 +154,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
         'construction_year' => 'constructionYear',
         'description' => 'description',
         'is_under_construction' => 'isUnderConstruction',
-        'period' => 'period'
+        'period' => 'period',
     ];
 
     /**
@@ -167,7 +166,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
         'construction_year' => 'setConstructionYear',
         'description' => 'setDescription',
         'is_under_construction' => 'setIsUnderConstruction',
-        'period' => 'setPeriod'
+        'period' => 'setPeriod',
     ];
 
     /**
@@ -179,7 +178,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
         'construction_year' => 'getConstructionYear',
         'description' => 'getDescription',
         'is_under_construction' => 'getIsUnderConstruction',
-        'period' => 'getPeriod'
+        'period' => 'getPeriod',
     ];
 
     /**
@@ -458,7 +457,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
     #[\ReturnTypeWillChange]
     public function jsonSerialize()
     {
-       return ObjectSerializer::sanitizeForSerialization($this);
+        return ObjectSerializer::sanitizeForSerialization($this);
     }
 
     /**
@@ -470,7 +469,7 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
     {
         return json_encode(
             ObjectSerializer::sanitizeForSerialization($this),
-            JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT,
         );
     }
 
@@ -484,5 +483,3 @@ class YearOfConstruction implements ModelInterface, ArrayAccess, \JsonSerializab
         return json_encode(ObjectSerializer::sanitizeForSerialization($this));
     }
 }
-
-
