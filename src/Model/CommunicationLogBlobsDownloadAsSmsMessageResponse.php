@@ -287,9 +287,6 @@ class CommunicationLogBlobsDownloadAsSmsMessageResponse implements ModelInterfac
      */
     public function setSmsMessage($sms_message)
     {
-        if (is_null($sms_message)) {
-            throw new \InvalidArgumentException('non-nullable sms_message cannot be null');
-        }
         $this->container['sms_message'] = $sms_message;
 
         return $this;

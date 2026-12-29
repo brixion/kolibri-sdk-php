@@ -298,9 +298,6 @@ class AcceptanceDetails implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAcceptance($acceptance)
     {
-        if (is_null($acceptance)) {
-            throw new \InvalidArgumentException('non-nullable acceptance cannot be null');
-        }
         $this->container['acceptance'] = $acceptance;
 
         return $this;
@@ -325,9 +322,6 @@ class AcceptanceDetails implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDate($date)
     {
-        if (is_null($date)) {
-            throw new \InvalidArgumentException('non-nullable date cannot be null');
-        }
         $this->container['date'] = $date;
 
         return $this;
@@ -352,9 +346,6 @@ class AcceptanceDetails implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;

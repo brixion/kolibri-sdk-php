@@ -308,9 +308,6 @@ class IdentificationCard implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setNumber($number)
     {
-        if (is_null($number)) {
-            throw new \InvalidArgumentException('non-nullable number cannot be null');
-        }
         $this->container['number'] = $number;
 
         return $this;
@@ -335,9 +332,6 @@ class IdentificationCard implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -362,9 +356,6 @@ class IdentificationCard implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setValidUntilDate($valid_until_date)
     {
-        if (is_null($valid_until_date)) {
-            throw new \InvalidArgumentException('non-nullable valid_until_date cannot be null');
-        }
         $this->container['valid_until_date'] = $valid_until_date;
 
         return $this;
@@ -389,9 +380,6 @@ class IdentificationCard implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIssuedCountryIso2($issued_country_iso2)
     {
-        if (is_null($issued_country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable issued_country_iso2 cannot be null');
-        }
         $this->container['issued_country_iso2'] = $issued_country_iso2;
 
         return $this;

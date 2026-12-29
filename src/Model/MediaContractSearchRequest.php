@@ -400,9 +400,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setMediaContractId($media_contract_id)
     {
-        if (is_null($media_contract_id)) {
-            throw new \InvalidArgumentException('non-nullable media_contract_id cannot be null');
-        }
         $this->container['media_contract_id'] = $media_contract_id;
 
         return $this;
@@ -427,9 +424,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -454,9 +448,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -481,9 +472,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setIsFavorite($is_favorite)
     {
-        if (is_null($is_favorite)) {
-            throw new \InvalidArgumentException('non-nullable is_favorite cannot be null');
-        }
         $this->container['is_favorite'] = $is_favorite;
 
         return $this;
@@ -508,9 +496,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setCategories($categories)
     {
-        if (is_null($categories)) {
-            throw new \InvalidArgumentException('non-nullable categories cannot be null');
-        }
         $this->container['categories'] = $categories;
 
         return $this;
@@ -535,9 +520,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setStatuses($statuses)
     {
-        if (is_null($statuses)) {
-            throw new \InvalidArgumentException('non-nullable statuses cannot be null');
-        }
         $this->container['statuses'] = $statuses;
 
         return $this;
@@ -562,9 +544,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setMediaPartnerId($media_partner_id)
     {
-        if (is_null($media_partner_id)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_id cannot be null');
-        }
         $this->container['media_partner_id'] = $media_partner_id;
 
         return $this;
@@ -589,9 +568,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -616,9 +592,6 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -643,14 +616,10 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling MediaContractSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling MediaContractSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -678,14 +647,10 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling MediaContractSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling MediaContractSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -713,13 +678,10 @@ class MediaContractSearchRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling MediaContractSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling MediaContractSearchRequest., must be bigger than or equal to 0.');
         }
 

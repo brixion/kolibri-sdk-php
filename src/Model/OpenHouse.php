@@ -312,9 +312,6 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOpenHouseDate($open_house_date)
     {
-        if (is_null($open_house_date)) {
-            throw new \InvalidArgumentException('non-nullable open_house_date cannot be null');
-        }
         $this->container['open_house_date'] = $open_house_date;
 
         return $this;
@@ -339,9 +336,6 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOpenHouseEndTime($open_house_end_time)
     {
-        if (is_null($open_house_end_time)) {
-            throw new \InvalidArgumentException('non-nullable open_house_end_time cannot be null');
-        }
         $this->container['open_house_end_time'] = $open_house_end_time;
 
         return $this;
@@ -366,9 +360,6 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOpenHouseStartTime($open_house_start_time)
     {
-        if (is_null($open_house_start_time)) {
-            throw new \InvalidArgumentException('non-nullable open_house_start_time cannot be null');
-        }
         $this->container['open_house_start_time'] = $open_house_start_time;
 
         return $this;
@@ -393,9 +384,6 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOpenHouseText($open_house_text)
     {
-        if (is_null($open_house_text)) {
-            throw new \InvalidArgumentException('non-nullable open_house_text cannot be null');
-        }
         $this->container['open_house_text'] = $open_house_text;
 
         return $this;
@@ -420,9 +408,6 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOption($option)
     {
-        if (is_null($option)) {
-            throw new \InvalidArgumentException('non-nullable option cannot be null');
-        }
         $this->container['option'] = $option;
 
         return $this;

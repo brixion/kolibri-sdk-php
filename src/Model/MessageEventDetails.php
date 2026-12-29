@@ -287,9 +287,6 @@ class MessageEventDetails implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;

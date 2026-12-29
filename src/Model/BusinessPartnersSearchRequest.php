@@ -365,9 +365,6 @@ class BusinessPartnersSearchRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -392,9 +389,6 @@ class BusinessPartnersSearchRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -419,9 +413,6 @@ class BusinessPartnersSearchRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -446,9 +437,6 @@ class BusinessPartnersSearchRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -473,14 +461,10 @@ class BusinessPartnersSearchRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling BusinessPartnersSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling BusinessPartnersSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -508,14 +492,10 @@ class BusinessPartnersSearchRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling BusinessPartnersSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling BusinessPartnersSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -543,13 +523,10 @@ class BusinessPartnersSearchRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling BusinessPartnersSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling BusinessPartnersSearchRequest., must be bigger than or equal to 0.');
         }
 

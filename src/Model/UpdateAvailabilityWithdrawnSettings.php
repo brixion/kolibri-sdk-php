@@ -297,9 +297,6 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
      */
     public function setWithdrawnDateTime($withdrawn_date_time)
     {
-        if (is_null($withdrawn_date_time)) {
-            throw new \InvalidArgumentException('non-nullable withdrawn_date_time cannot be null');
-        }
         $this->container['withdrawn_date_time'] = $withdrawn_date_time;
 
         return $this;
@@ -324,9 +321,6 @@ class UpdateAvailabilityWithdrawnSettings implements ModelInterface, ArrayAccess
      */
     public function setWithdrawReason($withdraw_reason)
     {
-        if (is_null($withdraw_reason)) {
-            throw new \InvalidArgumentException('non-nullable withdraw_reason cannot be null');
-        }
         $this->container['withdraw_reason'] = $withdraw_reason;
 
         return $this;

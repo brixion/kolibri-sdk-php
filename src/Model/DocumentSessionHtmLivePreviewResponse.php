@@ -291,9 +291,6 @@ class DocumentSessionHtmLivePreviewResponse implements ModelInterface, ArrayAcce
      */
     public function setHtmlRender($html_render)
     {
-        if (is_null($html_render)) {
-            throw new \InvalidArgumentException('non-nullable html_render cannot be null');
-        }
         $this->container['html_render'] = $html_render;
 
         return $this;
@@ -318,9 +315,6 @@ class DocumentSessionHtmLivePreviewResponse implements ModelInterface, ArrayAcce
      */
     public function setVisibleFormElements($visible_form_elements)
     {
-        if (is_null($visible_form_elements)) {
-            throw new \InvalidArgumentException('non-nullable visible_form_elements cannot be null');
-        }
         $this->container['visible_form_elements'] = $visible_form_elements;
 
         return $this;

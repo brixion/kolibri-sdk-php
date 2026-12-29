@@ -305,9 +305,6 @@ class CountryOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryCallingCodes($country_calling_codes)
     {
-        if (is_null($country_calling_codes)) {
-            throw new \InvalidArgumentException('non-nullable country_calling_codes cannot be null');
-        }
         $this->container['country_calling_codes'] = $country_calling_codes;
 
         return $this;
@@ -332,9 +329,6 @@ class CountryOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -359,9 +353,6 @@ class CountryOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIso2CodeValue($iso2_code_value)
     {
-        if (is_null($iso2_code_value)) {
-            throw new \InvalidArgumentException('non-nullable iso2_code_value cannot be null');
-        }
         $this->container['iso2_code_value'] = $iso2_code_value;
 
         return $this;
@@ -386,9 +377,6 @@ class CountryOption implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

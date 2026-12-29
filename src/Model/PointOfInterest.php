@@ -298,9 +298,6 @@ class PointOfInterest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDistanceFrom($distance_from)
     {
-        if (is_null($distance_from)) {
-            throw new \InvalidArgumentException('non-nullable distance_from cannot be null');
-        }
         $this->container['distance_from'] = $distance_from;
 
         return $this;
@@ -325,9 +322,6 @@ class PointOfInterest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDistanceTo($distance_to)
     {
-        if (is_null($distance_to)) {
-            throw new \InvalidArgumentException('non-nullable distance_to cannot be null');
-        }
         $this->container['distance_to'] = $distance_to;
 
         return $this;
@@ -352,9 +346,6 @@ class PointOfInterest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;

@@ -297,9 +297,6 @@ class AddToBackOfficeRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setEmployeeId($employee_id)
     {
-        if (is_null($employee_id)) {
-            throw new \InvalidArgumentException('non-nullable employee_id cannot be null');
-        }
         $this->container['employee_id'] = $employee_id;
 
         return $this;
@@ -324,9 +321,6 @@ class AddToBackOfficeRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setBackOfficeRealEstateAgencyId($back_office_real_estate_agency_id)
     {
-        if (is_null($back_office_real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable back_office_real_estate_agency_id cannot be null');
-        }
         $this->container['back_office_real_estate_agency_id'] = $back_office_real_estate_agency_id;
 
         return $this;

@@ -450,9 +450,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setCategoryIds($category_ids)
     {
-        if (is_null($category_ids)) {
-            throw new \InvalidArgumentException('non-nullable category_ids cannot be null');
-        }
         $this->container['category_ids'] = $category_ids;
 
         return $this;
@@ -477,9 +474,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setCategoryTypes($category_types)
     {
-        if (is_null($category_types)) {
-            throw new \InvalidArgumentException('non-nullable category_types cannot be null');
-        }
         $this->container['category_types'] = $category_types;
 
         return $this;
@@ -504,9 +498,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setEmployeeIds($employee_ids)
     {
-        if (is_null($employee_ids)) {
-            throw new \InvalidArgumentException('non-nullable employee_ids cannot be null');
-        }
         $this->container['employee_ids'] = $employee_ids;
 
         return $this;
@@ -531,9 +522,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -558,9 +546,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setPeriodDateTimeMax($period_date_time_max)
     {
-        if (is_null($period_date_time_max)) {
-            throw new \InvalidArgumentException('non-nullable period_date_time_max cannot be null');
-        }
         $this->container['period_date_time_max'] = $period_date_time_max;
 
         return $this;
@@ -585,9 +570,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setPeriodDateTimeMin($period_date_time_min)
     {
-        if (is_null($period_date_time_min)) {
-            throw new \InvalidArgumentException('non-nullable period_date_time_min cannot be null');
-        }
         $this->container['period_date_time_min'] = $period_date_time_min;
 
         return $this;
@@ -612,9 +594,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -639,13 +618,10 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling AgendaItemsSearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling AgendaItemsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -673,9 +649,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIsCanceled($is_canceled)
     {
-        if (is_null($is_canceled)) {
-            throw new \InvalidArgumentException('non-nullable is_canceled cannot be null');
-        }
         $this->container['is_canceled'] = $is_canceled;
 
         return $this;
@@ -700,9 +673,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIsConfirmed($is_confirmed)
     {
-        if (is_null($is_confirmed)) {
-            throw new \InvalidArgumentException('non-nullable is_confirmed cannot be null');
-        }
         $this->container['is_confirmed'] = $is_confirmed;
 
         return $this;
@@ -727,9 +697,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setReturnOccurencesOfRecurringAgendaItems($return_occurences_of_recurring_agenda_items)
     {
-        if (is_null($return_occurences_of_recurring_agenda_items)) {
-            throw new \InvalidArgumentException('non-nullable return_occurences_of_recurring_agenda_items cannot be null');
-        }
         $this->container['return_occurences_of_recurring_agenda_items'] = $return_occurences_of_recurring_agenda_items;
 
         return $this;
@@ -754,9 +721,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAgendaItemId($agenda_item_id)
     {
-        if (is_null($agenda_item_id)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item_id cannot be null');
-        }
         $this->container['agenda_item_id'] = $agenda_item_id;
 
         return $this;
@@ -781,9 +745,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAgendaItemIds($agenda_item_ids)
     {
-        if (is_null($agenda_item_ids)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item_ids cannot be null');
-        }
         $this->container['agenda_item_ids'] = $agenda_item_ids;
 
         return $this;
@@ -808,9 +769,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -835,9 +793,6 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -862,14 +817,10 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling AgendaItemsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling AgendaItemsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -897,14 +848,10 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling AgendaItemsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling AgendaItemsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -932,13 +879,10 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling AgendaItemsSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling AgendaItemsSearchRequest., must be bigger than or equal to 0.');
         }
 

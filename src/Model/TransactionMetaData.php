@@ -478,9 +478,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setMovingReasons($moving_reasons)
     {
-        if (is_null($moving_reasons)) {
-            throw new \InvalidArgumentException('non-nullable moving_reasons cannot be null');
-        }
         $this->container['moving_reasons'] = $moving_reasons;
 
         return $this;
@@ -505,9 +502,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -532,9 +526,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsResident($is_resident)
     {
-        if (is_null($is_resident)) {
-            throw new \InvalidArgumentException('non-nullable is_resident cannot be null');
-        }
         $this->container['is_resident'] = $is_resident;
 
         return $this;
@@ -559,9 +550,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setNumberOfHouseholdMembers($number_of_household_members)
     {
-        if (is_null($number_of_household_members)) {
-            throw new \InvalidArgumentException('non-nullable number_of_household_members cannot be null');
-        }
         $this->container['number_of_household_members'] = $number_of_household_members;
 
         return $this;
@@ -586,9 +574,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setBuyerType($buyer_type)
     {
-        if (is_null($buyer_type)) {
-            throw new \InvalidArgumentException('non-nullable buyer_type cannot be null');
-        }
         $this->container['buyer_type'] = $buyer_type;
 
         return $this;
@@ -613,9 +598,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setHouseholdComposition($household_composition)
     {
-        if (is_null($household_composition)) {
-            throw new \InvalidArgumentException('non-nullable household_composition cannot be null');
-        }
         $this->container['household_composition'] = $household_composition;
 
         return $this;
@@ -640,9 +622,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setAgeMainMoneyMaker($age_main_money_maker)
     {
-        if (is_null($age_main_money_maker)) {
-            throw new \InvalidArgumentException('non-nullable age_main_money_maker cannot be null');
-        }
         $this->container['age_main_money_maker'] = $age_main_money_maker;
 
         return $this;
@@ -667,9 +646,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setAgeOldestChild($age_oldest_child)
     {
-        if (is_null($age_oldest_child)) {
-            throw new \InvalidArgumentException('non-nullable age_oldest_child cannot be null');
-        }
         $this->container['age_oldest_child'] = $age_oldest_child;
 
         return $this;
@@ -694,9 +670,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setFamilyIncome($family_income)
     {
-        if (is_null($family_income)) {
-            throw new \InvalidArgumentException('non-nullable family_income cannot be null');
-        }
         $this->container['family_income'] = $family_income;
 
         return $this;
@@ -721,9 +694,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setAlvContinuation($alv_continuation)
     {
-        if (is_null($alv_continuation)) {
-            throw new \InvalidArgumentException('non-nullable alv_continuation cannot be null');
-        }
         $this->container['alv_continuation'] = $alv_continuation;
 
         return $this;
@@ -748,9 +718,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setAlvAgriculturalFunction($alv_agricultural_function)
     {
-        if (is_null($alv_agricultural_function)) {
-            throw new \InvalidArgumentException('non-nullable alv_agricultural_function cannot be null');
-        }
         $this->container['alv_agricultural_function'] = $alv_agricultural_function;
 
         return $this;
@@ -775,9 +742,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setAlvNonAgriculturalFunction($alv_non_agricultural_function)
     {
-        if (is_null($alv_non_agricultural_function)) {
-            throw new \InvalidArgumentException('non-nullable alv_non_agricultural_function cannot be null');
-        }
         $this->container['alv_non_agricultural_function'] = $alv_non_agricultural_function;
 
         return $this;
@@ -802,10 +766,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setOtherAlvFunctionDescription($other_alv_function_description)
     {
-        if (is_null($other_alv_function_description)) {
-            throw new \InvalidArgumentException('non-nullable other_alv_function_description cannot be null');
-        }
-        if ((mb_strlen($other_alv_function_description) > 200)) {
+        if ($other_alv_function_description !== null && (mb_strlen($other_alv_function_description) > 200)) {
             throw new \InvalidArgumentException('invalid length for $other_alv_function_description when calling TransactionMetaData., must be smaller than or equal to 200.');
         }
 
@@ -833,9 +794,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLeftBehindObject($left_behind_object)
     {
-        if (is_null($left_behind_object)) {
-            throw new \InvalidArgumentException('non-nullable left_behind_object cannot be null');
-        }
         $this->container['left_behind_object'] = $left_behind_object;
 
         return $this;
@@ -860,9 +818,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -887,9 +842,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -914,9 +866,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -941,9 +890,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -968,9 +914,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -995,9 +938,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1022,9 +962,6 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1049,11 +986,7 @@ class TransactionMetaData implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling TransactionMetaData., must be bigger than or equal to 1.');
         }
 

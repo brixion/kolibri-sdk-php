@@ -287,9 +287,6 @@ class TimeLogsSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setTimeLog($time_log)
     {
-        if (is_null($time_log)) {
-            throw new \InvalidArgumentException('non-nullable time_log cannot be null');
-        }
         $this->container['time_log'] = $time_log;
 
         return $this;

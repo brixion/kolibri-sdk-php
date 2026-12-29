@@ -284,9 +284,6 @@ class DocumentTemplateGroupSingleItemResponse implements ModelInterface, ArrayAc
      */
     public function setDocumentTemplateGroup($document_template_group)
     {
-        if (is_null($document_template_group)) {
-            throw new \InvalidArgumentException('non-nullable document_template_group cannot be null');
-        }
         $this->container['document_template_group'] = $document_template_group;
 
         return $this;

@@ -543,9 +543,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBtwPercentage($btw_percentage)
     {
-        if (is_null($btw_percentage)) {
-            throw new \InvalidArgumentException('non-nullable btw_percentage cannot be null');
-        }
         $this->container['btw_percentage'] = $btw_percentage;
 
         return $this;
@@ -570,9 +567,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBuyPricePerParkingLot($buy_price_per_parking_lot)
     {
-        if (is_null($buy_price_per_parking_lot)) {
-            throw new \InvalidArgumentException('non-nullable buy_price_per_parking_lot cannot be null');
-        }
         $this->container['buy_price_per_parking_lot'] = $buy_price_per_parking_lot;
 
         return $this;
@@ -597,9 +591,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionContactGross($commission_contact_gross)
     {
-        if (is_null($commission_contact_gross)) {
-            throw new \InvalidArgumentException('non-nullable commission_contact_gross cannot be null');
-        }
         $this->container['commission_contact_gross'] = $commission_contact_gross;
 
         return $this;
@@ -624,9 +615,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionContactNote($commission_contact_note)
     {
-        if (is_null($commission_contact_note)) {
-            throw new \InvalidArgumentException('non-nullable commission_contact_note cannot be null');
-        }
         $this->container['commission_contact_note'] = $commission_contact_note;
 
         return $this;
@@ -651,9 +639,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionContactPercent($commission_contact_percent)
     {
-        if (is_null($commission_contact_percent)) {
-            throw new \InvalidArgumentException('non-nullable commission_contact_percent cannot be null');
-        }
         $this->container['commission_contact_percent'] = $commission_contact_percent;
 
         return $this;
@@ -678,9 +663,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionContactType($commission_contact_type)
     {
-        if (is_null($commission_contact_type)) {
-            throw new \InvalidArgumentException('non-nullable commission_contact_type cannot be null');
-        }
         $this->container['commission_contact_type'] = $commission_contact_type;
 
         return $this;
@@ -705,9 +687,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionCustomerGross($commission_customer_gross)
     {
-        if (is_null($commission_customer_gross)) {
-            throw new \InvalidArgumentException('non-nullable commission_customer_gross cannot be null');
-        }
         $this->container['commission_customer_gross'] = $commission_customer_gross;
 
         return $this;
@@ -732,9 +711,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionCustomerNote($commission_customer_note)
     {
-        if (is_null($commission_customer_note)) {
-            throw new \InvalidArgumentException('non-nullable commission_customer_note cannot be null');
-        }
         $this->container['commission_customer_note'] = $commission_customer_note;
 
         return $this;
@@ -759,9 +735,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionCustomerPercent($commission_customer_percent)
     {
-        if (is_null($commission_customer_percent)) {
-            throw new \InvalidArgumentException('non-nullable commission_customer_percent cannot be null');
-        }
         $this->container['commission_customer_percent'] = $commission_customer_percent;
 
         return $this;
@@ -786,9 +759,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionOwnerGross($commission_owner_gross)
     {
-        if (is_null($commission_owner_gross)) {
-            throw new \InvalidArgumentException('non-nullable commission_owner_gross cannot be null');
-        }
         $this->container['commission_owner_gross'] = $commission_owner_gross;
 
         return $this;
@@ -813,9 +783,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionOwnerNote($commission_owner_note)
     {
-        if (is_null($commission_owner_note)) {
-            throw new \InvalidArgumentException('non-nullable commission_owner_note cannot be null');
-        }
         $this->container['commission_owner_note'] = $commission_owner_note;
 
         return $this;
@@ -840,9 +807,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionOwnerPercent($commission_owner_percent)
     {
-        if (is_null($commission_owner_percent)) {
-            throw new \InvalidArgumentException('non-nullable commission_owner_percent cannot be null');
-        }
         $this->container['commission_owner_percent'] = $commission_owner_percent;
 
         return $this;
@@ -867,9 +831,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionPaidBy($commission_paid_by)
     {
-        if (is_null($commission_paid_by)) {
-            throw new \InvalidArgumentException('non-nullable commission_paid_by cannot be null');
-        }
         $this->container['commission_paid_by'] = $commission_paid_by;
 
         return $this;
@@ -894,9 +855,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionType($commission_type)
     {
-        if (is_null($commission_type)) {
-            throw new \InvalidArgumentException('non-nullable commission_type cannot be null');
-        }
         $this->container['commission_type'] = $commission_type;
 
         return $this;
@@ -921,9 +879,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCustomerBudget($customer_budget)
     {
-        if (is_null($customer_budget)) {
-            throw new \InvalidArgumentException('non-nullable customer_budget cannot be null');
-        }
         $this->container['customer_budget'] = $customer_budget;
 
         return $this;
@@ -948,9 +903,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExcludingCapitalizedInterest($excluding_capitalized_interest)
     {
-        if (is_null($excluding_capitalized_interest)) {
-            throw new \InvalidArgumentException('non-nullable excluding_capitalized_interest cannot be null');
-        }
         $this->container['excluding_capitalized_interest'] = $excluding_capitalized_interest;
 
         return $this;
@@ -975,9 +927,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFurnishing($furnishing)
     {
-        if (is_null($furnishing)) {
-            throw new \InvalidArgumentException('non-nullable furnishing cannot be null');
-        }
         $this->container['furnishing'] = $furnishing;
 
         return $this;
@@ -1002,9 +951,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasRetailersContribution($has_retailers_contribution)
     {
-        if (is_null($has_retailers_contribution)) {
-            throw new \InvalidArgumentException('non-nullable has_retailers_contribution cannot be null');
-        }
         $this->container['has_retailers_contribution'] = $has_retailers_contribution;
 
         return $this;
@@ -1029,9 +975,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationElectra($indication_electra)
     {
-        if (is_null($indication_electra)) {
-            throw new \InvalidArgumentException('non-nullable indication_electra cannot be null');
-        }
         $this->container['indication_electra'] = $indication_electra;
 
         return $this;
@@ -1056,9 +999,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationGas($indication_gas)
     {
-        if (is_null($indication_gas)) {
-            throw new \InvalidArgumentException('non-nullable indication_gas cannot be null');
-        }
         $this->container['indication_gas'] = $indication_gas;
 
         return $this;
@@ -1083,9 +1023,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationHeatingCosts($indication_heating_costs)
     {
-        if (is_null($indication_heating_costs)) {
-            throw new \InvalidArgumentException('non-nullable indication_heating_costs cannot be null');
-        }
         $this->container['indication_heating_costs'] = $indication_heating_costs;
 
         return $this;
@@ -1110,9 +1047,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationIncentives($indication_incentives)
     {
-        if (is_null($indication_incentives)) {
-            throw new \InvalidArgumentException('non-nullable indication_incentives cannot be null');
-        }
         $this->container['indication_incentives'] = $indication_incentives;
 
         return $this;
@@ -1137,9 +1071,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationInternet($indication_internet)
     {
-        if (is_null($indication_internet)) {
-            throw new \InvalidArgumentException('non-nullable indication_internet cannot be null');
-        }
         $this->container['indication_internet'] = $indication_internet;
 
         return $this;
@@ -1164,9 +1095,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationTelevision($indication_television)
     {
-        if (is_null($indication_television)) {
-            throw new \InvalidArgumentException('non-nullable indication_television cannot be null');
-        }
         $this->container['indication_television'] = $indication_television;
 
         return $this;
@@ -1191,9 +1119,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndicationWater($indication_water)
     {
-        if (is_null($indication_water)) {
-            throw new \InvalidArgumentException('non-nullable indication_water cannot be null');
-        }
         $this->container['indication_water'] = $indication_water;
 
         return $this;
@@ -1218,9 +1143,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInternalBudget($internal_budget)
     {
-        if (is_null($internal_budget)) {
-            throw new \InvalidArgumentException('non-nullable internal_budget cannot be null');
-        }
         $this->container['internal_budget'] = $internal_budget;
 
         return $this;
@@ -1245,9 +1167,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriceCode($price_code)
     {
-        if (is_null($price_code)) {
-            throw new \InvalidArgumentException('non-nullable price_code cannot be null');
-        }
         $this->container['price_code'] = $price_code;
 
         return $this;
@@ -1272,9 +1191,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriceHistory($price_history)
     {
-        if (is_null($price_history)) {
-            throw new \InvalidArgumentException('non-nullable price_history cannot be null');
-        }
         $this->container['price_history'] = $price_history;
 
         return $this;
@@ -1299,9 +1215,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionScales($commission_scales)
     {
-        if (is_null($commission_scales)) {
-            throw new \InvalidArgumentException('non-nullable commission_scales cannot be null');
-        }
         $this->container['commission_scales'] = $commission_scales;
 
         return $this;
@@ -1326,9 +1239,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRendPricePerParkingLot($rend_price_per_parking_lot)
     {
-        if (is_null($rend_price_per_parking_lot)) {
-            throw new \InvalidArgumentException('non-nullable rend_price_per_parking_lot cannot be null');
-        }
         $this->container['rend_price_per_parking_lot'] = $rend_price_per_parking_lot;
 
         return $this;
@@ -1353,9 +1263,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRentConditionParkingPlace($rent_condition_parking_place)
     {
-        if (is_null($rent_condition_parking_place)) {
-            throw new \InvalidArgumentException('non-nullable rent_condition_parking_place cannot be null');
-        }
         $this->container['rent_condition_parking_place'] = $rent_condition_parking_place;
 
         return $this;
@@ -1380,9 +1287,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRetailersContribution($retailers_contribution)
     {
-        if (is_null($retailers_contribution)) {
-            throw new \InvalidArgumentException('non-nullable retailers_contribution cannot be null');
-        }
         $this->container['retailers_contribution'] = $retailers_contribution;
 
         return $this;
@@ -1407,9 +1311,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSaleConditionParkingPlace($sale_condition_parking_place)
     {
-        if (is_null($sale_condition_parking_place)) {
-            throw new \InvalidArgumentException('non-nullable sale_condition_parking_place cannot be null');
-        }
         $this->container['sale_condition_parking_place'] = $sale_condition_parking_place;
 
         return $this;
@@ -1434,9 +1335,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setServiceCosts($service_costs)
     {
-        if (is_null($service_costs)) {
-            throw new \InvalidArgumentException('non-nullable service_costs cannot be null');
-        }
         $this->container['service_costs'] = $service_costs;
 
         return $this;
@@ -1461,9 +1359,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSewerageCharges($sewerage_charges)
     {
-        if (is_null($sewerage_charges)) {
-            throw new \InvalidArgumentException('non-nullable sewerage_charges cannot be null');
-        }
         $this->container['sewerage_charges'] = $sewerage_charges;
 
         return $this;
@@ -1488,9 +1383,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setValuationOfImmovablePropertyAct($valuation_of_immovable_property_act)
     {
-        if (is_null($valuation_of_immovable_property_act)) {
-            throw new \InvalidArgumentException('non-nullable valuation_of_immovable_property_act cannot be null');
-        }
         $this->container['valuation_of_immovable_property_act'] = $valuation_of_immovable_property_act;
 
         return $this;
@@ -1515,9 +1407,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVatCondition($vat_condition)
     {
-        if (is_null($vat_condition)) {
-            throw new \InvalidArgumentException('non-nullable vat_condition cannot be null');
-        }
         $this->container['vat_condition'] = $vat_condition;
 
         return $this;
@@ -1542,9 +1431,6 @@ class Offer implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWaterAuthorityCharges($water_authority_charges)
     {
-        if (is_null($water_authority_charges)) {
-            throw new \InvalidArgumentException('non-nullable water_authority_charges cannot be null');
-        }
         $this->container['water_authority_charges'] = $water_authority_charges;
 
         return $this;

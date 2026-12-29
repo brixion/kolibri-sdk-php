@@ -298,10 +298,7 @@ class PhoneNumber implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNumber($number)
     {
-        if (is_null($number)) {
-            throw new \InvalidArgumentException('non-nullable number cannot be null');
-        }
-        if ((mb_strlen($number) > 25)) {
+        if ($number !== null && (mb_strlen($number) > 25)) {
             throw new \InvalidArgumentException('invalid length for $number when calling PhoneNumber., must be smaller than or equal to 25.');
         }
 
@@ -329,9 +326,6 @@ class PhoneNumber implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;

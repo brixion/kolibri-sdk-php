@@ -373,11 +373,7 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setBrandingSettingsId($branding_settings_id)
     {
-        if (is_null($branding_settings_id)) {
-            throw new \InvalidArgumentException('non-nullable branding_settings_id cannot be null');
-        }
-
-        if ((mb_strlen($branding_settings_id) < 1)) {
+        if ($branding_settings_id !== null && (mb_strlen($branding_settings_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $branding_settings_id when calling OfficeBrandingLogo., must be bigger than or equal to 1.');
         }
 
@@ -405,11 +401,7 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
-
-        if ((mb_strlen($office_id) < 1)) {
+        if ($office_id !== null && (mb_strlen($office_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $office_id when calling OfficeBrandingLogo., must be bigger than or equal to 1.');
         }
 
@@ -437,9 +429,6 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLogoType($logo_type)
     {
-        if (is_null($logo_type)) {
-            throw new \InvalidArgumentException('non-nullable logo_type cannot be null');
-        }
         $this->container['logo_type'] = $logo_type;
 
         return $this;
@@ -464,9 +453,6 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLogoUrl($logo_url)
     {
-        if (is_null($logo_url)) {
-            throw new \InvalidArgumentException('non-nullable logo_url cannot be null');
-        }
         $this->container['logo_url'] = $logo_url;
 
         return $this;
@@ -491,9 +477,6 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsKolibriDefault($is_kolibri_default)
     {
-        if (is_null($is_kolibri_default)) {
-            throw new \InvalidArgumentException('non-nullable is_kolibri_default cannot be null');
-        }
         $this->container['is_kolibri_default'] = $is_kolibri_default;
 
         return $this;
@@ -518,9 +501,6 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsDocumentDefault($is_document_default)
     {
-        if (is_null($is_document_default)) {
-            throw new \InvalidArgumentException('non-nullable is_document_default cannot be null');
-        }
         $this->container['is_document_default'] = $is_document_default;
 
         return $this;
@@ -545,9 +525,6 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -572,9 +549,6 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -599,11 +573,7 @@ class OfficeBrandingLogo implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling OfficeBrandingLogo., must be bigger than or equal to 1.');
         }
 

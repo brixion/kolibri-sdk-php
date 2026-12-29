@@ -371,11 +371,7 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
-
-        if ((mb_strlen($parent_id) < 1)) {
+        if ($parent_id !== null && (mb_strlen($parent_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $parent_id when calling PhotoBlobSaveRequest., must be bigger than or equal to 1.');
         }
 
@@ -403,11 +399,7 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileDataId($file_data_id)
     {
-        if (is_null($file_data_id)) {
-            throw new \InvalidArgumentException('non-nullable file_data_id cannot be null');
-        }
-
-        if ((mb_strlen($file_data_id) < 1)) {
+        if ($file_data_id !== null && (mb_strlen($file_data_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_data_id when calling PhotoBlobSaveRequest., must be bigger than or equal to 1.');
         }
 
@@ -435,11 +427,7 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
-
-        if ((mb_strlen($file_extension) < 1)) {
+        if ($file_extension !== null && (mb_strlen($file_extension) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_extension when calling PhotoBlobSaveRequest., must be bigger than or equal to 1.');
         }
 
@@ -467,11 +455,7 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
-
-        if ((mb_strlen($file_name) < 1)) {
+        if ($file_name !== null && (mb_strlen($file_name) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_name when calling PhotoBlobSaveRequest., must be bigger than or equal to 1.');
         }
 
@@ -499,9 +483,6 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileSize($file_size)
     {
-        if (is_null($file_size)) {
-            throw new \InvalidArgumentException('non-nullable file_size cannot be null');
-        }
         $this->container['file_size'] = $file_size;
 
         return $this;
@@ -526,9 +507,6 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setHeight($height)
     {
-        if (is_null($height)) {
-            throw new \InvalidArgumentException('non-nullable height cannot be null');
-        }
         $this->container['height'] = $height;
 
         return $this;
@@ -553,9 +531,6 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setWidth($width)
     {
-        if (is_null($width)) {
-            throw new \InvalidArgumentException('non-nullable width cannot be null');
-        }
         $this->container['width'] = $width;
 
         return $this;
@@ -580,11 +555,7 @@ class PhotoBlobSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setMd5Hash($md5_hash)
     {
-        if (is_null($md5_hash)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash cannot be null');
-        }
-
-        if ((mb_strlen($md5_hash) < 1)) {
+        if ($md5_hash !== null && (mb_strlen($md5_hash) < 1)) {
             throw new \InvalidArgumentException('invalid length for $md5_hash when calling PhotoBlobSaveRequest., must be bigger than or equal to 1.');
         }
 

@@ -369,9 +369,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setTitle($title)
     {
-        if (is_null($title)) {
-            throw new \InvalidArgumentException('non-nullable title cannot be null');
-        }
         $this->container['title'] = $title;
 
         return $this;
@@ -396,9 +393,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setCategoryType($category_type)
     {
-        if (is_null($category_type)) {
-            throw new \InvalidArgumentException('non-nullable category_type cannot be null');
-        }
         $this->container['category_type'] = $category_type;
 
         return $this;
@@ -423,9 +417,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -450,9 +441,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -477,9 +465,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -504,9 +489,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -531,9 +513,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -558,9 +537,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -585,9 +561,6 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -612,11 +585,7 @@ class GenericAssignmentCategory implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling GenericAssignmentCategory., must be bigger than or equal to 1.');
         }
 

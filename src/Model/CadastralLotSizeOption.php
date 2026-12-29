@@ -311,9 +311,6 @@ class CadastralLotSizeOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setRealEstateGroups($real_estate_groups)
     {
-        if (is_null($real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_groups cannot be null');
-        }
         $this->container['real_estate_groups'] = $real_estate_groups;
 
         return $this;
@@ -338,9 +335,6 @@ class CadastralLotSizeOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -365,9 +359,6 @@ class CadastralLotSizeOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -392,9 +383,6 @@ class CadastralLotSizeOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

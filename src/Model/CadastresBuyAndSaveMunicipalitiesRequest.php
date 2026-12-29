@@ -346,13 +346,10 @@ class CadastresBuyAndSaveMunicipalitiesRequest implements ModelInterface, ArrayA
      */
     public function setCountryIso2($country_iso2)
     {
-        if (is_null($country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2 cannot be null');
-        }
-        if ((mb_strlen($country_iso2) > 2)) {
+        if ($country_iso2 !== null && (mb_strlen($country_iso2) > 2)) {
             throw new \InvalidArgumentException('invalid length for $country_iso2 when calling CadastresBuyAndSaveMunicipalitiesRequest., must be smaller than or equal to 2.');
         }
-        if ((mb_strlen($country_iso2) < 2)) {
+        if ($country_iso2 !== null && (mb_strlen($country_iso2) < 2)) {
             throw new \InvalidArgumentException('invalid length for $country_iso2 when calling CadastresBuyAndSaveMunicipalitiesRequest., must be bigger than or equal to 2.');
         }
 
@@ -380,14 +377,10 @@ class CadastresBuyAndSaveMunicipalitiesRequest implements ModelInterface, ArrayA
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling CadastresBuyAndSaveMunicipalitiesRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling CadastresBuyAndSaveMunicipalitiesRequest., must be bigger than or equal to 0.');
         }
 
@@ -415,14 +408,10 @@ class CadastresBuyAndSaveMunicipalitiesRequest implements ModelInterface, ArrayA
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling CadastresBuyAndSaveMunicipalitiesRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling CadastresBuyAndSaveMunicipalitiesRequest., must be bigger than or equal to 0.');
         }
 
@@ -450,13 +439,10 @@ class CadastresBuyAndSaveMunicipalitiesRequest implements ModelInterface, ArrayA
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling CadastresBuyAndSaveMunicipalitiesRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling CadastresBuyAndSaveMunicipalitiesRequest., must be bigger than or equal to 0.');
         }
 

@@ -291,9 +291,6 @@ class AuthenticateResponse implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setAccessToken($access_token)
     {
-        if (is_null($access_token)) {
-            throw new \InvalidArgumentException('non-nullable access_token cannot be null');
-        }
         $this->container['access_token'] = $access_token;
 
         return $this;
@@ -318,9 +315,6 @@ class AuthenticateResponse implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setChannels($channels)
     {
-        if (is_null($channels)) {
-            throw new \InvalidArgumentException('non-nullable channels cannot be null');
-        }
         $this->container['channels'] = $channels;
 
         return $this;

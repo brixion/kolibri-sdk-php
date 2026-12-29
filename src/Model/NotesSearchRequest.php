@@ -389,9 +389,6 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setNoteId($note_id)
     {
-        if (is_null($note_id)) {
-            throw new \InvalidArgumentException('non-nullable note_id cannot be null');
-        }
         $this->container['note_id'] = $note_id;
 
         return $this;
@@ -416,9 +413,6 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -443,9 +437,6 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;
@@ -470,9 +461,6 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -497,9 +485,6 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsImportant($is_important)
     {
-        if (is_null($is_important)) {
-            throw new \InvalidArgumentException('non-nullable is_important cannot be null');
-        }
         $this->container['is_important'] = $is_important;
 
         return $this;
@@ -524,9 +509,6 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -551,9 +533,6 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -578,14 +557,10 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling NotesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling NotesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -613,14 +588,10 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling NotesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling NotesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -648,13 +619,10 @@ class NotesSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling NotesSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling NotesSearchRequest., must be bigger than or equal to 0.');
         }
 

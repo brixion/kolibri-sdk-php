@@ -287,9 +287,6 @@ class OfficeBrandingSettingsSaveRequest implements ModelInterface, ArrayAccess, 
      */
     public function setBrandingSettings($branding_settings)
     {
-        if (is_null($branding_settings)) {
-            throw new \InvalidArgumentException('non-nullable branding_settings cannot be null');
-        }
         $this->container['branding_settings'] = $branding_settings;
 
         return $this;

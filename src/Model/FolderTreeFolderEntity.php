@@ -315,9 +315,6 @@ class FolderTreeFolderEntity implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -342,9 +339,6 @@ class FolderTreeFolderEntity implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setKey($key)
     {
-        if (is_null($key)) {
-            throw new \InvalidArgumentException('non-nullable key cannot be null');
-        }
         $this->container['key'] = $key;
 
         return $this;
@@ -369,9 +363,6 @@ class FolderTreeFolderEntity implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setFiles($files)
     {
-        if (is_null($files)) {
-            throw new \InvalidArgumentException('non-nullable files cannot be null');
-        }
         $this->container['files'] = $files;
 
         return $this;
@@ -396,9 +387,6 @@ class FolderTreeFolderEntity implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setFolders($folders)
     {
-        if (is_null($folders)) {
-            throw new \InvalidArgumentException('non-nullable folders cannot be null');
-        }
         $this->container['folders'] = $folders;
 
         return $this;
@@ -423,9 +411,6 @@ class FolderTreeFolderEntity implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setIsSystemFolder($is_system_folder)
     {
-        if (is_null($is_system_folder)) {
-            throw new \InvalidArgumentException('non-nullable is_system_folder cannot be null');
-        }
         $this->container['is_system_folder'] = $is_system_folder;
 
         return $this;

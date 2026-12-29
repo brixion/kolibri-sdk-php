@@ -1300,9 +1300,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAddress($address)
     {
-        if (is_null($address)) {
-            throw new \InvalidArgumentException('non-nullable address cannot be null');
-        }
         $this->container['address'] = $address;
 
         return $this;
@@ -1327,9 +1324,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAmountOfFreeUnits($amount_of_free_units)
     {
-        if (is_null($amount_of_free_units)) {
-            throw new \InvalidArgumentException('non-nullable amount_of_free_units cannot be null');
-        }
         $this->container['amount_of_free_units'] = $amount_of_free_units;
 
         return $this;
@@ -1354,9 +1348,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAmountOfUnits($amount_of_units)
     {
-        if (is_null($amount_of_units)) {
-            throw new \InvalidArgumentException('non-nullable amount_of_units cannot be null');
-        }
         $this->container['amount_of_units'] = $amount_of_units;
 
         return $this;
@@ -1381,9 +1372,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBuildingBoundOutsideSpaces($building_bound_outside_spaces)
     {
-        if (is_null($building_bound_outside_spaces)) {
-            throw new \InvalidArgumentException('non-nullable building_bound_outside_spaces cannot be null');
-        }
         $this->container['building_bound_outside_spaces'] = $building_bound_outside_spaces;
 
         return $this;
@@ -1408,9 +1396,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBuildingStart($building_start)
     {
-        if (is_null($building_start)) {
-            throw new \InvalidArgumentException('non-nullable building_start cannot be null');
-        }
         $this->container['building_start'] = $building_start;
 
         return $this;
@@ -1435,9 +1420,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBuildingStartDateParts($building_start_date_parts)
     {
-        if (is_null($building_start_date_parts)) {
-            throw new \InvalidArgumentException('non-nullable building_start_date_parts cannot be null');
-        }
         $this->container['building_start_date_parts'] = $building_start_date_parts;
 
         return $this;
@@ -1462,9 +1444,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setHideBuildingStartDate($hide_building_start_date)
     {
-        if (is_null($hide_building_start_date)) {
-            throw new \InvalidArgumentException('non-nullable hide_building_start_date cannot be null');
-        }
         $this->container['hide_building_start_date'] = $hide_building_start_date;
 
         return $this;
@@ -1489,9 +1468,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBuildingStartText($building_start_text)
     {
-        if (is_null($building_start_text)) {
-            throw new \InvalidArgumentException('non-nullable building_start_text cannot be null');
-        }
         $this->container['building_start_text'] = $building_start_text;
 
         return $this;
@@ -1516,9 +1492,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBuildingType($building_type)
     {
-        if (is_null($building_type)) {
-            throw new \InvalidArgumentException('non-nullable building_type cannot be null');
-        }
         $this->container['building_type'] = $building_type;
 
         return $this;
@@ -1543,9 +1516,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setComfortQuality($comfort_quality)
     {
-        if (is_null($comfort_quality)) {
-            throw new \InvalidArgumentException('non-nullable comfort_quality cannot be null');
-        }
         $this->container['comfort_quality'] = $comfort_quality;
 
         return $this;
@@ -1570,9 +1540,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setContent($content)
     {
-        if (is_null($content)) {
-            throw new \InvalidArgumentException('non-nullable content cannot be null');
-        }
         $this->container['content'] = $content;
 
         return $this;
@@ -1597,9 +1564,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDeliveryStart($delivery_start)
     {
-        if (is_null($delivery_start)) {
-            throw new \InvalidArgumentException('non-nullable delivery_start cannot be null');
-        }
         $this->container['delivery_start'] = $delivery_start;
 
         return $this;
@@ -1624,9 +1588,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDeliveryStartDateParts($delivery_start_date_parts)
     {
-        if (is_null($delivery_start_date_parts)) {
-            throw new \InvalidArgumentException('non-nullable delivery_start_date_parts cannot be null');
-        }
         $this->container['delivery_start_date_parts'] = $delivery_start_date_parts;
 
         return $this;
@@ -1651,9 +1612,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setHideDeliveryStartDate($hide_delivery_start_date)
     {
-        if (is_null($hide_delivery_start_date)) {
-            throw new \InvalidArgumentException('non-nullable hide_delivery_start_date cannot be null');
-        }
         $this->container['hide_delivery_start_date'] = $hide_delivery_start_date;
 
         return $this;
@@ -1678,9 +1636,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDeliveryStartText($delivery_start_text)
     {
-        if (is_null($delivery_start_text)) {
-            throw new \InvalidArgumentException('non-nullable delivery_start_text cannot be null');
-        }
         $this->container['delivery_start_text'] = $delivery_start_text;
 
         return $this;
@@ -1705,9 +1660,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -1732,9 +1684,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setExternalStoragesSpaces($external_storages_spaces)
     {
-        if (is_null($external_storages_spaces)) {
-            throw new \InvalidArgumentException('non-nullable external_storages_spaces cannot be null');
-        }
         $this->container['external_storages_spaces'] = $external_storages_spaces;
 
         return $this;
@@ -1759,9 +1708,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setHideAddress($hide_address)
     {
-        if (is_null($hide_address)) {
-            throw new \InvalidArgumentException('non-nullable hide_address cannot be null');
-        }
         $this->container['hide_address'] = $hide_address;
 
         return $this;
@@ -1786,9 +1732,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setInPark($in_park)
     {
-        if (is_null($in_park)) {
-            throw new \InvalidArgumentException('non-nullable in_park cannot be null');
-        }
         $this->container['in_park'] = $in_park;
 
         return $this;
@@ -1813,9 +1756,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsPermanentlyInhabited($is_permanently_inhabited)
     {
-        if (is_null($is_permanently_inhabited)) {
-            throw new \InvalidArgumentException('non-nullable is_permanently_inhabited cannot be null');
-        }
         $this->container['is_permanently_inhabited'] = $is_permanently_inhabited;
 
         return $this;
@@ -1840,9 +1780,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsRecreational($is_recreational)
     {
-        if (is_null($is_recreational)) {
-            throw new \InvalidArgumentException('non-nullable is_recreational cannot be null');
-        }
         $this->container['is_recreational'] = $is_recreational;
 
         return $this;
@@ -1867,9 +1804,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLivingRoomSurface($living_room_surface)
     {
-        if (is_null($living_room_surface)) {
-            throw new \InvalidArgumentException('non-nullable living_room_surface cannot be null');
-        }
         $this->container['living_room_surface'] = $living_room_surface;
 
         return $this;
@@ -1894,9 +1828,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLocationPlaces($location_places)
     {
-        if (is_null($location_places)) {
-            throw new \InvalidArgumentException('non-nullable location_places cannot be null');
-        }
         $this->container['location_places'] = $location_places;
 
         return $this;
@@ -1921,9 +1852,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setMaintenanceInside($maintenance_inside)
     {
-        if (is_null($maintenance_inside)) {
-            throw new \InvalidArgumentException('non-nullable maintenance_inside cannot be null');
-        }
         $this->container['maintenance_inside'] = $maintenance_inside;
 
         return $this;
@@ -1948,9 +1876,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setMaintenanceOutside($maintenance_outside)
     {
-        if (is_null($maintenance_outside)) {
-            throw new \InvalidArgumentException('non-nullable maintenance_outside cannot be null');
-        }
         $this->container['maintenance_outside'] = $maintenance_outside;
 
         return $this;
@@ -1975,9 +1900,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setOpenHouseForUnderlayingObjectsToo($open_house_for_underlaying_objects_too)
     {
-        if (is_null($open_house_for_underlaying_objects_too)) {
-            throw new \InvalidArgumentException('non-nullable open_house_for_underlaying_objects_too cannot be null');
-        }
         $this->container['open_house_for_underlaying_objects_too'] = $open_house_for_underlaying_objects_too;
 
         return $this;
@@ -2002,9 +1924,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setOtherInsideSpaces($other_inside_spaces)
     {
-        if (is_null($other_inside_spaces)) {
-            throw new \InvalidArgumentException('non-nullable other_inside_spaces cannot be null');
-        }
         $this->container['other_inside_spaces'] = $other_inside_spaces;
 
         return $this;
@@ -2029,9 +1948,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setParcelSurface($parcel_surface)
     {
-        if (is_null($parcel_surface)) {
-            throw new \InvalidArgumentException('non-nullable parcel_surface cannot be null');
-        }
         $this->container['parcel_surface'] = $parcel_surface;
 
         return $this;
@@ -2056,9 +1972,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setParkingFacilities($parking_facilities)
     {
-        if (is_null($parking_facilities)) {
-            throw new \InvalidArgumentException('non-nullable parking_facilities cannot be null');
-        }
         $this->container['parking_facilities'] = $parking_facilities;
 
         return $this;
@@ -2083,9 +1996,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setPublicReference($public_reference)
     {
-        if (is_null($public_reference)) {
-            throw new \InvalidArgumentException('non-nullable public_reference cannot be null');
-        }
         $this->container['public_reference'] = $public_reference;
 
         return $this;
@@ -2110,9 +2020,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setSaleStart($sale_start)
     {
-        if (is_null($sale_start)) {
-            throw new \InvalidArgumentException('non-nullable sale_start cannot be null');
-        }
         $this->container['sale_start'] = $sale_start;
 
         return $this;
@@ -2137,9 +2044,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setSaleStartDateParts($sale_start_date_parts)
     {
-        if (is_null($sale_start_date_parts)) {
-            throw new \InvalidArgumentException('non-nullable sale_start_date_parts cannot be null');
-        }
         $this->container['sale_start_date_parts'] = $sale_start_date_parts;
 
         return $this;
@@ -2164,9 +2068,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setHideSaleStartDate($hide_sale_start_date)
     {
-        if (is_null($hide_sale_start_date)) {
-            throw new \InvalidArgumentException('non-nullable hide_sale_start_date cannot be null');
-        }
         $this->container['hide_sale_start_date'] = $hide_sale_start_date;
 
         return $this;
@@ -2191,9 +2092,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setSaleStartText($sale_start_text)
     {
-        if (is_null($sale_start_text)) {
-            throw new \InvalidArgumentException('non-nullable sale_start_text cannot be null');
-        }
         $this->container['sale_start_text'] = $sale_start_text;
 
         return $this;
@@ -2218,9 +2116,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setUsageArea($usage_area)
     {
-        if (is_null($usage_area)) {
-            throw new \InvalidArgumentException('non-nullable usage_area cannot be null');
-        }
         $this->container['usage_area'] = $usage_area;
 
         return $this;
@@ -2245,9 +2140,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setYearOfConstruction($year_of_construction)
     {
-        if (is_null($year_of_construction)) {
-            throw new \InvalidArgumentException('non-nullable year_of_construction cannot be null');
-        }
         $this->container['year_of_construction'] = $year_of_construction;
 
         return $this;
@@ -2272,9 +2164,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedEmployees($linked_employees)
     {
-        if (is_null($linked_employees)) {
-            throw new \InvalidArgumentException('non-nullable linked_employees cannot be null');
-        }
         $this->container['linked_employees'] = $linked_employees;
 
         return $this;
@@ -2299,9 +2188,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedOffice($linked_office)
     {
-        if (is_null($linked_office)) {
-            throw new \InvalidArgumentException('non-nullable linked_office cannot be null');
-        }
         $this->container['linked_office'] = $linked_office;
 
         return $this;
@@ -2326,9 +2212,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedFolderTree($linked_folder_tree)
     {
-        if (is_null($linked_folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable linked_folder_tree cannot be null');
-        }
         $this->container['linked_folder_tree'] = $linked_folder_tree;
 
         return $this;
@@ -2353,9 +2236,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -2380,9 +2260,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setNumberOfFloors($number_of_floors)
     {
-        if (is_null($number_of_floors)) {
-            throw new \InvalidArgumentException('non-nullable number_of_floors cannot be null');
-        }
         $this->container['number_of_floors'] = $number_of_floors;
 
         return $this;
@@ -2407,9 +2284,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAcceptanceDetails($acceptance_details)
     {
-        if (is_null($acceptance_details)) {
-            throw new \InvalidArgumentException('non-nullable acceptance_details cannot be null');
-        }
         $this->container['acceptance_details'] = $acceptance_details;
 
         return $this;
@@ -2434,9 +2308,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAdvertisementText($advertisement_text)
     {
-        if (is_null($advertisement_text)) {
-            throw new \InvalidArgumentException('non-nullable advertisement_text cannot be null');
-        }
         $this->container['advertisement_text'] = $advertisement_text;
 
         return $this;
@@ -2461,9 +2332,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAssignmentPhase($assignment_phase)
     {
-        if (is_null($assignment_phase)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phase cannot be null');
-        }
         $this->container['assignment_phase'] = $assignment_phase;
 
         return $this;
@@ -2488,9 +2356,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setAvailabilityStatus($availability_status)
     {
-        if (is_null($availability_status)) {
-            throw new \InvalidArgumentException('non-nullable availability_status cannot be null');
-        }
         $this->container['availability_status'] = $availability_status;
 
         return $this;
@@ -2515,9 +2380,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBalconyText($balcony_text)
     {
-        if (is_null($balcony_text)) {
-            throw new \InvalidArgumentException('non-nullable balcony_text cannot be null');
-        }
         $this->container['balcony_text'] = $balcony_text;
 
         return $this;
@@ -2542,9 +2404,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBrochures($brochures)
     {
-        if (is_null($brochures)) {
-            throw new \InvalidArgumentException('non-nullable brochures cannot be null');
-        }
         $this->container['brochures'] = $brochures;
 
         return $this;
@@ -2569,9 +2428,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setBusinessPartners($business_partners)
     {
-        if (is_null($business_partners)) {
-            throw new \InvalidArgumentException('non-nullable business_partners cannot be null');
-        }
         $this->container['business_partners'] = $business_partners;
 
         return $this;
@@ -2596,9 +2452,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setCalculatePricePerM2($calculate_price_per_m2)
     {
-        if (is_null($calculate_price_per_m2)) {
-            throw new \InvalidArgumentException('non-nullable calculate_price_per_m2 cannot be null');
-        }
         $this->container['calculate_price_per_m2'] = $calculate_price_per_m2;
 
         return $this;
@@ -2623,9 +2476,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setChangesNumberOfInsideParkingLots($changes_number_of_inside_parking_lots)
     {
-        if (is_null($changes_number_of_inside_parking_lots)) {
-            throw new \InvalidArgumentException('non-nullable changes_number_of_inside_parking_lots cannot be null');
-        }
         $this->container['changes_number_of_inside_parking_lots'] = $changes_number_of_inside_parking_lots;
 
         return $this;
@@ -2650,9 +2500,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setChangesNumberOfParkingLots($changes_number_of_parking_lots)
     {
-        if (is_null($changes_number_of_parking_lots)) {
-            throw new \InvalidArgumentException('non-nullable changes_number_of_parking_lots cannot be null');
-        }
         $this->container['changes_number_of_parking_lots'] = $changes_number_of_parking_lots;
 
         return $this;
@@ -2677,9 +2524,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setChangesSurface($changes_surface)
     {
-        if (is_null($changes_surface)) {
-            throw new \InvalidArgumentException('non-nullable changes_surface cannot be null');
-        }
         $this->container['changes_surface'] = $changes_surface;
 
         return $this;
@@ -2704,9 +2548,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setConfidentialityLevel($confidentiality_level)
     {
-        if (is_null($confidentiality_level)) {
-            throw new \InvalidArgumentException('non-nullable confidentiality_level cannot be null');
-        }
         $this->container['confidentiality_level'] = $confidentiality_level;
 
         return $this;
@@ -2731,9 +2572,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setContractReason($contract_reason)
     {
-        if (is_null($contract_reason)) {
-            throw new \InvalidArgumentException('non-nullable contract_reason cannot be null');
-        }
         $this->container['contract_reason'] = $contract_reason;
 
         return $this;
@@ -2758,9 +2596,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setContractSource($contract_source)
     {
-        if (is_null($contract_source)) {
-            throw new \InvalidArgumentException('non-nullable contract_source cannot be null');
-        }
         $this->container['contract_source'] = $contract_source;
 
         return $this;
@@ -2785,9 +2620,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setEndDatePublication($end_date_publication)
     {
-        if (is_null($end_date_publication)) {
-            throw new \InvalidArgumentException('non-nullable end_date_publication cannot be null');
-        }
         $this->container['end_date_publication'] = $end_date_publication;
 
         return $this;
@@ -2812,9 +2644,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setEnvironmentText($environment_text)
     {
-        if (is_null($environment_text)) {
-            throw new \InvalidArgumentException('non-nullable environment_text cannot be null');
-        }
         $this->container['environment_text'] = $environment_text;
 
         return $this;
@@ -2839,9 +2668,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setFirstFloorText($first_floor_text)
     {
-        if (is_null($first_floor_text)) {
-            throw new \InvalidArgumentException('non-nullable first_floor_text cannot be null');
-        }
         $this->container['first_floor_text'] = $first_floor_text;
 
         return $this;
@@ -2866,9 +2692,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -2893,9 +2716,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -2920,9 +2740,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setGardensText($gardens_text)
     {
-        if (is_null($gardens_text)) {
-            throw new \InvalidArgumentException('non-nullable gardens_text cannot be null');
-        }
         $this->container['gardens_text'] = $gardens_text;
 
         return $this;
@@ -2947,9 +2764,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setGroundFloorText($ground_floor_text)
     {
-        if (is_null($ground_floor_text)) {
-            throw new \InvalidArgumentException('non-nullable ground_floor_text cannot be null');
-        }
         $this->container['ground_floor_text'] = $ground_floor_text;
 
         return $this;
@@ -2974,9 +2788,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setHideOnFundaUntil($hide_on_funda_until)
     {
-        if (is_null($hide_on_funda_until)) {
-            throw new \InvalidArgumentException('non-nullable hide_on_funda_until cannot be null');
-        }
         $this->container['hide_on_funda_until'] = $hide_on_funda_until;
 
         return $this;
@@ -3001,10 +2812,7 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setFundaPostalCode($funda_postal_code)
     {
-        if (is_null($funda_postal_code)) {
-            throw new \InvalidArgumentException('non-nullable funda_postal_code cannot be null');
-        }
-        if ((mb_strlen($funda_postal_code) > 7)) {
+        if ($funda_postal_code !== null && (mb_strlen($funda_postal_code) > 7)) {
             throw new \InvalidArgumentException('invalid length for $funda_postal_code when calling ProjectAssignment., must be smaller than or equal to 7.');
         }
 
@@ -3032,10 +2840,7 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setFundaStreet($funda_street)
     {
-        if (is_null($funda_street)) {
-            throw new \InvalidArgumentException('non-nullable funda_street cannot be null');
-        }
-        if ((mb_strlen($funda_street) > 43)) {
+        if ($funda_street !== null && (mb_strlen($funda_street) > 43)) {
             throw new \InvalidArgumentException('invalid length for $funda_street when calling ProjectAssignment., must be smaller than or equal to 43.');
         }
 
@@ -3063,10 +2868,7 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setFundaLocality($funda_locality)
     {
-        if (is_null($funda_locality)) {
-            throw new \InvalidArgumentException('non-nullable funda_locality cannot be null');
-        }
-        if ((mb_strlen($funda_locality) > 24)) {
+        if ($funda_locality !== null && (mb_strlen($funda_locality) > 24)) {
             throw new \InvalidArgumentException('invalid length for $funda_locality when calling ProjectAssignment., must be smaller than or equal to 24.');
         }
 
@@ -3094,9 +2896,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsTemporarilyRemovedFromFunda($is_temporarily_removed_from_funda)
     {
-        if (is_null($is_temporarily_removed_from_funda)) {
-            throw new \InvalidArgumentException('non-nullable is_temporarily_removed_from_funda cannot be null');
-        }
         $this->container['is_temporarily_removed_from_funda'] = $is_temporarily_removed_from_funda;
 
         return $this;
@@ -3121,9 +2920,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setMlsGroup($mls_group)
     {
-        if (is_null($mls_group)) {
-            throw new \InvalidArgumentException('non-nullable mls_group cannot be null');
-        }
         $this->container['mls_group'] = $mls_group;
 
         return $this;
@@ -3148,9 +2944,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setMlsReleaseDate($mls_release_date)
     {
-        if (is_null($mls_release_date)) {
-            throw new \InvalidArgumentException('non-nullable mls_release_date cannot be null');
-        }
         $this->container['mls_release_date'] = $mls_release_date;
 
         return $this;
@@ -3175,9 +2968,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setHidePrice($hide_price)
     {
-        if (is_null($hide_price)) {
-            throw new \InvalidArgumentException('non-nullable hide_price cannot be null');
-        }
         $this->container['hide_price'] = $hide_price;
 
         return $this;
@@ -3202,9 +2992,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setImportDetails($import_details)
     {
-        if (is_null($import_details)) {
-            throw new \InvalidArgumentException('non-nullable import_details cannot be null');
-        }
         $this->container['import_details'] = $import_details;
 
         return $this;
@@ -3229,9 +3016,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setInternalMemo($internal_memo)
     {
-        if (is_null($internal_memo)) {
-            throw new \InvalidArgumentException('non-nullable internal_memo cannot be null');
-        }
         $this->container['internal_memo'] = $internal_memo;
 
         return $this;
@@ -3256,9 +3040,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsAcquisitionAssignment($is_acquisition_assignment)
     {
-        if (is_null($is_acquisition_assignment)) {
-            throw new \InvalidArgumentException('non-nullable is_acquisition_assignment cannot be null');
-        }
         $this->container['is_acquisition_assignment'] = $is_acquisition_assignment;
 
         return $this;
@@ -3283,9 +3064,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsCleared($is_cleared)
     {
-        if (is_null($is_cleared)) {
-            throw new \InvalidArgumentException('non-nullable is_cleared cannot be null');
-        }
         $this->container['is_cleared'] = $is_cleared;
 
         return $this;
@@ -3310,9 +3088,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsConfidential($is_confidential)
     {
-        if (is_null($is_confidential)) {
-            throw new \InvalidArgumentException('non-nullable is_confidential cannot be null');
-        }
         $this->container['is_confidential'] = $is_confidential;
 
         return $this;
@@ -3337,9 +3112,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsPrivate($is_private)
     {
-        if (is_null($is_private)) {
-            throw new \InvalidArgumentException('non-nullable is_private cannot be null');
-        }
         $this->container['is_private'] = $is_private;
 
         return $this;
@@ -3364,9 +3136,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsProductionRights($is_production_rights)
     {
-        if (is_null($is_production_rights)) {
-            throw new \InvalidArgumentException('non-nullable is_production_rights cannot be null');
-        }
         $this->container['is_production_rights'] = $is_production_rights;
 
         return $this;
@@ -3391,9 +3160,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsSelfInterest($is_self_interest)
     {
-        if (is_null($is_self_interest)) {
-            throw new \InvalidArgumentException('non-nullable is_self_interest cannot be null');
-        }
         $this->container['is_self_interest'] = $is_self_interest;
 
         return $this;
@@ -3418,9 +3184,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsSpecial($is_special)
     {
-        if (is_null($is_special)) {
-            throw new \InvalidArgumentException('non-nullable is_special cannot be null');
-        }
         $this->container['is_special'] = $is_special;
 
         return $this;
@@ -3445,9 +3208,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsTopper($is_topper)
     {
-        if (is_null($is_topper)) {
-            throw new \InvalidArgumentException('non-nullable is_topper cannot be null');
-        }
         $this->container['is_topper'] = $is_topper;
 
         return $this;
@@ -3472,9 +3232,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsTransactionDataConfidential($is_transaction_data_confidential)
     {
-        if (is_null($is_transaction_data_confidential)) {
-            throw new \InvalidArgumentException('non-nullable is_transaction_data_confidential cannot be null');
-        }
         $this->container['is_transaction_data_confidential'] = $is_transaction_data_confidential;
 
         return $this;
@@ -3499,9 +3256,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setKeyNote($key_note)
     {
-        if (is_null($key_note)) {
-            throw new \InvalidArgumentException('non-nullable key_note cannot be null');
-        }
         $this->container['key_note'] = $key_note;
 
         return $this;
@@ -3526,9 +3280,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setKeyNr($key_nr)
     {
-        if (is_null($key_nr)) {
-            throw new \InvalidArgumentException('non-nullable key_nr cannot be null');
-        }
         $this->container['key_nr'] = $key_nr;
 
         return $this;
@@ -3553,9 +3304,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedCadastres($linked_cadastres)
     {
-        if (is_null($linked_cadastres)) {
-            throw new \InvalidArgumentException('non-nullable linked_cadastres cannot be null');
-        }
         $this->container['linked_cadastres'] = $linked_cadastres;
 
         return $this;
@@ -3580,9 +3328,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedCompanyListings($linked_company_listings)
     {
-        if (is_null($linked_company_listings)) {
-            throw new \InvalidArgumentException('non-nullable linked_company_listings cannot be null');
-        }
         $this->container['linked_company_listings'] = $linked_company_listings;
 
         return $this;
@@ -3607,9 +3352,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -3634,9 +3376,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedNotaries($linked_notaries)
     {
-        if (is_null($linked_notaries)) {
-            throw new \InvalidArgumentException('non-nullable linked_notaries cannot be null');
-        }
         $this->container['linked_notaries'] = $linked_notaries;
 
         return $this;
@@ -3661,9 +3400,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedPropertyManagers($linked_property_managers)
     {
-        if (is_null($linked_property_managers)) {
-            throw new \InvalidArgumentException('non-nullable linked_property_managers cannot be null');
-        }
         $this->container['linked_property_managers'] = $linked_property_managers;
 
         return $this;
@@ -3688,9 +3424,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedVendors($linked_vendors)
     {
-        if (is_null($linked_vendors)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendors cannot be null');
-        }
         $this->container['linked_vendors'] = $linked_vendors;
 
         return $this;
@@ -3715,9 +3448,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedFinancialAdvisors($linked_financial_advisors)
     {
-        if (is_null($linked_financial_advisors)) {
-            throw new \InvalidArgumentException('non-nullable linked_financial_advisors cannot be null');
-        }
         $this->container['linked_financial_advisors'] = $linked_financial_advisors;
 
         return $this;
@@ -3742,9 +3472,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedAppraisers($linked_appraisers)
     {
-        if (is_null($linked_appraisers)) {
-            throw new \InvalidArgumentException('non-nullable linked_appraisers cannot be null');
-        }
         $this->container['linked_appraisers'] = $linked_appraisers;
 
         return $this;
@@ -3769,9 +3496,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedClients($linked_clients)
     {
-        if (is_null($linked_clients)) {
-            throw new \InvalidArgumentException('non-nullable linked_clients cannot be null');
-        }
         $this->container['linked_clients'] = $linked_clients;
 
         return $this;
@@ -3796,9 +3520,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedOfferingAgencies($linked_offering_agencies)
     {
-        if (is_null($linked_offering_agencies)) {
-            throw new \InvalidArgumentException('non-nullable linked_offering_agencies cannot be null');
-        }
         $this->container['linked_offering_agencies'] = $linked_offering_agencies;
 
         return $this;
@@ -3823,9 +3544,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedPurchasingBrokers($linked_purchasing_brokers)
     {
-        if (is_null($linked_purchasing_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_purchasing_brokers cannot be null');
-        }
         $this->container['linked_purchasing_brokers'] = $linked_purchasing_brokers;
 
         return $this;
@@ -3850,9 +3568,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedInspectors($linked_inspectors)
     {
-        if (is_null($linked_inspectors)) {
-            throw new \InvalidArgumentException('non-nullable linked_inspectors cannot be null');
-        }
         $this->container['linked_inspectors'] = $linked_inspectors;
 
         return $this;
@@ -3877,9 +3592,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedStylists($linked_stylists)
     {
-        if (is_null($linked_stylists)) {
-            throw new \InvalidArgumentException('non-nullable linked_stylists cannot be null');
-        }
         $this->container['linked_stylists'] = $linked_stylists;
 
         return $this;
@@ -3904,9 +3616,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedPhotographers($linked_photographers)
     {
-        if (is_null($linked_photographers)) {
-            throw new \InvalidArgumentException('non-nullable linked_photographers cannot be null');
-        }
         $this->container['linked_photographers'] = $linked_photographers;
 
         return $this;
@@ -3931,9 +3640,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedPotentials($linked_potentials)
     {
-        if (is_null($linked_potentials)) {
-            throw new \InvalidArgumentException('non-nullable linked_potentials cannot be null');
-        }
         $this->container['linked_potentials'] = $linked_potentials;
 
         return $this;
@@ -3958,9 +3664,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedOccupants($linked_occupants)
     {
-        if (is_null($linked_occupants)) {
-            throw new \InvalidArgumentException('non-nullable linked_occupants cannot be null');
-        }
         $this->container['linked_occupants'] = $linked_occupants;
 
         return $this;
@@ -3985,9 +3688,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedPeopleWhoOpted($linked_people_who_opted)
     {
-        if (is_null($linked_people_who_opted)) {
-            throw new \InvalidArgumentException('non-nullable linked_people_who_opted cannot be null');
-        }
         $this->container['linked_people_who_opted'] = $linked_people_who_opted;
 
         return $this;
@@ -4012,9 +3712,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedProjectDevelopers($linked_project_developers)
     {
-        if (is_null($linked_project_developers)) {
-            throw new \InvalidArgumentException('non-nullable linked_project_developers cannot be null');
-        }
         $this->container['linked_project_developers'] = $linked_project_developers;
 
         return $this;
@@ -4039,9 +3736,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedTenantRepresentationBrokers($linked_tenant_representation_brokers)
     {
-        if (is_null($linked_tenant_representation_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_tenant_representation_brokers cannot be null');
-        }
         $this->container['linked_tenant_representation_brokers'] = $linked_tenant_representation_brokers;
 
         return $this;
@@ -4066,9 +3760,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedRentalAgents($linked_rental_agents)
     {
-        if (is_null($linked_rental_agents)) {
-            throw new \InvalidArgumentException('non-nullable linked_rental_agents cannot be null');
-        }
         $this->container['linked_rental_agents'] = $linked_rental_agents;
 
         return $this;
@@ -4093,9 +3784,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedSalesBrokers($linked_sales_brokers)
     {
-        if (is_null($linked_sales_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_sales_brokers cannot be null');
-        }
         $this->container['linked_sales_brokers'] = $linked_sales_brokers;
 
         return $this;
@@ -4120,9 +3808,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedContactPersons($linked_contact_persons)
     {
-        if (is_null($linked_contact_persons)) {
-            throw new \InvalidArgumentException('non-nullable linked_contact_persons cannot be null');
-        }
         $this->container['linked_contact_persons'] = $linked_contact_persons;
 
         return $this;
@@ -4147,9 +3832,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setListOfBusiness($list_of_business)
     {
-        if (is_null($list_of_business)) {
-            throw new \InvalidArgumentException('non-nullable list_of_business cannot be null');
-        }
         $this->container['list_of_business'] = $list_of_business;
 
         return $this;
@@ -4174,9 +3856,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLotDescriptionText($lot_description_text)
     {
-        if (is_null($lot_description_text)) {
-            throw new \InvalidArgumentException('non-nullable lot_description_text cannot be null');
-        }
         $this->container['lot_description_text'] = $lot_description_text;
 
         return $this;
@@ -4201,9 +3880,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setMandateDateTime($mandate_date_time)
     {
-        if (is_null($mandate_date_time)) {
-            throw new \InvalidArgumentException('non-nullable mandate_date_time cannot be null');
-        }
         $this->container['mandate_date_time'] = $mandate_date_time;
 
         return $this;
@@ -4228,9 +3904,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setMaps($maps)
     {
-        if (is_null($maps)) {
-            throw new \InvalidArgumentException('non-nullable maps cannot be null');
-        }
         $this->container['maps'] = $maps;
 
         return $this;
@@ -4255,9 +3928,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
         $this->container['office_id'] = $office_id;
 
         return $this;
@@ -4282,9 +3952,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setOpenHouse($open_house)
     {
-        if (is_null($open_house)) {
-            throw new \InvalidArgumentException('non-nullable open_house cannot be null');
-        }
         $this->container['open_house'] = $open_house;
 
         return $this;
@@ -4309,9 +3976,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setOtherContractSource($other_contract_source)
     {
-        if (is_null($other_contract_source)) {
-            throw new \InvalidArgumentException('non-nullable other_contract_source cannot be null');
-        }
         $this->container['other_contract_source'] = $other_contract_source;
 
         return $this;
@@ -4336,9 +4000,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setOtherFloorsText($other_floors_text)
     {
-        if (is_null($other_floors_text)) {
-            throw new \InvalidArgumentException('non-nullable other_floors_text cannot be null');
-        }
         $this->container['other_floors_text'] = $other_floors_text;
 
         return $this;
@@ -4363,9 +4024,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setParkingText($parking_text)
     {
-        if (is_null($parking_text)) {
-            throw new \InvalidArgumentException('non-nullable parking_text cannot be null');
-        }
         $this->container['parking_text'] = $parking_text;
 
         return $this;
@@ -4390,9 +4048,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setPartiesDescriptionText($parties_description_text)
     {
-        if (is_null($parties_description_text)) {
-            throw new \InvalidArgumentException('non-nullable parties_description_text cannot be null');
-        }
         $this->container['parties_description_text'] = $parties_description_text;
 
         return $this;
@@ -4417,9 +4072,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setPeculiaritiesText($peculiarities_text)
     {
-        if (is_null($peculiarities_text)) {
-            throw new \InvalidArgumentException('non-nullable peculiarities_text cannot be null');
-        }
         $this->container['peculiarities_text'] = $peculiarities_text;
 
         return $this;
@@ -4444,9 +4096,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setPhotos($photos)
     {
-        if (is_null($photos)) {
-            throw new \InvalidArgumentException('non-nullable photos cannot be null');
-        }
         $this->container['photos'] = $photos;
 
         return $this;
@@ -4471,9 +4120,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setPriceDescriptionText($price_description_text)
     {
-        if (is_null($price_description_text)) {
-            throw new \InvalidArgumentException('non-nullable price_description_text cannot be null');
-        }
         $this->container['price_description_text'] = $price_description_text;
 
         return $this;
@@ -4498,9 +4144,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setProductsToPassOn($products_to_pass_on)
     {
-        if (is_null($products_to_pass_on)) {
-            throw new \InvalidArgumentException('non-nullable products_to_pass_on cannot be null');
-        }
         $this->container['products_to_pass_on'] = $products_to_pass_on;
 
         return $this;
@@ -4525,9 +4168,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setRegistrationConditions($registration_conditions)
     {
-        if (is_null($registration_conditions)) {
-            throw new \InvalidArgumentException('non-nullable registration_conditions cannot be null');
-        }
         $this->container['registration_conditions'] = $registration_conditions;
 
         return $this;
@@ -4552,9 +4192,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setRentOffer($rent_offer)
     {
-        if (is_null($rent_offer)) {
-            throw new \InvalidArgumentException('non-nullable rent_offer cannot be null');
-        }
         $this->container['rent_offer'] = $rent_offer;
 
         return $this;
@@ -4579,9 +4216,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setSaleOffer($sale_offer)
     {
-        if (is_null($sale_offer)) {
-            throw new \InvalidArgumentException('non-nullable sale_offer cannot be null');
-        }
         $this->container['sale_offer'] = $sale_offer;
 
         return $this;
@@ -4606,9 +4240,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setSecondFloorText($second_floor_text)
     {
-        if (is_null($second_floor_text)) {
-            throw new \InvalidArgumentException('non-nullable second_floor_text cannot be null');
-        }
         $this->container['second_floor_text'] = $second_floor_text;
 
         return $this;
@@ -4633,9 +4264,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setSpecialText($special_text)
     {
-        if (is_null($special_text)) {
-            throw new \InvalidArgumentException('non-nullable special_text cannot be null');
-        }
         $this->container['special_text'] = $special_text;
 
         return $this;
@@ -4660,9 +4288,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setTags($tags)
     {
-        if (is_null($tags)) {
-            throw new \InvalidArgumentException('non-nullable tags cannot be null');
-        }
         $this->container['tags'] = $tags;
 
         return $this;
@@ -4687,9 +4312,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setThirdPartyMedia($third_party_media)
     {
-        if (is_null($third_party_media)) {
-            throw new \InvalidArgumentException('non-nullable third_party_media cannot be null');
-        }
         $this->container['third_party_media'] = $third_party_media;
 
         return $this;
@@ -4714,9 +4336,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setTitleText($title_text)
     {
-        if (is_null($title_text)) {
-            throw new \InvalidArgumentException('non-nullable title_text cannot be null');
-        }
         $this->container['title_text'] = $title_text;
 
         return $this;
@@ -4741,9 +4360,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setVideos($videos)
     {
-        if (is_null($videos)) {
-            throw new \InvalidArgumentException('non-nullable videos cannot be null');
-        }
         $this->container['videos'] = $videos;
 
         return $this;
@@ -4768,9 +4384,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setWaitingTime($waiting_time)
     {
-        if (is_null($waiting_time)) {
-            throw new \InvalidArgumentException('non-nullable waiting_time cannot be null');
-        }
         $this->container['waiting_time'] = $waiting_time;
 
         return $this;
@@ -4795,9 +4408,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setWebAddress($web_address)
     {
-        if (is_null($web_address)) {
-            throw new \InvalidArgumentException('non-nullable web_address cannot be null');
-        }
         $this->container['web_address'] = $web_address;
 
         return $this;
@@ -4822,9 +4432,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setWithdrawnDateTime($withdrawn_date_time)
     {
-        if (is_null($withdrawn_date_time)) {
-            throw new \InvalidArgumentException('non-nullable withdrawn_date_time cannot be null');
-        }
         $this->container['withdrawn_date_time'] = $withdrawn_date_time;
 
         return $this;
@@ -4849,9 +4456,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setWithdrawReason($withdraw_reason)
     {
-        if (is_null($withdraw_reason)) {
-            throw new \InvalidArgumentException('non-nullable withdraw_reason cannot be null');
-        }
         $this->container['withdraw_reason'] = $withdraw_reason;
 
         return $this;
@@ -4876,9 +4480,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -4903,9 +4504,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -4930,9 +4528,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -4957,9 +4552,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -4984,9 +4576,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -5011,9 +4600,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -5038,9 +4624,6 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -5065,11 +4648,7 @@ class ProjectAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ProjectAssignment., must be bigger than or equal to 1.');
         }
 

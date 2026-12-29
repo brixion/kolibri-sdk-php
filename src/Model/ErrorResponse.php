@@ -308,9 +308,6 @@ class ErrorResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBrokenBusinessRules($broken_business_rules)
     {
-        if (is_null($broken_business_rules)) {
-            throw new \InvalidArgumentException('non-nullable broken_business_rules cannot be null');
-        }
         $this->container['broken_business_rules'] = $broken_business_rules;
 
         return $this;
@@ -335,9 +332,6 @@ class ErrorResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setErrorCode($error_code)
     {
-        if (is_null($error_code)) {
-            throw new \InvalidArgumentException('non-nullable error_code cannot be null');
-        }
         $this->container['error_code'] = $error_code;
 
         return $this;
@@ -362,9 +356,6 @@ class ErrorResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMessage($message)
     {
-        if (is_null($message)) {
-            throw new \InvalidArgumentException('non-nullable message cannot be null');
-        }
         $this->container['message'] = $message;
 
         return $this;
@@ -389,9 +380,6 @@ class ErrorResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRequestId($request_id)
     {
-        if (is_null($request_id)) {
-            throw new \InvalidArgumentException('non-nullable request_id cannot be null');
-        }
         $this->container['request_id'] = $request_id;
 
         return $this;

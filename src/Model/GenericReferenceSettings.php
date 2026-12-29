@@ -310,10 +310,7 @@ class GenericReferenceSettings implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setPrefix($prefix)
     {
-        if (is_null($prefix)) {
-            throw new \InvalidArgumentException('non-nullable prefix cannot be null');
-        }
-        if ((mb_strlen($prefix) > 50)) {
+        if ($prefix !== null && (mb_strlen($prefix) > 50)) {
             throw new \InvalidArgumentException('invalid length for $prefix when calling GenericReferenceSettings., must be smaller than or equal to 50.');
         }
 
@@ -341,9 +338,6 @@ class GenericReferenceSettings implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setNextNumber($next_number)
     {
-        if (is_null($next_number)) {
-            throw new \InvalidArgumentException('non-nullable next_number cannot be null');
-        }
         $this->container['next_number'] = $next_number;
 
         return $this;
@@ -368,14 +362,10 @@ class GenericReferenceSettings implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFixedNumberWidth($fixed_number_width)
     {
-        if (is_null($fixed_number_width)) {
-            throw new \InvalidArgumentException('non-nullable fixed_number_width cannot be null');
-        }
-
-        if (($fixed_number_width > 10)) {
+        if ($fixed_number_width !== null && ($fixed_number_width > 10)) {
             throw new \InvalidArgumentException('invalid value for $fixed_number_width when calling GenericReferenceSettings., must be smaller than or equal to 10.');
         }
-        if (($fixed_number_width < 2)) {
+        if ($fixed_number_width !== null && ($fixed_number_width < 2)) {
             throw new \InvalidArgumentException('invalid value for $fixed_number_width when calling GenericReferenceSettings., must be bigger than or equal to 2.');
         }
 

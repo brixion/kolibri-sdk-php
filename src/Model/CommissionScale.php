@@ -319,11 +319,7 @@ class CommissionScale implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTransactionPriceMin($transaction_price_min)
     {
-        if (is_null($transaction_price_min)) {
-            throw new \InvalidArgumentException('non-nullable transaction_price_min cannot be null');
-        }
-
-        if (($transaction_price_min < 0)) {
+        if ($transaction_price_min !== null && ($transaction_price_min < 0)) {
             throw new \InvalidArgumentException('invalid value for $transaction_price_min when calling CommissionScale., must be bigger than or equal to 0.');
         }
 
@@ -351,11 +347,7 @@ class CommissionScale implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTransactionPriceMax($transaction_price_max)
     {
-        if (is_null($transaction_price_max)) {
-            throw new \InvalidArgumentException('non-nullable transaction_price_max cannot be null');
-        }
-
-        if (($transaction_price_max < 0)) {
+        if ($transaction_price_max !== null && ($transaction_price_max < 0)) {
             throw new \InvalidArgumentException('invalid value for $transaction_price_max when calling CommissionScale., must be bigger than or equal to 0.');
         }
 
@@ -383,11 +375,7 @@ class CommissionScale implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionPercentage($commission_percentage)
     {
-        if (is_null($commission_percentage)) {
-            throw new \InvalidArgumentException('non-nullable commission_percentage cannot be null');
-        }
-
-        if (($commission_percentage < 0)) {
+        if ($commission_percentage !== null && ($commission_percentage < 0)) {
             throw new \InvalidArgumentException('invalid value for $commission_percentage when calling CommissionScale., must be bigger than or equal to 0.');
         }
 

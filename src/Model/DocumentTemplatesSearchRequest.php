@@ -403,9 +403,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -430,14 +427,10 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling DocumentTemplatesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling DocumentTemplatesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -465,14 +458,10 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling DocumentTemplatesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling DocumentTemplatesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -500,13 +489,10 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling DocumentTemplatesSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling DocumentTemplatesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -534,9 +520,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -561,9 +544,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -588,9 +568,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setTemplateId($template_id)
     {
-        if (is_null($template_id)) {
-            throw new \InvalidArgumentException('non-nullable template_id cannot be null');
-        }
         $this->container['template_id'] = $template_id;
 
         return $this;
@@ -615,9 +592,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setFilterByRealEstateGroups($filter_by_real_estate_groups)
     {
-        if (is_null($filter_by_real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_real_estate_groups cannot be null');
-        }
         $this->container['filter_by_real_estate_groups'] = $filter_by_real_estate_groups;
 
         return $this;
@@ -642,9 +616,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setFilterByDocumentTemplateTypes($filter_by_document_template_types)
     {
-        if (is_null($filter_by_document_template_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_document_template_types cannot be null');
-        }
         $this->container['filter_by_document_template_types'] = $filter_by_document_template_types;
 
         return $this;
@@ -669,9 +640,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -696,9 +664,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -723,9 +688,6 @@ class DocumentTemplatesSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;

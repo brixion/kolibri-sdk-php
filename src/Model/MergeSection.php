@@ -298,9 +298,6 @@ class MergeSection implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSectionKey($section_key)
     {
-        if (is_null($section_key)) {
-            throw new \InvalidArgumentException('non-nullable section_key cannot be null');
-        }
         $this->container['section_key'] = $section_key;
 
         return $this;
@@ -325,9 +322,6 @@ class MergeSection implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
         $this->container['culture'] = $culture;
 
         return $this;
@@ -352,9 +346,6 @@ class MergeSection implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setText($text)
     {
-        if (is_null($text)) {
-            throw new \InvalidArgumentException('non-nullable text cannot be null');
-        }
         $this->container['text'] = $text;
 
         return $this;

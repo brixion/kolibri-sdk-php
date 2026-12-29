@@ -284,9 +284,6 @@ class FolderTreesSingleItemResponse implements ModelInterface, ArrayAccess, \Jso
      */
     public function setFolderTree($folder_tree)
     {
-        if (is_null($folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable folder_tree cannot be null');
-        }
         $this->container['folder_tree'] = $folder_tree;
 
         return $this;

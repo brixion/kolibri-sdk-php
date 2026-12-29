@@ -339,11 +339,7 @@ class ObjectTypeAssignmentsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setEmployeeId($employee_id)
     {
-        if (is_null($employee_id)) {
-            throw new \InvalidArgumentException('non-nullable employee_id cannot be null');
-        }
-
-        if ((mb_strlen($employee_id) < 1)) {
+        if ($employee_id !== null && (mb_strlen($employee_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $employee_id when calling ObjectTypeAssignmentsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -371,11 +367,7 @@ class ObjectTypeAssignmentsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
-
-        if ((mb_strlen($office_id) < 1)) {
+        if ($office_id !== null && (mb_strlen($office_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $office_id when calling ObjectTypeAssignmentsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -403,11 +395,7 @@ class ObjectTypeAssignmentsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setProjectId($project_id)
     {
-        if (is_null($project_id)) {
-            throw new \InvalidArgumentException('non-nullable project_id cannot be null');
-        }
-
-        if ((mb_strlen($project_id) < 1)) {
+        if ($project_id !== null && (mb_strlen($project_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $project_id when calling ObjectTypeAssignmentsDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -435,9 +423,6 @@ class ObjectTypeAssignmentsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -462,9 +447,6 @@ class ObjectTypeAssignmentsDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setTypePart($type_part)
     {
-        if (is_null($type_part)) {
-            throw new \InvalidArgumentException('non-nullable type_part cannot be null');
-        }
         $this->container['type_part'] = $type_part;
 
         return $this;

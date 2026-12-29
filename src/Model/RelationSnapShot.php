@@ -562,9 +562,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAvatarUrl($avatar_url)
     {
-        if (is_null($avatar_url)) {
-            throw new \InvalidArgumentException('non-nullable avatar_url cannot be null');
-        }
         $this->container['avatar_url'] = $avatar_url;
 
         return $this;
@@ -589,9 +586,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateOfBirth($date_of_birth)
     {
-        if (is_null($date_of_birth)) {
-            throw new \InvalidArgumentException('non-nullable date_of_birth cannot be null');
-        }
         $this->container['date_of_birth'] = $date_of_birth;
 
         return $this;
@@ -616,9 +610,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -643,9 +634,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -670,9 +658,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -697,9 +682,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFirstName($first_name)
     {
-        if (is_null($first_name)) {
-            throw new \InvalidArgumentException('non-nullable first_name cannot be null');
-        }
         $this->container['first_name'] = $first_name;
 
         return $this;
@@ -724,9 +706,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMiddleName($middle_name)
     {
-        if (is_null($middle_name)) {
-            throw new \InvalidArgumentException('non-nullable middle_name cannot be null');
-        }
         $this->container['middle_name'] = $middle_name;
 
         return $this;
@@ -751,9 +730,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLastName($last_name)
     {
-        if (is_null($last_name)) {
-            throw new \InvalidArgumentException('non-nullable last_name cannot be null');
-        }
         $this->container['last_name'] = $last_name;
 
         return $this;
@@ -778,9 +754,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNickName($nick_name)
     {
-        if (is_null($nick_name)) {
-            throw new \InvalidArgumentException('non-nullable nick_name cannot be null');
-        }
         $this->container['nick_name'] = $nick_name;
 
         return $this;
@@ -805,9 +778,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmail($email)
     {
-        if (is_null($email)) {
-            throw new \InvalidArgumentException('non-nullable email cannot be null');
-        }
         $this->container['email'] = $email;
 
         return $this;
@@ -832,9 +802,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSecondEmailAddress($second_email_address)
     {
-        if (is_null($second_email_address)) {
-            throw new \InvalidArgumentException('non-nullable second_email_address cannot be null');
-        }
         $this->container['second_email_address'] = $second_email_address;
 
         return $this;
@@ -859,9 +826,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setThirdEmailAddress($third_email_address)
     {
-        if (is_null($third_email_address)) {
-            throw new \InvalidArgumentException('non-nullable third_email_address cannot be null');
-        }
         $this->container['third_email_address'] = $third_email_address;
 
         return $this;
@@ -886,9 +850,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -913,9 +874,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsMainOffice($is_main_office)
     {
-        if (is_null($is_main_office)) {
-            throw new \InvalidArgumentException('non-nullable is_main_office cannot be null');
-        }
         $this->container['is_main_office'] = $is_main_office;
 
         return $this;
@@ -940,9 +898,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLastContact($last_contact)
     {
-        if (is_null($last_contact)) {
-            throw new \InvalidArgumentException('non-nullable last_contact cannot be null');
-        }
         $this->container['last_contact'] = $last_contact;
 
         return $this;
@@ -967,9 +922,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLetterAvatar($letter_avatar)
     {
-        if (is_null($letter_avatar)) {
-            throw new \InvalidArgumentException('non-nullable letter_avatar cannot be null');
-        }
         $this->container['letter_avatar'] = $letter_avatar;
 
         return $this;
@@ -994,9 +946,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1021,9 +970,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1048,9 +994,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedOffices($linked_offices)
     {
-        if (is_null($linked_offices)) {
-            throw new \InvalidArgumentException('non-nullable linked_offices cannot be null');
-        }
         $this->container['linked_offices'] = $linked_offices;
 
         return $this;
@@ -1075,9 +1018,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelationGroups($linked_relation_groups)
     {
-        if (is_null($linked_relation_groups)) {
-            throw new \InvalidArgumentException('non-nullable linked_relation_groups cannot be null');
-        }
         $this->container['linked_relation_groups'] = $linked_relation_groups;
 
         return $this;
@@ -1102,9 +1042,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedPartner($linked_partner)
     {
-        if (is_null($linked_partner)) {
-            throw new \InvalidArgumentException('non-nullable linked_partner cannot be null');
-        }
         $this->container['linked_partner'] = $linked_partner;
 
         return $this;
@@ -1129,9 +1066,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedVendorAssignments($linked_vendor_assignments)
     {
-        if (is_null($linked_vendor_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendor_assignments cannot be null');
-        }
         $this->container['linked_vendor_assignments'] = $linked_vendor_assignments;
 
         return $this;
@@ -1156,9 +1090,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedApplicantAssignments($linked_applicant_assignments)
     {
-        if (is_null($linked_applicant_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicant_assignments cannot be null');
-        }
         $this->container['linked_applicant_assignments'] = $linked_applicant_assignments;
 
         return $this;
@@ -1183,9 +1114,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedNotaryAssignments($linked_notary_assignments)
     {
-        if (is_null($linked_notary_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_notary_assignments cannot be null');
-        }
         $this->container['linked_notary_assignments'] = $linked_notary_assignments;
 
         return $this;
@@ -1210,9 +1138,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -1237,9 +1162,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNonCapitalizedLocality($non_capitalized_locality)
     {
-        if (is_null($non_capitalized_locality)) {
-            throw new \InvalidArgumentException('non-nullable non_capitalized_locality cannot be null');
-        }
         $this->container['non_capitalized_locality'] = $non_capitalized_locality;
 
         return $this;
@@ -1264,9 +1186,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMobileNumber($mobile_number)
     {
-        if (is_null($mobile_number)) {
-            throw new \InvalidArgumentException('non-nullable mobile_number cannot be null');
-        }
         $this->container['mobile_number'] = $mobile_number;
 
         return $this;
@@ -1291,9 +1210,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumber($phone_number)
     {
-        if (is_null($phone_number)) {
-            throw new \InvalidArgumentException('non-nullable phone_number cannot be null');
-        }
         $this->container['phone_number'] = $phone_number;
 
         return $this;
@@ -1318,9 +1234,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreetNameAndNumber($street_name_and_number)
     {
-        if (is_null($street_name_and_number)) {
-            throw new \InvalidArgumentException('non-nullable street_name_and_number cannot be null');
-        }
         $this->container['street_name_and_number'] = $street_name_and_number;
 
         return $this;
@@ -1345,9 +1258,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -1372,9 +1282,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfRelation($type_of_relation)
     {
-        if (is_null($type_of_relation)) {
-            throw new \InvalidArgumentException('non-nullable type_of_relation cannot be null');
-        }
         $this->container['type_of_relation'] = $type_of_relation;
 
         return $this;
@@ -1399,9 +1306,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUpcomingBirthday($upcoming_birthday)
     {
-        if (is_null($upcoming_birthday)) {
-            throw new \InvalidArgumentException('non-nullable upcoming_birthday cannot be null');
-        }
         $this->container['upcoming_birthday'] = $upcoming_birthday;
 
         return $this;
@@ -1426,9 +1330,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmployeeRole($employee_role)
     {
-        if (is_null($employee_role)) {
-            throw new \InvalidArgumentException('non-nullable employee_role cannot be null');
-        }
         $this->container['employee_role'] = $employee_role;
 
         return $this;
@@ -1453,9 +1354,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFutureStreetNameAndNumber($future_street_name_and_number)
     {
-        if (is_null($future_street_name_and_number)) {
-            throw new \InvalidArgumentException('non-nullable future_street_name_and_number cannot be null');
-        }
         $this->container['future_street_name_and_number'] = $future_street_name_and_number;
 
         return $this;
@@ -1480,9 +1378,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFuturePostalCode($future_postal_code)
     {
-        if (is_null($future_postal_code)) {
-            throw new \InvalidArgumentException('non-nullable future_postal_code cannot be null');
-        }
         $this->container['future_postal_code'] = $future_postal_code;
 
         return $this;
@@ -1507,9 +1402,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFutureLocality($future_locality)
     {
-        if (is_null($future_locality)) {
-            throw new \InvalidArgumentException('non-nullable future_locality cannot be null');
-        }
         $this->container['future_locality'] = $future_locality;
 
         return $this;
@@ -1534,9 +1426,6 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGender($gender)
     {
-        if (is_null($gender)) {
-            throw new \InvalidArgumentException('non-nullable gender cannot be null');
-        }
         $this->container['gender'] = $gender;
 
         return $this;
@@ -1561,11 +1450,7 @@ class RelationSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling RelationSnapShot., must be bigger than or equal to 1.');
         }
 

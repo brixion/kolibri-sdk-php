@@ -294,9 +294,6 @@ class ReminderMinutesOption implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setNrOfMinutes($nr_of_minutes)
     {
-        if (is_null($nr_of_minutes)) {
-            throw new \InvalidArgumentException('non-nullable nr_of_minutes cannot be null');
-        }
         $this->container['nr_of_minutes'] = $nr_of_minutes;
 
         return $this;
@@ -321,9 +318,6 @@ class ReminderMinutesOption implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;

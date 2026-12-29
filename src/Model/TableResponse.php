@@ -1516,9 +1516,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAcceptances($acceptances)
     {
-        if (is_null($acceptances)) {
-            throw new \InvalidArgumentException('non-nullable acceptances cannot be null');
-        }
         $this->container['acceptances'] = $acceptances;
 
         return $this;
@@ -1543,9 +1540,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAcquisitionStatusOptions($acquisition_status_options)
     {
-        if (is_null($acquisition_status_options)) {
-            throw new \InvalidArgumentException('non-nullable acquisition_status_options cannot be null');
-        }
         $this->container['acquisition_status_options'] = $acquisition_status_options;
 
         return $this;
@@ -1570,9 +1564,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAddressTypeOptions($address_type_options)
     {
-        if (is_null($address_type_options)) {
-            throw new \InvalidArgumentException('non-nullable address_type_options cannot be null');
-        }
         $this->container['address_type_options'] = $address_type_options;
 
         return $this;
@@ -1597,9 +1588,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAgendaItemCategoryTypes($agenda_item_category_types)
     {
-        if (is_null($agenda_item_category_types)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item_category_types cannot be null');
-        }
         $this->container['agenda_item_category_types'] = $agenda_item_category_types;
 
         return $this;
@@ -1624,9 +1612,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAgendaItemReminderMergeFieldOptions($agenda_item_reminder_merge_field_options)
     {
-        if (is_null($agenda_item_reminder_merge_field_options)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item_reminder_merge_field_options cannot be null');
-        }
         $this->container['agenda_item_reminder_merge_field_options'] = $agenda_item_reminder_merge_field_options;
 
         return $this;
@@ -1651,9 +1636,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAgendaStandardDurationOptions($agenda_standard_duration_options)
     {
-        if (is_null($agenda_standard_duration_options)) {
-            throw new \InvalidArgumentException('non-nullable agenda_standard_duration_options cannot be null');
-        }
         $this->container['agenda_standard_duration_options'] = $agenda_standard_duration_options;
 
         return $this;
@@ -1678,9 +1660,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAgeRangeOptions($age_range_options)
     {
-        if (is_null($age_range_options)) {
-            throw new \InvalidArgumentException('non-nullable age_range_options cannot be null');
-        }
         $this->container['age_range_options'] = $age_range_options;
 
         return $this;
@@ -1705,9 +1684,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAgriculturalSubtypeOthers($agricultural_subtype_others)
     {
-        if (is_null($agricultural_subtype_others)) {
-            throw new \InvalidArgumentException('non-nullable agricultural_subtype_others cannot be null');
-        }
         $this->container['agricultural_subtype_others'] = $agricultural_subtype_others;
 
         return $this;
@@ -1732,9 +1708,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAirTreatmentOptions($air_treatment_options)
     {
-        if (is_null($air_treatment_options)) {
-            throw new \InvalidArgumentException('non-nullable air_treatment_options cannot be null');
-        }
         $this->container['air_treatment_options'] = $air_treatment_options;
 
         return $this;
@@ -1759,9 +1732,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAlvAgriculturalFunctionOptions($alv_agricultural_function_options)
     {
-        if (is_null($alv_agricultural_function_options)) {
-            throw new \InvalidArgumentException('non-nullable alv_agricultural_function_options cannot be null');
-        }
         $this->container['alv_agricultural_function_options'] = $alv_agricultural_function_options;
 
         return $this;
@@ -1786,9 +1756,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAlvBuildingPlotDestinationOptions($alv_building_plot_destination_options)
     {
-        if (is_null($alv_building_plot_destination_options)) {
-            throw new \InvalidArgumentException('non-nullable alv_building_plot_destination_options cannot be null');
-        }
         $this->container['alv_building_plot_destination_options'] = $alv_building_plot_destination_options;
 
         return $this;
@@ -1813,9 +1780,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAlvContinuationOptions($alv_continuation_options)
     {
-        if (is_null($alv_continuation_options)) {
-            throw new \InvalidArgumentException('non-nullable alv_continuation_options cannot be null');
-        }
         $this->container['alv_continuation_options'] = $alv_continuation_options;
 
         return $this;
@@ -1840,9 +1804,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAlvNonAgriculturalFunctionOptions($alv_non_agricultural_function_options)
     {
-        if (is_null($alv_non_agricultural_function_options)) {
-            throw new \InvalidArgumentException('non-nullable alv_non_agricultural_function_options cannot be null');
-        }
         $this->container['alv_non_agricultural_function_options'] = $alv_non_agricultural_function_options;
 
         return $this;
@@ -1867,9 +1828,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAmenitiesOptions($amenities_options)
     {
-        if (is_null($amenities_options)) {
-            throw new \InvalidArgumentException('non-nullable amenities_options cannot be null');
-        }
         $this->container['amenities_options'] = $amenities_options;
 
         return $this;
@@ -1894,9 +1852,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApartmentCharacteristics($apartment_characteristics)
     {
-        if (is_null($apartment_characteristics)) {
-            throw new \InvalidArgumentException('non-nullable apartment_characteristics cannot be null');
-        }
         $this->container['apartment_characteristics'] = $apartment_characteristics;
 
         return $this;
@@ -1921,9 +1876,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApartmentSorts($apartment_sorts)
     {
-        if (is_null($apartment_sorts)) {
-            throw new \InvalidArgumentException('non-nullable apartment_sorts cannot be null');
-        }
         $this->container['apartment_sorts'] = $apartment_sorts;
 
         return $this;
@@ -1948,9 +1900,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApplicantTypeOptions($applicant_type_options)
     {
-        if (is_null($applicant_type_options)) {
-            throw new \InvalidArgumentException('non-nullable applicant_type_options cannot be null');
-        }
         $this->container['applicant_type_options'] = $applicant_type_options;
 
         return $this;
@@ -1975,9 +1924,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAppraisalCertifications($appraisal_certifications)
     {
-        if (is_null($appraisal_certifications)) {
-            throw new \InvalidArgumentException('non-nullable appraisal_certifications cannot be null');
-        }
         $this->container['appraisal_certifications'] = $appraisal_certifications;
 
         return $this;
@@ -2002,9 +1948,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentPhases($assignment_phases)
     {
-        if (is_null($assignment_phases)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phases cannot be null');
-        }
         $this->container['assignment_phases'] = $assignment_phases;
 
         return $this;
@@ -2029,9 +1972,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentTypes($assignment_types)
     {
-        if (is_null($assignment_types)) {
-            throw new \InvalidArgumentException('non-nullable assignment_types cannot be null');
-        }
         $this->container['assignment_types'] = $assignment_types;
 
         return $this;
@@ -2056,9 +1996,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAtticOptions($attic_options)
     {
-        if (is_null($attic_options)) {
-            throw new \InvalidArgumentException('non-nullable attic_options cannot be null');
-        }
         $this->container['attic_options'] = $attic_options;
 
         return $this;
@@ -2083,9 +2020,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAvailabilityStatuses($availability_statuses)
     {
-        if (is_null($availability_statuses)) {
-            throw new \InvalidArgumentException('non-nullable availability_statuses cannot be null');
-        }
         $this->container['availability_statuses'] = $availability_statuses;
 
         return $this;
@@ -2110,9 +2044,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBalconyTypes($balcony_types)
     {
-        if (is_null($balcony_types)) {
-            throw new \InvalidArgumentException('non-nullable balcony_types cannot be null');
-        }
         $this->container['balcony_types'] = $balcony_types;
 
         return $this;
@@ -2137,9 +2068,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBathroomFacilities($bathroom_facilities)
     {
-        if (is_null($bathroom_facilities)) {
-            throw new \InvalidArgumentException('non-nullable bathroom_facilities cannot be null');
-        }
         $this->container['bathroom_facilities'] = $bathroom_facilities;
 
         return $this;
@@ -2164,9 +2092,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBeverageHospitalitySectorTypes($beverage_hospitality_sector_types)
     {
-        if (is_null($beverage_hospitality_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable beverage_hospitality_sector_types cannot be null');
-        }
         $this->container['beverage_hospitality_sector_types'] = $beverage_hospitality_sector_types;
 
         return $this;
@@ -2191,9 +2116,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBidStatusOptions($bid_status_options)
     {
-        if (is_null($bid_status_options)) {
-            throw new \InvalidArgumentException('non-nullable bid_status_options cannot be null');
-        }
         $this->container['bid_status_options'] = $bid_status_options;
 
         return $this;
@@ -2218,9 +2140,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBidTypeOptions($bid_type_options)
     {
-        if (is_null($bid_type_options)) {
-            throw new \InvalidArgumentException('non-nullable bid_type_options cannot be null');
-        }
         $this->container['bid_type_options'] = $bid_type_options;
 
         return $this;
@@ -2245,9 +2164,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBogCombinationObjectSituationOptions($bog_combination_object_situation_options)
     {
-        if (is_null($bog_combination_object_situation_options)) {
-            throw new \InvalidArgumentException('non-nullable bog_combination_object_situation_options cannot be null');
-        }
         $this->container['bog_combination_object_situation_options'] = $bog_combination_object_situation_options;
 
         return $this;
@@ -2272,9 +2188,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBogCombinationObjectStatusOptions($bog_combination_object_status_options)
     {
-        if (is_null($bog_combination_object_status_options)) {
-            throw new \InvalidArgumentException('non-nullable bog_combination_object_status_options cannot be null');
-        }
         $this->container['bog_combination_object_status_options'] = $bog_combination_object_status_options;
 
         return $this;
@@ -2299,9 +2212,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBogCombinationObjectTypeOptions($bog_combination_object_type_options)
     {
-        if (is_null($bog_combination_object_type_options)) {
-            throw new \InvalidArgumentException('non-nullable bog_combination_object_type_options cannot be null');
-        }
         $this->container['bog_combination_object_type_options'] = $bog_combination_object_type_options;
 
         return $this;
@@ -2326,9 +2236,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBuildingTypeOptions($building_type_options)
     {
-        if (is_null($building_type_options)) {
-            throw new \InvalidArgumentException('non-nullable building_type_options cannot be null');
-        }
         $this->container['building_type_options'] = $building_type_options;
 
         return $this;
@@ -2353,9 +2260,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBuyerTypeOptions($buyer_type_options)
     {
-        if (is_null($buyer_type_options)) {
-            throw new \InvalidArgumentException('non-nullable buyer_type_options cannot be null');
-        }
         $this->container['buyer_type_options'] = $buyer_type_options;
 
         return $this;
@@ -2380,9 +2284,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCadastralLotSizeOptions($cadastral_lot_size_options)
     {
-        if (is_null($cadastral_lot_size_options)) {
-            throw new \InvalidArgumentException('non-nullable cadastral_lot_size_options cannot be null');
-        }
         $this->container['cadastral_lot_size_options'] = $cadastral_lot_size_options;
 
         return $this;
@@ -2407,9 +2308,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCattleFarmingSubtypes($cattle_farming_subtypes)
     {
-        if (is_null($cattle_farming_subtypes)) {
-            throw new \InvalidArgumentException('non-nullable cattle_farming_subtypes cannot be null');
-        }
         $this->container['cattle_farming_subtypes'] = $cattle_farming_subtypes;
 
         return $this;
@@ -2434,9 +2332,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCertificationOptions($certification_options)
     {
-        if (is_null($certification_options)) {
-            throw new \InvalidArgumentException('non-nullable certification_options cannot be null');
-        }
         $this->container['certification_options'] = $certification_options;
 
         return $this;
@@ -2461,9 +2356,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setChildAgeRangeOptions($child_age_range_options)
     {
-        if (is_null($child_age_range_options)) {
-            throw new \InvalidArgumentException('non-nullable child_age_range_options cannot be null');
-        }
         $this->container['child_age_range_options'] = $child_age_range_options;
 
         return $this;
@@ -2488,9 +2380,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCivilStates($civil_states)
     {
-        if (is_null($civil_states)) {
-            throw new \InvalidArgumentException('non-nullable civil_states cannot be null');
-        }
         $this->container['civil_states'] = $civil_states;
 
         return $this;
@@ -2515,9 +2404,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setComfortQualityOptions($comfort_quality_options)
     {
-        if (is_null($comfort_quality_options)) {
-            throw new \InvalidArgumentException('non-nullable comfort_quality_options cannot be null');
-        }
         $this->container['comfort_quality_options'] = $comfort_quality_options;
 
         return $this;
@@ -2542,9 +2428,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionPaidByOptions($commission_paid_by_options)
     {
-        if (is_null($commission_paid_by_options)) {
-            throw new \InvalidArgumentException('non-nullable commission_paid_by_options cannot be null');
-        }
         $this->container['commission_paid_by_options'] = $commission_paid_by_options;
 
         return $this;
@@ -2569,9 +2452,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCommissionTypeOptions($commission_type_options)
     {
-        if (is_null($commission_type_options)) {
-            throw new \InvalidArgumentException('non-nullable commission_type_options cannot be null');
-        }
         $this->container['commission_type_options'] = $commission_type_options;
 
         return $this;
@@ -2596,9 +2476,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConditionOptions($condition_options)
     {
-        if (is_null($condition_options)) {
-            throw new \InvalidArgumentException('non-nullable condition_options cannot be null');
-        }
         $this->container['condition_options'] = $condition_options;
 
         return $this;
@@ -2623,9 +2500,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConditionTypeOptions($condition_type_options)
     {
-        if (is_null($condition_type_options)) {
-            throw new \InvalidArgumentException('non-nullable condition_type_options cannot be null');
-        }
         $this->container['condition_type_options'] = $condition_type_options;
 
         return $this;
@@ -2650,9 +2524,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConstructionOptionOptions($construction_option_options)
     {
-        if (is_null($construction_option_options)) {
-            throw new \InvalidArgumentException('non-nullable construction_option_options cannot be null');
-        }
         $this->container['construction_option_options'] = $construction_option_options;
 
         return $this;
@@ -2677,9 +2548,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConstructionPeriods($construction_periods)
     {
-        if (is_null($construction_periods)) {
-            throw new \InvalidArgumentException('non-nullable construction_periods cannot be null');
-        }
         $this->container['construction_periods'] = $construction_periods;
 
         return $this;
@@ -2704,9 +2572,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setContactLinkTypes($contact_link_types)
     {
-        if (is_null($contact_link_types)) {
-            throw new \InvalidArgumentException('non-nullable contact_link_types cannot be null');
-        }
         $this->container['contact_link_types'] = $contact_link_types;
 
         return $this;
@@ -2731,9 +2596,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setContactPersonTitleSuggestions($contact_person_title_suggestions)
     {
-        if (is_null($contact_person_title_suggestions)) {
-            throw new \InvalidArgumentException('non-nullable contact_person_title_suggestions cannot be null');
-        }
         $this->container['contact_person_title_suggestions'] = $contact_person_title_suggestions;
 
         return $this;
@@ -2758,9 +2620,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountries($countries)
     {
-        if (is_null($countries)) {
-            throw new \InvalidArgumentException('non-nullable countries cannot be null');
-        }
         $this->container['countries'] = $countries;
 
         return $this;
@@ -2785,9 +2644,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDefaultFolderTreeCategoryOptions($default_folder_tree_category_options)
     {
-        if (is_null($default_folder_tree_category_options)) {
-            throw new \InvalidArgumentException('non-nullable default_folder_tree_category_options cannot be null');
-        }
         $this->container['default_folder_tree_category_options'] = $default_folder_tree_category_options;
 
         return $this;
@@ -2812,9 +2668,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDocumentTemplateTypeOptions($document_template_type_options)
     {
-        if (is_null($document_template_type_options)) {
-            throw new \InvalidArgumentException('non-nullable document_template_type_options cannot be null');
-        }
         $this->container['document_template_type_options'] = $document_template_type_options;
 
         return $this;
@@ -2839,9 +2692,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDrainageOptions($drainage_options)
     {
-        if (is_null($drainage_options)) {
-            throw new \InvalidArgumentException('non-nullable drainage_options cannot be null');
-        }
         $this->container['drainage_options'] = $drainage_options;
 
         return $this;
@@ -2866,9 +2716,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailAddressTypes($email_address_types)
     {
-        if (is_null($email_address_types)) {
-            throw new \InvalidArgumentException('non-nullable email_address_types cannot be null');
-        }
         $this->container['email_address_types'] = $email_address_types;
 
         return $this;
@@ -2893,9 +2740,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnergyClassOptions($energy_class_options)
     {
-        if (is_null($energy_class_options)) {
-            throw new \InvalidArgumentException('non-nullable energy_class_options cannot be null');
-        }
         $this->container['energy_class_options'] = $energy_class_options;
 
         return $this;
@@ -2920,9 +2764,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnergySourceOptions($energy_source_options)
     {
-        if (is_null($energy_source_options)) {
-            throw new \InvalidArgumentException('non-nullable energy_source_options cannot be null');
-        }
         $this->container['energy_source_options'] = $energy_source_options;
 
         return $this;
@@ -2947,9 +2788,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExclusiveStatusOptions($exclusive_status_options)
     {
-        if (is_null($exclusive_status_options)) {
-            throw new \InvalidArgumentException('non-nullable exclusive_status_options cannot be null');
-        }
         $this->container['exclusive_status_options'] = $exclusive_status_options;
 
         return $this;
@@ -2974,9 +2812,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFacilityOptions($facility_options)
     {
-        if (is_null($facility_options)) {
-            throw new \InvalidArgumentException('non-nullable facility_options cannot be null');
-        }
         $this->container['facility_options'] = $facility_options;
 
         return $this;
@@ -3001,9 +2836,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFamilyIncomeOptions($family_income_options)
     {
-        if (is_null($family_income_options)) {
-            throw new \InvalidArgumentException('non-nullable family_income_options cannot be null');
-        }
         $this->container['family_income_options'] = $family_income_options;
 
         return $this;
@@ -3028,9 +2860,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFastfoodHospitalitySectorTypes($fastfood_hospitality_sector_types)
     {
-        if (is_null($fastfood_hospitality_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable fastfood_hospitality_sector_types cannot be null');
-        }
         $this->container['fastfood_hospitality_sector_types'] = $fastfood_hospitality_sector_types;
 
         return $this;
@@ -3055,9 +2884,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFixedVariableOptions($fixed_variable_options)
     {
-        if (is_null($fixed_variable_options)) {
-            throw new \InvalidArgumentException('non-nullable fixed_variable_options cannot be null');
-        }
         $this->container['fixed_variable_options'] = $fixed_variable_options;
 
         return $this;
@@ -3082,9 +2908,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFloorTypeOptions($floor_type_options)
     {
-        if (is_null($floor_type_options)) {
-            throw new \InvalidArgumentException('non-nullable floor_type_options cannot be null');
-        }
         $this->container['floor_type_options'] = $floor_type_options;
 
         return $this;
@@ -3109,9 +2932,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFurnishingOptions($furnishing_options)
     {
-        if (is_null($furnishing_options)) {
-            throw new \InvalidArgumentException('non-nullable furnishing_options cannot be null');
-        }
         $this->container['furnishing_options'] = $furnishing_options;
 
         return $this;
@@ -3136,9 +2956,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGarageTypeOptions($garage_type_options)
     {
-        if (is_null($garage_type_options)) {
-            throw new \InvalidArgumentException('non-nullable garage_type_options cannot be null');
-        }
         $this->container['garage_type_options'] = $garage_type_options;
 
         return $this;
@@ -3163,9 +2980,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGardenQualityOptions($garden_quality_options)
     {
-        if (is_null($garden_quality_options)) {
-            throw new \InvalidArgumentException('non-nullable garden_quality_options cannot be null');
-        }
         $this->container['garden_quality_options'] = $garden_quality_options;
 
         return $this;
@@ -3190,9 +3004,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGardenTypeOptions($garden_type_options)
     {
-        if (is_null($garden_type_options)) {
-            throw new \InvalidArgumentException('non-nullable garden_type_options cannot be null');
-        }
         $this->container['garden_type_options'] = $garden_type_options;
 
         return $this;
@@ -3217,9 +3028,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGender($gender)
     {
-        if (is_null($gender)) {
-            throw new \InvalidArgumentException('non-nullable gender cannot be null');
-        }
         $this->container['gender'] = $gender;
 
         return $this;
@@ -3244,9 +3052,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGroundLeasePeriodOptions($ground_lease_period_options)
     {
-        if (is_null($ground_lease_period_options)) {
-            throw new \InvalidArgumentException('non-nullable ground_lease_period_options cannot be null');
-        }
         $this->container['ground_lease_period_options'] = $ground_lease_period_options;
 
         return $this;
@@ -3271,9 +3076,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGroundOwnershipTypeOptions($ground_ownership_type_options)
     {
-        if (is_null($ground_ownership_type_options)) {
-            throw new \InvalidArgumentException('non-nullable ground_ownership_type_options cannot be null');
-        }
         $this->container['ground_ownership_type_options'] = $ground_ownership_type_options;
 
         return $this;
@@ -3298,9 +3100,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGroundUsageOptions($ground_usage_options)
     {
-        if (is_null($ground_usage_options)) {
-            throw new \InvalidArgumentException('non-nullable ground_usage_options cannot be null');
-        }
         $this->container['ground_usage_options'] = $ground_usage_options;
 
         return $this;
@@ -3325,9 +3124,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHeatingMethodOptions($heating_method_options)
     {
-        if (is_null($heating_method_options)) {
-            throw new \InvalidArgumentException('non-nullable heating_method_options cannot be null');
-        }
         $this->container['heating_method_options'] = $heating_method_options;
 
         return $this;
@@ -3352,9 +3148,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHeatingWaterMethodOptions($heating_water_method_options)
     {
-        if (is_null($heating_water_method_options)) {
-            throw new \InvalidArgumentException('non-nullable heating_water_method_options cannot be null');
-        }
         $this->container['heating_water_method_options'] = $heating_water_method_options;
 
         return $this;
@@ -3379,9 +3172,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHorecaSectorTypeOptions($horeca_sector_type_options)
     {
-        if (is_null($horeca_sector_type_options)) {
-            throw new \InvalidArgumentException('non-nullable horeca_sector_type_options cannot be null');
-        }
         $this->container['horeca_sector_type_options'] = $horeca_sector_type_options;
 
         return $this;
@@ -3406,9 +3196,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHorseCompanySubtypes($horse_company_subtypes)
     {
-        if (is_null($horse_company_subtypes)) {
-            throw new \InvalidArgumentException('non-nullable horse_company_subtypes cannot be null');
-        }
         $this->container['horse_company_subtypes'] = $horse_company_subtypes;
 
         return $this;
@@ -3433,9 +3220,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHorseTroughLocationOptions($horse_trough_location_options)
     {
-        if (is_null($horse_trough_location_options)) {
-            throw new \InvalidArgumentException('non-nullable horse_trough_location_options cannot be null');
-        }
         $this->container['horse_trough_location_options'] = $horse_trough_location_options;
 
         return $this;
@@ -3460,9 +3244,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHorticulturalCompanyTypes($horticultural_company_types)
     {
-        if (is_null($horticultural_company_types)) {
-            throw new \InvalidArgumentException('non-nullable horticultural_company_types cannot be null');
-        }
         $this->container['horticultural_company_types'] = $horticultural_company_types;
 
         return $this;
@@ -3487,9 +3268,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHotelHospitalitySectorTypes($hotel_hospitality_sector_types)
     {
-        if (is_null($hotel_hospitality_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable hotel_hospitality_sector_types cannot be null');
-        }
         $this->container['hotel_hospitality_sector_types'] = $hotel_hospitality_sector_types;
 
         return $this;
@@ -3514,9 +3292,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseCharacteristics($house_characteristics)
     {
-        if (is_null($house_characteristics)) {
-            throw new \InvalidArgumentException('non-nullable house_characteristics cannot be null');
-        }
         $this->container['house_characteristics'] = $house_characteristics;
 
         return $this;
@@ -3541,9 +3316,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseholdCompositionOptions($household_composition_options)
     {
-        if (is_null($household_composition_options)) {
-            throw new \InvalidArgumentException('non-nullable household_composition_options cannot be null');
-        }
         $this->container['household_composition_options'] = $household_composition_options;
 
         return $this;
@@ -3568,9 +3340,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseSorts($house_sorts)
     {
-        if (is_null($house_sorts)) {
-            throw new \InvalidArgumentException('non-nullable house_sorts cannot be null');
-        }
         $this->container['house_sorts'] = $house_sorts;
 
         return $this;
@@ -3595,9 +3364,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseTypes($house_types)
     {
-        if (is_null($house_types)) {
-            throw new \InvalidArgumentException('non-nullable house_types cannot be null');
-        }
         $this->container['house_types'] = $house_types;
 
         return $this;
@@ -3622,9 +3388,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIdentificationTypes($identification_types)
     {
-        if (is_null($identification_types)) {
-            throw new \InvalidArgumentException('non-nullable identification_types cannot be null');
-        }
         $this->container['identification_types'] = $identification_types;
 
         return $this;
@@ -3649,9 +3412,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIndustrialBuildingFacilityOptions($industrial_building_facility_options)
     {
-        if (is_null($industrial_building_facility_options)) {
-            throw new \InvalidArgumentException('non-nullable industrial_building_facility_options cannot be null');
-        }
         $this->container['industrial_building_facility_options'] = $industrial_building_facility_options;
 
         return $this;
@@ -3676,9 +3436,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvestmentTypeOptions($investment_type_options)
     {
-        if (is_null($investment_type_options)) {
-            throw new \InvalidArgumentException('non-nullable investment_type_options cannot be null');
-        }
         $this->container['investment_type_options'] = $investment_type_options;
 
         return $this;
@@ -3703,9 +3460,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceDueTerms($invoice_due_terms)
     {
-        if (is_null($invoice_due_terms)) {
-            throw new \InvalidArgumentException('non-nullable invoice_due_terms cannot be null');
-        }
         $this->container['invoice_due_terms'] = $invoice_due_terms;
 
         return $this;
@@ -3730,9 +3484,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceStatuses($invoice_statuses)
     {
-        if (is_null($invoice_statuses)) {
-            throw new \InvalidArgumentException('non-nullable invoice_statuses cannot be null');
-        }
         $this->container['invoice_statuses'] = $invoice_statuses;
 
         return $this;
@@ -3757,9 +3508,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceTypes($invoice_types)
     {
-        if (is_null($invoice_types)) {
-            throw new \InvalidArgumentException('non-nullable invoice_types cannot be null');
-        }
         $this->container['invoice_types'] = $invoice_types;
 
         return $this;
@@ -3784,9 +3532,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsolationTypeOptions($isolation_type_options)
     {
-        if (is_null($isolation_type_options)) {
-            throw new \InvalidArgumentException('non-nullable isolation_type_options cannot be null');
-        }
         $this->container['isolation_type_options'] = $isolation_type_options;
 
         return $this;
@@ -3811,9 +3556,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKitchenFacilityOptions($kitchen_facility_options)
     {
-        if (is_null($kitchen_facility_options)) {
-            throw new \InvalidArgumentException('non-nullable kitchen_facility_options cannot be null');
-        }
         $this->container['kitchen_facility_options'] = $kitchen_facility_options;
 
         return $this;
@@ -3838,9 +3580,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKitchenTypes($kitchen_types)
     {
-        if (is_null($kitchen_types)) {
-            throw new \InvalidArgumentException('non-nullable kitchen_types cannot be null');
-        }
         $this->container['kitchen_types'] = $kitchen_types;
 
         return $this;
@@ -3865,9 +3604,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLandPropertySubTypeOptions($land_property_sub_type_options)
     {
-        if (is_null($land_property_sub_type_options)) {
-            throw new \InvalidArgumentException('non-nullable land_property_sub_type_options cannot be null');
-        }
         $this->container['land_property_sub_type_options'] = $land_property_sub_type_options;
 
         return $this;
@@ -3892,9 +3628,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLanguages($languages)
     {
-        if (is_null($languages)) {
-            throw new \InvalidArgumentException('non-nullable languages cannot be null');
-        }
         $this->container['languages'] = $languages;
 
         return $this;
@@ -3919,9 +3652,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseholdOwnerTypeOptions($leasehold_owner_type_options)
     {
-        if (is_null($leasehold_owner_type_options)) {
-            throw new \InvalidArgumentException('non-nullable leasehold_owner_type_options cannot be null');
-        }
         $this->container['leasehold_owner_type_options'] = $leasehold_owner_type_options;
 
         return $this;
@@ -3946,9 +3676,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeaseTermUnitOptions($lease_term_unit_options)
     {
-        if (is_null($lease_term_unit_options)) {
-            throw new \InvalidArgumentException('non-nullable lease_term_unit_options cannot be null');
-        }
         $this->container['lease_term_unit_options'] = $lease_term_unit_options;
 
         return $this;
@@ -3973,9 +3700,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLegalStatusOptions($legal_status_options)
     {
-        if (is_null($legal_status_options)) {
-            throw new \InvalidArgumentException('non-nullable legal_status_options cannot be null');
-        }
         $this->container['legal_status_options'] = $legal_status_options;
 
         return $this;
@@ -4000,9 +3724,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeisureFacilityTypeOptions($leisure_facility_type_options)
     {
-        if (is_null($leisure_facility_type_options)) {
-            throw new \InvalidArgumentException('non-nullable leisure_facility_type_options cannot be null');
-        }
         $this->container['leisure_facility_type_options'] = $leisure_facility_type_options;
 
         return $this;
@@ -4027,9 +3748,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLeisureTypeOptions($leisure_type_options)
     {
-        if (is_null($leisure_type_options)) {
-            throw new \InvalidArgumentException('non-nullable leisure_type_options cannot be null');
-        }
         $this->container['leisure_type_options'] = $leisure_type_options;
 
         return $this;
@@ -4054,9 +3772,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setListingTypes($listing_types)
     {
-        if (is_null($listing_types)) {
-            throw new \InvalidArgumentException('non-nullable listing_types cannot be null');
-        }
         $this->container['listing_types'] = $listing_types;
 
         return $this;
@@ -4081,9 +3796,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLivingRoomTypes($living_room_types)
     {
-        if (is_null($living_room_types)) {
-            throw new \InvalidArgumentException('non-nullable living_room_types cannot be null');
-        }
         $this->container['living_room_types'] = $living_room_types;
 
         return $this;
@@ -4108,9 +3820,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocationPlaces($location_places)
     {
-        if (is_null($location_places)) {
-            throw new \InvalidArgumentException('non-nullable location_places cannot be null');
-        }
         $this->container['location_places'] = $location_places;
 
         return $this;
@@ -4135,9 +3844,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMatchMailPeriodOptions($match_mail_period_options)
     {
-        if (is_null($match_mail_period_options)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_period_options cannot be null');
-        }
         $this->container['match_mail_period_options'] = $match_mail_period_options;
 
         return $this;
@@ -4162,9 +3868,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMatchMailTriggerOptions($match_mail_trigger_options)
     {
-        if (is_null($match_mail_trigger_options)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_trigger_options cannot be null');
-        }
         $this->container['match_mail_trigger_options'] = $match_mail_trigger_options;
 
         return $this;
@@ -4189,9 +3892,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMeasurmentOptions($measurment_options)
     {
-        if (is_null($measurment_options)) {
-            throw new \InvalidArgumentException('non-nullable measurment_options cannot be null');
-        }
         $this->container['measurment_options'] = $measurment_options;
 
         return $this;
@@ -4216,9 +3916,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaContractStatusOptions($media_contract_status_options)
     {
-        if (is_null($media_contract_status_options)) {
-            throw new \InvalidArgumentException('non-nullable media_contract_status_options cannot be null');
-        }
         $this->container['media_contract_status_options'] = $media_contract_status_options;
 
         return $this;
@@ -4243,9 +3940,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerCategories($media_partner_categories)
     {
-        if (is_null($media_partner_categories)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_categories cannot be null');
-        }
         $this->container['media_partner_categories'] = $media_partner_categories;
 
         return $this;
@@ -4270,9 +3964,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMixedForms($mixed_forms)
     {
-        if (is_null($mixed_forms)) {
-            throw new \InvalidArgumentException('non-nullable mixed_forms cannot be null');
-        }
         $this->container['mixed_forms'] = $mixed_forms;
 
         return $this;
@@ -4297,9 +3988,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMovingReasonOptions($moving_reason_options)
     {
-        if (is_null($moving_reason_options)) {
-            throw new \InvalidArgumentException('non-nullable moving_reason_options cannot be null');
-        }
         $this->container['moving_reason_options'] = $moving_reason_options;
 
         return $this;
@@ -4324,9 +4012,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNatureRegistrationOptions($nature_registration_options)
     {
-        if (is_null($nature_registration_options)) {
-            throw new \InvalidArgumentException('non-nullable nature_registration_options cannot be null');
-        }
         $this->container['nature_registration_options'] = $nature_registration_options;
 
         return $this;
@@ -4351,9 +4036,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNotificationDateFormatOptions($notification_date_format_options)
     {
-        if (is_null($notification_date_format_options)) {
-            throw new \InvalidArgumentException('non-nullable notification_date_format_options cannot be null');
-        }
         $this->container['notification_date_format_options'] = $notification_date_format_options;
 
         return $this;
@@ -4378,9 +4060,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOfferTypeOptions($offer_type_options)
     {
-        if (is_null($offer_type_options)) {
-            throw new \InvalidArgumentException('non-nullable offer_type_options cannot be null');
-        }
         $this->container['offer_type_options'] = $offer_type_options;
 
         return $this;
@@ -4405,9 +4084,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOpenHouseRecurrencyOptions($open_house_recurrency_options)
     {
-        if (is_null($open_house_recurrency_options)) {
-            throw new \InvalidArgumentException('non-nullable open_house_recurrency_options cannot be null');
-        }
         $this->container['open_house_recurrency_options'] = $open_house_recurrency_options;
 
         return $this;
@@ -4432,9 +4108,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOrientations($orientations)
     {
-        if (is_null($orientations)) {
-            throw new \InvalidArgumentException('non-nullable orientations cannot be null');
-        }
         $this->container['orientations'] = $orientations;
 
         return $this;
@@ -4459,9 +4132,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOwnershipOptions($ownership_options)
     {
-        if (is_null($ownership_options)) {
-            throw new \InvalidArgumentException('non-nullable ownership_options cannot be null');
-        }
         $this->container['ownership_options'] = $ownership_options;
 
         return $this;
@@ -4486,9 +4156,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOwnershipTypeOptions($ownership_type_options)
     {
-        if (is_null($ownership_type_options)) {
-            throw new \InvalidArgumentException('non-nullable ownership_type_options cannot be null');
-        }
         $this->container['ownership_type_options'] = $ownership_type_options;
 
         return $this;
@@ -4513,9 +4180,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParkingFacilityOptions($parking_facility_options)
     {
-        if (is_null($parking_facility_options)) {
-            throw new \InvalidArgumentException('non-nullable parking_facility_options cannot be null');
-        }
         $this->container['parking_facility_options'] = $parking_facility_options;
 
         return $this;
@@ -4540,9 +4204,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParkingTypeOptions($parking_type_options)
     {
-        if (is_null($parking_type_options)) {
-            throw new \InvalidArgumentException('non-nullable parking_type_options cannot be null');
-        }
         $this->container['parking_type_options'] = $parking_type_options;
 
         return $this;
@@ -4567,9 +4228,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPavementTypeOptions($pavement_type_options)
     {
-        if (is_null($pavement_type_options)) {
-            throw new \InvalidArgumentException('non-nullable pavement_type_options cannot be null');
-        }
         $this->container['pavement_type_options'] = $pavement_type_options;
 
         return $this;
@@ -4594,9 +4252,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPeculiarityOptions($peculiarity_options)
     {
-        if (is_null($peculiarity_options)) {
-            throw new \InvalidArgumentException('non-nullable peculiarity_options cannot be null');
-        }
         $this->container['peculiarity_options'] = $peculiarity_options;
 
         return $this;
@@ -4621,9 +4276,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumberTypes($phone_number_types)
     {
-        if (is_null($phone_number_types)) {
-            throw new \InvalidArgumentException('non-nullable phone_number_types cannot be null');
-        }
         $this->container['phone_number_types'] = $phone_number_types;
 
         return $this;
@@ -4648,9 +4300,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPigCompanyTypes($pig_company_types)
     {
-        if (is_null($pig_company_types)) {
-            throw new \InvalidArgumentException('non-nullable pig_company_types cannot be null');
-        }
         $this->container['pig_company_types'] = $pig_company_types;
 
         return $this;
@@ -4675,9 +4324,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPointOfInterestOptions($point_of_interest_options)
     {
-        if (is_null($point_of_interest_options)) {
-            throw new \InvalidArgumentException('non-nullable point_of_interest_options cannot be null');
-        }
         $this->container['point_of_interest_options'] = $point_of_interest_options;
 
         return $this;
@@ -4702,9 +4348,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPolutionTypeOptions($polution_type_options)
     {
-        if (is_null($polution_type_options)) {
-            throw new \InvalidArgumentException('non-nullable polution_type_options cannot be null');
-        }
         $this->container['polution_type_options'] = $polution_type_options;
 
         return $this;
@@ -4729,9 +4372,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPoultryFarmingSubtypes($poultry_farming_subtypes)
     {
-        if (is_null($poultry_farming_subtypes)) {
-            throw new \InvalidArgumentException('non-nullable poultry_farming_subtypes cannot be null');
-        }
         $this->container['poultry_farming_subtypes'] = $poultry_farming_subtypes;
 
         return $this;
@@ -4756,9 +4396,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPoultryHousingTypeOptions($poultry_housing_type_options)
     {
-        if (is_null($poultry_housing_type_options)) {
-            throw new \InvalidArgumentException('non-nullable poultry_housing_type_options cannot be null');
-        }
         $this->container['poultry_housing_type_options'] = $poultry_housing_type_options;
 
         return $this;
@@ -4783,9 +4420,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriceCodes($price_codes)
     {
-        if (is_null($price_codes)) {
-            throw new \InvalidArgumentException('non-nullable price_codes cannot be null');
-        }
         $this->container['price_codes'] = $price_codes;
 
         return $this;
@@ -4810,9 +4444,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriceHistoryEvents($price_history_events)
     {
-        if (is_null($price_history_events)) {
-            throw new \InvalidArgumentException('non-nullable price_history_events cannot be null');
-        }
         $this->container['price_history_events'] = $price_history_events;
 
         return $this;
@@ -4837,9 +4468,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriorities($priorities)
     {
-        if (is_null($priorities)) {
-            throw new \InvalidArgumentException('non-nullable priorities cannot be null');
-        }
         $this->container['priorities'] = $priorities;
 
         return $this;
@@ -4864,9 +4492,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPublicationStatuses($publication_statuses)
     {
-        if (is_null($publication_statuses)) {
-            throw new \InvalidArgumentException('non-nullable publication_statuses cannot be null');
-        }
         $this->container['publication_statuses'] = $publication_statuses;
 
         return $this;
@@ -4891,9 +4516,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAssociations($real_estate_associations)
     {
-        if (is_null($real_estate_associations)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_associations cannot be null');
-        }
         $this->container['real_estate_associations'] = $real_estate_associations;
 
         return $this;
@@ -4918,9 +4540,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateGroups($real_estate_groups)
     {
-        if (is_null($real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_groups cannot be null');
-        }
         $this->container['real_estate_groups'] = $real_estate_groups;
 
         return $this;
@@ -4945,9 +4564,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRegisterReasonOptions($register_reason_options)
     {
-        if (is_null($register_reason_options)) {
-            throw new \InvalidArgumentException('non-nullable register_reason_options cannot be null');
-        }
         $this->container['register_reason_options'] = $register_reason_options;
 
         return $this;
@@ -4972,9 +4588,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRelationRoles($relation_roles)
     {
-        if (is_null($relation_roles)) {
-            throw new \InvalidArgumentException('non-nullable relation_roles cannot be null');
-        }
         $this->container['relation_roles'] = $relation_roles;
 
         return $this;
@@ -4999,9 +4612,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRelationTypes($relation_types)
     {
-        if (is_null($relation_types)) {
-            throw new \InvalidArgumentException('non-nullable relation_types cannot be null');
-        }
         $this->container['relation_types'] = $relation_types;
 
         return $this;
@@ -5026,9 +4636,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReminderMinutesOptions($reminder_minutes_options)
     {
-        if (is_null($reminder_minutes_options)) {
-            throw new \InvalidArgumentException('non-nullable reminder_minutes_options cannot be null');
-        }
         $this->container['reminder_minutes_options'] = $reminder_minutes_options;
 
         return $this;
@@ -5053,9 +4660,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReminderNotificationSettingsTypeOptionList($reminder_notification_settings_type_option_list)
     {
-        if (is_null($reminder_notification_settings_type_option_list)) {
-            throw new \InvalidArgumentException('non-nullable reminder_notification_settings_type_option_list cannot be null');
-        }
         $this->container['reminder_notification_settings_type_option_list'] = $reminder_notification_settings_type_option_list;
 
         return $this;
@@ -5080,9 +4684,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRentConditions($rent_conditions)
     {
-        if (is_null($rent_conditions)) {
-            throw new \InvalidArgumentException('non-nullable rent_conditions cannot be null');
-        }
         $this->container['rent_conditions'] = $rent_conditions;
 
         return $this;
@@ -5107,9 +4708,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRentSpecifications($rent_specifications)
     {
-        if (is_null($rent_specifications)) {
-            throw new \InvalidArgumentException('non-nullable rent_specifications cannot be null');
-        }
         $this->container['rent_specifications'] = $rent_specifications;
 
         return $this;
@@ -5134,9 +4732,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setResidentialBuildingTypeOptions($residential_building_type_options)
     {
-        if (is_null($residential_building_type_options)) {
-            throw new \InvalidArgumentException('non-nullable residential_building_type_options cannot be null');
-        }
         $this->container['residential_building_type_options'] = $residential_building_type_options;
 
         return $this;
@@ -5161,9 +4756,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setResidentialFacilityOptions($residential_facility_options)
     {
-        if (is_null($residential_facility_options)) {
-            throw new \InvalidArgumentException('non-nullable residential_facility_options cannot be null');
-        }
         $this->container['residential_facility_options'] = $residential_facility_options;
 
         return $this;
@@ -5188,9 +4780,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setResidentialSubtypeOthers($residential_subtype_others)
     {
-        if (is_null($residential_subtype_others)) {
-            throw new \InvalidArgumentException('non-nullable residential_subtype_others cannot be null');
-        }
         $this->container['residential_subtype_others'] = $residential_subtype_others;
 
         return $this;
@@ -5215,9 +4804,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRestaurantHospitalitySectorTypes($restaurant_hospitality_sector_types)
     {
-        if (is_null($restaurant_hospitality_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable restaurant_hospitality_sector_types cannot be null');
-        }
         $this->container['restaurant_hospitality_sector_types'] = $restaurant_hospitality_sector_types;
 
         return $this;
@@ -5242,9 +4828,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRoofMaterialOptions($roof_material_options)
     {
-        if (is_null($roof_material_options)) {
-            throw new \InvalidArgumentException('non-nullable roof_material_options cannot be null');
-        }
         $this->container['roof_material_options'] = $roof_material_options;
 
         return $this;
@@ -5269,9 +4852,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRoofTypeOptions($roof_type_options)
     {
-        if (is_null($roof_type_options)) {
-            throw new \InvalidArgumentException('non-nullable roof_type_options cannot be null');
-        }
         $this->container['roof_type_options'] = $roof_type_options;
 
         return $this;
@@ -5296,9 +4876,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSaleConditions($sale_conditions)
     {
-        if (is_null($sale_conditions)) {
-            throw new \InvalidArgumentException('non-nullable sale_conditions cannot be null');
-        }
         $this->container['sale_conditions'] = $sale_conditions;
 
         return $this;
@@ -5323,9 +4900,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSearchAssignmentFacilityOptions($search_assignment_facility_options)
     {
-        if (is_null($search_assignment_facility_options)) {
-            throw new \InvalidArgumentException('non-nullable search_assignment_facility_options cannot be null');
-        }
         $this->container['search_assignment_facility_options'] = $search_assignment_facility_options;
 
         return $this;
@@ -5350,9 +4924,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSearchAssignmentPeculiarityOptions($search_assignment_peculiarity_options)
     {
-        if (is_null($search_assignment_peculiarity_options)) {
-            throw new \InvalidArgumentException('non-nullable search_assignment_peculiarity_options cannot be null');
-        }
         $this->container['search_assignment_peculiarity_options'] = $search_assignment_peculiarity_options;
 
         return $this;
@@ -5377,9 +4948,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSituatedTypeOptions($situated_type_options)
     {
-        if (is_null($situated_type_options)) {
-            throw new \InvalidArgumentException('non-nullable situated_type_options cannot be null');
-        }
         $this->container['situated_type_options'] = $situated_type_options;
 
         return $this;
@@ -5404,9 +4972,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSocialMediaTypeOptions($social_media_type_options)
     {
-        if (is_null($social_media_type_options)) {
-            throw new \InvalidArgumentException('non-nullable social_media_type_options cannot be null');
-        }
         $this->container['social_media_type_options'] = $social_media_type_options;
 
         return $this;
@@ -5431,9 +4996,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSocialPropertyFacilityTypeOptions($social_property_facility_type_options)
     {
-        if (is_null($social_property_facility_type_options)) {
-            throw new \InvalidArgumentException('non-nullable social_property_facility_type_options cannot be null');
-        }
         $this->container['social_property_facility_type_options'] = $social_property_facility_type_options;
 
         return $this;
@@ -5458,9 +5020,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSocialPropertyTypeOptions($social_property_type_options)
     {
-        if (is_null($social_property_type_options)) {
-            throw new \InvalidArgumentException('non-nullable social_property_type_options cannot be null');
-        }
         $this->container['social_property_type_options'] = $social_property_type_options;
 
         return $this;
@@ -5485,9 +5044,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSoilTypeOptions($soil_type_options)
     {
-        if (is_null($soil_type_options)) {
-            throw new \InvalidArgumentException('non-nullable soil_type_options cannot be null');
-        }
         $this->container['soil_type_options'] = $soil_type_options;
 
         return $this;
@@ -5512,9 +5068,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSpaceTypes($space_types)
     {
-        if (is_null($space_types)) {
-            throw new \InvalidArgumentException('non-nullable space_types cannot be null');
-        }
         $this->container['space_types'] = $space_types;
 
         return $this;
@@ -5539,9 +5092,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStorageRoomTypeOptions($storage_room_type_options)
     {
-        if (is_null($storage_room_type_options)) {
-            throw new \InvalidArgumentException('non-nullable storage_room_type_options cannot be null');
-        }
         $this->container['storage_room_type_options'] = $storage_room_type_options;
 
         return $this;
@@ -5566,9 +5116,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStoves($stoves)
     {
-        if (is_null($stoves)) {
-            throw new \InvalidArgumentException('non-nullable stoves cannot be null');
-        }
         $this->container['stoves'] = $stoves;
 
         return $this;
@@ -5593,9 +5140,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTakeOverSpecificationOptions($take_over_specification_options)
     {
-        if (is_null($take_over_specification_options)) {
-            throw new \InvalidArgumentException('non-nullable take_over_specification_options cannot be null');
-        }
         $this->container['take_over_specification_options'] = $take_over_specification_options;
 
         return $this;
@@ -5620,9 +5164,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaskCategories($task_categories)
     {
-        if (is_null($task_categories)) {
-            throw new \InvalidArgumentException('non-nullable task_categories cannot be null');
-        }
         $this->container['task_categories'] = $task_categories;
 
         return $this;
@@ -5647,9 +5188,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaskFollowUps($task_follow_ups)
     {
-        if (is_null($task_follow_ups)) {
-            throw new \InvalidArgumentException('non-nullable task_follow_ups cannot be null');
-        }
         $this->container['task_follow_ups'] = $task_follow_ups;
 
         return $this;
@@ -5674,9 +5212,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaskStatuses($task_statuses)
     {
-        if (is_null($task_statuses)) {
-            throw new \InvalidArgumentException('non-nullable task_statuses cannot be null');
-        }
         $this->container['task_statuses'] = $task_statuses;
 
         return $this;
@@ -5701,9 +5236,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTemplateDefinitionCategoryOptions($template_definition_category_options)
     {
-        if (is_null($template_definition_category_options)) {
-            throw new \InvalidArgumentException('non-nullable template_definition_category_options cannot be null');
-        }
         $this->container['template_definition_category_options'] = $template_definition_category_options;
 
         return $this;
@@ -5728,9 +5260,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTimelineActionSubOptions($timeline_action_sub_options)
     {
-        if (is_null($timeline_action_sub_options)) {
-            throw new \InvalidArgumentException('non-nullable timeline_action_sub_options cannot be null');
-        }
         $this->container['timeline_action_sub_options'] = $timeline_action_sub_options;
 
         return $this;
@@ -5755,9 +5284,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTimelineActionTypes($timeline_action_types)
     {
-        if (is_null($timeline_action_types)) {
-            throw new \InvalidArgumentException('non-nullable timeline_action_types cannot be null');
-        }
         $this->container['timeline_action_types'] = $timeline_action_types;
 
         return $this;
@@ -5782,9 +5308,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeAlvOptions($type_alv_options)
     {
-        if (is_null($type_alv_options)) {
-            throw new \InvalidArgumentException('non-nullable type_alv_options cannot be null');
-        }
         $this->container['type_alv_options'] = $type_alv_options;
 
         return $this;
@@ -5809,9 +5332,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeAlvOtherOptions($type_alv_other_options)
     {
-        if (is_null($type_alv_other_options)) {
-            throw new \InvalidArgumentException('non-nullable type_alv_other_options cannot be null');
-        }
         $this->container['type_alv_other_options'] = $type_alv_other_options;
 
         return $this;
@@ -5836,9 +5356,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeBogOptions($type_bog_options)
     {
-        if (is_null($type_bog_options)) {
-            throw new \InvalidArgumentException('non-nullable type_bog_options cannot be null');
-        }
         $this->container['type_bog_options'] = $type_bog_options;
 
         return $this;
@@ -5863,9 +5380,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfBusinessLawOptions($type_of_business_law_options)
     {
-        if (is_null($type_of_business_law_options)) {
-            throw new \InvalidArgumentException('non-nullable type_of_business_law_options cannot be null');
-        }
         $this->container['type_of_business_law_options'] = $type_of_business_law_options;
 
         return $this;
@@ -5890,9 +5404,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfFloorOptions($type_of_floor_options)
     {
-        if (is_null($type_of_floor_options)) {
-            throw new \InvalidArgumentException('non-nullable type_of_floor_options cannot be null');
-        }
         $this->container['type_of_floor_options'] = $type_of_floor_options;
 
         return $this;
@@ -5917,9 +5428,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfHabitationOptions($type_of_habitation_options)
     {
-        if (is_null($type_of_habitation_options)) {
-            throw new \InvalidArgumentException('non-nullable type_of_habitation_options cannot be null');
-        }
         $this->container['type_of_habitation_options'] = $type_of_habitation_options;
 
         return $this;
@@ -5944,9 +5452,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfWindowFrameOptions($type_of_window_frame_options)
     {
-        if (is_null($type_of_window_frame_options)) {
-            throw new \InvalidArgumentException('non-nullable type_of_window_frame_options cannot be null');
-        }
         $this->container['type_of_window_frame_options'] = $type_of_window_frame_options;
 
         return $this;
@@ -5971,9 +5476,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypePartOptions($type_part_options)
     {
-        if (is_null($type_part_options)) {
-            throw new \InvalidArgumentException('non-nullable type_part_options cannot be null');
-        }
         $this->container['type_part_options'] = $type_part_options;
 
         return $this;
@@ -5998,9 +5500,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypePartOtherOptions($type_part_other_options)
     {
-        if (is_null($type_part_other_options)) {
-            throw new \InvalidArgumentException('non-nullable type_part_other_options cannot be null');
-        }
         $this->container['type_part_other_options'] = $type_part_other_options;
 
         return $this;
@@ -6025,9 +5524,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypesOfCommunalArea($types_of_communal_area)
     {
-        if (is_null($types_of_communal_area)) {
-            throw new \InvalidArgumentException('non-nullable types_of_communal_area cannot be null');
-        }
         $this->container['types_of_communal_area'] = $types_of_communal_area;
 
         return $this;
@@ -6052,9 +5548,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitOfMeasurementOptions($unit_of_measurement_options)
     {
-        if (is_null($unit_of_measurement_options)) {
-            throw new \InvalidArgumentException('non-nullable unit_of_measurement_options cannot be null');
-        }
         $this->container['unit_of_measurement_options'] = $unit_of_measurement_options;
 
         return $this;
@@ -6079,9 +5572,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitOfVolumeOptions($unit_of_volume_options)
     {
-        if (is_null($unit_of_volume_options)) {
-            throw new \InvalidArgumentException('non-nullable unit_of_volume_options cannot be null');
-        }
         $this->container['unit_of_volume_options'] = $unit_of_volume_options;
 
         return $this;
@@ -6106,9 +5596,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitSizeOptions($unit_size_options)
     {
-        if (is_null($unit_size_options)) {
-            throw new \InvalidArgumentException('non-nullable unit_size_options cannot be null');
-        }
         $this->container['unit_size_options'] = $unit_size_options;
 
         return $this;
@@ -6133,9 +5620,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVatConditions($vat_conditions)
     {
-        if (is_null($vat_conditions)) {
-            throw new \InvalidArgumentException('non-nullable vat_conditions cannot be null');
-        }
         $this->container['vat_conditions'] = $vat_conditions;
 
         return $this;
@@ -6160,9 +5644,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVendorTypeOptions($vendor_type_options)
     {
-        if (is_null($vendor_type_options)) {
-            throw new \InvalidArgumentException('non-nullable vendor_type_options cannot be null');
-        }
         $this->container['vendor_type_options'] = $vendor_type_options;
 
         return $this;
@@ -6187,9 +5668,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWaitingTimeOptions($waiting_time_options)
     {
-        if (is_null($waiting_time_options)) {
-            throw new \InvalidArgumentException('non-nullable waiting_time_options cannot be null');
-        }
         $this->container['waiting_time_options'] = $waiting_time_options;
 
         return $this;
@@ -6214,9 +5692,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWebsiteProviderOptions($website_provider_options)
     {
-        if (is_null($website_provider_options)) {
-            throw new \InvalidArgumentException('non-nullable website_provider_options cannot be null');
-        }
         $this->container['website_provider_options'] = $website_provider_options;
 
         return $this;
@@ -6241,9 +5716,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWelfareStateOptions($welfare_state_options)
     {
-        if (is_null($welfare_state_options)) {
-            throw new \InvalidArgumentException('non-nullable welfare_state_options cannot be null');
-        }
         $this->container['welfare_state_options'] = $welfare_state_options;
 
         return $this;
@@ -6268,9 +5740,6 @@ class TableResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWithdrawReasonOptions($withdraw_reason_options)
     {
-        if (is_null($withdraw_reason_options)) {
-            throw new \InvalidArgumentException('non-nullable withdraw_reason_options cannot be null');
-        }
         $this->container['withdraw_reason_options'] = $withdraw_reason_options;
 
         return $this;

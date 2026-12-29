@@ -302,9 +302,6 @@ class DefaultFolderTreesDefineNewRequest implements ModelInterface, ArrayAccess,
      */
     public function setCategory($category)
     {
-        if (is_null($category)) {
-            throw new \InvalidArgumentException('non-nullable category cannot be null');
-        }
         $this->container['category'] = $category;
 
         return $this;
@@ -329,13 +326,10 @@ class DefaultFolderTreesDefineNewRequest implements ModelInterface, ArrayAccess,
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling DefaultFolderTreesDefineNewRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling DefaultFolderTreesDefineNewRequest., must be bigger than or equal to 0.');
         }
 

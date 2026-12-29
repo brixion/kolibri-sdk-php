@@ -400,9 +400,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setSections($sections)
     {
-        if (is_null($sections)) {
-            throw new \InvalidArgumentException('non-nullable sections cannot be null');
-        }
         $this->container['sections'] = $sections;
 
         return $this;
@@ -427,13 +424,10 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling TemplateDefinitionMergeTextRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling TemplateDefinitionMergeTextRequest., must be bigger than or equal to 0.');
         }
 
@@ -461,9 +455,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setCompanyIds($company_ids)
     {
-        if (is_null($company_ids)) {
-            throw new \InvalidArgumentException('non-nullable company_ids cannot be null');
-        }
         $this->container['company_ids'] = $company_ids;
 
         return $this;
@@ -488,9 +479,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setOfficeIds($office_ids)
     {
-        if (is_null($office_ids)) {
-            throw new \InvalidArgumentException('non-nullable office_ids cannot be null');
-        }
         $this->container['office_ids'] = $office_ids;
 
         return $this;
@@ -515,9 +503,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setEmployeeIds($employee_ids)
     {
-        if (is_null($employee_ids)) {
-            throw new \InvalidArgumentException('non-nullable employee_ids cannot be null');
-        }
         $this->container['employee_ids'] = $employee_ids;
 
         return $this;
@@ -542,9 +527,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setTenantIds($tenant_ids)
     {
-        if (is_null($tenant_ids)) {
-            throw new \InvalidArgumentException('non-nullable tenant_ids cannot be null');
-        }
         $this->container['tenant_ids'] = $tenant_ids;
 
         return $this;
@@ -569,9 +551,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setPurchaserIds($purchaser_ids)
     {
-        if (is_null($purchaser_ids)) {
-            throw new \InvalidArgumentException('non-nullable purchaser_ids cannot be null');
-        }
         $this->container['purchaser_ids'] = $purchaser_ids;
 
         return $this;
@@ -596,9 +575,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setNotaryIds($notary_ids)
     {
-        if (is_null($notary_ids)) {
-            throw new \InvalidArgumentException('non-nullable notary_ids cannot be null');
-        }
         $this->container['notary_ids'] = $notary_ids;
 
         return $this;
@@ -623,9 +599,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setLessorIds($lessor_ids)
     {
-        if (is_null($lessor_ids)) {
-            throw new \InvalidArgumentException('non-nullable lessor_ids cannot be null');
-        }
         $this->container['lessor_ids'] = $lessor_ids;
 
         return $this;
@@ -650,9 +623,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setVendorIds($vendor_ids)
     {
-        if (is_null($vendor_ids)) {
-            throw new \InvalidArgumentException('non-nullable vendor_ids cannot be null');
-        }
         $this->container['vendor_ids'] = $vendor_ids;
 
         return $this;
@@ -677,9 +647,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setWebsiteVisitorIds($website_visitor_ids)
     {
-        if (is_null($website_visitor_ids)) {
-            throw new \InvalidArgumentException('non-nullable website_visitor_ids cannot be null');
-        }
         $this->container['website_visitor_ids'] = $website_visitor_ids;
 
         return $this;
@@ -704,9 +671,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setHouseHunterIds($house_hunter_ids)
     {
-        if (is_null($house_hunter_ids)) {
-            throw new \InvalidArgumentException('non-nullable house_hunter_ids cannot be null');
-        }
         $this->container['house_hunter_ids'] = $house_hunter_ids;
 
         return $this;
@@ -731,9 +695,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setRelationIds($relation_ids)
     {
-        if (is_null($relation_ids)) {
-            throw new \InvalidArgumentException('non-nullable relation_ids cannot be null');
-        }
         $this->container['relation_ids'] = $relation_ids;
 
         return $this;
@@ -758,9 +719,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setObjectAssignmentIds($object_assignment_ids)
     {
-        if (is_null($object_assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable object_assignment_ids cannot be null');
-        }
         $this->container['object_assignment_ids'] = $object_assignment_ids;
 
         return $this;
@@ -785,9 +743,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setAgendaItemIds($agenda_item_ids)
     {
-        if (is_null($agenda_item_ids)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item_ids cannot be null');
-        }
         $this->container['agenda_item_ids'] = $agenda_item_ids;
 
         return $this;
@@ -812,9 +767,6 @@ class TemplateDefinitionMergeTextRequest implements ModelInterface, ArrayAccess,
      */
     public function setAcquisitionObjectAssignmentIds($acquisition_object_assignment_ids)
     {
-        if (is_null($acquisition_object_assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable acquisition_object_assignment_ids cannot be null');
-        }
         $this->container['acquisition_object_assignment_ids'] = $acquisition_object_assignment_ids;
 
         return $this;

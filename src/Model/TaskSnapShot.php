@@ -411,9 +411,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCategoryId($category_id)
     {
-        if (is_null($category_id)) {
-            throw new \InvalidArgumentException('non-nullable category_id cannot be null');
-        }
         $this->container['category_id'] = $category_id;
 
         return $this;
@@ -438,9 +435,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCompletedPercentage($completed_percentage)
     {
-        if (is_null($completed_percentage)) {
-            throw new \InvalidArgumentException('non-nullable completed_percentage cannot be null');
-        }
         $this->container['completed_percentage'] = $completed_percentage;
 
         return $this;
@@ -465,9 +459,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDate($end_date)
     {
-        if (is_null($end_date)) {
-            throw new \InvalidArgumentException('non-nullable end_date cannot be null');
-        }
         $this->container['end_date'] = $end_date;
 
         return $this;
@@ -492,9 +483,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExpirationMoment($expiration_moment)
     {
-        if (is_null($expiration_moment)) {
-            throw new \InvalidArgumentException('non-nullable expiration_moment cannot be null');
-        }
         $this->container['expiration_moment'] = $expiration_moment;
 
         return $this;
@@ -519,9 +507,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -546,9 +531,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignments($linked_assignments)
     {
-        if (is_null($linked_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignments cannot be null');
-        }
         $this->container['linked_assignments'] = $linked_assignments;
 
         return $this;
@@ -573,9 +555,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -600,9 +579,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -627,9 +603,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -654,9 +627,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -681,9 +651,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriority($priority)
     {
-        if (is_null($priority)) {
-            throw new \InvalidArgumentException('non-nullable priority cannot be null');
-        }
         $this->container['priority'] = $priority;
 
         return $this;
@@ -708,9 +675,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -735,9 +699,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStartDate($start_date)
     {
-        if (is_null($start_date)) {
-            throw new \InvalidArgumentException('non-nullable start_date cannot be null');
-        }
         $this->container['start_date'] = $start_date;
 
         return $this;
@@ -762,9 +723,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -789,9 +747,6 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -816,11 +771,7 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling TaskSnapShot., must be bigger than or equal to 1.');
         }
 

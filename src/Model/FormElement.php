@@ -357,9 +357,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -384,9 +381,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPreText($pre_text)
     {
-        if (is_null($pre_text)) {
-            throw new \InvalidArgumentException('non-nullable pre_text cannot be null');
-        }
         $this->container['pre_text'] = $pre_text;
 
         return $this;
@@ -411,9 +405,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostText($post_text)
     {
-        if (is_null($post_text)) {
-            throw new \InvalidArgumentException('non-nullable post_text cannot be null');
-        }
         $this->container['post_text'] = $post_text;
 
         return $this;
@@ -438,9 +429,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -465,9 +453,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTextInfo($text_info)
     {
-        if (is_null($text_info)) {
-            throw new \InvalidArgumentException('non-nullable text_info cannot be null');
-        }
         $this->container['text_info'] = $text_info;
 
         return $this;
@@ -492,9 +477,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIntegerInfo($integer_info)
     {
-        if (is_null($integer_info)) {
-            throw new \InvalidArgumentException('non-nullable integer_info cannot be null');
-        }
         $this->container['integer_info'] = $integer_info;
 
         return $this;
@@ -519,9 +501,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDecimalInfo($decimal_info)
     {
-        if (is_null($decimal_info)) {
-            throw new \InvalidArgumentException('non-nullable decimal_info cannot be null');
-        }
         $this->container['decimal_info'] = $decimal_info;
 
         return $this;
@@ -546,9 +525,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateInfo($date_info)
     {
-        if (is_null($date_info)) {
-            throw new \InvalidArgumentException('non-nullable date_info cannot be null');
-        }
         $this->container['date_info'] = $date_info;
 
         return $this;
@@ -573,9 +549,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDropDownInfo($drop_down_info)
     {
-        if (is_null($drop_down_info)) {
-            throw new \InvalidArgumentException('non-nullable drop_down_info cannot be null');
-        }
         $this->container['drop_down_info'] = $drop_down_info;
 
         return $this;
@@ -600,9 +573,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHeadingInfo($heading_info)
     {
-        if (is_null($heading_info)) {
-            throw new \InvalidArgumentException('non-nullable heading_info cannot be null');
-        }
         $this->container['heading_info'] = $heading_info;
 
         return $this;
@@ -627,9 +597,6 @@ class FormElement implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFormElements($form_elements)
     {
-        if (is_null($form_elements)) {
-            throw new \InvalidArgumentException('non-nullable form_elements cannot be null');
-        }
         $this->container['form_elements'] = $form_elements;
 
         return $this;

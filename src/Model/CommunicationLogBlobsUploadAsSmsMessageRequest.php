@@ -297,9 +297,6 @@ class CommunicationLogBlobsUploadAsSmsMessageRequest implements ModelInterface, 
      */
     public function setCommunicationLogBlobId($communication_log_blob_id)
     {
-        if (is_null($communication_log_blob_id)) {
-            throw new \InvalidArgumentException('non-nullable communication_log_blob_id cannot be null');
-        }
         $this->container['communication_log_blob_id'] = $communication_log_blob_id;
 
         return $this;
@@ -324,9 +321,6 @@ class CommunicationLogBlobsUploadAsSmsMessageRequest implements ModelInterface, 
      */
     public function setSmsMessage($sms_message)
     {
-        if (is_null($sms_message)) {
-            throw new \InvalidArgumentException('non-nullable sms_message cannot be null');
-        }
         $this->container['sms_message'] = $sms_message;
 
         return $this;

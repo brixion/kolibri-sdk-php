@@ -466,9 +466,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssignmentPhase($assignment_phase)
     {
-        if (is_null($assignment_phase)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phase cannot be null');
-        }
         $this->container['assignment_phase'] = $assignment_phase;
 
         return $this;
@@ -493,9 +490,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAvailabilityStatus($availability_status)
     {
-        if (is_null($availability_status)) {
-            throw new \InvalidArgumentException('non-nullable availability_status cannot be null');
-        }
         $this->container['availability_status'] = $availability_status;
 
         return $this;
@@ -520,9 +514,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryCode($country_code)
     {
-        if (is_null($country_code)) {
-            throw new \InvalidArgumentException('non-nullable country_code cannot be null');
-        }
         $this->container['country_code'] = $country_code;
 
         return $this;
@@ -547,9 +538,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -574,9 +562,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -601,9 +586,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -628,9 +610,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasCadastres($has_cadastres)
     {
-        if (is_null($has_cadastres)) {
-            throw new \InvalidArgumentException('non-nullable has_cadastres cannot be null');
-        }
         $this->container['has_cadastres'] = $has_cadastres;
 
         return $this;
@@ -655,9 +634,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKeyNote($key_note)
     {
-        if (is_null($key_note)) {
-            throw new \InvalidArgumentException('non-nullable key_note cannot be null');
-        }
         $this->container['key_note'] = $key_note;
 
         return $this;
@@ -682,9 +658,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKeyNr($key_nr)
     {
-        if (is_null($key_nr)) {
-            throw new \InvalidArgumentException('non-nullable key_nr cannot be null');
-        }
         $this->container['key_nr'] = $key_nr;
 
         return $this;
@@ -709,9 +682,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setListingType($listing_type)
     {
-        if (is_null($listing_type)) {
-            throw new \InvalidArgumentException('non-nullable listing_type cannot be null');
-        }
         $this->container['listing_type'] = $listing_type;
 
         return $this;
@@ -736,9 +706,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -763,9 +730,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoto1Url($photo1_url)
     {
-        if (is_null($photo1_url)) {
-            throw new \InvalidArgumentException('non-nullable photo1_url cannot be null');
-        }
         $this->container['photo1_url'] = $photo1_url;
 
         return $this;
@@ -790,9 +754,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -817,9 +778,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPublicReference($public_reference)
     {
-        if (is_null($public_reference)) {
-            throw new \InvalidArgumentException('non-nullable public_reference cannot be null');
-        }
         $this->container['public_reference'] = $public_reference;
 
         return $this;
@@ -844,9 +802,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -871,9 +826,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRentCondition($rent_condition)
     {
-        if (is_null($rent_condition)) {
-            throw new \InvalidArgumentException('non-nullable rent_condition cannot be null');
-        }
         $this->container['rent_condition'] = $rent_condition;
 
         return $this;
@@ -898,9 +850,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRentPrice($rent_price)
     {
-        if (is_null($rent_price)) {
-            throw new \InvalidArgumentException('non-nullable rent_price cannot be null');
-        }
         $this->container['rent_price'] = $rent_price;
 
         return $this;
@@ -925,9 +874,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSaleCondition($sale_condition)
     {
-        if (is_null($sale_condition)) {
-            throw new \InvalidArgumentException('non-nullable sale_condition cannot be null');
-        }
         $this->container['sale_condition'] = $sale_condition;
 
         return $this;
@@ -952,9 +898,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSalePrice($sale_price)
     {
-        if (is_null($sale_price)) {
-            throw new \InvalidArgumentException('non-nullable sale_price cannot be null');
-        }
         $this->container['sale_price'] = $sale_price;
 
         return $this;
@@ -979,9 +922,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreetNameAndNumber($street_name_and_number)
     {
-        if (is_null($street_name_and_number)) {
-            throw new \InvalidArgumentException('non-nullable street_name_and_number cannot be null');
-        }
         $this->container['street_name_and_number'] = $street_name_and_number;
 
         return $this;
@@ -1006,9 +946,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfAssignment($type_of_assignment)
     {
-        if (is_null($type_of_assignment)) {
-            throw new \InvalidArgumentException('non-nullable type_of_assignment cannot be null');
-        }
         $this->container['type_of_assignment'] = $type_of_assignment;
 
         return $this;
@@ -1033,9 +970,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsCancelled($is_cancelled)
     {
-        if (is_null($is_cancelled)) {
-            throw new \InvalidArgumentException('non-nullable is_cancelled cannot be null');
-        }
         $this->container['is_cancelled'] = $is_cancelled;
 
         return $this;
@@ -1060,9 +994,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1087,9 +1018,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1114,9 +1042,6 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1141,11 +1066,7 @@ class LinkedAssignment implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling LinkedAssignment., must be bigger than or equal to 1.');
         }
 

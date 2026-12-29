@@ -439,9 +439,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setInvoiceId($invoice_id)
     {
-        if (is_null($invoice_id)) {
-            throw new \InvalidArgumentException('non-nullable invoice_id cannot be null');
-        }
         $this->container['invoice_id'] = $invoice_id;
 
         return $this;
@@ -466,9 +463,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setSkipSystemInvoicesAreMissingCheck($skip_system_invoices_are_missing_check)
     {
-        if (is_null($skip_system_invoices_are_missing_check)) {
-            throw new \InvalidArgumentException('non-nullable skip_system_invoices_are_missing_check cannot be null');
-        }
         $this->container['skip_system_invoices_are_missing_check'] = $skip_system_invoices_are_missing_check;
 
         return $this;
@@ -493,9 +487,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setStatusFilter($status_filter)
     {
-        if (is_null($status_filter)) {
-            throw new \InvalidArgumentException('non-nullable status_filter cannot be null');
-        }
         $this->container['status_filter'] = $status_filter;
 
         return $this;
@@ -520,9 +511,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -547,9 +535,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -574,9 +559,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;
@@ -601,13 +583,10 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling InvoicesSearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling InvoicesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -635,9 +614,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setOverdueFrom($overdue_from)
     {
-        if (is_null($overdue_from)) {
-            throw new \InvalidArgumentException('non-nullable overdue_from cannot be null');
-        }
         $this->container['overdue_from'] = $overdue_from;
 
         return $this;
@@ -662,9 +638,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setOverdueUntil($overdue_until)
     {
-        if (is_null($overdue_until)) {
-            throw new \InvalidArgumentException('non-nullable overdue_until cannot be null');
-        }
         $this->container['overdue_until'] = $overdue_until;
 
         return $this;
@@ -689,9 +662,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setInvoiceDateFrom($invoice_date_from)
     {
-        if (is_null($invoice_date_from)) {
-            throw new \InvalidArgumentException('non-nullable invoice_date_from cannot be null');
-        }
         $this->container['invoice_date_from'] = $invoice_date_from;
 
         return $this;
@@ -716,9 +686,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setInvoiceDateUntil($invoice_date_until)
     {
-        if (is_null($invoice_date_until)) {
-            throw new \InvalidArgumentException('non-nullable invoice_date_until cannot be null');
-        }
         $this->container['invoice_date_until'] = $invoice_date_until;
 
         return $this;
@@ -743,9 +710,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -770,9 +734,6 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -797,14 +758,10 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling InvoicesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling InvoicesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -832,14 +789,10 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling InvoicesSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling InvoicesSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -867,13 +820,10 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling InvoicesSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling InvoicesSearchRequest., must be bigger than or equal to 0.');
         }
 

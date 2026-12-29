@@ -284,9 +284,6 @@ class BusinessPartnersSingleItemResponse implements ModelInterface, ArrayAccess,
      */
     public function setBusinessPartner($business_partner)
     {
-        if (is_null($business_partner)) {
-            throw new \InvalidArgumentException('non-nullable business_partner cannot be null');
-        }
         $this->container['business_partner'] = $business_partner;
 
         return $this;

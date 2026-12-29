@@ -304,9 +304,6 @@ class MailHistorySnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDateTimeSent($date_time_sent)
     {
-        if (is_null($date_time_sent)) {
-            throw new \InvalidArgumentException('non-nullable date_time_sent cannot be null');
-        }
         $this->container['date_time_sent'] = $date_time_sent;
 
         return $this;
@@ -331,9 +328,6 @@ class MailHistorySnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setMatchedPropertyCount($matched_property_count)
     {
-        if (is_null($matched_property_count)) {
-            throw new \InvalidArgumentException('non-nullable matched_property_count cannot be null');
-        }
         $this->container['matched_property_count'] = $matched_property_count;
 
         return $this;
@@ -358,9 +352,6 @@ class MailHistorySnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setMatchedProperties($matched_properties)
     {
-        if (is_null($matched_properties)) {
-            throw new \InvalidArgumentException('non-nullable matched_properties cannot be null');
-        }
         $this->container['matched_properties'] = $matched_properties;
 
         return $this;

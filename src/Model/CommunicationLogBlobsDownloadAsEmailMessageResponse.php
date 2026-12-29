@@ -287,9 +287,6 @@ class CommunicationLogBlobsDownloadAsEmailMessageResponse implements ModelInterf
      */
     public function setEmailMessage($email_message)
     {
-        if (is_null($email_message)) {
-            throw new \InvalidArgumentException('non-nullable email_message cannot be null');
-        }
         $this->container['email_message'] = $email_message;
 
         return $this;

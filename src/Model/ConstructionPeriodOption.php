@@ -318,9 +318,6 @@ class ConstructionPeriodOption implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setMaxYear($max_year)
     {
-        if (is_null($max_year)) {
-            throw new \InvalidArgumentException('non-nullable max_year cannot be null');
-        }
         $this->container['max_year'] = $max_year;
 
         return $this;
@@ -345,9 +342,6 @@ class ConstructionPeriodOption implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setMinYear($min_year)
     {
-        if (is_null($min_year)) {
-            throw new \InvalidArgumentException('non-nullable min_year cannot be null');
-        }
         $this->container['min_year'] = $min_year;
 
         return $this;
@@ -372,9 +366,6 @@ class ConstructionPeriodOption implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -399,9 +390,6 @@ class ConstructionPeriodOption implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -426,9 +414,6 @@ class ConstructionPeriodOption implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

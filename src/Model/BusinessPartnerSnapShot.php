@@ -340,9 +340,6 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setAssociationInfo($association_info)
     {
-        if (is_null($association_info)) {
-            throw new \InvalidArgumentException('non-nullable association_info cannot be null');
-        }
         $this->container['association_info'] = $association_info;
 
         return $this;
@@ -367,9 +364,6 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setCountryCode($country_code)
     {
-        if (is_null($country_code)) {
-            throw new \InvalidArgumentException('non-nullable country_code cannot be null');
-        }
         $this->container['country_code'] = $country_code;
 
         return $this;
@@ -394,9 +388,6 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -421,9 +412,6 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -448,9 +436,6 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -475,9 +460,6 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setStreetNameAndNumber($street_name_and_number)
     {
-        if (is_null($street_name_and_number)) {
-            throw new \InvalidArgumentException('non-nullable street_name_and_number cannot be null');
-        }
         $this->container['street_name_and_number'] = $street_name_and_number;
 
         return $this;
@@ -502,9 +484,6 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setWebAddress($web_address)
     {
-        if (is_null($web_address)) {
-            throw new \InvalidArgumentException('non-nullable web_address cannot be null');
-        }
         $this->container['web_address'] = $web_address;
 
         return $this;
@@ -529,11 +508,7 @@ class BusinessPartnerSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling BusinessPartnerSnapShot., must be bigger than or equal to 1.');
         }
 

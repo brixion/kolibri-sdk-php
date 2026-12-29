@@ -440,13 +440,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryIso2($country_iso2)
     {
-        if (is_null($country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2 cannot be null');
-        }
-        if ((mb_strlen($country_iso2) > 2)) {
+        if ($country_iso2 !== null && (mb_strlen($country_iso2) > 2)) {
             throw new \InvalidArgumentException('invalid length for $country_iso2 when calling GeoSearchRequest., must be smaller than or equal to 2.');
         }
-        if ((mb_strlen($country_iso2) < 0)) {
+        if ($country_iso2 !== null && (mb_strlen($country_iso2) < 0)) {
             throw new \InvalidArgumentException('invalid length for $country_iso2 when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -474,13 +471,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling GeoSearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -508,13 +502,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocation($location)
     {
-        if (is_null($location)) {
-            throw new \InvalidArgumentException('non-nullable location cannot be null');
-        }
-        if ((mb_strlen($location) > 150)) {
+        if ($location !== null && (mb_strlen($location) > 150)) {
             throw new \InvalidArgumentException('invalid length for $location when calling GeoSearchRequest., must be smaller than or equal to 150.');
         }
-        if ((mb_strlen($location) < 0)) {
+        if ($location !== null && (mb_strlen($location) < 0)) {
             throw new \InvalidArgumentException('invalid length for $location when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -542,13 +533,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
-        if ((mb_strlen($locality) > 100)) {
+        if ($locality !== null && (mb_strlen($locality) > 100)) {
             throw new \InvalidArgumentException('invalid length for $locality when calling GeoSearchRequest., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($locality) < 0)) {
+        if ($locality !== null && (mb_strlen($locality) < 0)) {
             throw new \InvalidArgumentException('invalid length for $locality when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -576,13 +564,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
-        if ((mb_strlen($postal_code) > 100)) {
+        if ($postal_code !== null && (mb_strlen($postal_code) > 100)) {
             throw new \InvalidArgumentException('invalid length for $postal_code when calling GeoSearchRequest., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($postal_code) < 0)) {
+        if ($postal_code !== null && (mb_strlen($postal_code) < 0)) {
             throw new \InvalidArgumentException('invalid length for $postal_code when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -610,13 +595,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumberPostfix($house_number_postfix)
     {
-        if (is_null($house_number_postfix)) {
-            throw new \InvalidArgumentException('non-nullable house_number_postfix cannot be null');
-        }
-        if ((mb_strlen($house_number_postfix) > 100)) {
+        if ($house_number_postfix !== null && (mb_strlen($house_number_postfix) > 100)) {
             throw new \InvalidArgumentException('invalid length for $house_number_postfix when calling GeoSearchRequest., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($house_number_postfix) < 0)) {
+        if ($house_number_postfix !== null && (mb_strlen($house_number_postfix) < 0)) {
             throw new \InvalidArgumentException('invalid length for $house_number_postfix when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -644,9 +626,6 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumber($house_number)
     {
-        if (is_null($house_number)) {
-            throw new \InvalidArgumentException('non-nullable house_number cannot be null');
-        }
         $this->container['house_number'] = $house_number;
 
         return $this;
@@ -671,13 +650,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreet($street)
     {
-        if (is_null($street)) {
-            throw new \InvalidArgumentException('non-nullable street cannot be null');
-        }
-        if ((mb_strlen($street) > 100)) {
+        if ($street !== null && (mb_strlen($street) > 100)) {
             throw new \InvalidArgumentException('invalid length for $street when calling GeoSearchRequest., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($street) < 0)) {
+        if ($street !== null && (mb_strlen($street) < 0)) {
             throw new \InvalidArgumentException('invalid length for $street when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -705,13 +681,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAdminAreaLevel3($admin_area_level3)
     {
-        if (is_null($admin_area_level3)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level3 cannot be null');
-        }
-        if ((mb_strlen($admin_area_level3) > 100)) {
+        if ($admin_area_level3 !== null && (mb_strlen($admin_area_level3) > 100)) {
             throw new \InvalidArgumentException('invalid length for $admin_area_level3 when calling GeoSearchRequest., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($admin_area_level3) < 0)) {
+        if ($admin_area_level3 !== null && (mb_strlen($admin_area_level3) < 0)) {
             throw new \InvalidArgumentException('invalid length for $admin_area_level3 when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -739,13 +712,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAdminAreaLevel2($admin_area_level2)
     {
-        if (is_null($admin_area_level2)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level2 cannot be null');
-        }
-        if ((mb_strlen($admin_area_level2) > 100)) {
+        if ($admin_area_level2 !== null && (mb_strlen($admin_area_level2) > 100)) {
             throw new \InvalidArgumentException('invalid length for $admin_area_level2 when calling GeoSearchRequest., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($admin_area_level2) < 0)) {
+        if ($admin_area_level2 !== null && (mb_strlen($admin_area_level2) < 0)) {
             throw new \InvalidArgumentException('invalid length for $admin_area_level2 when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -773,13 +743,10 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAdminAreaLevel1($admin_area_level1)
     {
-        if (is_null($admin_area_level1)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level1 cannot be null');
-        }
-        if ((mb_strlen($admin_area_level1) > 100)) {
+        if ($admin_area_level1 !== null && (mb_strlen($admin_area_level1) > 100)) {
             throw new \InvalidArgumentException('invalid length for $admin_area_level1 when calling GeoSearchRequest., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($admin_area_level1) < 0)) {
+        if ($admin_area_level1 !== null && (mb_strlen($admin_area_level1) < 0)) {
             throw new \InvalidArgumentException('invalid length for $admin_area_level1 when calling GeoSearchRequest., must be bigger than or equal to 0.');
         }
 

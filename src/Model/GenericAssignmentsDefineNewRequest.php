@@ -301,9 +301,6 @@ class GenericAssignmentsDefineNewRequest implements ModelInterface, ArrayAccess,
      */
     public function setEmployeeIds($employee_ids)
     {
-        if (is_null($employee_ids)) {
-            throw new \InvalidArgumentException('non-nullable employee_ids cannot be null');
-        }
         $this->container['employee_ids'] = $employee_ids;
 
         return $this;
@@ -328,11 +325,7 @@ class GenericAssignmentsDefineNewRequest implements ModelInterface, ArrayAccess,
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
-
-        if ((mb_strlen($office_id) < 1)) {
+        if ($office_id !== null && (mb_strlen($office_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $office_id when calling GenericAssignmentsDefineNewRequest., must be bigger than or equal to 1.');
         }
 

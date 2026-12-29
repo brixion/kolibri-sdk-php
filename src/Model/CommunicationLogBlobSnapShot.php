@@ -399,11 +399,7 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setCommunicationLogId($communication_log_id)
     {
-        if (is_null($communication_log_id)) {
-            throw new \InvalidArgumentException('non-nullable communication_log_id cannot be null');
-        }
-
-        if ((mb_strlen($communication_log_id) < 1)) {
+        if ($communication_log_id !== null && (mb_strlen($communication_log_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $communication_log_id when calling CommunicationLogBlobSnapShot., must be bigger than or equal to 1.');
         }
 
@@ -431,9 +427,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setBlobType($blob_type)
     {
-        if (is_null($blob_type)) {
-            throw new \InvalidArgumentException('non-nullable blob_type cannot be null');
-        }
         $this->container['blob_type'] = $blob_type;
 
         return $this;
@@ -458,11 +451,7 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
-
-        if ((mb_strlen($file_name) < 1)) {
+        if ($file_name !== null && (mb_strlen($file_name) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_name when calling CommunicationLogBlobSnapShot., must be bigger than or equal to 1.');
         }
 
@@ -490,11 +479,7 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
-
-        if ((mb_strlen($file_extension) < 1)) {
+        if ($file_extension !== null && (mb_strlen($file_extension) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_extension when calling CommunicationLogBlobSnapShot., must be bigger than or equal to 1.');
         }
 
@@ -522,9 +507,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setContentId($content_id)
     {
-        if (is_null($content_id)) {
-            throw new \InvalidArgumentException('non-nullable content_id cannot be null');
-        }
         $this->container['content_id'] = $content_id;
 
         return $this;
@@ -549,9 +531,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setFileSize($file_size)
     {
-        if (is_null($file_size)) {
-            throw new \InvalidArgumentException('non-nullable file_size cannot be null');
-        }
         $this->container['file_size'] = $file_size;
 
         return $this;
@@ -576,9 +555,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setContentType($content_type)
     {
-        if (is_null($content_type)) {
-            throw new \InvalidArgumentException('non-nullable content_type cannot be null');
-        }
         $this->container['content_type'] = $content_type;
 
         return $this;
@@ -603,9 +579,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setMd5Hash($md5_hash)
     {
-        if (is_null($md5_hash)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash cannot be null');
-        }
         $this->container['md5_hash'] = $md5_hash;
 
         return $this;
@@ -630,9 +603,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setIsUploaded($is_uploaded)
     {
-        if (is_null($is_uploaded)) {
-            throw new \InvalidArgumentException('non-nullable is_uploaded cannot be null');
-        }
         $this->container['is_uploaded'] = $is_uploaded;
 
         return $this;
@@ -657,9 +627,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setDownloadLink($download_link)
     {
-        if (is_null($download_link)) {
-            throw new \InvalidArgumentException('non-nullable download_link cannot be null');
-        }
         $this->container['download_link'] = $download_link;
 
         return $this;
@@ -684,9 +651,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -711,9 +675,6 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -738,11 +699,7 @@ class CommunicationLogBlobSnapShot implements ModelInterface, ArrayAccess, \Json
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling CommunicationLogBlobSnapShot., must be bigger than or equal to 1.');
         }
 

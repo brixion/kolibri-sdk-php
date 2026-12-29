@@ -291,9 +291,6 @@ class AssociationInfo implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAssociation($real_estate_association)
     {
-        if (is_null($real_estate_association)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_association cannot be null');
-        }
         $this->container['real_estate_association'] = $real_estate_association;
 
         return $this;
@@ -318,9 +315,6 @@ class AssociationInfo implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMembershipNumber($membership_number)
     {
-        if (is_null($membership_number)) {
-            throw new \InvalidArgumentException('non-nullable membership_number cannot be null');
-        }
         $this->container['membership_number'] = $membership_number;
 
         return $this;

@@ -324,9 +324,6 @@ class AcquisitionStatusOption implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsForRent($is_for_rent)
     {
-        if (is_null($is_for_rent)) {
-            throw new \InvalidArgumentException('non-nullable is_for_rent cannot be null');
-        }
         $this->container['is_for_rent'] = $is_for_rent;
 
         return $this;
@@ -351,9 +348,6 @@ class AcquisitionStatusOption implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsForSale($is_for_sale)
     {
-        if (is_null($is_for_sale)) {
-            throw new \InvalidArgumentException('non-nullable is_for_sale cannot be null');
-        }
         $this->container['is_for_sale'] = $is_for_sale;
 
         return $this;
@@ -378,9 +372,6 @@ class AcquisitionStatusOption implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -405,9 +396,6 @@ class AcquisitionStatusOption implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -432,9 +420,6 @@ class AcquisitionStatusOption implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

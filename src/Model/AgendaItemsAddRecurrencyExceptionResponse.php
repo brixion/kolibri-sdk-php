@@ -291,9 +291,6 @@ class AgendaItemsAddRecurrencyExceptionResponse implements ModelInterface, Array
      */
     public function setAgendaItem($agenda_item)
     {
-        if (is_null($agenda_item)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item cannot be null');
-        }
         $this->container['agenda_item'] = $agenda_item;
 
         return $this;
@@ -318,9 +315,6 @@ class AgendaItemsAddRecurrencyExceptionResponse implements ModelInterface, Array
      */
     public function setParentAgendaItem($parent_agenda_item)
     {
-        if (is_null($parent_agenda_item)) {
-            throw new \InvalidArgumentException('non-nullable parent_agenda_item cannot be null');
-        }
         $this->container['parent_agenda_item'] = $parent_agenda_item;
 
         return $this;

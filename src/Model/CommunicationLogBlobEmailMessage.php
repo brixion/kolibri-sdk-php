@@ -333,9 +333,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -360,9 +357,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setFrom($from)
     {
-        if (is_null($from)) {
-            throw new \InvalidArgumentException('non-nullable from cannot be null');
-        }
         $this->container['from'] = $from;
 
         return $this;
@@ -387,9 +381,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setTo($to)
     {
-        if (is_null($to)) {
-            throw new \InvalidArgumentException('non-nullable to cannot be null');
-        }
         $this->container['to'] = $to;
 
         return $this;
@@ -414,9 +405,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setCc($cc)
     {
-        if (is_null($cc)) {
-            throw new \InvalidArgumentException('non-nullable cc cannot be null');
-        }
         $this->container['cc'] = $cc;
 
         return $this;
@@ -441,9 +429,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setBcc($bcc)
     {
-        if (is_null($bcc)) {
-            throw new \InvalidArgumentException('non-nullable bcc cannot be null');
-        }
         $this->container['bcc'] = $bcc;
 
         return $this;
@@ -468,9 +453,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setReplyTo($reply_to)
     {
-        if (is_null($reply_to)) {
-            throw new \InvalidArgumentException('non-nullable reply_to cannot be null');
-        }
         $this->container['reply_to'] = $reply_to;
 
         return $this;
@@ -495,9 +477,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setDate($date)
     {
-        if (is_null($date)) {
-            throw new \InvalidArgumentException('non-nullable date cannot be null');
-        }
         $this->container['date'] = $date;
 
         return $this;
@@ -522,9 +501,6 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
      */
     public function setBody($body)
     {
-        if (is_null($body)) {
-            throw new \InvalidArgumentException('non-nullable body cannot be null');
-        }
         $this->container['body'] = $body;
 
         return $this;

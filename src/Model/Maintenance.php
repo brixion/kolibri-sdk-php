@@ -298,9 +298,6 @@ class Maintenance implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setConditionType($condition_type)
     {
-        if (is_null($condition_type)) {
-            throw new \InvalidArgumentException('non-nullable condition_type cannot be null');
-        }
         $this->container['condition_type'] = $condition_type;
 
         return $this;
@@ -325,9 +322,6 @@ class Maintenance implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -352,9 +346,6 @@ class Maintenance implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRating($rating)
     {
-        if (is_null($rating)) {
-            throw new \InvalidArgumentException('non-nullable rating cannot be null');
-        }
         $this->container['rating'] = $rating;
 
         return $this;

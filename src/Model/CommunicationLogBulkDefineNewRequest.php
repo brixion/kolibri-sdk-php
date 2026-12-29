@@ -284,9 +284,6 @@ class CommunicationLogBulkDefineNewRequest implements ModelInterface, ArrayAcces
      */
     public function setBlobs($blobs)
     {
-        if (is_null($blobs)) {
-            throw new \InvalidArgumentException('non-nullable blobs cannot be null');
-        }
         $this->container['blobs'] = $blobs;
 
         return $this;

@@ -284,9 +284,6 @@ class TransactionMetaDataSingleItemResponse implements ModelInterface, ArrayAcce
      */
     public function setTransactionMetaData($transaction_meta_data)
     {
-        if (is_null($transaction_meta_data)) {
-            throw new \InvalidArgumentException('non-nullable transaction_meta_data cannot be null');
-        }
         $this->container['transaction_meta_data'] = $transaction_meta_data;
 
         return $this;

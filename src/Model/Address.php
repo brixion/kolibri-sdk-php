@@ -396,9 +396,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAdminAreaLevel1($admin_area_level1)
     {
-        if (is_null($admin_area_level1)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level1 cannot be null');
-        }
         $this->container['admin_area_level1'] = $admin_area_level1;
 
         return $this;
@@ -423,9 +420,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAdminAreaLevel2($admin_area_level2)
     {
-        if (is_null($admin_area_level2)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level2 cannot be null');
-        }
         $this->container['admin_area_level2'] = $admin_area_level2;
 
         return $this;
@@ -450,9 +444,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAdminAreaLevel3($admin_area_level3)
     {
-        if (is_null($admin_area_level3)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level3 cannot be null');
-        }
         $this->container['admin_area_level3'] = $admin_area_level3;
 
         return $this;
@@ -477,9 +468,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCadastralCode($cadastral_code)
     {
-        if (is_null($cadastral_code)) {
-            throw new \InvalidArgumentException('non-nullable cadastral_code cannot be null');
-        }
         $this->container['cadastral_code'] = $cadastral_code;
 
         return $this;
@@ -504,9 +492,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setClaimInProgress($claim_in_progress)
     {
-        if (is_null($claim_in_progress)) {
-            throw new \InvalidArgumentException('non-nullable claim_in_progress cannot be null');
-        }
         $this->container['claim_in_progress'] = $claim_in_progress;
 
         return $this;
@@ -531,9 +516,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryIso2($country_iso2)
     {
-        if (is_null($country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2 cannot be null');
-        }
         $this->container['country_iso2'] = $country_iso2;
 
         return $this;
@@ -558,9 +540,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryId($country_id)
     {
-        if (is_null($country_id)) {
-            throw new \InvalidArgumentException('non-nullable country_id cannot be null');
-        }
         $this->container['country_id'] = $country_id;
 
         return $this;
@@ -585,9 +564,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndOfHouseNumberRange($end_of_house_number_range)
     {
-        if (is_null($end_of_house_number_range)) {
-            throw new \InvalidArgumentException('non-nullable end_of_house_number_range cannot be null');
-        }
         $this->container['end_of_house_number_range'] = $end_of_house_number_range;
 
         return $this;
@@ -612,9 +588,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumber($house_number)
     {
-        if (is_null($house_number)) {
-            throw new \InvalidArgumentException('non-nullable house_number cannot be null');
-        }
         $this->container['house_number'] = $house_number;
 
         return $this;
@@ -639,9 +612,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumberPostfix($house_number_postfix)
     {
-        if (is_null($house_number_postfix)) {
-            throw new \InvalidArgumentException('non-nullable house_number_postfix cannot be null');
-        }
         $this->container['house_number_postfix'] = $house_number_postfix;
 
         return $this;
@@ -666,9 +636,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -693,9 +660,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGeoLocation($geo_location)
     {
-        if (is_null($geo_location)) {
-            throw new \InvalidArgumentException('non-nullable geo_location cannot be null');
-        }
         $this->container['geo_location'] = $geo_location;
 
         return $this;
@@ -720,9 +684,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -747,9 +708,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStartOfHouseNumberRange($start_of_house_number_range)
     {
-        if (is_null($start_of_house_number_range)) {
-            throw new \InvalidArgumentException('non-nullable start_of_house_number_range cannot be null');
-        }
         $this->container['start_of_house_number_range'] = $start_of_house_number_range;
 
         return $this;
@@ -774,9 +732,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreet($street)
     {
-        if (is_null($street)) {
-            throw new \InvalidArgumentException('non-nullable street cannot be null');
-        }
         $this->container['street'] = $street;
 
         return $this;
@@ -801,9 +756,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSublocality($sublocality)
     {
-        if (is_null($sublocality)) {
-            throw new \InvalidArgumentException('non-nullable sublocality cannot be null');
-        }
         $this->container['sublocality'] = $sublocality;
 
         return $this;
@@ -828,9 +780,6 @@ class Address implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUsesHouseNumberRange($uses_house_number_range)
     {
-        if (is_null($uses_house_number_range)) {
-            throw new \InvalidArgumentException('non-nullable uses_house_number_range cannot be null');
-        }
         $this->container['uses_house_number_range'] = $uses_house_number_range;
 
         return $this;

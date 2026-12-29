@@ -291,11 +291,7 @@ class TemplateDefinitionDefineNewRequest implements ModelInterface, ArrayAccess,
      */
     public function setTemplateDefinitionCategoryId($template_definition_category_id)
     {
-        if (is_null($template_definition_category_id)) {
-            throw new \InvalidArgumentException('non-nullable template_definition_category_id cannot be null');
-        }
-
-        if ((mb_strlen($template_definition_category_id) < 1)) {
+        if ($template_definition_category_id !== null && (mb_strlen($template_definition_category_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $template_definition_category_id when calling TemplateDefinitionDefineNewRequest., must be bigger than or equal to 1.');
         }
 

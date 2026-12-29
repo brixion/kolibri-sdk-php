@@ -411,9 +411,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBankAccount($bank_account)
     {
-        if (is_null($bank_account)) {
-            throw new \InvalidArgumentException('non-nullable bank_account cannot be null');
-        }
         $this->container['bank_account'] = $bank_account;
 
         return $this;
@@ -438,9 +435,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -465,9 +459,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailAddresses($email_addresses)
     {
-        if (is_null($email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable email_addresses cannot be null');
-        }
         $this->container['email_addresses'] = $email_addresses;
 
         return $this;
@@ -492,9 +483,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLegalRegistration($legal_registration)
     {
-        if (is_null($legal_registration)) {
-            throw new \InvalidArgumentException('non-nullable legal_registration cannot be null');
-        }
         $this->container['legal_registration'] = $legal_registration;
 
         return $this;
@@ -519,9 +507,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLogo($logo)
     {
-        if (is_null($logo)) {
-            throw new \InvalidArgumentException('non-nullable logo cannot be null');
-        }
         $this->container['logo'] = $logo;
 
         return $this;
@@ -546,9 +531,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -573,9 +555,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumbers($phone_numbers)
     {
-        if (is_null($phone_numbers)) {
-            throw new \InvalidArgumentException('non-nullable phone_numbers cannot be null');
-        }
         $this->container['phone_numbers'] = $phone_numbers;
 
         return $this;
@@ -600,9 +579,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaxNumber($tax_number)
     {
-        if (is_null($tax_number)) {
-            throw new \InvalidArgumentException('non-nullable tax_number cannot be null');
-        }
         $this->container['tax_number'] = $tax_number;
 
         return $this;
@@ -627,9 +603,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -654,9 +627,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -681,9 +651,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -708,9 +675,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -735,9 +699,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -762,9 +723,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -789,9 +747,6 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -816,11 +771,7 @@ class Company implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling Company., must be bigger than or equal to 1.');
         }
 

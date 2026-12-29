@@ -284,9 +284,6 @@ class TemplateDefinitionSingleItemResponse implements ModelInterface, ArrayAcces
      */
     public function setTemplateDefinition($template_definition)
     {
-        if (is_null($template_definition)) {
-            throw new \InvalidArgumentException('non-nullable template_definition cannot be null');
-        }
         $this->container['template_definition'] = $template_definition;
 
         return $this;

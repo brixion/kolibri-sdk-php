@@ -287,9 +287,6 @@ class OfficeBrandingLogoSaveRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setOfficeBrandingLogo($office_branding_logo)
     {
-        if (is_null($office_branding_logo)) {
-            throw new \InvalidArgumentException('non-nullable office_branding_logo cannot be null');
-        }
         $this->container['office_branding_logo'] = $office_branding_logo;
 
         return $this;

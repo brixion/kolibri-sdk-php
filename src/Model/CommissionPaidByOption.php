@@ -325,9 +325,6 @@ class CommissionPaidByOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDisplayNameForRent($display_name_for_rent)
     {
-        if (is_null($display_name_for_rent)) {
-            throw new \InvalidArgumentException('non-nullable display_name_for_rent cannot be null');
-        }
         $this->container['display_name_for_rent'] = $display_name_for_rent;
 
         return $this;
@@ -352,9 +349,6 @@ class CommissionPaidByOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDisplayNameForSale($display_name_for_sale)
     {
-        if (is_null($display_name_for_sale)) {
-            throw new \InvalidArgumentException('non-nullable display_name_for_sale cannot be null');
-        }
         $this->container['display_name_for_sale'] = $display_name_for_sale;
 
         return $this;
@@ -379,9 +373,6 @@ class CommissionPaidByOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDisplayNameForPacht($display_name_for_pacht)
     {
-        if (is_null($display_name_for_pacht)) {
-            throw new \InvalidArgumentException('non-nullable display_name_for_pacht cannot be null');
-        }
         $this->container['display_name_for_pacht'] = $display_name_for_pacht;
 
         return $this;
@@ -406,9 +397,6 @@ class CommissionPaidByOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -433,9 +421,6 @@ class CommissionPaidByOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -460,9 +445,6 @@ class CommissionPaidByOption implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

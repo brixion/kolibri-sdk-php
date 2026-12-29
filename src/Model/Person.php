@@ -553,9 +553,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAddress($address)
     {
-        if (is_null($address)) {
-            throw new \InvalidArgumentException('non-nullable address cannot be null');
-        }
         $this->container['address'] = $address;
 
         return $this;
@@ -580,9 +577,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAddressLine($address_line)
     {
-        if (is_null($address_line)) {
-            throw new \InvalidArgumentException('non-nullable address_line cannot be null');
-        }
         $this->container['address_line'] = $address_line;
 
         return $this;
@@ -607,9 +601,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBankAccount($bank_account)
     {
-        if (is_null($bank_account)) {
-            throw new \InvalidArgumentException('non-nullable bank_account cannot be null');
-        }
         $this->container['bank_account'] = $bank_account;
 
         return $this;
@@ -634,9 +625,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCityOfBirth($city_of_birth)
     {
-        if (is_null($city_of_birth)) {
-            throw new \InvalidArgumentException('non-nullable city_of_birth cannot be null');
-        }
         $this->container['city_of_birth'] = $city_of_birth;
 
         return $this;
@@ -661,9 +649,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCivilState($civil_state)
     {
-        if (is_null($civil_state)) {
-            throw new \InvalidArgumentException('non-nullable civil_state cannot be null');
-        }
         $this->container['civil_state'] = $civil_state;
 
         return $this;
@@ -688,9 +673,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryIso2OfBirth($country_iso2_of_birth)
     {
-        if (is_null($country_iso2_of_birth)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2_of_birth cannot be null');
-        }
         $this->container['country_iso2_of_birth'] = $country_iso2_of_birth;
 
         return $this;
@@ -715,9 +697,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateOfBirth($date_of_birth)
     {
-        if (is_null($date_of_birth)) {
-            throw new \InvalidArgumentException('non-nullable date_of_birth cannot be null');
-        }
         $this->container['date_of_birth'] = $date_of_birth;
 
         return $this;
@@ -742,9 +721,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -769,9 +745,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailAddresses($email_addresses)
     {
-        if (is_null($email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable email_addresses cannot be null');
-        }
         $this->container['email_addresses'] = $email_addresses;
 
         return $this;
@@ -796,9 +769,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFirstName($first_name)
     {
-        if (is_null($first_name)) {
-            throw new \InvalidArgumentException('non-nullable first_name cannot be null');
-        }
         $this->container['first_name'] = $first_name;
 
         return $this;
@@ -823,9 +793,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGender($gender)
     {
-        if (is_null($gender)) {
-            throw new \InvalidArgumentException('non-nullable gender cannot be null');
-        }
         $this->container['gender'] = $gender;
 
         return $this;
@@ -850,9 +817,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIdentificationCard($identification_card)
     {
-        if (is_null($identification_card)) {
-            throw new \InvalidArgumentException('non-nullable identification_card cannot be null');
-        }
         $this->container['identification_card'] = $identification_card;
 
         return $this;
@@ -877,9 +841,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLastName($last_name)
     {
-        if (is_null($last_name)) {
-            throw new \InvalidArgumentException('non-nullable last_name cannot be null');
-        }
         $this->container['last_name'] = $last_name;
 
         return $this;
@@ -904,9 +865,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMiddleName($middle_name)
     {
-        if (is_null($middle_name)) {
-            throw new \InvalidArgumentException('non-nullable middle_name cannot be null');
-        }
         $this->container['middle_name'] = $middle_name;
 
         return $this;
@@ -931,9 +889,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNameLetters($name_letters)
     {
-        if (is_null($name_letters)) {
-            throw new \InvalidArgumentException('non-nullable name_letters cannot be null');
-        }
         $this->container['name_letters'] = $name_letters;
 
         return $this;
@@ -958,9 +913,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNickname($nickname)
     {
-        if (is_null($nickname)) {
-            throw new \InvalidArgumentException('non-nullable nickname cannot be null');
-        }
         $this->container['nickname'] = $nickname;
 
         return $this;
@@ -985,9 +937,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPassportPhotoBlob($passport_photo_blob)
     {
-        if (is_null($passport_photo_blob)) {
-            throw new \InvalidArgumentException('non-nullable passport_photo_blob cannot be null');
-        }
         $this->container['passport_photo_blob'] = $passport_photo_blob;
 
         return $this;
@@ -1012,9 +961,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumbers($phone_numbers)
     {
-        if (is_null($phone_numbers)) {
-            throw new \InvalidArgumentException('non-nullable phone_numbers cannot be null');
-        }
         $this->container['phone_numbers'] = $phone_numbers;
 
         return $this;
@@ -1039,9 +985,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalAddress($postal_address)
     {
-        if (is_null($postal_address)) {
-            throw new \InvalidArgumentException('non-nullable postal_address cannot be null');
-        }
         $this->container['postal_address'] = $postal_address;
 
         return $this;
@@ -1066,9 +1009,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalAddressDiffersVisitAddress($postal_address_differs_visit_address)
     {
-        if (is_null($postal_address_differs_visit_address)) {
-            throw new \InvalidArgumentException('non-nullable postal_address_differs_visit_address cannot be null');
-        }
         $this->container['postal_address_differs_visit_address'] = $postal_address_differs_visit_address;
 
         return $this;
@@ -1093,9 +1033,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSalutation($salutation)
     {
-        if (is_null($salutation)) {
-            throw new \InvalidArgumentException('non-nullable salutation cannot be null');
-        }
         $this->container['salutation'] = $salutation;
 
         return $this;
@@ -1120,9 +1057,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSocialMedia($social_media)
     {
-        if (is_null($social_media)) {
-            throw new \InvalidArgumentException('non-nullable social_media cannot be null');
-        }
         $this->container['social_media'] = $social_media;
 
         return $this;
@@ -1147,9 +1081,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSocialSecurityNumber($social_security_number)
     {
-        if (is_null($social_security_number)) {
-            throw new \InvalidArgumentException('non-nullable social_security_number cannot be null');
-        }
         $this->container['social_security_number'] = $social_security_number;
 
         return $this;
@@ -1174,9 +1105,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSpokenLanguages($spoken_languages)
     {
-        if (is_null($spoken_languages)) {
-            throw new \InvalidArgumentException('non-nullable spoken_languages cannot be null');
-        }
         $this->container['spoken_languages'] = $spoken_languages;
 
         return $this;
@@ -1201,9 +1129,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTitle($title)
     {
-        if (is_null($title)) {
-            throw new \InvalidArgumentException('non-nullable title cannot be null');
-        }
         $this->container['title'] = $title;
 
         return $this;
@@ -1228,9 +1153,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUseFormalAppelation($use_formal_appelation)
     {
-        if (is_null($use_formal_appelation)) {
-            throw new \InvalidArgumentException('non-nullable use_formal_appelation cannot be null');
-        }
         $this->container['use_formal_appelation'] = $use_formal_appelation;
 
         return $this;
@@ -1255,9 +1177,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWebAddress($web_address)
     {
-        if (is_null($web_address)) {
-            throw new \InvalidArgumentException('non-nullable web_address cannot be null');
-        }
         $this->container['web_address'] = $web_address;
 
         return $this;
@@ -1282,9 +1201,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1309,9 +1225,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1336,9 +1249,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1363,9 +1273,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1390,9 +1297,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1417,9 +1321,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1444,9 +1345,6 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1471,11 +1369,7 @@ class Person implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling Person., must be bigger than or equal to 1.');
         }
 

@@ -291,11 +291,7 @@ class PhotoBlobRemoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
-
-        if ((mb_strlen($parent_id) < 1)) {
+        if ($parent_id !== null && (mb_strlen($parent_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $parent_id when calling PhotoBlobRemoveRequest., must be bigger than or equal to 1.');
         }
 

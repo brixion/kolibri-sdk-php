@@ -311,9 +311,6 @@ class BatchResponseItem implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -338,9 +335,6 @@ class BatchResponseItem implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -365,9 +359,6 @@ class BatchResponseItem implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setUrl($url)
     {
-        if (is_null($url)) {
-            throw new \InvalidArgumentException('non-nullable url cannot be null');
-        }
         $this->container['url'] = $url;
 
         return $this;
@@ -392,9 +383,6 @@ class BatchResponseItem implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
         $this->container['file_name'] = $file_name;
 
         return $this;

@@ -284,9 +284,6 @@ class FinancialAdministrationsSingleItemResponse implements ModelInterface, Arra
      */
     public function setFinancialAdministration($financial_administration)
     {
-        if (is_null($financial_administration)) {
-            throw new \InvalidArgumentException('non-nullable financial_administration cannot be null');
-        }
         $this->container['financial_administration'] = $financial_administration;
 
         return $this;

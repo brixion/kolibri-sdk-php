@@ -297,9 +297,6 @@ class MergeRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRelationId($relation_id)
     {
-        if (is_null($relation_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_id cannot be null');
-        }
         $this->container['relation_id'] = $relation_id;
 
         return $this;
@@ -324,9 +321,6 @@ class MergeRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRelationType($relation_type)
     {
-        if (is_null($relation_type)) {
-            throw new \InvalidArgumentException('non-nullable relation_type cannot be null');
-        }
         $this->container['relation_type'] = $relation_type;
 
         return $this;

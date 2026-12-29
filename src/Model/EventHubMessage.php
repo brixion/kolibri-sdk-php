@@ -381,11 +381,7 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAgencyId($agency_id)
     {
-        if (is_null($agency_id)) {
-            throw new \InvalidArgumentException('non-nullable agency_id cannot be null');
-        }
-
-        if ((mb_strlen($agency_id) < 1)) {
+        if ($agency_id !== null && (mb_strlen($agency_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $agency_id when calling EventHubMessage., must be bigger than or equal to 1.');
         }
 
@@ -413,11 +409,7 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling EventHubMessage., must be bigger than or equal to 1.');
         }
 
@@ -445,9 +437,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStamp($stamp)
     {
-        if (is_null($stamp)) {
-            throw new \InvalidArgumentException('non-nullable stamp cannot be null');
-        }
         $this->container['stamp'] = $stamp;
 
         return $this;
@@ -472,9 +461,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCat($cat)
     {
-        if (is_null($cat)) {
-            throw new \InvalidArgumentException('non-nullable cat cannot be null');
-        }
         $this->container['cat'] = $cat;
 
         return $this;
@@ -499,9 +485,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReminder($reminder)
     {
-        if (is_null($reminder)) {
-            throw new \InvalidArgumentException('non-nullable reminder cannot be null');
-        }
         $this->container['reminder'] = $reminder;
 
         return $this;
@@ -526,9 +509,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMsg($msg)
     {
-        if (is_null($msg)) {
-            throw new \InvalidArgumentException('non-nullable msg cannot be null');
-        }
         $this->container['msg'] = $msg;
 
         return $this;
@@ -553,9 +533,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPub($pub)
     {
-        if (is_null($pub)) {
-            throw new \InvalidArgumentException('non-nullable pub cannot be null');
-        }
         $this->container['pub'] = $pub;
 
         return $this;
@@ -580,9 +557,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPresence($presence)
     {
-        if (is_null($presence)) {
-            throw new \InvalidArgumentException('non-nullable presence cannot be null');
-        }
         $this->container['presence'] = $presence;
 
         return $this;
@@ -607,9 +581,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEntity($entity)
     {
-        if (is_null($entity)) {
-            throw new \InvalidArgumentException('non-nullable entity cannot be null');
-        }
         $this->container['entity'] = $entity;
 
         return $this;
@@ -634,9 +605,6 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUsr($usr)
     {
-        if (is_null($usr)) {
-            throw new \InvalidArgumentException('non-nullable usr cannot be null');
-        }
         $this->container['usr'] = $usr;
 
         return $this;
@@ -661,11 +629,7 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVersion($version)
     {
-        if (is_null($version)) {
-            throw new \InvalidArgumentException('non-nullable version cannot be null');
-        }
-
-        if ((mb_strlen($version) < 1)) {
+        if ($version !== null && (mb_strlen($version) < 1)) {
             throw new \InvalidArgumentException('invalid length for $version when calling EventHubMessage., must be bigger than or equal to 1.');
         }
 

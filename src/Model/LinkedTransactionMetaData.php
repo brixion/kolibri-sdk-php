@@ -312,9 +312,6 @@ class LinkedTransactionMetaData implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -339,9 +336,6 @@ class LinkedTransactionMetaData implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -366,9 +360,6 @@ class LinkedTransactionMetaData implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -393,11 +384,7 @@ class LinkedTransactionMetaData implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling LinkedTransactionMetaData., must be bigger than or equal to 1.');
         }
 

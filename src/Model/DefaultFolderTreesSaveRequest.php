@@ -302,9 +302,6 @@ class DefaultFolderTreesSaveRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setDefaultFolderTree($default_folder_tree)
     {
-        if (is_null($default_folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable default_folder_tree cannot be null');
-        }
         $this->container['default_folder_tree'] = $default_folder_tree;
 
         return $this;
@@ -329,13 +326,10 @@ class DefaultFolderTreesSaveRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling DefaultFolderTreesSaveRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling DefaultFolderTreesSaveRequest., must be bigger than or equal to 0.');
         }
 

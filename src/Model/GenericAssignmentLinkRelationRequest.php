@@ -335,11 +335,7 @@ class GenericAssignmentLinkRelationRequest implements ModelInterface, ArrayAcces
      */
     public function setRelationId($relation_id)
     {
-        if (is_null($relation_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_id cannot be null');
-        }
-
-        if ((mb_strlen($relation_id) < 1)) {
+        if ($relation_id !== null && (mb_strlen($relation_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $relation_id when calling GenericAssignmentLinkRelationRequest., must be bigger than or equal to 1.');
         }
 
@@ -367,9 +363,6 @@ class GenericAssignmentLinkRelationRequest implements ModelInterface, ArrayAcces
      */
     public function setRelationType($relation_type)
     {
-        if (is_null($relation_type)) {
-            throw new \InvalidArgumentException('non-nullable relation_type cannot be null');
-        }
         $this->container['relation_type'] = $relation_type;
 
         return $this;
@@ -394,11 +387,7 @@ class GenericAssignmentLinkRelationRequest implements ModelInterface, ArrayAcces
      */
     public function setGenericAssignmentId($generic_assignment_id)
     {
-        if (is_null($generic_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable generic_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($generic_assignment_id) < 1)) {
+        if ($generic_assignment_id !== null && (mb_strlen($generic_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $generic_assignment_id when calling GenericAssignmentLinkRelationRequest., must be bigger than or equal to 1.');
         }
 
@@ -426,9 +415,6 @@ class GenericAssignmentLinkRelationRequest implements ModelInterface, ArrayAcces
      */
     public function setRelationRole($relation_role)
     {
-        if (is_null($relation_role)) {
-            throw new \InvalidArgumentException('non-nullable relation_role cannot be null');
-        }
         $this->container['relation_role'] = $relation_role;
 
         return $this;
@@ -453,9 +439,6 @@ class GenericAssignmentLinkRelationRequest implements ModelInterface, ArrayAcces
      */
     public function setDoNotLinkIfAlreadyExist($do_not_link_if_already_exist)
     {
-        if (is_null($do_not_link_if_already_exist)) {
-            throw new \InvalidArgumentException('non-nullable do_not_link_if_already_exist cannot be null');
-        }
         $this->container['do_not_link_if_already_exist'] = $do_not_link_if_already_exist;
 
         return $this;

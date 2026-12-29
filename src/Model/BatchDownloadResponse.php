@@ -284,9 +284,6 @@ class BatchDownloadResponse implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setBatchResponseItems($batch_response_items)
     {
-        if (is_null($batch_response_items)) {
-            throw new \InvalidArgumentException('non-nullable batch_response_items cannot be null');
-        }
         $this->container['batch_response_items'] = $batch_response_items;
 
         return $this;

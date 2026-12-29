@@ -332,9 +332,6 @@ class GlobalSearchSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setAssignments($assignments)
     {
-        if (is_null($assignments)) {
-            throw new \InvalidArgumentException('non-nullable assignments cannot be null');
-        }
         $this->container['assignments'] = $assignments;
 
         return $this;
@@ -359,9 +356,6 @@ class GlobalSearchSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setGenericAssignments($generic_assignments)
     {
-        if (is_null($generic_assignments)) {
-            throw new \InvalidArgumentException('non-nullable generic_assignments cannot be null');
-        }
         $this->container['generic_assignments'] = $generic_assignments;
 
         return $this;
@@ -386,9 +380,6 @@ class GlobalSearchSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setRelations($relations)
     {
-        if (is_null($relations)) {
-            throw new \InvalidArgumentException('non-nullable relations cannot be null');
-        }
         $this->container['relations'] = $relations;
 
         return $this;
@@ -413,9 +404,6 @@ class GlobalSearchSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setInvoices($invoices)
     {
-        if (is_null($invoices)) {
-            throw new \InvalidArgumentException('non-nullable invoices cannot be null');
-        }
         $this->container['invoices'] = $invoices;
 
         return $this;
@@ -440,9 +428,6 @@ class GlobalSearchSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setTasks($tasks)
     {
-        if (is_null($tasks)) {
-            throw new \InvalidArgumentException('non-nullable tasks cannot be null');
-        }
         $this->container['tasks'] = $tasks;
 
         return $this;
@@ -467,9 +452,6 @@ class GlobalSearchSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setResultCount($result_count)
     {
-        if (is_null($result_count)) {
-            throw new \InvalidArgumentException('non-nullable result_count cannot be null');
-        }
         $this->container['result_count'] = $result_count;
 
         return $this;
@@ -494,9 +476,6 @@ class GlobalSearchSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setTotalResults($total_results)
     {
-        if (is_null($total_results)) {
-            throw new \InvalidArgumentException('non-nullable total_results cannot be null');
-        }
         $this->container['total_results'] = $total_results;
 
         return $this;

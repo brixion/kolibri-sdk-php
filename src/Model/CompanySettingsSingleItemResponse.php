@@ -284,9 +284,6 @@ class CompanySettingsSingleItemResponse implements ModelInterface, ArrayAccess, 
      */
     public function setCompanySettings($company_settings)
     {
-        if (is_null($company_settings)) {
-            throw new \InvalidArgumentException('non-nullable company_settings cannot be null');
-        }
         $this->container['company_settings'] = $company_settings;
 
         return $this;

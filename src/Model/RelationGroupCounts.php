@@ -297,9 +297,6 @@ class RelationGroupCounts implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setRelationGroupId($relation_group_id)
     {
-        if (is_null($relation_group_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_group_id cannot be null');
-        }
         $this->container['relation_group_id'] = $relation_group_id;
 
         return $this;
@@ -324,9 +321,6 @@ class RelationGroupCounts implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setTotalCount($total_count)
     {
-        if (is_null($total_count)) {
-            throw new \InvalidArgumentException('non-nullable total_count cannot be null');
-        }
         $this->container['total_count'] = $total_count;
 
         return $this;

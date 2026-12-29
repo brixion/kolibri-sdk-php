@@ -311,9 +311,6 @@ class LanguageSpokenOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setIso2CodeValue($iso2_code_value)
     {
-        if (is_null($iso2_code_value)) {
-            throw new \InvalidArgumentException('non-nullable iso2_code_value cannot be null');
-        }
         $this->container['iso2_code_value'] = $iso2_code_value;
 
         return $this;
@@ -338,9 +335,6 @@ class LanguageSpokenOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -365,9 +359,6 @@ class LanguageSpokenOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -392,9 +383,6 @@ class LanguageSpokenOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

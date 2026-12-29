@@ -295,9 +295,6 @@ class TemplateDefinitionMergeFieldSearchRequest implements ModelInterface, Array
      */
     public function setFilterByCategory($filter_by_category)
     {
-        if (is_null($filter_by_category)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_category cannot be null');
-        }
         $this->container['filter_by_category'] = $filter_by_category;
 
         return $this;
@@ -322,10 +319,7 @@ class TemplateDefinitionMergeFieldSearchRequest implements ModelInterface, Array
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling TemplateDefinitionMergeFieldSearchRequest., must be smaller than or equal to 5.');
         }
 

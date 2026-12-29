@@ -327,9 +327,6 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setYear($year)
     {
-        if (is_null($year)) {
-            throw new \InvalidArgumentException('non-nullable year cannot be null');
-        }
         $this->container['year'] = $year;
 
         return $this;
@@ -354,9 +351,6 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWeekNr($week_nr)
     {
-        if (is_null($week_nr)) {
-            throw new \InvalidArgumentException('non-nullable week_nr cannot be null');
-        }
         $this->container['week_nr'] = $week_nr;
 
         return $this;
@@ -381,9 +375,6 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSaleCommissionTotal($sale_commission_total)
     {
-        if (is_null($sale_commission_total)) {
-            throw new \InvalidArgumentException('non-nullable sale_commission_total cannot be null');
-        }
         $this->container['sale_commission_total'] = $sale_commission_total;
 
         return $this;
@@ -408,9 +399,6 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRentCommissionTotal($rent_commission_total)
     {
-        if (is_null($rent_commission_total)) {
-            throw new \InvalidArgumentException('non-nullable rent_commission_total cannot be null');
-        }
         $this->container['rent_commission_total'] = $rent_commission_total;
 
         return $this;
@@ -435,9 +423,6 @@ class WeekStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNrOfTransactions($nr_of_transactions)
     {
-        if (is_null($nr_of_transactions)) {
-            throw new \InvalidArgumentException('non-nullable nr_of_transactions cannot be null');
-        }
         $this->container['nr_of_transactions'] = $nr_of_transactions;
 
         return $this;

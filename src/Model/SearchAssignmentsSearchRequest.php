@@ -438,9 +438,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -465,9 +462,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setSearchAssignmentIds($search_assignment_ids)
     {
-        if (is_null($search_assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable search_assignment_ids cannot be null');
-        }
         $this->container['search_assignment_ids'] = $search_assignment_ids;
 
         return $this;
@@ -492,9 +486,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setAssignmentPhases($assignment_phases)
     {
-        if (is_null($assignment_phases)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phases cannot be null');
-        }
         $this->container['assignment_phases'] = $assignment_phases;
 
         return $this;
@@ -519,9 +510,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setRealEstateGroups($real_estate_groups)
     {
-        if (is_null($real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_groups cannot be null');
-        }
         $this->container['real_estate_groups'] = $real_estate_groups;
 
         return $this;
@@ -546,9 +534,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setRelationIds($relation_ids)
     {
-        if (is_null($relation_ids)) {
-            throw new \InvalidArgumentException('non-nullable relation_ids cannot be null');
-        }
         $this->container['relation_ids'] = $relation_ids;
 
         return $this;
@@ -573,9 +558,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setOfferTypes($offer_types)
     {
-        if (is_null($offer_types)) {
-            throw new \InvalidArgumentException('non-nullable offer_types cannot be null');
-        }
         $this->container['offer_types'] = $offer_types;
 
         return $this;
@@ -600,9 +582,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setMatchMailPeriods($match_mail_periods)
     {
-        if (is_null($match_mail_periods)) {
-            throw new \InvalidArgumentException('non-nullable match_mail_periods cannot be null');
-        }
         $this->container['match_mail_periods'] = $match_mail_periods;
 
         return $this;
@@ -627,9 +606,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -654,9 +630,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setAlvTypes($alv_types)
     {
-        if (is_null($alv_types)) {
-            throw new \InvalidArgumentException('non-nullable alv_types cannot be null');
-        }
         $this->container['alv_types'] = $alv_types;
 
         return $this;
@@ -681,9 +654,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setBogTypes($bog_types)
     {
-        if (is_null($bog_types)) {
-            throw new \InvalidArgumentException('non-nullable bog_types cannot be null');
-        }
         $this->container['bog_types'] = $bog_types;
 
         return $this;
@@ -708,9 +678,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setPartTypes($part_types)
     {
-        if (is_null($part_types)) {
-            throw new \InvalidArgumentException('non-nullable part_types cannot be null');
-        }
         $this->container['part_types'] = $part_types;
 
         return $this;
@@ -735,9 +702,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setFilterByPaid($filter_by_paid)
     {
-        if (is_null($filter_by_paid)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_paid cannot be null');
-        }
         $this->container['filter_by_paid'] = $filter_by_paid;
 
         return $this;
@@ -762,9 +726,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -789,9 +750,6 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -816,14 +774,10 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling SearchAssignmentsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling SearchAssignmentsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -851,14 +805,10 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling SearchAssignmentsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling SearchAssignmentsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -886,13 +836,10 @@ class SearchAssignmentsSearchRequest implements ModelInterface, ArrayAccess, \Js
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling SearchAssignmentsSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling SearchAssignmentsSearchRequest., must be bigger than or equal to 0.');
         }
 

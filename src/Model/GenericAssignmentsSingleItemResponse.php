@@ -284,9 +284,6 @@ class GenericAssignmentsSingleItemResponse implements ModelInterface, ArrayAcces
      */
     public function setGenericAssignment($generic_assignment)
     {
-        if (is_null($generic_assignment)) {
-            throw new \InvalidArgumentException('non-nullable generic_assignment cannot be null');
-        }
         $this->container['generic_assignment'] = $generic_assignment;
 
         return $this;

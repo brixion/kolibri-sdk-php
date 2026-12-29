@@ -362,9 +362,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTransactionPrice($transaction_price)
     {
-        if (is_null($transaction_price)) {
-            throw new \InvalidArgumentException('non-nullable transaction_price cannot be null');
-        }
         $this->container['transaction_price'] = $transaction_price;
 
         return $this;
@@ -389,9 +386,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRentalPrice($rental_price)
     {
-        if (is_null($rental_price)) {
-            throw new \InvalidArgumentException('non-nullable rental_price cannot be null');
-        }
         $this->container['rental_price'] = $rental_price;
 
         return $this;
@@ -416,9 +410,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfHabitation($type_of_habitation)
     {
-        if (is_null($type_of_habitation)) {
-            throw new \InvalidArgumentException('non-nullable type_of_habitation cannot be null');
-        }
         $this->container['type_of_habitation'] = $type_of_habitation;
 
         return $this;
@@ -443,9 +434,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseSort($house_sort)
     {
-        if (is_null($house_sort)) {
-            throw new \InvalidArgumentException('non-nullable house_sort cannot be null');
-        }
         $this->container['house_sort'] = $house_sort;
 
         return $this;
@@ -470,9 +458,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseType($house_type)
     {
-        if (is_null($house_type)) {
-            throw new \InvalidArgumentException('non-nullable house_type cannot be null');
-        }
         $this->container['house_type'] = $house_type;
 
         return $this;
@@ -497,9 +482,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseCharacteristic($house_characteristic)
     {
-        if (is_null($house_characteristic)) {
-            throw new \InvalidArgumentException('non-nullable house_characteristic cannot be null');
-        }
         $this->container['house_characteristic'] = $house_characteristic;
 
         return $this;
@@ -524,9 +506,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApartmentSort($apartment_sort)
     {
-        if (is_null($apartment_sort)) {
-            throw new \InvalidArgumentException('non-nullable apartment_sort cannot be null');
-        }
         $this->container['apartment_sort'] = $apartment_sort;
 
         return $this;
@@ -551,9 +530,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApartmentCharacteristic($apartment_characteristic)
     {
-        if (is_null($apartment_characteristic)) {
-            throw new \InvalidArgumentException('non-nullable apartment_characteristic cannot be null');
-        }
         $this->container['apartment_characteristic'] = $apartment_characteristic;
 
         return $this;
@@ -578,9 +554,6 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumber($house_number)
     {
-        if (is_null($house_number)) {
-            throw new \InvalidArgumentException('non-nullable house_number cannot be null');
-        }
         $this->container['house_number'] = $house_number;
 
         return $this;
@@ -605,10 +578,7 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseNumberPostFix($house_number_post_fix)
     {
-        if (is_null($house_number_post_fix)) {
-            throw new \InvalidArgumentException('non-nullable house_number_post_fix cannot be null');
-        }
-        if ((mb_strlen($house_number_post_fix) > 50)) {
+        if ($house_number_post_fix !== null && (mb_strlen($house_number_post_fix) > 50)) {
             throw new \InvalidArgumentException('invalid length for $house_number_post_fix when calling LeftBehindObject., must be smaller than or equal to 50.');
         }
 
@@ -636,10 +606,7 @@ class LeftBehindObject implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
-        if ((mb_strlen($postal_code) > 50)) {
+        if ($postal_code !== null && (mb_strlen($postal_code) > 50)) {
             throw new \InvalidArgumentException('invalid length for $postal_code when calling LeftBehindObject., must be smaller than or equal to 50.');
         }
 

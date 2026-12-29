@@ -319,9 +319,6 @@ class AgendaItemsMoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setAllDayEvent($all_day_event)
     {
-        if (is_null($all_day_event)) {
-            throw new \InvalidArgumentException('non-nullable all_day_event cannot be null');
-        }
         $this->container['all_day_event'] = $all_day_event;
 
         return $this;
@@ -346,9 +343,6 @@ class AgendaItemsMoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setEndDateTime($end_date_time)
     {
-        if (is_null($end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable end_date_time cannot be null');
-        }
         $this->container['end_date_time'] = $end_date_time;
 
         return $this;
@@ -373,11 +367,7 @@ class AgendaItemsMoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling AgendaItemsMoveRequest., must be bigger than or equal to 1.');
         }
 
@@ -405,9 +395,6 @@ class AgendaItemsMoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLinkedEmployeeIds($linked_employee_ids)
     {
-        if (is_null($linked_employee_ids)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee_ids cannot be null');
-        }
         $this->container['linked_employee_ids'] = $linked_employee_ids;
 
         return $this;
@@ -432,9 +419,6 @@ class AgendaItemsMoveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setStartDateTime($start_date_time)
     {
-        if (is_null($start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable start_date_time cannot be null');
-        }
         $this->container['start_date_time'] = $start_date_time;
 
         return $this;

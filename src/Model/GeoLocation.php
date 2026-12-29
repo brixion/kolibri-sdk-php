@@ -291,9 +291,6 @@ class GeoLocation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLatitude($latitude)
     {
-        if (is_null($latitude)) {
-            throw new \InvalidArgumentException('non-nullable latitude cannot be null');
-        }
         $this->container['latitude'] = $latitude;
 
         return $this;
@@ -318,9 +315,6 @@ class GeoLocation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLongitude($longitude)
     {
-        if (is_null($longitude)) {
-            throw new \InvalidArgumentException('non-nullable longitude cannot be null');
-        }
         $this->container['longitude'] = $longitude;
 
         return $this;

@@ -331,9 +331,6 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBuild($build)
     {
-        if (is_null($build)) {
-            throw new \InvalidArgumentException('non-nullable build cannot be null');
-        }
         $this->container['build'] = $build;
 
         return $this;
@@ -358,9 +355,6 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnvironment($environment)
     {
-        if (is_null($environment)) {
-            throw new \InvalidArgumentException('non-nullable environment cannot be null');
-        }
         $this->container['environment'] = $environment;
 
         return $this;
@@ -385,9 +379,6 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMajor($major)
     {
-        if (is_null($major)) {
-            throw new \InvalidArgumentException('non-nullable major cannot be null');
-        }
         $this->container['major'] = $major;
 
         return $this;
@@ -412,9 +403,6 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinor($minor)
     {
-        if (is_null($minor)) {
-            throw new \InvalidArgumentException('non-nullable minor cannot be null');
-        }
         $this->container['minor'] = $minor;
 
         return $this;
@@ -439,9 +427,6 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRevision($revision)
     {
-        if (is_null($revision)) {
-            throw new \InvalidArgumentException('non-nullable revision cannot be null');
-        }
         $this->container['revision'] = $revision;
 
         return $this;
@@ -466,9 +451,6 @@ class VersionResponse implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVersion($version)
     {
-        if (is_null($version)) {
-            throw new \InvalidArgumentException('non-nullable version cannot be null');
-        }
         $this->container['version'] = $version;
 
         return $this;

@@ -305,9 +305,6 @@ class AgendaItemCategoryReminder implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setFirstConfirmation($first_confirmation)
     {
-        if (is_null($first_confirmation)) {
-            throw new \InvalidArgumentException('non-nullable first_confirmation cannot be null');
-        }
         $this->container['first_confirmation'] = $first_confirmation;
 
         return $this;
@@ -332,9 +329,6 @@ class AgendaItemCategoryReminder implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setSecondConfirmation($second_confirmation)
     {
-        if (is_null($second_confirmation)) {
-            throw new \InvalidArgumentException('non-nullable second_confirmation cannot be null');
-        }
         $this->container['second_confirmation'] = $second_confirmation;
 
         return $this;
@@ -359,9 +353,6 @@ class AgendaItemCategoryReminder implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setConfirmationMessage($confirmation_message)
     {
-        if (is_null($confirmation_message)) {
-            throw new \InvalidArgumentException('non-nullable confirmation_message cannot be null');
-        }
         $this->container['confirmation_message'] = $confirmation_message;
 
         return $this;
@@ -386,9 +377,6 @@ class AgendaItemCategoryReminder implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setCancellationMessage($cancellation_message)
     {
-        if (is_null($cancellation_message)) {
-            throw new \InvalidArgumentException('non-nullable cancellation_message cannot be null');
-        }
         $this->container['cancellation_message'] = $cancellation_message;
 
         return $this;

@@ -311,9 +311,6 @@ class AgendaItemReminderMergeFieldOption implements ModelInterface, ArrayAccess,
      */
     public function setMergeFieldValue($merge_field_value)
     {
-        if (is_null($merge_field_value)) {
-            throw new \InvalidArgumentException('non-nullable merge_field_value cannot be null');
-        }
         $this->container['merge_field_value'] = $merge_field_value;
 
         return $this;
@@ -338,9 +335,6 @@ class AgendaItemReminderMergeFieldOption implements ModelInterface, ArrayAccess,
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -365,9 +359,6 @@ class AgendaItemReminderMergeFieldOption implements ModelInterface, ArrayAccess,
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -392,9 +383,6 @@ class AgendaItemReminderMergeFieldOption implements ModelInterface, ArrayAccess,
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

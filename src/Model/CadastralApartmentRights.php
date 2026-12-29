@@ -326,9 +326,6 @@ class CadastralApartmentRights implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setComplex($complex)
     {
-        if (is_null($complex)) {
-            throw new \InvalidArgumentException('non-nullable complex cannot be null');
-        }
         $this->container['complex'] = $complex;
 
         return $this;
@@ -353,9 +350,6 @@ class CadastralApartmentRights implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setHasOwnersAssociation($has_owners_association)
     {
-        if (is_null($has_owners_association)) {
-            throw new \InvalidArgumentException('non-nullable has_owners_association cannot be null');
-        }
         $this->container['has_owners_association'] = $has_owners_association;
 
         return $this;
@@ -380,9 +374,6 @@ class CadastralApartmentRights implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setHead($head)
     {
-        if (is_null($head)) {
-            throw new \InvalidArgumentException('non-nullable head cannot be null');
-        }
         $this->container['head'] = $head;
 
         return $this;
@@ -407,9 +398,6 @@ class CadastralApartmentRights implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIsOriginatedFromMultipleBusinesses($is_originated_from_multiple_businesses)
     {
-        if (is_null($is_originated_from_multiple_businesses)) {
-            throw new \InvalidArgumentException('non-nullable is_originated_from_multiple_businesses cannot be null');
-        }
         $this->container['is_originated_from_multiple_businesses'] = $is_originated_from_multiple_businesses;
 
         return $this;
@@ -434,9 +422,6 @@ class CadastralApartmentRights implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setMunicipalityByDevision($municipality_by_devision)
     {
-        if (is_null($municipality_by_devision)) {
-            throw new \InvalidArgumentException('non-nullable municipality_by_devision cannot be null');
-        }
         $this->container['municipality_by_devision'] = $municipality_by_devision;
 
         return $this;
@@ -461,9 +446,6 @@ class CadastralApartmentRights implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setParcelNumberByDevision($parcel_number_by_devision)
     {
-        if (is_null($parcel_number_by_devision)) {
-            throw new \InvalidArgumentException('non-nullable parcel_number_by_devision cannot be null');
-        }
         $this->container['parcel_number_by_devision'] = $parcel_number_by_devision;
 
         return $this;
@@ -488,9 +470,6 @@ class CadastralApartmentRights implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setSectionByDevision($section_by_devision)
     {
-        if (is_null($section_by_devision)) {
-            throw new \InvalidArgumentException('non-nullable section_by_devision cannot be null');
-        }
         $this->container['section_by_devision'] = $section_by_devision;
 
         return $this;

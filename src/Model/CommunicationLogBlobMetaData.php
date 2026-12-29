@@ -333,9 +333,6 @@ class CommunicationLogBlobMetaData implements ModelInterface, ArrayAccess, \Json
      */
     public function setFileSize($file_size)
     {
-        if (is_null($file_size)) {
-            throw new \InvalidArgumentException('non-nullable file_size cannot be null');
-        }
         $this->container['file_size'] = $file_size;
 
         return $this;
@@ -360,10 +357,7 @@ class CommunicationLogBlobMetaData implements ModelInterface, ArrayAccess, \Json
      */
     public function setMd5Hash($md5_hash)
     {
-        if (is_null($md5_hash)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash cannot be null');
-        }
-        if ((mb_strlen($md5_hash) > 50)) {
+        if ($md5_hash !== null && (mb_strlen($md5_hash) > 50)) {
             throw new \InvalidArgumentException('invalid length for $md5_hash when calling CommunicationLogBlobMetaData., must be smaller than or equal to 50.');
         }
 
@@ -391,9 +385,6 @@ class CommunicationLogBlobMetaData implements ModelInterface, ArrayAccess, \Json
      */
     public function setIsUploaded($is_uploaded)
     {
-        if (is_null($is_uploaded)) {
-            throw new \InvalidArgumentException('non-nullable is_uploaded cannot be null');
-        }
         $this->container['is_uploaded'] = $is_uploaded;
 
         return $this;
@@ -418,10 +409,7 @@ class CommunicationLogBlobMetaData implements ModelInterface, ArrayAccess, \Json
      */
     public function setContentType($content_type)
     {
-        if (is_null($content_type)) {
-            throw new \InvalidArgumentException('non-nullable content_type cannot be null');
-        }
-        if ((mb_strlen($content_type) > 100)) {
+        if ($content_type !== null && (mb_strlen($content_type) > 100)) {
             throw new \InvalidArgumentException('invalid length for $content_type when calling CommunicationLogBlobMetaData., must be smaller than or equal to 100.');
         }
 
@@ -449,9 +437,6 @@ class CommunicationLogBlobMetaData implements ModelInterface, ArrayAccess, \Json
      */
     public function setDownloadLink($download_link)
     {
-        if (is_null($download_link)) {
-            throw new \InvalidArgumentException('non-nullable download_link cannot be null');
-        }
         $this->container['download_link'] = $download_link;
 
         return $this;
@@ -476,9 +461,6 @@ class CommunicationLogBlobMetaData implements ModelInterface, ArrayAccess, \Json
      */
     public function setBlobType($blob_type)
     {
-        if (is_null($blob_type)) {
-            throw new \InvalidArgumentException('non-nullable blob_type cannot be null');
-        }
         $this->container['blob_type'] = $blob_type;
 
         return $this;

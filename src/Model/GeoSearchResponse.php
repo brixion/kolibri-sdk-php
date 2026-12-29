@@ -284,9 +284,6 @@ class GeoSearchResponse implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setResults($results)
     {
-        if (is_null($results)) {
-            throw new \InvalidArgumentException('non-nullable results cannot be null');
-        }
         $this->container['results'] = $results;
 
         return $this;

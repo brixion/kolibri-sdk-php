@@ -322,9 +322,6 @@ class FinancialAdministrationGroup implements ModelInterface, ArrayAccess, \Json
      */
     public function setBudgetedAmount($budgeted_amount)
     {
-        if (is_null($budgeted_amount)) {
-            throw new \InvalidArgumentException('non-nullable budgeted_amount cannot be null');
-        }
         $this->container['budgeted_amount'] = $budgeted_amount;
 
         return $this;
@@ -349,9 +346,6 @@ class FinancialAdministrationGroup implements ModelInterface, ArrayAccess, \Json
      */
     public function setBudgetedNumberOfProducts($budgeted_number_of_products)
     {
-        if (is_null($budgeted_number_of_products)) {
-            throw new \InvalidArgumentException('non-nullable budgeted_number_of_products cannot be null');
-        }
         $this->container['budgeted_number_of_products'] = $budgeted_number_of_products;
 
         return $this;
@@ -376,9 +370,6 @@ class FinancialAdministrationGroup implements ModelInterface, ArrayAccess, \Json
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -403,13 +394,10 @@ class FinancialAdministrationGroup implements ModelInterface, ArrayAccess, \Json
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
-        if ((mb_strlen($name) > 50)) {
+        if ($name !== null && (mb_strlen($name) > 50)) {
             throw new \InvalidArgumentException('invalid length for $name when calling FinancialAdministrationGroup., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($name) < 0)) {
+        if ($name !== null && (mb_strlen($name) < 0)) {
             throw new \InvalidArgumentException('invalid length for $name when calling FinancialAdministrationGroup., must be bigger than or equal to 0.');
         }
 

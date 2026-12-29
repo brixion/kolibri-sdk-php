@@ -284,9 +284,6 @@ class PublicationSingleItemResponse implements ModelInterface, ArrayAccess, \Jso
      */
     public function setPublication($publication)
     {
-        if (is_null($publication)) {
-            throw new \InvalidArgumentException('non-nullable publication cannot be null');
-        }
         $this->container['publication'] = $publication;
 
         return $this;

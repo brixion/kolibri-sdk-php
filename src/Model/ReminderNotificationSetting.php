@@ -429,9 +429,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSettingIsActive($setting_is_active)
     {
-        if (is_null($setting_is_active)) {
-            throw new \InvalidArgumentException('non-nullable setting_is_active cannot be null');
-        }
         $this->container['setting_is_active'] = $setting_is_active;
 
         return $this;
@@ -456,9 +453,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFirstNotificationInDays($first_notification_in_days)
     {
-        if (is_null($first_notification_in_days)) {
-            throw new \InvalidArgumentException('non-nullable first_notification_in_days cannot be null');
-        }
         $this->container['first_notification_in_days'] = $first_notification_in_days;
 
         return $this;
@@ -483,9 +477,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSecondNotificationInMonths($second_notification_in_months)
     {
-        if (is_null($second_notification_in_months)) {
-            throw new \InvalidArgumentException('non-nullable second_notification_in_months cannot be null');
-        }
         $this->container['second_notification_in_months'] = $second_notification_in_months;
 
         return $this;
@@ -510,9 +501,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setThirdNotificationInYears($third_notification_in_years)
     {
-        if (is_null($third_notification_in_years)) {
-            throw new \InvalidArgumentException('non-nullable third_notification_in_years cannot be null');
-        }
         $this->container['third_notification_in_years'] = $third_notification_in_years;
 
         return $this;
@@ -537,9 +525,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSingleNotification($single_notification)
     {
-        if (is_null($single_notification)) {
-            throw new \InvalidArgumentException('non-nullable single_notification cannot be null');
-        }
         $this->container['single_notification'] = $single_notification;
 
         return $this;
@@ -564,9 +549,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsSingleNotification($is_single_notification)
     {
-        if (is_null($is_single_notification)) {
-            throw new \InvalidArgumentException('non-nullable is_single_notification cannot be null');
-        }
         $this->container['is_single_notification'] = $is_single_notification;
 
         return $this;
@@ -591,9 +573,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDateFormat($date_format)
     {
-        if (is_null($date_format)) {
-            throw new \InvalidArgumentException('non-nullable date_format cannot be null');
-        }
         $this->container['date_format'] = $date_format;
 
         return $this;
@@ -618,9 +597,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSettingType($setting_type)
     {
-        if (is_null($setting_type)) {
-            throw new \InvalidArgumentException('non-nullable setting_type cannot be null');
-        }
         $this->container['setting_type'] = $setting_type;
 
         return $this;
@@ -645,9 +621,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -672,9 +645,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -699,9 +669,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -726,9 +693,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -753,9 +717,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -780,9 +741,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -807,9 +765,6 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -834,11 +789,7 @@ class ReminderNotificationSetting implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ReminderNotificationSetting., must be bigger than or equal to 1.');
         }
 

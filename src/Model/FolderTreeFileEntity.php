@@ -318,9 +318,6 @@ class FolderTreeFileEntity implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -345,9 +342,6 @@ class FolderTreeFileEntity implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -372,9 +366,6 @@ class FolderTreeFileEntity implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setLinkedDossierItem($linked_dossier_item)
     {
-        if (is_null($linked_dossier_item)) {
-            throw new \InvalidArgumentException('non-nullable linked_dossier_item cannot be null');
-        }
         $this->container['linked_dossier_item'] = $linked_dossier_item;
 
         return $this;
@@ -399,9 +390,6 @@ class FolderTreeFileEntity implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setLinkedDocumentSession($linked_document_session)
     {
-        if (is_null($linked_document_session)) {
-            throw new \InvalidArgumentException('non-nullable linked_document_session cannot be null');
-        }
         $this->container['linked_document_session'] = $linked_document_session;
 
         return $this;
@@ -426,9 +414,6 @@ class FolderTreeFileEntity implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setLinkedInvoice($linked_invoice)
     {
-        if (is_null($linked_invoice)) {
-            throw new \InvalidArgumentException('non-nullable linked_invoice cannot be null');
-        }
         $this->container['linked_invoice'] = $linked_invoice;
 
         return $this;

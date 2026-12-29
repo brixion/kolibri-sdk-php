@@ -2736,9 +2736,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSummary($summary)
     {
-        if (is_null($summary)) {
-            throw new \InvalidArgumentException('non-nullable summary cannot be null');
-        }
         $this->container['summary'] = $summary;
 
         return $this;
@@ -2763,9 +2760,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAddress($address)
     {
-        if (is_null($address)) {
-            throw new \InvalidArgumentException('non-nullable address cannot be null');
-        }
         $this->container['address'] = $address;
 
         return $this;
@@ -2790,9 +2784,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -2817,9 +2808,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedAcquisitionAssignment($linked_acquisition_assignment)
     {
-        if (is_null($linked_acquisition_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_acquisition_assignment cannot be null');
-        }
         $this->container['linked_acquisition_assignment'] = $linked_acquisition_assignment;
 
         return $this;
@@ -2844,9 +2832,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAgriculturalSubtypeOther($agricultural_subtype_other)
     {
-        if (is_null($agricultural_subtype_other)) {
-            throw new \InvalidArgumentException('non-nullable agricultural_subtype_other cannot be null');
-        }
         $this->container['agricultural_subtype_other'] = $agricultural_subtype_other;
 
         return $this;
@@ -2871,9 +2856,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAirTreatments($air_treatments)
     {
-        if (is_null($air_treatments)) {
-            throw new \InvalidArgumentException('non-nullable air_treatments cannot be null');
-        }
         $this->container['air_treatments'] = $air_treatments;
 
         return $this;
@@ -2898,9 +2880,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setApartmentCharacteristic($apartment_characteristic)
     {
-        if (is_null($apartment_characteristic)) {
-            throw new \InvalidArgumentException('non-nullable apartment_characteristic cannot be null');
-        }
         $this->container['apartment_characteristic'] = $apartment_characteristic;
 
         return $this;
@@ -2925,9 +2904,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setApartmentSort($apartment_sort)
     {
-        if (is_null($apartment_sort)) {
-            throw new \InvalidArgumentException('non-nullable apartment_sort cannot be null');
-        }
         $this->container['apartment_sort'] = $apartment_sort;
 
         return $this;
@@ -2952,9 +2928,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setApprovalMarks($approval_marks)
     {
-        if (is_null($approval_marks)) {
-            throw new \InvalidArgumentException('non-nullable approval_marks cannot be null');
-        }
         $this->container['approval_marks'] = $approval_marks;
 
         return $this;
@@ -2979,9 +2952,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBeveragesCountOfSeats($beverages_count_of_seats)
     {
-        if (is_null($beverages_count_of_seats)) {
-            throw new \InvalidArgumentException('non-nullable beverages_count_of_seats cannot be null');
-        }
         $this->container['beverages_count_of_seats'] = $beverages_count_of_seats;
 
         return $this;
@@ -3006,9 +2976,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBeveragesHospitalityIndustryArea($beverages_hospitality_industry_area)
     {
-        if (is_null($beverages_hospitality_industry_area)) {
-            throw new \InvalidArgumentException('non-nullable beverages_hospitality_industry_area cannot be null');
-        }
         $this->container['beverages_hospitality_industry_area'] = $beverages_hospitality_industry_area;
 
         return $this;
@@ -3033,9 +3000,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBeveragesNonHospitalityIndustryArea($beverages_non_hospitality_industry_area)
     {
-        if (is_null($beverages_non_hospitality_industry_area)) {
-            throw new \InvalidArgumentException('non-nullable beverages_non_hospitality_industry_area cannot be null');
-        }
         $this->container['beverages_non_hospitality_industry_area'] = $beverages_non_hospitality_industry_area;
 
         return $this;
@@ -3060,9 +3024,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBoilerFuel($boiler_fuel)
     {
-        if (is_null($boiler_fuel)) {
-            throw new \InvalidArgumentException('non-nullable boiler_fuel cannot be null');
-        }
         $this->container['boiler_fuel'] = $boiler_fuel;
 
         return $this;
@@ -3087,9 +3048,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBoilerProperty($boiler_property)
     {
-        if (is_null($boiler_property)) {
-            throw new \InvalidArgumentException('non-nullable boiler_property cannot be null');
-        }
         $this->container['boiler_property'] = $boiler_property;
 
         return $this;
@@ -3114,10 +3072,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBoilerType($boiler_type)
     {
-        if (is_null($boiler_type)) {
-            throw new \InvalidArgumentException('non-nullable boiler_type cannot be null');
-        }
-        if ((mb_strlen($boiler_type) > 50)) {
+        if ($boiler_type !== null && (mb_strlen($boiler_type) > 50)) {
             throw new \InvalidArgumentException('invalid length for $boiler_type when calling AcquisitionObjectAssignment., must be smaller than or equal to 50.');
         }
 
@@ -3145,9 +3100,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBoilerYearOfConstruction($boiler_year_of_construction)
     {
-        if (is_null($boiler_year_of_construction)) {
-            throw new \InvalidArgumentException('non-nullable boiler_year_of_construction cannot be null');
-        }
         $this->container['boiler_year_of_construction'] = $boiler_year_of_construction;
 
         return $this;
@@ -3172,9 +3124,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBuildingCapacity($building_capacity)
     {
-        if (is_null($building_capacity)) {
-            throw new \InvalidArgumentException('non-nullable building_capacity cannot be null');
-        }
         $this->container['building_capacity'] = $building_capacity;
 
         return $this;
@@ -3199,9 +3148,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBuildingCapacityAreaPercentage($building_capacity_area_percentage)
     {
-        if (is_null($building_capacity_area_percentage)) {
-            throw new \InvalidArgumentException('non-nullable building_capacity_area_percentage cannot be null');
-        }
         $this->container['building_capacity_area_percentage'] = $building_capacity_area_percentage;
 
         return $this;
@@ -3226,9 +3172,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBuildingLayer($building_layer)
     {
-        if (is_null($building_layer)) {
-            throw new \InvalidArgumentException('non-nullable building_layer cannot be null');
-        }
         $this->container['building_layer'] = $building_layer;
 
         return $this;
@@ -3253,9 +3196,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBuildingLayerAmount($building_layer_amount)
     {
-        if (is_null($building_layer_amount)) {
-            throw new \InvalidArgumentException('non-nullable building_layer_amount cannot be null');
-        }
         $this->container['building_layer_amount'] = $building_layer_amount;
 
         return $this;
@@ -3280,9 +3220,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBusinessExpenses($business_expenses)
     {
-        if (is_null($business_expenses)) {
-            throw new \InvalidArgumentException('non-nullable business_expenses cannot be null');
-        }
         $this->container['business_expenses'] = $business_expenses;
 
         return $this;
@@ -3307,9 +3244,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCompanyListings($company_listings)
     {
-        if (is_null($company_listings)) {
-            throw new \InvalidArgumentException('non-nullable company_listings cannot be null');
-        }
         $this->container['company_listings'] = $company_listings;
 
         return $this;
@@ -3334,9 +3268,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBusinessRights($business_rights)
     {
-        if (is_null($business_rights)) {
-            throw new \InvalidArgumentException('non-nullable business_rights cannot be null');
-        }
         $this->container['business_rights'] = $business_rights;
 
         return $this;
@@ -3361,9 +3292,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBVo($b_vo)
     {
-        if (is_null($b_vo)) {
-            throw new \InvalidArgumentException('non-nullable b_vo cannot be null');
-        }
         $this->container['b_vo'] = $b_vo;
 
         return $this;
@@ -3388,9 +3316,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCapacity($capacity)
     {
-        if (is_null($capacity)) {
-            throw new \InvalidArgumentException('non-nullable capacity cannot be null');
-        }
         $this->container['capacity'] = $capacity;
 
         return $this;
@@ -3415,9 +3340,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setComfortQuality($comfort_quality)
     {
-        if (is_null($comfort_quality)) {
-            throw new \InvalidArgumentException('non-nullable comfort_quality cannot be null');
-        }
         $this->container['comfort_quality'] = $comfort_quality;
 
         return $this;
@@ -3442,9 +3364,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCompanyName($company_name)
     {
-        if (is_null($company_name)) {
-            throw new \InvalidArgumentException('non-nullable company_name cannot be null');
-        }
         $this->container['company_name'] = $company_name;
 
         return $this;
@@ -3469,9 +3388,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCompleteSpace($complete_space)
     {
-        if (is_null($complete_space)) {
-            throw new \InvalidArgumentException('non-nullable complete_space cannot be null');
-        }
         $this->container['complete_space'] = $complete_space;
 
         return $this;
@@ -3496,9 +3412,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setConstructionOptions($construction_options)
     {
-        if (is_null($construction_options)) {
-            throw new \InvalidArgumentException('non-nullable construction_options cannot be null');
-        }
         $this->container['construction_options'] = $construction_options;
 
         return $this;
@@ -3523,9 +3436,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBuildingRelatedOutdoorSpace($building_related_outdoor_space)
     {
-        if (is_null($building_related_outdoor_space)) {
-            throw new \InvalidArgumentException('non-nullable building_related_outdoor_space cannot be null');
-        }
         $this->container['building_related_outdoor_space'] = $building_related_outdoor_space;
 
         return $this;
@@ -3550,9 +3460,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setContents($contents)
     {
-        if (is_null($contents)) {
-            throw new \InvalidArgumentException('non-nullable contents cannot be null');
-        }
         $this->container['contents'] = $contents;
 
         return $this;
@@ -3577,9 +3484,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCountOfHotelrooms($count_of_hotelrooms)
     {
-        if (is_null($count_of_hotelrooms)) {
-            throw new \InvalidArgumentException('non-nullable count_of_hotelrooms cannot be null');
-        }
         $this->container['count_of_hotelrooms'] = $count_of_hotelrooms;
 
         return $this;
@@ -3604,9 +3508,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCurrentDestinationd($current_destinationd)
     {
-        if (is_null($current_destinationd)) {
-            throw new \InvalidArgumentException('non-nullable current_destinationd cannot be null');
-        }
         $this->container['current_destinationd'] = $current_destinationd;
 
         return $this;
@@ -3631,9 +3532,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCurrentUsages($current_usages)
     {
-        if (is_null($current_usages)) {
-            throw new \InvalidArgumentException('non-nullable current_usages cannot be null');
-        }
         $this->container['current_usages'] = $current_usages;
 
         return $this;
@@ -3658,9 +3556,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -3685,9 +3580,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -3712,9 +3604,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDrainage($drainage)
     {
-        if (is_null($drainage)) {
-            throw new \InvalidArgumentException('non-nullable drainage cannot be null');
-        }
         $this->container['drainage'] = $drainage;
 
         return $this;
@@ -3739,9 +3628,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDrainageHorseRack($drainage_horse_rack)
     {
-        if (is_null($drainage_horse_rack)) {
-            throw new \InvalidArgumentException('non-nullable drainage_horse_rack cannot be null');
-        }
         $this->container['drainage_horse_rack'] = $drainage_horse_rack;
 
         return $this;
@@ -3766,9 +3652,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setEnergyLabel($energy_label)
     {
-        if (is_null($energy_label)) {
-            throw new \InvalidArgumentException('non-nullable energy_label cannot be null');
-        }
         $this->container['energy_label'] = $energy_label;
 
         return $this;
@@ -3793,9 +3676,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setExclusiveStatus($exclusive_status)
     {
-        if (is_null($exclusive_status)) {
-            throw new \InvalidArgumentException('non-nullable exclusive_status cannot be null');
-        }
         $this->container['exclusive_status'] = $exclusive_status;
 
         return $this;
@@ -3820,9 +3700,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setExternalStorage($external_storage)
     {
-        if (is_null($external_storage)) {
-            throw new \InvalidArgumentException('non-nullable external_storage cannot be null');
-        }
         $this->container['external_storage'] = $external_storage;
 
         return $this;
@@ -3847,9 +3724,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFacilities($facilities)
     {
-        if (is_null($facilities)) {
-            throw new \InvalidArgumentException('non-nullable facilities cannot be null');
-        }
         $this->container['facilities'] = $facilities;
 
         return $this;
@@ -3874,9 +3748,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFastfoodCountOfSeats($fastfood_count_of_seats)
     {
-        if (is_null($fastfood_count_of_seats)) {
-            throw new \InvalidArgumentException('non-nullable fastfood_count_of_seats cannot be null');
-        }
         $this->container['fastfood_count_of_seats'] = $fastfood_count_of_seats;
 
         return $this;
@@ -3901,9 +3772,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFastfoodHospitalityIndustryArea($fastfood_hospitality_industry_area)
     {
-        if (is_null($fastfood_hospitality_industry_area)) {
-            throw new \InvalidArgumentException('non-nullable fastfood_hospitality_industry_area cannot be null');
-        }
         $this->container['fastfood_hospitality_industry_area'] = $fastfood_hospitality_industry_area;
 
         return $this;
@@ -3928,9 +3796,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFeatures($features)
     {
-        if (is_null($features)) {
-            throw new \InvalidArgumentException('non-nullable features cannot be null');
-        }
         $this->container['features'] = $features;
 
         return $this;
@@ -3955,9 +3820,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFloorLevel($floor_level)
     {
-        if (is_null($floor_level)) {
-            throw new \InvalidArgumentException('non-nullable floor_level cannot be null');
-        }
         $this->container['floor_level'] = $floor_level;
 
         return $this;
@@ -3982,9 +3844,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFloorLoad($floor_load)
     {
-        if (is_null($floor_load)) {
-            throw new \InvalidArgumentException('non-nullable floor_load cannot be null');
-        }
         $this->container['floor_load'] = $floor_load;
 
         return $this;
@@ -4009,9 +3868,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFloors($floors)
     {
-        if (is_null($floors)) {
-            throw new \InvalidArgumentException('non-nullable floors cannot be null');
-        }
         $this->container['floors'] = $floors;
 
         return $this;
@@ -4036,9 +3892,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFreeHeight($free_height)
     {
-        if (is_null($free_height)) {
-            throw new \InvalidArgumentException('non-nullable free_height cannot be null');
-        }
         $this->container['free_height'] = $free_height;
 
         return $this;
@@ -4063,9 +3916,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFreeOvercurrent($free_overcurrent)
     {
-        if (is_null($free_overcurrent)) {
-            throw new \InvalidArgumentException('non-nullable free_overcurrent cannot be null');
-        }
         $this->container['free_overcurrent'] = $free_overcurrent;
 
         return $this;
@@ -4090,9 +3940,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFrontWidth($front_width)
     {
-        if (is_null($front_width)) {
-            throw new \InvalidArgumentException('non-nullable front_width cannot be null');
-        }
         $this->container['front_width'] = $front_width;
 
         return $this;
@@ -4117,9 +3964,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGarages($garages)
     {
-        if (is_null($garages)) {
-            throw new \InvalidArgumentException('non-nullable garages cannot be null');
-        }
         $this->container['garages'] = $garages;
 
         return $this;
@@ -4144,9 +3988,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGardens($gardens)
     {
-        if (is_null($gardens)) {
-            throw new \InvalidArgumentException('non-nullable gardens cannot be null');
-        }
         $this->container['gardens'] = $gardens;
 
         return $this;
@@ -4171,9 +4012,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGroundProperty($ground_property)
     {
-        if (is_null($ground_property)) {
-            throw new \InvalidArgumentException('non-nullable ground_property cannot be null');
-        }
         $this->container['ground_property'] = $ground_property;
 
         return $this;
@@ -4198,9 +4036,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGroundUsage($ground_usage)
     {
-        if (is_null($ground_usage)) {
-            throw new \InvalidArgumentException('non-nullable ground_usage cannot be null');
-        }
         $this->container['ground_usage'] = $ground_usage;
 
         return $this;
@@ -4225,9 +4060,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAlvMainPlotDestination($alv_main_plot_destination)
     {
-        if (is_null($alv_main_plot_destination)) {
-            throw new \InvalidArgumentException('non-nullable alv_main_plot_destination cannot be null');
-        }
         $this->container['alv_main_plot_destination'] = $alv_main_plot_destination;
 
         return $this;
@@ -4252,9 +4084,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasCableTv($has_cable_tv)
     {
-        if (is_null($has_cable_tv)) {
-            throw new \InvalidArgumentException('non-nullable has_cable_tv cannot be null');
-        }
         $this->container['has_cable_tv'] = $has_cable_tv;
 
         return $this;
@@ -4279,9 +4108,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasCombiBoiler($has_combi_boiler)
     {
-        if (is_null($has_combi_boiler)) {
-            throw new \InvalidArgumentException('non-nullable has_combi_boiler cannot be null');
-        }
         $this->container['has_combi_boiler'] = $has_combi_boiler;
 
         return $this;
@@ -4306,9 +4132,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasDrainage($has_drainage)
     {
-        if (is_null($has_drainage)) {
-            throw new \InvalidArgumentException('non-nullable has_drainage cannot be null');
-        }
         $this->container['has_drainage'] = $has_drainage;
 
         return $this;
@@ -4333,9 +4156,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasElectricityConnection($has_electricity_connection)
     {
-        if (is_null($has_electricity_connection)) {
-            throw new \InvalidArgumentException('non-nullable has_electricity_connection cannot be null');
-        }
         $this->container['has_electricity_connection'] = $has_electricity_connection;
 
         return $this;
@@ -4360,9 +4180,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasElectricPower($has_electric_power)
     {
-        if (is_null($has_electric_power)) {
-            throw new \InvalidArgumentException('non-nullable has_electric_power cannot be null');
-        }
         $this->container['has_electric_power'] = $has_electric_power;
 
         return $this;
@@ -4387,9 +4204,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasGasConnection($has_gas_connection)
     {
-        if (is_null($has_gas_connection)) {
-            throw new \InvalidArgumentException('non-nullable has_gas_connection cannot be null');
-        }
         $this->container['has_gas_connection'] = $has_gas_connection;
 
         return $this;
@@ -4414,9 +4228,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasHygieneBarrier($has_hygiene_barrier)
     {
-        if (is_null($has_hygiene_barrier)) {
-            throw new \InvalidArgumentException('non-nullable has_hygiene_barrier cannot be null');
-        }
         $this->container['has_hygiene_barrier'] = $has_hygiene_barrier;
 
         return $this;
@@ -4441,9 +4252,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasInternetConnection($has_internet_connection)
     {
-        if (is_null($has_internet_connection)) {
-            throw new \InvalidArgumentException('non-nullable has_internet_connection cannot be null');
-        }
         $this->container['has_internet_connection'] = $has_internet_connection;
 
         return $this;
@@ -4468,9 +4276,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOfficeSpace($has_office_space)
     {
-        if (is_null($has_office_space)) {
-            throw new \InvalidArgumentException('non-nullable has_office_space cannot be null');
-        }
         $this->container['has_office_space'] = $has_office_space;
 
         return $this;
@@ -4495,9 +4300,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOpenPorch($has_open_porch)
     {
-        if (is_null($has_open_porch)) {
-            throw new \InvalidArgumentException('non-nullable has_open_porch cannot be null');
-        }
         $this->container['has_open_porch'] = $has_open_porch;
 
         return $this;
@@ -4522,9 +4324,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOwnEntrance($has_own_entrance)
     {
-        if (is_null($has_own_entrance)) {
-            throw new \InvalidArgumentException('non-nullable has_own_entrance cannot be null');
-        }
         $this->container['has_own_entrance'] = $has_own_entrance;
 
         return $this;
@@ -4549,9 +4348,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOwnersAssociationBuildingsInsurance($has_owners_association_buildings_insurance)
     {
-        if (is_null($has_owners_association_buildings_insurance)) {
-            throw new \InvalidArgumentException('non-nullable has_owners_association_buildings_insurance cannot be null');
-        }
         $this->container['has_owners_association_buildings_insurance'] = $has_owners_association_buildings_insurance;
 
         return $this;
@@ -4576,9 +4372,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOwnersAssociationMaintenanceExpectations($has_owners_association_maintenance_expectations)
     {
-        if (is_null($has_owners_association_maintenance_expectations)) {
-            throw new \InvalidArgumentException('non-nullable has_owners_association_maintenance_expectations cannot be null');
-        }
         $this->container['has_owners_association_maintenance_expectations'] = $has_owners_association_maintenance_expectations;
 
         return $this;
@@ -4603,9 +4396,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOwnersAssociationMultipleYearsMaintenancePlan($has_owners_association_multiple_years_maintenance_plan)
     {
-        if (is_null($has_owners_association_multiple_years_maintenance_plan)) {
-            throw new \InvalidArgumentException('non-nullable has_owners_association_multiple_years_maintenance_plan cannot be null');
-        }
         $this->container['has_owners_association_multiple_years_maintenance_plan'] = $has_owners_association_multiple_years_maintenance_plan;
 
         return $this;
@@ -4630,9 +4420,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOwnersAssociationPeriodicContribution($has_owners_association_periodic_contribution)
     {
-        if (is_null($has_owners_association_periodic_contribution)) {
-            throw new \InvalidArgumentException('non-nullable has_owners_association_periodic_contribution cannot be null');
-        }
         $this->container['has_owners_association_periodic_contribution'] = $has_owners_association_periodic_contribution;
 
         return $this;
@@ -4657,9 +4444,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOwnersAssociationReserveFund($has_owners_association_reserve_fund)
     {
-        if (is_null($has_owners_association_reserve_fund)) {
-            throw new \InvalidArgumentException('non-nullable has_owners_association_reserve_fund cannot be null');
-        }
         $this->container['has_owners_association_reserve_fund'] = $has_owners_association_reserve_fund;
 
         return $this;
@@ -4684,9 +4468,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasOwnersAssociationYearlyMeeting($has_owners_association_yearly_meeting)
     {
-        if (is_null($has_owners_association_yearly_meeting)) {
-            throw new \InvalidArgumentException('non-nullable has_owners_association_yearly_meeting cannot be null');
-        }
         $this->container['has_owners_association_yearly_meeting'] = $has_owners_association_yearly_meeting;
 
         return $this;
@@ -4711,9 +4492,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasRoadConnection($has_road_connection)
     {
-        if (is_null($has_road_connection)) {
-            throw new \InvalidArgumentException('non-nullable has_road_connection cannot be null');
-        }
         $this->container['has_road_connection'] = $has_road_connection;
 
         return $this;
@@ -4738,9 +4516,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasSepticTank($has_septic_tank)
     {
-        if (is_null($has_septic_tank)) {
-            throw new \InvalidArgumentException('non-nullable has_septic_tank cannot be null');
-        }
         $this->container['has_septic_tank'] = $has_septic_tank;
 
         return $this;
@@ -4765,9 +4540,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasSewageConnection($has_sewage_connection)
     {
-        if (is_null($has_sewage_connection)) {
-            throw new \InvalidArgumentException('non-nullable has_sewage_connection cannot be null');
-        }
         $this->container['has_sewage_connection'] = $has_sewage_connection;
 
         return $this;
@@ -4792,9 +4564,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasTank($has_tank)
     {
-        if (is_null($has_tank)) {
-            throw new \InvalidArgumentException('non-nullable has_tank cannot be null');
-        }
         $this->container['has_tank'] = $has_tank;
 
         return $this;
@@ -4819,9 +4588,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasTerrain($has_terrain)
     {
-        if (is_null($has_terrain)) {
-            throw new \InvalidArgumentException('non-nullable has_terrain cannot be null');
-        }
         $this->container['has_terrain'] = $has_terrain;
 
         return $this;
@@ -4846,9 +4612,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasVentilation($has_ventilation)
     {
-        if (is_null($has_ventilation)) {
-            throw new \InvalidArgumentException('non-nullable has_ventilation cannot be null');
-        }
         $this->container['has_ventilation'] = $has_ventilation;
 
         return $this;
@@ -4873,9 +4636,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasWaterConnection($has_water_connection)
     {
-        if (is_null($has_water_connection)) {
-            throw new \InvalidArgumentException('non-nullable has_water_connection cannot be null');
-        }
         $this->container['has_water_connection'] = $has_water_connection;
 
         return $this;
@@ -4900,9 +4660,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasHouse($has_house)
     {
-        if (is_null($has_house)) {
-            throw new \InvalidArgumentException('non-nullable has_house cannot be null');
-        }
         $this->container['has_house'] = $has_house;
 
         return $this;
@@ -4927,9 +4684,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHeating($heating)
     {
-        if (is_null($heating)) {
-            throw new \InvalidArgumentException('non-nullable heating cannot be null');
-        }
         $this->container['heating'] = $heating;
 
         return $this;
@@ -4954,9 +4708,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHomePlot($home_plot)
     {
-        if (is_null($home_plot)) {
-            throw new \InvalidArgumentException('non-nullable home_plot cannot be null');
-        }
         $this->container['home_plot'] = $home_plot;
 
         return $this;
@@ -4981,9 +4732,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHorseCompanySubtype($horse_company_subtype)
     {
-        if (is_null($horse_company_subtype)) {
-            throw new \InvalidArgumentException('non-nullable horse_company_subtype cannot be null');
-        }
         $this->container['horse_company_subtype'] = $horse_company_subtype;
 
         return $this;
@@ -5008,9 +4756,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHorseTroughLocation($horse_trough_location)
     {
-        if (is_null($horse_trough_location)) {
-            throw new \InvalidArgumentException('non-nullable horse_trough_location cannot be null');
-        }
         $this->container['horse_trough_location'] = $horse_trough_location;
 
         return $this;
@@ -5035,9 +4780,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHorticulturalCompanyType($horticultural_company_type)
     {
-        if (is_null($horticultural_company_type)) {
-            throw new \InvalidArgumentException('non-nullable horticultural_company_type cannot be null');
-        }
         $this->container['horticultural_company_type'] = $horticultural_company_type;
 
         return $this;
@@ -5062,9 +4804,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHospitalityPermitted($hospitality_permitted)
     {
-        if (is_null($hospitality_permitted)) {
-            throw new \InvalidArgumentException('non-nullable hospitality_permitted cannot be null');
-        }
         $this->container['hospitality_permitted'] = $hospitality_permitted;
 
         return $this;
@@ -5089,9 +4828,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBeverageHospitalityTypes($beverage_hospitality_types)
     {
-        if (is_null($beverage_hospitality_types)) {
-            throw new \InvalidArgumentException('non-nullable beverage_hospitality_types cannot be null');
-        }
         $this->container['beverage_hospitality_types'] = $beverage_hospitality_types;
 
         return $this;
@@ -5116,9 +4852,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFastfoodHospitalitySectorTypes($fastfood_hospitality_sector_types)
     {
-        if (is_null($fastfood_hospitality_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable fastfood_hospitality_sector_types cannot be null');
-        }
         $this->container['fastfood_hospitality_sector_types'] = $fastfood_hospitality_sector_types;
 
         return $this;
@@ -5143,9 +4876,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRestaurantHospitalitySectorTypes($restaurant_hospitality_sector_types)
     {
-        if (is_null($restaurant_hospitality_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable restaurant_hospitality_sector_types cannot be null');
-        }
         $this->container['restaurant_hospitality_sector_types'] = $restaurant_hospitality_sector_types;
 
         return $this;
@@ -5170,9 +4900,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHotelHospitalitySectorTypes($hotel_hospitality_sector_types)
     {
-        if (is_null($hotel_hospitality_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable hotel_hospitality_sector_types cannot be null');
-        }
         $this->container['hotel_hospitality_sector_types'] = $hotel_hospitality_sector_types;
 
         return $this;
@@ -5197,9 +4924,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHotelHospitalityIndustryArea($hotel_hospitality_industry_area)
     {
-        if (is_null($hotel_hospitality_industry_area)) {
-            throw new \InvalidArgumentException('non-nullable hotel_hospitality_industry_area cannot be null');
-        }
         $this->container['hotel_hospitality_industry_area'] = $hotel_hospitality_industry_area;
 
         return $this;
@@ -5224,9 +4948,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHotelNonHospitalityIndustryArea($hotel_non_hospitality_industry_area)
     {
-        if (is_null($hotel_non_hospitality_industry_area)) {
-            throw new \InvalidArgumentException('non-nullable hotel_non_hospitality_industry_area cannot be null');
-        }
         $this->container['hotel_non_hospitality_industry_area'] = $hotel_non_hospitality_industry_area;
 
         return $this;
@@ -5251,9 +4972,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHouseCharacteristic($house_characteristic)
     {
-        if (is_null($house_characteristic)) {
-            throw new \InvalidArgumentException('non-nullable house_characteristic cannot be null');
-        }
         $this->container['house_characteristic'] = $house_characteristic;
 
         return $this;
@@ -5278,9 +4996,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHouseSort($house_sort)
     {
-        if (is_null($house_sort)) {
-            throw new \InvalidArgumentException('non-nullable house_sort cannot be null');
-        }
         $this->container['house_sort'] = $house_sort;
 
         return $this;
@@ -5305,9 +5020,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHouseType($house_type)
     {
-        if (is_null($house_type)) {
-            throw new \InvalidArgumentException('non-nullable house_type cannot be null');
-        }
         $this->container['house_type'] = $house_type;
 
         return $this;
@@ -5332,9 +5044,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setInDenseHospitalityArea($in_dense_hospitality_area)
     {
-        if (is_null($in_dense_hospitality_area)) {
-            throw new \InvalidArgumentException('non-nullable in_dense_hospitality_area cannot be null');
-        }
         $this->container['in_dense_hospitality_area'] = $in_dense_hospitality_area;
 
         return $this;
@@ -5359,9 +5068,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIndoorParkingCapacity($indoor_parking_capacity)
     {
-        if (is_null($indoor_parking_capacity)) {
-            throw new \InvalidArgumentException('non-nullable indoor_parking_capacity cannot be null');
-        }
         $this->container['indoor_parking_capacity'] = $indoor_parking_capacity;
 
         return $this;
@@ -5386,9 +5092,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIndustrialBuildingFacilities($industrial_building_facilities)
     {
-        if (is_null($industrial_building_facilities)) {
-            throw new \InvalidArgumentException('non-nullable industrial_building_facilities cannot be null');
-        }
         $this->container['industrial_building_facilities'] = $industrial_building_facilities;
 
         return $this;
@@ -5413,9 +5116,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setInPark($in_park)
     {
-        if (is_null($in_park)) {
-            throw new \InvalidArgumentException('non-nullable in_park cannot be null');
-        }
         $this->container['in_park'] = $in_park;
 
         return $this;
@@ -5440,9 +5140,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setInsulationTypes($insulation_types)
     {
-        if (is_null($insulation_types)) {
-            throw new \InvalidArgumentException('non-nullable insulation_types cannot be null');
-        }
         $this->container['insulation_types'] = $insulation_types;
 
         return $this;
@@ -5467,9 +5164,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setInsulationTypesBarnStorage($insulation_types_barn_storage)
     {
-        if (is_null($insulation_types_barn_storage)) {
-            throw new \InvalidArgumentException('non-nullable insulation_types_barn_storage cannot be null');
-        }
         $this->container['insulation_types_barn_storage'] = $insulation_types_barn_storage;
 
         return $this;
@@ -5494,9 +5188,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setInUnitsFrom($in_units_from)
     {
-        if (is_null($in_units_from)) {
-            throw new \InvalidArgumentException('non-nullable in_units_from cannot be null');
-        }
         $this->container['in_units_from'] = $in_units_from;
 
         return $this;
@@ -5521,9 +5212,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsBarnStorageAvailable($is_barn_storage_available)
     {
-        if (is_null($is_barn_storage_available)) {
-            throw new \InvalidArgumentException('non-nullable is_barn_storage_available cannot be null');
-        }
         $this->container['is_barn_storage_available'] = $is_barn_storage_available;
 
         return $this;
@@ -5548,9 +5236,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsBiologicalCompany($is_biological_company)
     {
-        if (is_null($is_biological_company)) {
-            throw new \InvalidArgumentException('non-nullable is_biological_company cannot be null');
-        }
         $this->container['is_biological_company'] = $is_biological_company;
 
         return $this;
@@ -5575,9 +5260,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsBuildingReady($is_building_ready)
     {
-        if (is_null($is_building_ready)) {
-            throw new \InvalidArgumentException('non-nullable is_building_ready cannot be null');
-        }
         $this->container['is_building_ready'] = $is_building_ready;
 
         return $this;
@@ -5602,9 +5284,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsHomePlot($is_home_plot)
     {
-        if (is_null($is_home_plot)) {
-            throw new \InvalidArgumentException('non-nullable is_home_plot cannot be null');
-        }
         $this->container['is_home_plot'] = $is_home_plot;
 
         return $this;
@@ -5629,9 +5308,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsHouseInNeedOfRefurbishment($is_house_in_need_of_refurbishment)
     {
-        if (is_null($is_house_in_need_of_refurbishment)) {
-            throw new \InvalidArgumentException('non-nullable is_house_in_need_of_refurbishment cannot be null');
-        }
         $this->container['is_house_in_need_of_refurbishment'] = $is_house_in_need_of_refurbishment;
 
         return $this;
@@ -5656,9 +5332,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsNewEstate($is_new_estate)
     {
-        if (is_null($is_new_estate)) {
-            throw new \InvalidArgumentException('non-nullable is_new_estate cannot be null');
-        }
         $this->container['is_new_estate'] = $is_new_estate;
 
         return $this;
@@ -5683,9 +5356,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsOfficeSpaceAvailable($is_office_space_available)
     {
-        if (is_null($is_office_space_available)) {
-            throw new \InvalidArgumentException('non-nullable is_office_space_available cannot be null');
-        }
         $this->container['is_office_space_available'] = $is_office_space_available;
 
         return $this;
@@ -5710,9 +5380,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsOwnersAssociationChecklistAvailable($is_owners_association_checklist_available)
     {
-        if (is_null($is_owners_association_checklist_available)) {
-            throw new \InvalidArgumentException('non-nullable is_owners_association_checklist_available cannot be null');
-        }
         $this->container['is_owners_association_checklist_available'] = $is_owners_association_checklist_available;
 
         return $this;
@@ -5737,9 +5404,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsOwnersAssociationRegisteredKvK($is_owners_association_registered_kv_k)
     {
-        if (is_null($is_owners_association_registered_kv_k)) {
-            throw new \InvalidArgumentException('non-nullable is_owners_association_registered_kv_k cannot be null');
-        }
         $this->container['is_owners_association_registered_kv_k'] = $is_owners_association_registered_kv_k;
 
         return $this;
@@ -5764,9 +5428,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsPermanentlyInhabited($is_permanently_inhabited)
     {
-        if (is_null($is_permanently_inhabited)) {
-            throw new \InvalidArgumentException('non-nullable is_permanently_inhabited cannot be null');
-        }
         $this->container['is_permanently_inhabited'] = $is_permanently_inhabited;
 
         return $this;
@@ -5791,9 +5452,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsRecreational($is_recreational)
     {
-        if (is_null($is_recreational)) {
-            throw new \InvalidArgumentException('non-nullable is_recreational cannot be null');
-        }
         $this->container['is_recreational'] = $is_recreational;
 
         return $this;
@@ -5818,9 +5476,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsShared($is_shared)
     {
-        if (is_null($is_shared)) {
-            throw new \InvalidArgumentException('non-nullable is_shared cannot be null');
-        }
         $this->container['is_shared'] = $is_shared;
 
         return $this;
@@ -5845,9 +5500,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsSkalCertified($is_skal_certified)
     {
-        if (is_null($is_skal_certified)) {
-            throw new \InvalidArgumentException('non-nullable is_skal_certified cannot be null');
-        }
         $this->container['is_skal_certified'] = $is_skal_certified;
 
         return $this;
@@ -5872,9 +5524,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsTargetHome($is_target_home)
     {
-        if (is_null($is_target_home)) {
-            throw new \InvalidArgumentException('non-nullable is_target_home cannot be null');
-        }
         $this->container['is_target_home'] = $is_target_home;
 
         return $this;
@@ -5899,9 +5548,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsTurnkey($is_turnkey)
     {
-        if (is_null($is_turnkey)) {
-            throw new \InvalidArgumentException('non-nullable is_turnkey cannot be null');
-        }
         $this->container['is_turnkey'] = $is_turnkey;
 
         return $this;
@@ -5926,9 +5572,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLandPropertySubType($land_property_sub_type)
     {
-        if (is_null($land_property_sub_type)) {
-            throw new \InvalidArgumentException('non-nullable land_property_sub_type cannot be null');
-        }
         $this->container['land_property_sub_type'] = $land_property_sub_type;
 
         return $this;
@@ -5953,9 +5596,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLength($length)
     {
-        if (is_null($length)) {
-            throw new \InvalidArgumentException('non-nullable length cannot be null');
-        }
         $this->container['length'] = $length;
 
         return $this;
@@ -5980,9 +5620,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setListingType($listing_type)
     {
-        if (is_null($listing_type)) {
-            throw new \InvalidArgumentException('non-nullable listing_type cannot be null');
-        }
         $this->container['listing_type'] = $listing_type;
 
         return $this;
@@ -6007,9 +5644,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLivingRoomSurface($living_room_surface)
     {
-        if (is_null($living_room_surface)) {
-            throw new \InvalidArgumentException('non-nullable living_room_surface cannot be null');
-        }
         $this->container['living_room_surface'] = $living_room_surface;
 
         return $this;
@@ -6034,9 +5668,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLocationPlaces($location_places)
     {
-        if (is_null($location_places)) {
-            throw new \InvalidArgumentException('non-nullable location_places cannot be null');
-        }
         $this->container['location_places'] = $location_places;
 
         return $this;
@@ -6061,9 +5692,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLogisticFunction($logistic_function)
     {
-        if (is_null($logistic_function)) {
-            throw new \InvalidArgumentException('non-nullable logistic_function cannot be null');
-        }
         $this->container['logistic_function'] = $logistic_function;
 
         return $this;
@@ -6088,9 +5716,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLooseSoilPrice($loose_soil_price)
     {
-        if (is_null($loose_soil_price)) {
-            throw new \InvalidArgumentException('non-nullable loose_soil_price cannot be null');
-        }
         $this->container['loose_soil_price'] = $loose_soil_price;
 
         return $this;
@@ -6115,9 +5740,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLotName($lot_name)
     {
-        if (is_null($lot_name)) {
-            throw new \InvalidArgumentException('non-nullable lot_name cannot be null');
-        }
         $this->container['lot_name'] = $lot_name;
 
         return $this;
@@ -6142,9 +5764,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMaintenanceInside($maintenance_inside)
     {
-        if (is_null($maintenance_inside)) {
-            throw new \InvalidArgumentException('non-nullable maintenance_inside cannot be null');
-        }
         $this->container['maintenance_inside'] = $maintenance_inside;
 
         return $this;
@@ -6169,9 +5788,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMaintenanceOutside($maintenance_outside)
     {
-        if (is_null($maintenance_outside)) {
-            throw new \InvalidArgumentException('non-nullable maintenance_outside cannot be null');
-        }
         $this->container['maintenance_outside'] = $maintenance_outside;
 
         return $this;
@@ -6196,9 +5812,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfAnimalPlaces($number_of_animal_places)
     {
-        if (is_null($number_of_animal_places)) {
-            throw new \InvalidArgumentException('non-nullable number_of_animal_places cannot be null');
-        }
         $this->container['number_of_animal_places'] = $number_of_animal_places;
 
         return $this;
@@ -6223,9 +5836,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfAnimals($number_of_animals)
     {
-        if (is_null($number_of_animals)) {
-            throw new \InvalidArgumentException('non-nullable number_of_animals cannot be null');
-        }
         $this->container['number_of_animals'] = $number_of_animals;
 
         return $this;
@@ -6250,9 +5860,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfBathRooms($number_of_bath_rooms)
     {
-        if (is_null($number_of_bath_rooms)) {
-            throw new \InvalidArgumentException('non-nullable number_of_bath_rooms cannot be null');
-        }
         $this->container['number_of_bath_rooms'] = $number_of_bath_rooms;
 
         return $this;
@@ -6277,9 +5884,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfBedRooms($number_of_bed_rooms)
     {
-        if (is_null($number_of_bed_rooms)) {
-            throw new \InvalidArgumentException('non-nullable number_of_bed_rooms cannot be null');
-        }
         $this->container['number_of_bed_rooms'] = $number_of_bed_rooms;
 
         return $this;
@@ -6304,9 +5908,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfFloors($number_of_floors)
     {
-        if (is_null($number_of_floors)) {
-            throw new \InvalidArgumentException('non-nullable number_of_floors cannot be null');
-        }
         $this->container['number_of_floors'] = $number_of_floors;
 
         return $this;
@@ -6331,9 +5932,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfGarages($number_of_garages)
     {
-        if (is_null($number_of_garages)) {
-            throw new \InvalidArgumentException('non-nullable number_of_garages cannot be null');
-        }
         $this->container['number_of_garages'] = $number_of_garages;
 
         return $this;
@@ -6358,9 +5956,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfGardens($number_of_gardens)
     {
-        if (is_null($number_of_gardens)) {
-            throw new \InvalidArgumentException('non-nullable number_of_gardens cannot be null');
-        }
         $this->container['number_of_gardens'] = $number_of_gardens;
 
         return $this;
@@ -6385,9 +5980,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfKitchens($number_of_kitchens)
     {
-        if (is_null($number_of_kitchens)) {
-            throw new \InvalidArgumentException('non-nullable number_of_kitchens cannot be null');
-        }
         $this->container['number_of_kitchens'] = $number_of_kitchens;
 
         return $this;
@@ -6412,9 +6004,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfMeatPigs($number_of_meat_pigs)
     {
-        if (is_null($number_of_meat_pigs)) {
-            throw new \InvalidArgumentException('non-nullable number_of_meat_pigs cannot be null');
-        }
         $this->container['number_of_meat_pigs'] = $number_of_meat_pigs;
 
         return $this;
@@ -6439,9 +6028,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfMooringPlacesMilkingCattle($number_of_mooring_places_milking_cattle)
     {
-        if (is_null($number_of_mooring_places_milking_cattle)) {
-            throw new \InvalidArgumentException('non-nullable number_of_mooring_places_milking_cattle cannot be null');
-        }
         $this->container['number_of_mooring_places_milking_cattle'] = $number_of_mooring_places_milking_cattle;
 
         return $this;
@@ -6466,9 +6052,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfMooringPlacesYoungCattle($number_of_mooring_places_young_cattle)
     {
-        if (is_null($number_of_mooring_places_young_cattle)) {
-            throw new \InvalidArgumentException('non-nullable number_of_mooring_places_young_cattle cannot be null');
-        }
         $this->container['number_of_mooring_places_young_cattle'] = $number_of_mooring_places_young_cattle;
 
         return $this;
@@ -6493,9 +6076,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfRooms($number_of_rooms)
     {
-        if (is_null($number_of_rooms)) {
-            throw new \InvalidArgumentException('non-nullable number_of_rooms cannot be null');
-        }
         $this->container['number_of_rooms'] = $number_of_rooms;
 
         return $this;
@@ -6520,9 +6100,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfShowers($number_of_showers)
     {
-        if (is_null($number_of_showers)) {
-            throw new \InvalidArgumentException('non-nullable number_of_showers cannot be null');
-        }
         $this->container['number_of_showers'] = $number_of_showers;
 
         return $this;
@@ -6547,9 +6124,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfSowingSights($number_of_sowing_sights)
     {
-        if (is_null($number_of_sowing_sights)) {
-            throw new \InvalidArgumentException('non-nullable number_of_sowing_sights cannot be null');
-        }
         $this->container['number_of_sowing_sights'] = $number_of_sowing_sights;
 
         return $this;
@@ -6574,9 +6148,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfToilets($number_of_toilets)
     {
-        if (is_null($number_of_toilets)) {
-            throw new \InvalidArgumentException('non-nullable number_of_toilets cannot be null');
-        }
         $this->container['number_of_toilets'] = $number_of_toilets;
 
         return $this;
@@ -6601,9 +6172,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfWeanedPiglets($number_of_weaned_piglets)
     {
-        if (is_null($number_of_weaned_piglets)) {
-            throw new \InvalidArgumentException('non-nullable number_of_weaned_piglets cannot be null');
-        }
         $this->container['number_of_weaned_piglets'] = $number_of_weaned_piglets;
 
         return $this;
@@ -6628,9 +6196,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfBreedingPigs($number_of_breeding_pigs)
     {
-        if (is_null($number_of_breeding_pigs)) {
-            throw new \InvalidArgumentException('non-nullable number_of_breeding_pigs cannot be null');
-        }
         $this->container['number_of_breeding_pigs'] = $number_of_breeding_pigs;
 
         return $this;
@@ -6655,9 +6220,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfMeatPigStables($number_of_meat_pig_stables)
     {
-        if (is_null($number_of_meat_pig_stables)) {
-            throw new \InvalidArgumentException('non-nullable number_of_meat_pig_stables cannot be null');
-        }
         $this->container['number_of_meat_pig_stables'] = $number_of_meat_pig_stables;
 
         return $this;
@@ -6682,9 +6244,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfBreedingPigStables($number_of_breeding_pig_stables)
     {
-        if (is_null($number_of_breeding_pig_stables)) {
-            throw new \InvalidArgumentException('non-nullable number_of_breeding_pig_stables cannot be null');
-        }
         $this->container['number_of_breeding_pig_stables'] = $number_of_breeding_pig_stables;
 
         return $this;
@@ -6709,9 +6268,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfPigletStables($number_of_piglet_stables)
     {
-        if (is_null($number_of_piglet_stables)) {
-            throw new \InvalidArgumentException('non-nullable number_of_piglet_stables cannot be null');
-        }
         $this->container['number_of_piglet_stables'] = $number_of_piglet_stables;
 
         return $this;
@@ -6736,9 +6292,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOfficeFacilities($office_facilities)
     {
-        if (is_null($office_facilities)) {
-            throw new \InvalidArgumentException('non-nullable office_facilities cannot be null');
-        }
         $this->container['office_facilities'] = $office_facilities;
 
         return $this;
@@ -6763,9 +6316,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOfficeSpaceAirTreatments($office_space_air_treatments)
     {
-        if (is_null($office_space_air_treatments)) {
-            throw new \InvalidArgumentException('non-nullable office_space_air_treatments cannot be null');
-        }
         $this->container['office_space_air_treatments'] = $office_space_air_treatments;
 
         return $this;
@@ -6790,9 +6340,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOfficeSpaceBuildingLayerNumber($office_space_building_layer_number)
     {
-        if (is_null($office_space_building_layer_number)) {
-            throw new \InvalidArgumentException('non-nullable office_space_building_layer_number cannot be null');
-        }
         $this->container['office_space_building_layer_number'] = $office_space_building_layer_number;
 
         return $this;
@@ -6817,9 +6364,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOfficeSpaceFacilities($office_space_facilities)
     {
-        if (is_null($office_space_facilities)) {
-            throw new \InvalidArgumentException('non-nullable office_space_facilities cannot be null');
-        }
         $this->container['office_space_facilities'] = $office_space_facilities;
 
         return $this;
@@ -6844,9 +6388,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOfficeSpaceSurface($office_space_surface)
     {
-        if (is_null($office_space_surface)) {
-            throw new \InvalidArgumentException('non-nullable office_space_surface cannot be null');
-        }
         $this->container['office_space_surface'] = $office_space_surface;
 
         return $this;
@@ -6871,9 +6412,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOtherInsideSpaces($other_inside_spaces)
     {
-        if (is_null($other_inside_spaces)) {
-            throw new \InvalidArgumentException('non-nullable other_inside_spaces cannot be null');
-        }
         $this->container['other_inside_spaces'] = $other_inside_spaces;
 
         return $this;
@@ -6898,9 +6436,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setParcelSurface($parcel_surface)
     {
-        if (is_null($parcel_surface)) {
-            throw new \InvalidArgumentException('non-nullable parcel_surface cannot be null');
-        }
         $this->container['parcel_surface'] = $parcel_surface;
 
         return $this;
@@ -6925,9 +6460,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setParkingFacilities($parking_facilities)
     {
-        if (is_null($parking_facilities)) {
-            throw new \InvalidArgumentException('non-nullable parking_facilities cannot be null');
-        }
         $this->container['parking_facilities'] = $parking_facilities;
 
         return $this;
@@ -6952,9 +6484,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setParkingType($parking_type)
     {
-        if (is_null($parking_type)) {
-            throw new \InvalidArgumentException('non-nullable parking_type cannot be null');
-        }
         $this->container['parking_type'] = $parking_type;
 
         return $this;
@@ -6979,9 +6508,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPavedPercentage($paved_percentage)
     {
-        if (is_null($paved_percentage)) {
-            throw new \InvalidArgumentException('non-nullable paved_percentage cannot be null');
-        }
         $this->container['paved_percentage'] = $paved_percentage;
 
         return $this;
@@ -7006,9 +6532,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPavementType($pavement_type)
     {
-        if (is_null($pavement_type)) {
-            throw new \InvalidArgumentException('non-nullable pavement_type cannot be null');
-        }
         $this->container['pavement_type'] = $pavement_type;
 
         return $this;
@@ -7033,9 +6556,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPeculiarities($peculiarities)
     {
-        if (is_null($peculiarities)) {
-            throw new \InvalidArgumentException('non-nullable peculiarities cannot be null');
-        }
         $this->container['peculiarities'] = $peculiarities;
 
         return $this;
@@ -7060,9 +6580,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPigCompanyType($pig_company_type)
     {
-        if (is_null($pig_company_type)) {
-            throw new \InvalidArgumentException('non-nullable pig_company_type cannot be null');
-        }
         $this->container['pig_company_type'] = $pig_company_type;
 
         return $this;
@@ -7087,9 +6604,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPointsOfInterest($points_of_interest)
     {
-        if (is_null($points_of_interest)) {
-            throw new \InvalidArgumentException('non-nullable points_of_interest cannot be null');
-        }
         $this->container['points_of_interest'] = $points_of_interest;
 
         return $this;
@@ -7114,9 +6628,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPollution($pollution)
     {
-        if (is_null($pollution)) {
-            throw new \InvalidArgumentException('non-nullable pollution cannot be null');
-        }
         $this->container['pollution'] = $pollution;
 
         return $this;
@@ -7141,9 +6652,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPoultryFarmingSubtype($poultry_farming_subtype)
     {
-        if (is_null($poultry_farming_subtype)) {
-            throw new \InvalidArgumentException('non-nullable poultry_farming_subtype cannot be null');
-        }
         $this->container['poultry_farming_subtype'] = $poultry_farming_subtype;
 
         return $this;
@@ -7168,9 +6676,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPublicOrientedServices($public_oriented_services)
     {
-        if (is_null($public_oriented_services)) {
-            throw new \InvalidArgumentException('non-nullable public_oriented_services cannot be null');
-        }
         $this->container['public_oriented_services'] = $public_oriented_services;
 
         return $this;
@@ -7195,9 +6700,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPublicReference($public_reference)
     {
-        if (is_null($public_reference)) {
-            throw new \InvalidArgumentException('non-nullable public_reference cannot be null');
-        }
         $this->container['public_reference'] = $public_reference;
 
         return $this;
@@ -7222,9 +6724,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -7249,9 +6748,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRegionKeysDsv($region_keys_dsv)
     {
-        if (is_null($region_keys_dsv)) {
-            throw new \InvalidArgumentException('non-nullable region_keys_dsv cannot be null');
-        }
         $this->container['region_keys_dsv'] = $region_keys_dsv;
 
         return $this;
@@ -7276,9 +6772,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRenovationYear($renovation_year)
     {
-        if (is_null($renovation_year)) {
-            throw new \InvalidArgumentException('non-nullable renovation_year cannot be null');
-        }
         $this->container['renovation_year'] = $renovation_year;
 
         return $this;
@@ -7303,9 +6796,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setResidentialBuilding($residential_building)
     {
-        if (is_null($residential_building)) {
-            throw new \InvalidArgumentException('non-nullable residential_building cannot be null');
-        }
         $this->container['residential_building'] = $residential_building;
 
         return $this;
@@ -7330,9 +6820,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setResidentialSubtypeOther($residential_subtype_other)
     {
-        if (is_null($residential_subtype_other)) {
-            throw new \InvalidArgumentException('non-nullable residential_subtype_other cannot be null');
-        }
         $this->container['residential_subtype_other'] = $residential_subtype_other;
 
         return $this;
@@ -7357,9 +6844,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRestaurantCountOfSeats($restaurant_count_of_seats)
     {
-        if (is_null($restaurant_count_of_seats)) {
-            throw new \InvalidArgumentException('non-nullable restaurant_count_of_seats cannot be null');
-        }
         $this->container['restaurant_count_of_seats'] = $restaurant_count_of_seats;
 
         return $this;
@@ -7384,9 +6868,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRestaurantHospitalityIndustryArea($restaurant_hospitality_industry_area)
     {
-        if (is_null($restaurant_hospitality_industry_area)) {
-            throw new \InvalidArgumentException('non-nullable restaurant_hospitality_industry_area cannot be null');
-        }
         $this->container['restaurant_hospitality_industry_area'] = $restaurant_hospitality_industry_area;
 
         return $this;
@@ -7411,9 +6892,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRestaurantNonHospitalityIndustryArea($restaurant_non_hospitality_industry_area)
     {
-        if (is_null($restaurant_non_hospitality_industry_area)) {
-            throw new \InvalidArgumentException('non-nullable restaurant_non_hospitality_industry_area cannot be null');
-        }
         $this->container['restaurant_non_hospitality_industry_area'] = $restaurant_non_hospitality_industry_area;
 
         return $this;
@@ -7438,9 +6916,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRetail($retail)
     {
-        if (is_null($retail)) {
-            throw new \InvalidArgumentException('non-nullable retail cannot be null');
-        }
         $this->container['retail'] = $retail;
 
         return $this;
@@ -7465,9 +6940,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRevenuePerYear($revenue_per_year)
     {
-        if (is_null($revenue_per_year)) {
-            throw new \InvalidArgumentException('non-nullable revenue_per_year cannot be null');
-        }
         $this->container['revenue_per_year'] = $revenue_per_year;
 
         return $this;
@@ -7492,9 +6964,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRoof($roof)
     {
-        if (is_null($roof)) {
-            throw new \InvalidArgumentException('non-nullable roof cannot be null');
-        }
         $this->container['roof'] = $roof;
 
         return $this;
@@ -7519,9 +6988,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSecondaryListingTypes($secondary_listing_types)
     {
-        if (is_null($secondary_listing_types)) {
-            throw new \InvalidArgumentException('non-nullable secondary_listing_types cannot be null');
-        }
         $this->container['secondary_listing_types'] = $secondary_listing_types;
 
         return $this;
@@ -7546,9 +7012,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSectorLimitation($sector_limitation)
     {
-        if (is_null($sector_limitation)) {
-            throw new \InvalidArgumentException('non-nullable sector_limitation cannot be null');
-        }
         $this->container['sector_limitation'] = $sector_limitation;
 
         return $this;
@@ -7573,9 +7036,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setShowroom($showroom)
     {
-        if (is_null($showroom)) {
-            throw new \InvalidArgumentException('non-nullable showroom cannot be null');
-        }
         $this->container['showroom'] = $showroom;
 
         return $this;
@@ -7600,9 +7060,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSize($size)
     {
-        if (is_null($size)) {
-            throw new \InvalidArgumentException('non-nullable size cannot be null');
-        }
         $this->container['size'] = $size;
 
         return $this;
@@ -7627,9 +7084,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSoilType($soil_type)
     {
-        if (is_null($soil_type)) {
-            throw new \InvalidArgumentException('non-nullable soil_type cannot be null');
-        }
         $this->container['soil_type'] = $soil_type;
 
         return $this;
@@ -7654,9 +7108,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStatusRented($status_rented)
     {
-        if (is_null($status_rented)) {
-            throw new \InvalidArgumentException('non-nullable status_rented cannot be null');
-        }
         $this->container['status_rented'] = $status_rented;
 
         return $this;
@@ -7681,9 +7132,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStepMill($step_mill)
     {
-        if (is_null($step_mill)) {
-            throw new \InvalidArgumentException('non-nullable step_mill cannot be null');
-        }
         $this->container['step_mill'] = $step_mill;
 
         return $this;
@@ -7708,9 +7156,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfHorseBoxes($number_of_horse_boxes)
     {
-        if (is_null($number_of_horse_boxes)) {
-            throw new \InvalidArgumentException('non-nullable number_of_horse_boxes cannot be null');
-        }
         $this->container['number_of_horse_boxes'] = $number_of_horse_boxes;
 
         return $this;
@@ -7735,9 +7180,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStorageHasAttic($storage_has_attic)
     {
-        if (is_null($storage_has_attic)) {
-            throw new \InvalidArgumentException('non-nullable storage_has_attic cannot be null');
-        }
         $this->container['storage_has_attic'] = $storage_has_attic;
 
         return $this;
@@ -7762,9 +7204,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStorageHasElectra($storage_has_electra)
     {
-        if (is_null($storage_has_electra)) {
-            throw new \InvalidArgumentException('non-nullable storage_has_electra cannot be null');
-        }
         $this->container['storage_has_electra'] = $storage_has_electra;
 
         return $this;
@@ -7789,9 +7228,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStorageHasHeating($storage_has_heating)
     {
-        if (is_null($storage_has_heating)) {
-            throw new \InvalidArgumentException('non-nullable storage_has_heating cannot be null');
-        }
         $this->container['storage_has_heating'] = $storage_has_heating;
 
         return $this;
@@ -7816,9 +7252,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStorageHasWater($storage_has_water)
     {
-        if (is_null($storage_has_water)) {
-            throw new \InvalidArgumentException('non-nullable storage_has_water cannot be null');
-        }
         $this->container['storage_has_water'] = $storage_has_water;
 
         return $this;
@@ -7843,9 +7276,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStorageInsulationTypes($storage_insulation_types)
     {
-        if (is_null($storage_insulation_types)) {
-            throw new \InvalidArgumentException('non-nullable storage_insulation_types cannot be null');
-        }
         $this->container['storage_insulation_types'] = $storage_insulation_types;
 
         return $this;
@@ -7870,9 +7300,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setStorageRoomType($storage_room_type)
     {
-        if (is_null($storage_room_type)) {
-            throw new \InvalidArgumentException('non-nullable storage_room_type cannot be null');
-        }
         $this->container['storage_room_type'] = $storage_room_type;
 
         return $this;
@@ -7897,9 +7324,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSubType($sub_type)
     {
-        if (is_null($sub_type)) {
-            throw new \InvalidArgumentException('non-nullable sub_type cannot be null');
-        }
         $this->container['sub_type'] = $sub_type;
 
         return $this;
@@ -7924,9 +7348,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSurfaceGlassUpholstery($surface_glass_upholstery)
     {
-        if (is_null($surface_glass_upholstery)) {
-            throw new \InvalidArgumentException('non-nullable surface_glass_upholstery cannot be null');
-        }
         $this->container['surface_glass_upholstery'] = $surface_glass_upholstery;
 
         return $this;
@@ -7951,9 +7372,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTerrace($terrace)
     {
-        if (is_null($terrace)) {
-            throw new \InvalidArgumentException('non-nullable terrace cannot be null');
-        }
         $this->container['terrace'] = $terrace;
 
         return $this;
@@ -7978,9 +7396,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTerrainBuildingVolume($terrain_building_volume)
     {
-        if (is_null($terrain_building_volume)) {
-            throw new \InvalidArgumentException('non-nullable terrain_building_volume cannot be null');
-        }
         $this->container['terrain_building_volume'] = $terrain_building_volume;
 
         return $this;
@@ -8005,9 +7420,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTerrainBuildingVolumeAreaPercentage($terrain_building_volume_area_percentage)
     {
-        if (is_null($terrain_building_volume_area_percentage)) {
-            throw new \InvalidArgumentException('non-nullable terrain_building_volume_area_percentage cannot be null');
-        }
         $this->container['terrain_building_volume_area_percentage'] = $terrain_building_volume_area_percentage;
 
         return $this;
@@ -8032,9 +7444,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTerrainSurface($terrain_surface)
     {
-        if (is_null($terrain_surface)) {
-            throw new \InvalidArgumentException('non-nullable terrain_surface cannot be null');
-        }
         $this->container['terrain_surface'] = $terrain_surface;
 
         return $this;
@@ -8059,9 +7468,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTotalParkingCapacity($total_parking_capacity)
     {
-        if (is_null($total_parking_capacity)) {
-            throw new \InvalidArgumentException('non-nullable total_parking_capacity cannot be null');
-        }
         $this->container['total_parking_capacity'] = $total_parking_capacity;
 
         return $this;
@@ -8086,9 +7492,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTypeCodeHouse($type_code_house)
     {
-        if (is_null($type_code_house)) {
-            throw new \InvalidArgumentException('non-nullable type_code_house cannot be null');
-        }
         $this->container['type_code_house'] = $type_code_house;
 
         return $this;
@@ -8113,9 +7516,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTypeOfFloorFloors($type_of_floor_floors)
     {
-        if (is_null($type_of_floor_floors)) {
-            throw new \InvalidArgumentException('non-nullable type_of_floor_floors cannot be null');
-        }
         $this->container['type_of_floor_floors'] = $type_of_floor_floors;
 
         return $this;
@@ -8140,9 +7540,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTypeOfFloorGroundFloor($type_of_floor_ground_floor)
     {
-        if (is_null($type_of_floor_ground_floor)) {
-            throw new \InvalidArgumentException('non-nullable type_of_floor_ground_floor cannot be null');
-        }
         $this->container['type_of_floor_ground_floor'] = $type_of_floor_ground_floor;
 
         return $this;
@@ -8167,9 +7564,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTypesOfCommunalArea($types_of_communal_area)
     {
-        if (is_null($types_of_communal_area)) {
-            throw new \InvalidArgumentException('non-nullable types_of_communal_area cannot be null');
-        }
         $this->container['types_of_communal_area'] = $types_of_communal_area;
 
         return $this;
@@ -8194,9 +7588,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTypesOfWindowFrames($types_of_window_frames)
     {
-        if (is_null($types_of_window_frames)) {
-            throw new \InvalidArgumentException('non-nullable types_of_window_frames cannot be null');
-        }
         $this->container['types_of_window_frames'] = $types_of_window_frames;
 
         return $this;
@@ -8221,9 +7612,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setUsableArea($usable_area)
     {
-        if (is_null($usable_area)) {
-            throw new \InvalidArgumentException('non-nullable usable_area cannot be null');
-        }
         $this->container['usable_area'] = $usable_area;
 
         return $this;
@@ -8248,9 +7636,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCattleFarmingSubtype($cattle_farming_subtype)
     {
-        if (is_null($cattle_farming_subtype)) {
-            throw new \InvalidArgumentException('non-nullable cattle_farming_subtype cannot be null');
-        }
         $this->container['cattle_farming_subtype'] = $cattle_farming_subtype;
 
         return $this;
@@ -8275,9 +7660,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setVVo($v_vo)
     {
-        if (is_null($v_vo)) {
-            throw new \InvalidArgumentException('non-nullable v_vo cannot be null');
-        }
         $this->container['v_vo'] = $v_vo;
 
         return $this;
@@ -8302,9 +7684,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWarmWaterTypes($warm_water_types)
     {
-        if (is_null($warm_water_types)) {
-            throw new \InvalidArgumentException('non-nullable warm_water_types cannot be null');
-        }
         $this->container['warm_water_types'] = $warm_water_types;
 
         return $this;
@@ -8329,9 +7708,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWelfareState($welfare_state)
     {
-        if (is_null($welfare_state)) {
-            throw new \InvalidArgumentException('non-nullable welfare_state cannot be null');
-        }
         $this->container['welfare_state'] = $welfare_state;
 
         return $this;
@@ -8356,9 +7732,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWidth($width)
     {
-        if (is_null($width)) {
-            throw new \InvalidArgumentException('non-nullable width cannot be null');
-        }
         $this->container['width'] = $width;
 
         return $this;
@@ -8383,9 +7756,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWvo($wvo)
     {
-        if (is_null($wvo)) {
-            throw new \InvalidArgumentException('non-nullable wvo cannot be null');
-        }
         $this->container['wvo'] = $wvo;
 
         return $this;
@@ -8410,9 +7780,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setYearOfConstruction($year_of_construction)
     {
-        if (is_null($year_of_construction)) {
-            throw new \InvalidArgumentException('non-nullable year_of_construction cannot be null');
-        }
         $this->container['year_of_construction'] = $year_of_construction;
 
         return $this;
@@ -8437,9 +7804,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCountOfPitches($count_of_pitches)
     {
-        if (is_null($count_of_pitches)) {
-            throw new \InvalidArgumentException('non-nullable count_of_pitches cannot be null');
-        }
         $this->container['count_of_pitches'] = $count_of_pitches;
 
         return $this;
@@ -8464,9 +7828,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasAnnualPitches($has_annual_pitches)
     {
-        if (is_null($has_annual_pitches)) {
-            throw new \InvalidArgumentException('non-nullable has_annual_pitches cannot be null');
-        }
         $this->container['has_annual_pitches'] = $has_annual_pitches;
 
         return $this;
@@ -8491,9 +7852,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCountOfAccommodations($count_of_accommodations)
     {
-        if (is_null($count_of_accommodations)) {
-            throw new \InvalidArgumentException('non-nullable count_of_accommodations cannot be null');
-        }
         $this->container['count_of_accommodations'] = $count_of_accommodations;
 
         return $this;
@@ -8518,9 +7876,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCapacityInNumberOfPersons($capacity_in_number_of_persons)
     {
-        if (is_null($capacity_in_number_of_persons)) {
-            throw new \InvalidArgumentException('non-nullable capacity_in_number_of_persons cannot be null');
-        }
         $this->container['capacity_in_number_of_persons'] = $capacity_in_number_of_persons;
 
         return $this;
@@ -8545,9 +7900,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLeisureType($leisure_type)
     {
-        if (is_null($leisure_type)) {
-            throw new \InvalidArgumentException('non-nullable leisure_type cannot be null');
-        }
         $this->container['leisure_type'] = $leisure_type;
 
         return $this;
@@ -8572,9 +7924,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLeisureFacilityTypes($leisure_facility_types)
     {
-        if (is_null($leisure_facility_types)) {
-            throw new \InvalidArgumentException('non-nullable leisure_facility_types cannot be null');
-        }
         $this->container['leisure_facility_types'] = $leisure_facility_types;
 
         return $this;
@@ -8599,9 +7948,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setInvestmentType($investment_type)
     {
-        if (is_null($investment_type)) {
-            throw new \InvalidArgumentException('non-nullable investment_type cannot be null');
-        }
         $this->container['investment_type'] = $investment_type;
 
         return $this;
@@ -8626,9 +7972,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHorecaSectorTypes($horeca_sector_types)
     {
-        if (is_null($horeca_sector_types)) {
-            throw new \InvalidArgumentException('non-nullable horeca_sector_types cannot be null');
-        }
         $this->container['horeca_sector_types'] = $horeca_sector_types;
 
         return $this;
@@ -8653,9 +7996,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRemainingTermOfAContract($remaining_term_of_a_contract)
     {
-        if (is_null($remaining_term_of_a_contract)) {
-            throw new \InvalidArgumentException('non-nullable remaining_term_of_a_contract cannot be null');
-        }
         $this->container['remaining_term_of_a_contract'] = $remaining_term_of_a_contract;
 
         return $this;
@@ -8680,9 +8020,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setVacancyArea($vacancy_area)
     {
-        if (is_null($vacancy_area)) {
-            throw new \InvalidArgumentException('non-nullable vacancy_area cannot be null');
-        }
         $this->container['vacancy_area'] = $vacancy_area;
 
         return $this;
@@ -8707,9 +8044,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setVacancyRentalValue($vacancy_rental_value)
     {
-        if (is_null($vacancy_rental_value)) {
-            throw new \InvalidArgumentException('non-nullable vacancy_rental_value cannot be null');
-        }
         $this->container['vacancy_rental_value'] = $vacancy_rental_value;
 
         return $this;
@@ -8734,9 +8068,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGrossInitialYield($gross_initial_yield)
     {
-        if (is_null($gross_initial_yield)) {
-            throw new \InvalidArgumentException('non-nullable gross_initial_yield cannot be null');
-        }
         $this->container['gross_initial_yield'] = $gross_initial_yield;
 
         return $this;
@@ -8761,9 +8092,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGrossRentalIncome($gross_rental_income)
     {
-        if (is_null($gross_rental_income)) {
-            throw new \InvalidArgumentException('non-nullable gross_rental_income cannot be null');
-        }
         $this->container['gross_rental_income'] = $gross_rental_income;
 
         return $this;
@@ -8788,9 +8116,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCountOfTenants($count_of_tenants)
     {
-        if (is_null($count_of_tenants)) {
-            throw new \InvalidArgumentException('non-nullable count_of_tenants cannot be null');
-        }
         $this->container['count_of_tenants'] = $count_of_tenants;
 
         return $this;
@@ -8815,9 +8140,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCountOfSeparatelyLettableHousingUnits($count_of_separately_lettable_housing_units)
     {
-        if (is_null($count_of_separately_lettable_housing_units)) {
-            throw new \InvalidArgumentException('non-nullable count_of_separately_lettable_housing_units cannot be null');
-        }
         $this->container['count_of_separately_lettable_housing_units'] = $count_of_separately_lettable_housing_units;
 
         return $this;
@@ -8842,9 +8164,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPortefeuille($portefeuille)
     {
-        if (is_null($portefeuille)) {
-            throw new \InvalidArgumentException('non-nullable portefeuille cannot be null');
-        }
         $this->container['portefeuille'] = $portefeuille;
 
         return $this;
@@ -8869,9 +8188,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSocialPropertyType($social_property_type)
     {
-        if (is_null($social_property_type)) {
-            throw new \InvalidArgumentException('non-nullable social_property_type cannot be null');
-        }
         $this->container['social_property_type'] = $social_property_type;
 
         return $this;
@@ -8896,9 +8212,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSocialPropertyFacilityTypes($social_property_facility_types)
     {
-        if (is_null($social_property_facility_types)) {
-            throw new \InvalidArgumentException('non-nullable social_property_facility_types cannot be null');
-        }
         $this->container['social_property_facility_types'] = $social_property_facility_types;
 
         return $this;
@@ -8923,9 +8236,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRedesignationPossible($redesignation_possible)
     {
-        if (is_null($redesignation_possible)) {
-            throw new \InvalidArgumentException('non-nullable redesignation_possible cannot be null');
-        }
         $this->container['redesignation_possible'] = $redesignation_possible;
 
         return $this;
@@ -8950,9 +8260,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setReturnOfServices($return_of_services)
     {
-        if (is_null($return_of_services)) {
-            throw new \InvalidArgumentException('non-nullable return_of_services cannot be null');
-        }
         $this->container['return_of_services'] = $return_of_services;
 
         return $this;
@@ -8977,9 +8284,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPracticArea($practic_area)
     {
-        if (is_null($practic_area)) {
-            throw new \InvalidArgumentException('non-nullable practic_area cannot be null');
-        }
         $this->container['practic_area'] = $practic_area;
 
         return $this;
@@ -9004,9 +8308,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPracticAreaCapacity($practic_area_capacity)
     {
-        if (is_null($practic_area_capacity)) {
-            throw new \InvalidArgumentException('non-nullable practic_area_capacity cannot be null');
-        }
         $this->container['practic_area_capacity'] = $practic_area_capacity;
 
         return $this;
@@ -9031,9 +8332,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWithAccommodations($with_accommodations)
     {
-        if (is_null($with_accommodations)) {
-            throw new \InvalidArgumentException('non-nullable with_accommodations cannot be null');
-        }
         $this->container['with_accommodations'] = $with_accommodations;
 
         return $this;
@@ -9058,9 +8356,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCountOfHousingUnitsInAccommodations($count_of_housing_units_in_accommodations)
     {
-        if (is_null($count_of_housing_units_in_accommodations)) {
-            throw new \InvalidArgumentException('non-nullable count_of_housing_units_in_accommodations cannot be null');
-        }
         $this->container['count_of_housing_units_in_accommodations'] = $count_of_housing_units_in_accommodations;
 
         return $this;
@@ -9085,9 +8380,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSharedAccommodations($shared_accommodations)
     {
-        if (is_null($shared_accommodations)) {
-            throw new \InvalidArgumentException('non-nullable shared_accommodations cannot be null');
-        }
         $this->container['shared_accommodations'] = $shared_accommodations;
 
         return $this;
@@ -9112,9 +8404,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSharedSanitaryFacilities($shared_sanitary_facilities)
     {
-        if (is_null($shared_sanitary_facilities)) {
-            throw new \InvalidArgumentException('non-nullable shared_sanitary_facilities cannot be null');
-        }
         $this->container['shared_sanitary_facilities'] = $shared_sanitary_facilities;
 
         return $this;
@@ -9139,9 +8428,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNameOfBuilding($name_of_building)
     {
-        if (is_null($name_of_building)) {
-            throw new \InvalidArgumentException('non-nullable name_of_building cannot be null');
-        }
         $this->container['name_of_building'] = $name_of_building;
 
         return $this;
@@ -9166,9 +8452,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setResidentialFacilities($residential_facilities)
     {
-        if (is_null($residential_facilities)) {
-            throw new \InvalidArgumentException('non-nullable residential_facilities cannot be null');
-        }
         $this->container['residential_facilities'] = $residential_facilities;
 
         return $this;
@@ -9193,9 +8476,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHomePlotSurface($home_plot_surface)
     {
-        if (is_null($home_plot_surface)) {
-            throw new \InvalidArgumentException('non-nullable home_plot_surface cannot be null');
-        }
         $this->container['home_plot_surface'] = $home_plot_surface;
 
         return $this;
@@ -9220,9 +8500,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFieldPlotSurface($field_plot_surface)
     {
-        if (is_null($field_plot_surface)) {
-            throw new \InvalidArgumentException('non-nullable field_plot_surface cannot be null');
-        }
         $this->container['field_plot_surface'] = $field_plot_surface;
 
         return $this;
@@ -9247,9 +8524,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setNumberOfVealCalves($number_of_veal_calves)
     {
-        if (is_null($number_of_veal_calves)) {
-            throw new \InvalidArgumentException('non-nullable number_of_veal_calves cannot be null');
-        }
         $this->container['number_of_veal_calves'] = $number_of_veal_calves;
 
         return $this;
@@ -9274,9 +8548,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHasGreenLabel($has_green_label)
     {
-        if (is_null($has_green_label)) {
-            throw new \InvalidArgumentException('non-nullable has_green_label cannot be null');
-        }
         $this->container['has_green_label'] = $has_green_label;
 
         return $this;
@@ -9301,9 +8572,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPoultryHousingTypes($poultry_housing_types)
     {
-        if (is_null($poultry_housing_types)) {
-            throw new \InvalidArgumentException('non-nullable poultry_housing_types cannot be null');
-        }
         $this->container['poultry_housing_types'] = $poultry_housing_types;
 
         return $this;
@@ -9328,9 +8596,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBogCombinationObjectType($bog_combination_object_type)
     {
-        if (is_null($bog_combination_object_type)) {
-            throw new \InvalidArgumentException('non-nullable bog_combination_object_type cannot be null');
-        }
         $this->container['bog_combination_object_type'] = $bog_combination_object_type;
 
         return $this;
@@ -9355,9 +8620,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBogCombinationObjectSituation($bog_combination_object_situation)
     {
-        if (is_null($bog_combination_object_situation)) {
-            throw new \InvalidArgumentException('non-nullable bog_combination_object_situation cannot be null');
-        }
         $this->container['bog_combination_object_situation'] = $bog_combination_object_situation;
 
         return $this;
@@ -9382,9 +8644,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBogCombinationObjectStatus($bog_combination_object_status)
     {
-        if (is_null($bog_combination_object_status)) {
-            throw new \InvalidArgumentException('non-nullable bog_combination_object_status cannot be null');
-        }
         $this->container['bog_combination_object_status'] = $bog_combination_object_status;
 
         return $this;
@@ -9409,9 +8668,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBogCombinationObjectArea($bog_combination_object_area)
     {
-        if (is_null($bog_combination_object_area)) {
-            throw new \InvalidArgumentException('non-nullable bog_combination_object_area cannot be null');
-        }
         $this->container['bog_combination_object_area'] = $bog_combination_object_area;
 
         return $this;
@@ -9436,9 +8692,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGlassStructures($glass_structures)
     {
-        if (is_null($glass_structures)) {
-            throw new \InvalidArgumentException('non-nullable glass_structures cannot be null');
-        }
         $this->container['glass_structures'] = $glass_structures;
 
         return $this;
@@ -9463,9 +8716,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRidingHalls($riding_halls)
     {
-        if (is_null($riding_halls)) {
-            throw new \InvalidArgumentException('non-nullable riding_halls cannot be null');
-        }
         $this->container['riding_halls'] = $riding_halls;
 
         return $this;
@@ -9490,9 +8740,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedFolderTree($linked_folder_tree)
     {
-        if (is_null($linked_folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable linked_folder_tree cannot be null');
-        }
         $this->container['linked_folder_tree'] = $linked_folder_tree;
 
         return $this;
@@ -9517,9 +8764,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedBids($linked_bids)
     {
-        if (is_null($linked_bids)) {
-            throw new \InvalidArgumentException('non-nullable linked_bids cannot be null');
-        }
         $this->container['linked_bids'] = $linked_bids;
 
         return $this;
@@ -9544,9 +8788,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAcceptanceDetails($acceptance_details)
     {
-        if (is_null($acceptance_details)) {
-            throw new \InvalidArgumentException('non-nullable acceptance_details cannot be null');
-        }
         $this->container['acceptance_details'] = $acceptance_details;
 
         return $this;
@@ -9571,9 +8812,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAdvertisementText($advertisement_text)
     {
-        if (is_null($advertisement_text)) {
-            throw new \InvalidArgumentException('non-nullable advertisement_text cannot be null');
-        }
         $this->container['advertisement_text'] = $advertisement_text;
 
         return $this;
@@ -9598,9 +8836,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAssignmentPhase($assignment_phase)
     {
-        if (is_null($assignment_phase)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phase cannot be null');
-        }
         $this->container['assignment_phase'] = $assignment_phase;
 
         return $this;
@@ -9625,9 +8860,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAvailabilityStatus($availability_status)
     {
-        if (is_null($availability_status)) {
-            throw new \InvalidArgumentException('non-nullable availability_status cannot be null');
-        }
         $this->container['availability_status'] = $availability_status;
 
         return $this;
@@ -9652,9 +8884,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBalconyText($balcony_text)
     {
-        if (is_null($balcony_text)) {
-            throw new \InvalidArgumentException('non-nullable balcony_text cannot be null');
-        }
         $this->container['balcony_text'] = $balcony_text;
 
         return $this;
@@ -9679,9 +8908,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBrochures($brochures)
     {
-        if (is_null($brochures)) {
-            throw new \InvalidArgumentException('non-nullable brochures cannot be null');
-        }
         $this->container['brochures'] = $brochures;
 
         return $this;
@@ -9706,9 +8932,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setBusinessPartners($business_partners)
     {
-        if (is_null($business_partners)) {
-            throw new \InvalidArgumentException('non-nullable business_partners cannot be null');
-        }
         $this->container['business_partners'] = $business_partners;
 
         return $this;
@@ -9733,9 +8956,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCalculatePricePerM2($calculate_price_per_m2)
     {
-        if (is_null($calculate_price_per_m2)) {
-            throw new \InvalidArgumentException('non-nullable calculate_price_per_m2 cannot be null');
-        }
         $this->container['calculate_price_per_m2'] = $calculate_price_per_m2;
 
         return $this;
@@ -9760,9 +8980,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setChangesNumberOfInsideParkingLots($changes_number_of_inside_parking_lots)
     {
-        if (is_null($changes_number_of_inside_parking_lots)) {
-            throw new \InvalidArgumentException('non-nullable changes_number_of_inside_parking_lots cannot be null');
-        }
         $this->container['changes_number_of_inside_parking_lots'] = $changes_number_of_inside_parking_lots;
 
         return $this;
@@ -9787,9 +9004,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setChangesNumberOfParkingLots($changes_number_of_parking_lots)
     {
-        if (is_null($changes_number_of_parking_lots)) {
-            throw new \InvalidArgumentException('non-nullable changes_number_of_parking_lots cannot be null');
-        }
         $this->container['changes_number_of_parking_lots'] = $changes_number_of_parking_lots;
 
         return $this;
@@ -9814,9 +9028,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setChangesSurface($changes_surface)
     {
-        if (is_null($changes_surface)) {
-            throw new \InvalidArgumentException('non-nullable changes_surface cannot be null');
-        }
         $this->container['changes_surface'] = $changes_surface;
 
         return $this;
@@ -9841,9 +9052,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setConfidentialityLevel($confidentiality_level)
     {
-        if (is_null($confidentiality_level)) {
-            throw new \InvalidArgumentException('non-nullable confidentiality_level cannot be null');
-        }
         $this->container['confidentiality_level'] = $confidentiality_level;
 
         return $this;
@@ -9868,9 +9076,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setContractReason($contract_reason)
     {
-        if (is_null($contract_reason)) {
-            throw new \InvalidArgumentException('non-nullable contract_reason cannot be null');
-        }
         $this->container['contract_reason'] = $contract_reason;
 
         return $this;
@@ -9895,9 +9100,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setContractSource($contract_source)
     {
-        if (is_null($contract_source)) {
-            throw new \InvalidArgumentException('non-nullable contract_source cannot be null');
-        }
         $this->container['contract_source'] = $contract_source;
 
         return $this;
@@ -9922,9 +9124,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setEndDatePublication($end_date_publication)
     {
-        if (is_null($end_date_publication)) {
-            throw new \InvalidArgumentException('non-nullable end_date_publication cannot be null');
-        }
         $this->container['end_date_publication'] = $end_date_publication;
 
         return $this;
@@ -9949,9 +9148,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setEnvironmentText($environment_text)
     {
-        if (is_null($environment_text)) {
-            throw new \InvalidArgumentException('non-nullable environment_text cannot be null');
-        }
         $this->container['environment_text'] = $environment_text;
 
         return $this;
@@ -9976,9 +9172,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFirstFloorText($first_floor_text)
     {
-        if (is_null($first_floor_text)) {
-            throw new \InvalidArgumentException('non-nullable first_floor_text cannot be null');
-        }
         $this->container['first_floor_text'] = $first_floor_text;
 
         return $this;
@@ -10003,9 +9196,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -10030,9 +9220,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -10057,9 +9244,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGardensText($gardens_text)
     {
-        if (is_null($gardens_text)) {
-            throw new \InvalidArgumentException('non-nullable gardens_text cannot be null');
-        }
         $this->container['gardens_text'] = $gardens_text;
 
         return $this;
@@ -10084,9 +9268,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGroundFloorText($ground_floor_text)
     {
-        if (is_null($ground_floor_text)) {
-            throw new \InvalidArgumentException('non-nullable ground_floor_text cannot be null');
-        }
         $this->container['ground_floor_text'] = $ground_floor_text;
 
         return $this;
@@ -10111,9 +9292,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHideOnFundaUntil($hide_on_funda_until)
     {
-        if (is_null($hide_on_funda_until)) {
-            throw new \InvalidArgumentException('non-nullable hide_on_funda_until cannot be null');
-        }
         $this->container['hide_on_funda_until'] = $hide_on_funda_until;
 
         return $this;
@@ -10138,10 +9316,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFundaPostalCode($funda_postal_code)
     {
-        if (is_null($funda_postal_code)) {
-            throw new \InvalidArgumentException('non-nullable funda_postal_code cannot be null');
-        }
-        if ((mb_strlen($funda_postal_code) > 7)) {
+        if ($funda_postal_code !== null && (mb_strlen($funda_postal_code) > 7)) {
             throw new \InvalidArgumentException('invalid length for $funda_postal_code when calling AcquisitionObjectAssignment., must be smaller than or equal to 7.');
         }
 
@@ -10169,10 +9344,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFundaStreet($funda_street)
     {
-        if (is_null($funda_street)) {
-            throw new \InvalidArgumentException('non-nullable funda_street cannot be null');
-        }
-        if ((mb_strlen($funda_street) > 43)) {
+        if ($funda_street !== null && (mb_strlen($funda_street) > 43)) {
             throw new \InvalidArgumentException('invalid length for $funda_street when calling AcquisitionObjectAssignment., must be smaller than or equal to 43.');
         }
 
@@ -10200,10 +9372,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFundaLocality($funda_locality)
     {
-        if (is_null($funda_locality)) {
-            throw new \InvalidArgumentException('non-nullable funda_locality cannot be null');
-        }
-        if ((mb_strlen($funda_locality) > 24)) {
+        if ($funda_locality !== null && (mb_strlen($funda_locality) > 24)) {
             throw new \InvalidArgumentException('invalid length for $funda_locality when calling AcquisitionObjectAssignment., must be smaller than or equal to 24.');
         }
 
@@ -10231,9 +9400,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsTemporarilyRemovedFromFunda($is_temporarily_removed_from_funda)
     {
-        if (is_null($is_temporarily_removed_from_funda)) {
-            throw new \InvalidArgumentException('non-nullable is_temporarily_removed_from_funda cannot be null');
-        }
         $this->container['is_temporarily_removed_from_funda'] = $is_temporarily_removed_from_funda;
 
         return $this;
@@ -10258,9 +9424,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMlsGroup($mls_group)
     {
-        if (is_null($mls_group)) {
-            throw new \InvalidArgumentException('non-nullable mls_group cannot be null');
-        }
         $this->container['mls_group'] = $mls_group;
 
         return $this;
@@ -10285,9 +9448,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMlsReleaseDate($mls_release_date)
     {
-        if (is_null($mls_release_date)) {
-            throw new \InvalidArgumentException('non-nullable mls_release_date cannot be null');
-        }
         $this->container['mls_release_date'] = $mls_release_date;
 
         return $this;
@@ -10312,9 +9472,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setHidePrice($hide_price)
     {
-        if (is_null($hide_price)) {
-            throw new \InvalidArgumentException('non-nullable hide_price cannot be null');
-        }
         $this->container['hide_price'] = $hide_price;
 
         return $this;
@@ -10339,9 +9496,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setImportDetails($import_details)
     {
-        if (is_null($import_details)) {
-            throw new \InvalidArgumentException('non-nullable import_details cannot be null');
-        }
         $this->container['import_details'] = $import_details;
 
         return $this;
@@ -10366,9 +9520,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsCleared($is_cleared)
     {
-        if (is_null($is_cleared)) {
-            throw new \InvalidArgumentException('non-nullable is_cleared cannot be null');
-        }
         $this->container['is_cleared'] = $is_cleared;
 
         return $this;
@@ -10393,9 +9544,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsConfidential($is_confidential)
     {
-        if (is_null($is_confidential)) {
-            throw new \InvalidArgumentException('non-nullable is_confidential cannot be null');
-        }
         $this->container['is_confidential'] = $is_confidential;
 
         return $this;
@@ -10420,9 +9568,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsPrivate($is_private)
     {
-        if (is_null($is_private)) {
-            throw new \InvalidArgumentException('non-nullable is_private cannot be null');
-        }
         $this->container['is_private'] = $is_private;
 
         return $this;
@@ -10447,9 +9592,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsProductionRights($is_production_rights)
     {
-        if (is_null($is_production_rights)) {
-            throw new \InvalidArgumentException('non-nullable is_production_rights cannot be null');
-        }
         $this->container['is_production_rights'] = $is_production_rights;
 
         return $this;
@@ -10474,9 +9616,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsSelfInterest($is_self_interest)
     {
-        if (is_null($is_self_interest)) {
-            throw new \InvalidArgumentException('non-nullable is_self_interest cannot be null');
-        }
         $this->container['is_self_interest'] = $is_self_interest;
 
         return $this;
@@ -10501,9 +9640,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsSpecial($is_special)
     {
-        if (is_null($is_special)) {
-            throw new \InvalidArgumentException('non-nullable is_special cannot be null');
-        }
         $this->container['is_special'] = $is_special;
 
         return $this;
@@ -10528,9 +9664,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsTopper($is_topper)
     {
-        if (is_null($is_topper)) {
-            throw new \InvalidArgumentException('non-nullable is_topper cannot be null');
-        }
         $this->container['is_topper'] = $is_topper;
 
         return $this;
@@ -10555,9 +9688,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsTransactionDataConfidential($is_transaction_data_confidential)
     {
-        if (is_null($is_transaction_data_confidential)) {
-            throw new \InvalidArgumentException('non-nullable is_transaction_data_confidential cannot be null');
-        }
         $this->container['is_transaction_data_confidential'] = $is_transaction_data_confidential;
 
         return $this;
@@ -10582,9 +9712,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedCompanyListings($linked_company_listings)
     {
-        if (is_null($linked_company_listings)) {
-            throw new \InvalidArgumentException('non-nullable linked_company_listings cannot be null');
-        }
         $this->container['linked_company_listings'] = $linked_company_listings;
 
         return $this;
@@ -10609,9 +9736,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -10636,9 +9760,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedNotaries($linked_notaries)
     {
-        if (is_null($linked_notaries)) {
-            throw new \InvalidArgumentException('non-nullable linked_notaries cannot be null');
-        }
         $this->container['linked_notaries'] = $linked_notaries;
 
         return $this;
@@ -10663,9 +9784,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedPropertyManagers($linked_property_managers)
     {
-        if (is_null($linked_property_managers)) {
-            throw new \InvalidArgumentException('non-nullable linked_property_managers cannot be null');
-        }
         $this->container['linked_property_managers'] = $linked_property_managers;
 
         return $this;
@@ -10690,9 +9808,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedVendors($linked_vendors)
     {
-        if (is_null($linked_vendors)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendors cannot be null');
-        }
         $this->container['linked_vendors'] = $linked_vendors;
 
         return $this;
@@ -10717,9 +9832,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedTenantRepresentationBrokers($linked_tenant_representation_brokers)
     {
-        if (is_null($linked_tenant_representation_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_tenant_representation_brokers cannot be null');
-        }
         $this->container['linked_tenant_representation_brokers'] = $linked_tenant_representation_brokers;
 
         return $this;
@@ -10744,9 +9856,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedRentalAgents($linked_rental_agents)
     {
-        if (is_null($linked_rental_agents)) {
-            throw new \InvalidArgumentException('non-nullable linked_rental_agents cannot be null');
-        }
         $this->container['linked_rental_agents'] = $linked_rental_agents;
 
         return $this;
@@ -10771,9 +9880,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedSalesBrokers($linked_sales_brokers)
     {
-        if (is_null($linked_sales_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_sales_brokers cannot be null');
-        }
         $this->container['linked_sales_brokers'] = $linked_sales_brokers;
 
         return $this;
@@ -10798,9 +9904,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedContactPersons($linked_contact_persons)
     {
-        if (is_null($linked_contact_persons)) {
-            throw new \InvalidArgumentException('non-nullable linked_contact_persons cannot be null');
-        }
         $this->container['linked_contact_persons'] = $linked_contact_persons;
 
         return $this;
@@ -10825,9 +9928,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedFinancialAdvisors($linked_financial_advisors)
     {
-        if (is_null($linked_financial_advisors)) {
-            throw new \InvalidArgumentException('non-nullable linked_financial_advisors cannot be null');
-        }
         $this->container['linked_financial_advisors'] = $linked_financial_advisors;
 
         return $this;
@@ -10852,9 +9952,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedAppraisers($linked_appraisers)
     {
-        if (is_null($linked_appraisers)) {
-            throw new \InvalidArgumentException('non-nullable linked_appraisers cannot be null');
-        }
         $this->container['linked_appraisers'] = $linked_appraisers;
 
         return $this;
@@ -10879,9 +9976,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedClients($linked_clients)
     {
-        if (is_null($linked_clients)) {
-            throw new \InvalidArgumentException('non-nullable linked_clients cannot be null');
-        }
         $this->container['linked_clients'] = $linked_clients;
 
         return $this;
@@ -10906,9 +10000,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedOfferingAgencies($linked_offering_agencies)
     {
-        if (is_null($linked_offering_agencies)) {
-            throw new \InvalidArgumentException('non-nullable linked_offering_agencies cannot be null');
-        }
         $this->container['linked_offering_agencies'] = $linked_offering_agencies;
 
         return $this;
@@ -10933,9 +10024,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedPurchasingBrokers($linked_purchasing_brokers)
     {
-        if (is_null($linked_purchasing_brokers)) {
-            throw new \InvalidArgumentException('non-nullable linked_purchasing_brokers cannot be null');
-        }
         $this->container['linked_purchasing_brokers'] = $linked_purchasing_brokers;
 
         return $this;
@@ -10960,9 +10048,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedInspectors($linked_inspectors)
     {
-        if (is_null($linked_inspectors)) {
-            throw new \InvalidArgumentException('non-nullable linked_inspectors cannot be null');
-        }
         $this->container['linked_inspectors'] = $linked_inspectors;
 
         return $this;
@@ -10987,9 +10072,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedStylists($linked_stylists)
     {
-        if (is_null($linked_stylists)) {
-            throw new \InvalidArgumentException('non-nullable linked_stylists cannot be null');
-        }
         $this->container['linked_stylists'] = $linked_stylists;
 
         return $this;
@@ -11014,9 +10096,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedPhotographers($linked_photographers)
     {
-        if (is_null($linked_photographers)) {
-            throw new \InvalidArgumentException('non-nullable linked_photographers cannot be null');
-        }
         $this->container['linked_photographers'] = $linked_photographers;
 
         return $this;
@@ -11041,9 +10120,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedPotentials($linked_potentials)
     {
-        if (is_null($linked_potentials)) {
-            throw new \InvalidArgumentException('non-nullable linked_potentials cannot be null');
-        }
         $this->container['linked_potentials'] = $linked_potentials;
 
         return $this;
@@ -11068,9 +10144,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedOccupants($linked_occupants)
     {
-        if (is_null($linked_occupants)) {
-            throw new \InvalidArgumentException('non-nullable linked_occupants cannot be null');
-        }
         $this->container['linked_occupants'] = $linked_occupants;
 
         return $this;
@@ -11095,9 +10168,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedPeopleWhoOpted($linked_people_who_opted)
     {
-        if (is_null($linked_people_who_opted)) {
-            throw new \InvalidArgumentException('non-nullable linked_people_who_opted cannot be null');
-        }
         $this->container['linked_people_who_opted'] = $linked_people_who_opted;
 
         return $this;
@@ -11122,9 +10192,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedProjectDevelopers($linked_project_developers)
     {
-        if (is_null($linked_project_developers)) {
-            throw new \InvalidArgumentException('non-nullable linked_project_developers cannot be null');
-        }
         $this->container['linked_project_developers'] = $linked_project_developers;
 
         return $this;
@@ -11149,9 +10216,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLotDescriptionText($lot_description_text)
     {
-        if (is_null($lot_description_text)) {
-            throw new \InvalidArgumentException('non-nullable lot_description_text cannot be null');
-        }
         $this->container['lot_description_text'] = $lot_description_text;
 
         return $this;
@@ -11176,9 +10240,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMandateDateTime($mandate_date_time)
     {
-        if (is_null($mandate_date_time)) {
-            throw new \InvalidArgumentException('non-nullable mandate_date_time cannot be null');
-        }
         $this->container['mandate_date_time'] = $mandate_date_time;
 
         return $this;
@@ -11203,9 +10264,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMaps($maps)
     {
-        if (is_null($maps)) {
-            throw new \InvalidArgumentException('non-nullable maps cannot be null');
-        }
         $this->container['maps'] = $maps;
 
         return $this;
@@ -11230,9 +10288,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
         $this->container['office_id'] = $office_id;
 
         return $this;
@@ -11257,9 +10312,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOpenHouse($open_house)
     {
-        if (is_null($open_house)) {
-            throw new \InvalidArgumentException('non-nullable open_house cannot be null');
-        }
         $this->container['open_house'] = $open_house;
 
         return $this;
@@ -11284,9 +10336,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOtherContractSource($other_contract_source)
     {
-        if (is_null($other_contract_source)) {
-            throw new \InvalidArgumentException('non-nullable other_contract_source cannot be null');
-        }
         $this->container['other_contract_source'] = $other_contract_source;
 
         return $this;
@@ -11311,9 +10360,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOtherFloorsText($other_floors_text)
     {
-        if (is_null($other_floors_text)) {
-            throw new \InvalidArgumentException('non-nullable other_floors_text cannot be null');
-        }
         $this->container['other_floors_text'] = $other_floors_text;
 
         return $this;
@@ -11338,9 +10384,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setParkingText($parking_text)
     {
-        if (is_null($parking_text)) {
-            throw new \InvalidArgumentException('non-nullable parking_text cannot be null');
-        }
         $this->container['parking_text'] = $parking_text;
 
         return $this;
@@ -11365,9 +10408,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPartiesDescriptionText($parties_description_text)
     {
-        if (is_null($parties_description_text)) {
-            throw new \InvalidArgumentException('non-nullable parties_description_text cannot be null');
-        }
         $this->container['parties_description_text'] = $parties_description_text;
 
         return $this;
@@ -11392,9 +10432,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPeculiaritiesText($peculiarities_text)
     {
-        if (is_null($peculiarities_text)) {
-            throw new \InvalidArgumentException('non-nullable peculiarities_text cannot be null');
-        }
         $this->container['peculiarities_text'] = $peculiarities_text;
 
         return $this;
@@ -11419,9 +10456,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPhotos($photos)
     {
-        if (is_null($photos)) {
-            throw new \InvalidArgumentException('non-nullable photos cannot be null');
-        }
         $this->container['photos'] = $photos;
 
         return $this;
@@ -11446,9 +10480,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setPriceDescriptionText($price_description_text)
     {
-        if (is_null($price_description_text)) {
-            throw new \InvalidArgumentException('non-nullable price_description_text cannot be null');
-        }
         $this->container['price_description_text'] = $price_description_text;
 
         return $this;
@@ -11473,9 +10504,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setProductsToPassOn($products_to_pass_on)
     {
-        if (is_null($products_to_pass_on)) {
-            throw new \InvalidArgumentException('non-nullable products_to_pass_on cannot be null');
-        }
         $this->container['products_to_pass_on'] = $products_to_pass_on;
 
         return $this;
@@ -11500,9 +10528,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRegistrationConditions($registration_conditions)
     {
-        if (is_null($registration_conditions)) {
-            throw new \InvalidArgumentException('non-nullable registration_conditions cannot be null');
-        }
         $this->container['registration_conditions'] = $registration_conditions;
 
         return $this;
@@ -11527,9 +10552,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRentOffer($rent_offer)
     {
-        if (is_null($rent_offer)) {
-            throw new \InvalidArgumentException('non-nullable rent_offer cannot be null');
-        }
         $this->container['rent_offer'] = $rent_offer;
 
         return $this;
@@ -11554,9 +10576,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSaleOffer($sale_offer)
     {
-        if (is_null($sale_offer)) {
-            throw new \InvalidArgumentException('non-nullable sale_offer cannot be null');
-        }
         $this->container['sale_offer'] = $sale_offer;
 
         return $this;
@@ -11581,9 +10600,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSecondFloorText($second_floor_text)
     {
-        if (is_null($second_floor_text)) {
-            throw new \InvalidArgumentException('non-nullable second_floor_text cannot be null');
-        }
         $this->container['second_floor_text'] = $second_floor_text;
 
         return $this;
@@ -11608,9 +10624,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSpecialText($special_text)
     {
-        if (is_null($special_text)) {
-            throw new \InvalidArgumentException('non-nullable special_text cannot be null');
-        }
         $this->container['special_text'] = $special_text;
 
         return $this;
@@ -11635,9 +10648,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTags($tags)
     {
-        if (is_null($tags)) {
-            throw new \InvalidArgumentException('non-nullable tags cannot be null');
-        }
         $this->container['tags'] = $tags;
 
         return $this;
@@ -11662,9 +10672,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setThirdPartyMedia($third_party_media)
     {
-        if (is_null($third_party_media)) {
-            throw new \InvalidArgumentException('non-nullable third_party_media cannot be null');
-        }
         $this->container['third_party_media'] = $third_party_media;
 
         return $this;
@@ -11689,9 +10696,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTitleText($title_text)
     {
-        if (is_null($title_text)) {
-            throw new \InvalidArgumentException('non-nullable title_text cannot be null');
-        }
         $this->container['title_text'] = $title_text;
 
         return $this;
@@ -11716,9 +10720,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setVideos($videos)
     {
-        if (is_null($videos)) {
-            throw new \InvalidArgumentException('non-nullable videos cannot be null');
-        }
         $this->container['videos'] = $videos;
 
         return $this;
@@ -11743,9 +10744,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWaitingTime($waiting_time)
     {
-        if (is_null($waiting_time)) {
-            throw new \InvalidArgumentException('non-nullable waiting_time cannot be null');
-        }
         $this->container['waiting_time'] = $waiting_time;
 
         return $this;
@@ -11770,9 +10768,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWebAddress($web_address)
     {
-        if (is_null($web_address)) {
-            throw new \InvalidArgumentException('non-nullable web_address cannot be null');
-        }
         $this->container['web_address'] = $web_address;
 
         return $this;
@@ -11797,9 +10792,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWithdrawnDateTime($withdrawn_date_time)
     {
-        if (is_null($withdrawn_date_time)) {
-            throw new \InvalidArgumentException('non-nullable withdrawn_date_time cannot be null');
-        }
         $this->container['withdrawn_date_time'] = $withdrawn_date_time;
 
         return $this;
@@ -11824,9 +10816,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setWithdrawReason($withdraw_reason)
     {
-        if (is_null($withdraw_reason)) {
-            throw new \InvalidArgumentException('non-nullable withdraw_reason cannot be null');
-        }
         $this->container['withdraw_reason'] = $withdraw_reason;
 
         return $this;
@@ -11851,9 +10840,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -11878,9 +10864,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -11905,9 +10888,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -11932,9 +10912,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -11959,9 +10936,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -11986,9 +10960,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -12013,9 +10984,6 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -12040,11 +11008,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling AcquisitionObjectAssignment., must be bigger than or equal to 1.');
         }
 

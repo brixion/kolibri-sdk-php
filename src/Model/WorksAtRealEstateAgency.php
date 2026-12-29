@@ -304,9 +304,6 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -331,9 +328,6 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -358,9 +352,6 @@ class WorksAtRealEstateAgency implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setRole($role)
     {
-        if (is_null($role)) {
-            throw new \InvalidArgumentException('non-nullable role cannot be null');
-        }
         $this->container['role'] = $role;
 
         return $this;

@@ -325,9 +325,6 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
      */
     public function setNewEndDateTime($new_end_date_time)
     {
-        if (is_null($new_end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable new_end_date_time cannot be null');
-        }
         $this->container['new_end_date_time'] = $new_end_date_time;
 
         return $this;
@@ -352,9 +349,6 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
      */
     public function setNewStartDateTime($new_start_date_time)
     {
-        if (is_null($new_start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable new_start_date_time cannot be null');
-        }
         $this->container['new_start_date_time'] = $new_start_date_time;
 
         return $this;
@@ -379,9 +373,6 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
      */
     public function setOriginalStartDateTime($original_start_date_time)
     {
-        if (is_null($original_start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable original_start_date_time cannot be null');
-        }
         $this->container['original_start_date_time'] = $original_start_date_time;
 
         return $this;
@@ -406,9 +397,6 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
      */
     public function setAllDayEvent($all_day_event)
     {
-        if (is_null($all_day_event)) {
-            throw new \InvalidArgumentException('non-nullable all_day_event cannot be null');
-        }
         $this->container['all_day_event'] = $all_day_event;
 
         return $this;
@@ -433,11 +421,7 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
-
-        if ((mb_strlen($parent_id) < 1)) {
+        if ($parent_id !== null && (mb_strlen($parent_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $parent_id when calling AgendaItemsAddRecurrencyExceptionRequest., must be bigger than or equal to 1.');
         }
 

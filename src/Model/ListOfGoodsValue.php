@@ -308,9 +308,6 @@ class ListOfGoodsValue implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -335,9 +332,6 @@ class ListOfGoodsValue implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setListOfGoodsType($list_of_goods_type)
     {
-        if (is_null($list_of_goods_type)) {
-            throw new \InvalidArgumentException('non-nullable list_of_goods_type cannot be null');
-        }
         $this->container['list_of_goods_type'] = $list_of_goods_type;
 
         return $this;
@@ -362,9 +356,6 @@ class ListOfGoodsValue implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTakeOverSpecification($take_over_specification)
     {
-        if (is_null($take_over_specification)) {
-            throw new \InvalidArgumentException('non-nullable take_over_specification cannot be null');
-        }
         $this->container['take_over_specification'] = $take_over_specification;
 
         return $this;
@@ -389,9 +380,6 @@ class ListOfGoodsValue implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubEntries($sub_entries)
     {
-        if (is_null($sub_entries)) {
-            throw new \InvalidArgumentException('non-nullable sub_entries cannot be null');
-        }
         $this->container['sub_entries'] = $sub_entries;
 
         return $this;

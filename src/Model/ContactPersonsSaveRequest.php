@@ -287,9 +287,6 @@ class ContactPersonsSaveRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setContactPerson($contact_person)
     {
-        if (is_null($contact_person)) {
-            throw new \InvalidArgumentException('non-nullable contact_person cannot be null');
-        }
         $this->container['contact_person'] = $contact_person;
 
         return $this;

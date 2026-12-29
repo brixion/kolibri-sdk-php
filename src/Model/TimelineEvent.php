@@ -572,9 +572,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAccessDeniedForCurrentUser($access_denied_for_current_user)
     {
-        if (is_null($access_denied_for_current_user)) {
-            throw new \InvalidArgumentException('non-nullable access_denied_for_current_user cannot be null');
-        }
         $this->container['access_denied_for_current_user'] = $access_denied_for_current_user;
 
         return $this;
@@ -599,9 +596,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setActionSubType($action_sub_type)
     {
-        if (is_null($action_sub_type)) {
-            throw new \InvalidArgumentException('non-nullable action_sub_type cannot be null');
-        }
         $this->container['action_sub_type'] = $action_sub_type;
 
         return $this;
@@ -626,9 +620,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setActionType($action_type)
     {
-        if (is_null($action_type)) {
-            throw new \InvalidArgumentException('non-nullable action_type cannot be null');
-        }
         $this->container['action_type'] = $action_type;
 
         return $this;
@@ -653,9 +644,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAllDayEvent($all_day_event)
     {
-        if (is_null($all_day_event)) {
-            throw new \InvalidArgumentException('non-nullable all_day_event cannot be null');
-        }
         $this->container['all_day_event'] = $all_day_event;
 
         return $this;
@@ -680,9 +668,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCategoryId($category_id)
     {
-        if (is_null($category_id)) {
-            throw new \InvalidArgumentException('non-nullable category_id cannot be null');
-        }
         $this->container['category_id'] = $category_id;
 
         return $this;
@@ -707,9 +692,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCompletedPercentage($completed_percentage)
     {
-        if (is_null($completed_percentage)) {
-            throw new \InvalidArgumentException('non-nullable completed_percentage cannot be null');
-        }
         $this->container['completed_percentage'] = $completed_percentage;
 
         return $this;
@@ -734,9 +716,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCurrency($currency)
     {
-        if (is_null($currency)) {
-            throw new \InvalidArgumentException('non-nullable currency cannot be null');
-        }
         $this->container['currency'] = $currency;
 
         return $this;
@@ -761,9 +740,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDate($date)
     {
-        if (is_null($date)) {
-            throw new \InvalidArgumentException('non-nullable date cannot be null');
-        }
         $this->container['date'] = $date;
 
         return $this;
@@ -788,9 +764,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -815,9 +788,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -842,9 +812,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDate($end_date)
     {
-        if (is_null($end_date)) {
-            throw new \InvalidArgumentException('non-nullable end_date cannot be null');
-        }
         $this->container['end_date'] = $end_date;
 
         return $this;
@@ -869,9 +836,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceNumber($invoice_number)
     {
-        if (is_null($invoice_number)) {
-            throw new \InvalidArgumentException('non-nullable invoice_number cannot be null');
-        }
         $this->container['invoice_number'] = $invoice_number;
 
         return $this;
@@ -896,9 +860,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceStatus($invoice_status)
     {
-        if (is_null($invoice_status)) {
-            throw new \InvalidArgumentException('non-nullable invoice_status cannot be null');
-        }
         $this->container['invoice_status'] = $invoice_status;
 
         return $this;
@@ -923,9 +884,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceTotalAmount($invoice_total_amount)
     {
-        if (is_null($invoice_total_amount)) {
-            throw new \InvalidArgumentException('non-nullable invoice_total_amount cannot be null');
-        }
         $this->container['invoice_total_amount'] = $invoice_total_amount;
 
         return $this;
@@ -950,9 +908,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -977,9 +932,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsCanceled($is_canceled)
     {
-        if (is_null($is_canceled)) {
-            throw new \InvalidArgumentException('non-nullable is_canceled cannot be null');
-        }
         $this->container['is_canceled'] = $is_canceled;
 
         return $this;
@@ -1004,9 +956,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsCompleted($is_completed)
     {
-        if (is_null($is_completed)) {
-            throw new \InvalidArgumentException('non-nullable is_completed cannot be null');
-        }
         $this->container['is_completed'] = $is_completed;
 
         return $this;
@@ -1031,9 +980,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsConfirmed($is_confirmed)
     {
-        if (is_null($is_confirmed)) {
-            throw new \InvalidArgumentException('non-nullable is_confirmed cannot be null');
-        }
         $this->container['is_confirmed'] = $is_confirmed;
 
         return $this;
@@ -1058,9 +1004,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsPrivate($is_private)
     {
-        if (is_null($is_private)) {
-            throw new \InvalidArgumentException('non-nullable is_private cannot be null');
-        }
         $this->container['is_private'] = $is_private;
 
         return $this;
@@ -1085,9 +1028,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsRecurring($is_recurring)
     {
-        if (is_null($is_recurring)) {
-            throw new \InvalidArgumentException('non-nullable is_recurring cannot be null');
-        }
         $this->container['is_recurring'] = $is_recurring;
 
         return $this;
@@ -1112,9 +1052,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignments($linked_assignments)
     {
-        if (is_null($linked_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignments cannot be null');
-        }
         $this->container['linked_assignments'] = $linked_assignments;
 
         return $this;
@@ -1139,9 +1076,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1166,9 +1100,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployees($linked_employees)
     {
-        if (is_null($linked_employees)) {
-            throw new \InvalidArgumentException('non-nullable linked_employees cannot be null');
-        }
         $this->container['linked_employees'] = $linked_employees;
 
         return $this;
@@ -1193,9 +1124,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1220,9 +1148,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -1247,9 +1172,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedMessages($linked_messages)
     {
-        if (is_null($linked_messages)) {
-            throw new \InvalidArgumentException('non-nullable linked_messages cannot be null');
-        }
         $this->container['linked_messages'] = $linked_messages;
 
         return $this;
@@ -1274,9 +1196,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOldPrice($old_price)
     {
-        if (is_null($old_price)) {
-            throw new \InvalidArgumentException('non-nullable old_price cannot be null');
-        }
         $this->container['old_price'] = $old_price;
 
         return $this;
@@ -1301,9 +1220,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPrice($price)
     {
-        if (is_null($price)) {
-            throw new \InvalidArgumentException('non-nullable price cannot be null');
-        }
         $this->container['price'] = $price;
 
         return $this;
@@ -1328,9 +1244,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPriority($priority)
     {
-        if (is_null($priority)) {
-            throw new \InvalidArgumentException('non-nullable priority cannot be null');
-        }
         $this->container['priority'] = $priority;
 
         return $this;
@@ -1355,9 +1268,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -1382,9 +1292,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaskStatus($task_status)
     {
-        if (is_null($task_status)) {
-            throw new \InvalidArgumentException('non-nullable task_status cannot be null');
-        }
         $this->container['task_status'] = $task_status;
 
         return $this;
@@ -1409,9 +1316,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWithdrawReason($withdraw_reason)
     {
-        if (is_null($withdraw_reason)) {
-            throw new \InvalidArgumentException('non-nullable withdraw_reason cannot be null');
-        }
         $this->container['withdraw_reason'] = $withdraw_reason;
 
         return $this;
@@ -1436,9 +1340,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBidDateTime($bid_date_time)
     {
-        if (is_null($bid_date_time)) {
-            throw new \InvalidArgumentException('non-nullable bid_date_time cannot be null');
-        }
         $this->container['bid_date_time'] = $bid_date_time;
 
         return $this;
@@ -1463,9 +1364,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBidValidUntil($bid_valid_until)
     {
-        if (is_null($bid_valid_until)) {
-            throw new \InvalidArgumentException('non-nullable bid_valid_until cannot be null');
-        }
         $this->container['bid_valid_until'] = $bid_valid_until;
 
         return $this;
@@ -1490,9 +1388,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDeniedDateTime($denied_date_time)
     {
-        if (is_null($denied_date_time)) {
-            throw new \InvalidArgumentException('non-nullable denied_date_time cannot be null');
-        }
         $this->container['denied_date_time'] = $denied_date_time;
 
         return $this;
@@ -1517,9 +1412,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAcceptedDateTime($accepted_date_time)
     {
-        if (is_null($accepted_date_time)) {
-            throw new \InvalidArgumentException('non-nullable accepted_date_time cannot be null');
-        }
         $this->container['accepted_date_time'] = $accepted_date_time;
 
         return $this;
@@ -1544,9 +1436,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBidStatus($bid_status)
     {
-        if (is_null($bid_status)) {
-            throw new \InvalidArgumentException('non-nullable bid_status cannot be null');
-        }
         $this->container['bid_status'] = $bid_status;
 
         return $this;
@@ -1571,9 +1460,6 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedBid($linked_bid)
     {
-        if (is_null($linked_bid)) {
-            throw new \InvalidArgumentException('non-nullable linked_bid cannot be null');
-        }
         $this->container['linked_bid'] = $linked_bid;
 
         return $this;
@@ -1598,11 +1484,7 @@ class TimelineEvent implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling TimelineEvent., must be bigger than or equal to 1.');
         }
 

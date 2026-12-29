@@ -284,9 +284,6 @@ class TemplateDefinitionMergeTextResponse implements ModelInterface, ArrayAccess
      */
     public function setMergedSections($merged_sections)
     {
-        if (is_null($merged_sections)) {
-            throw new \InvalidArgumentException('non-nullable merged_sections cannot be null');
-        }
         $this->container['merged_sections'] = $merged_sections;
 
         return $this;

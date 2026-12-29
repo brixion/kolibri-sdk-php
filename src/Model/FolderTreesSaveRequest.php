@@ -302,13 +302,10 @@ class FolderTreesSaveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling FolderTreesSaveRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling FolderTreesSaveRequest., must be bigger than or equal to 0.');
         }
 
@@ -336,9 +333,6 @@ class FolderTreesSaveRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setFolderTree($folder_tree)
     {
-        if (is_null($folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable folder_tree cannot be null');
-        }
         $this->container['folder_tree'] = $folder_tree;
 
         return $this;

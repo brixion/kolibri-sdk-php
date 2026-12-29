@@ -808,9 +808,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setAssignmentPhase($assignment_phase)
     {
-        if (is_null($assignment_phase)) {
-            throw new \InvalidArgumentException('non-nullable assignment_phase cannot be null');
-        }
         $this->container['assignment_phase'] = $assignment_phase;
 
         return $this;
@@ -835,9 +832,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setAvailabilityStatus($availability_status)
     {
-        if (is_null($availability_status)) {
-            throw new \InvalidArgumentException('non-nullable availability_status cannot be null');
-        }
         $this->container['availability_status'] = $availability_status;
 
         return $this;
@@ -862,9 +856,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setCountryCode($country_code)
     {
-        if (is_null($country_code)) {
-            throw new \InvalidArgumentException('non-nullable country_code cannot be null');
-        }
         $this->container['country_code'] = $country_code;
 
         return $this;
@@ -889,9 +880,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateRentedReservation($date_rented_reservation)
     {
-        if (is_null($date_rented_reservation)) {
-            throw new \InvalidArgumentException('non-nullable date_rented_reservation cannot be null');
-        }
         $this->container['date_rented_reservation'] = $date_rented_reservation;
 
         return $this;
@@ -916,9 +904,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateSold($date_sold)
     {
-        if (is_null($date_sold)) {
-            throw new \InvalidArgumentException('non-nullable date_sold cannot be null');
-        }
         $this->container['date_sold'] = $date_sold;
 
         return $this;
@@ -943,9 +928,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateSoldReservation($date_sold_reservation)
     {
-        if (is_null($date_sold_reservation)) {
-            throw new \InvalidArgumentException('non-nullable date_sold_reservation cannot be null');
-        }
         $this->container['date_sold_reservation'] = $date_sold_reservation;
 
         return $this;
@@ -970,9 +952,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateTransfer($date_transfer)
     {
-        if (is_null($date_transfer)) {
-            throw new \InvalidArgumentException('non-nullable date_transfer cannot be null');
-        }
         $this->container['date_transfer'] = $date_transfer;
 
         return $this;
@@ -997,9 +976,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -1024,9 +1000,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setForRent($for_rent)
     {
-        if (is_null($for_rent)) {
-            throw new \InvalidArgumentException('non-nullable for_rent cannot be null');
-        }
         $this->container['for_rent'] = $for_rent;
 
         return $this;
@@ -1051,9 +1024,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setForSale($for_sale)
     {
-        if (is_null($for_sale)) {
-            throw new \InvalidArgumentException('non-nullable for_sale cannot be null');
-        }
         $this->container['for_sale'] = $for_sale;
 
         return $this;
@@ -1078,9 +1048,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setHasCadastres($has_cadastres)
     {
-        if (is_null($has_cadastres)) {
-            throw new \InvalidArgumentException('non-nullable has_cadastres cannot be null');
-        }
         $this->container['has_cadastres'] = $has_cadastres;
 
         return $this;
@@ -1105,9 +1072,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1132,9 +1096,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsPartOfProject($is_part_of_project)
     {
-        if (is_null($is_part_of_project)) {
-            throw new \InvalidArgumentException('non-nullable is_part_of_project cannot be null');
-        }
         $this->container['is_part_of_project'] = $is_part_of_project;
 
         return $this;
@@ -1159,9 +1120,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setConstructionNumber($construction_number)
     {
-        if (is_null($construction_number)) {
-            throw new \InvalidArgumentException('non-nullable construction_number cannot be null');
-        }
         $this->container['construction_number'] = $construction_number;
 
         return $this;
@@ -1186,9 +1144,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setConstructionNumberString($construction_number_string)
     {
-        if (is_null($construction_number_string)) {
-            throw new \InvalidArgumentException('non-nullable construction_number_string cannot be null');
-        }
         $this->container['construction_number_string'] = $construction_number_string;
 
         return $this;
@@ -1213,9 +1168,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setKeyNote($key_note)
     {
-        if (is_null($key_note)) {
-            throw new \InvalidArgumentException('non-nullable key_note cannot be null');
-        }
         $this->container['key_note'] = $key_note;
 
         return $this;
@@ -1240,9 +1192,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setKeyNr($key_nr)
     {
-        if (is_null($key_nr)) {
-            throw new \InvalidArgumentException('non-nullable key_nr cannot be null');
-        }
         $this->container['key_nr'] = $key_nr;
 
         return $this;
@@ -1267,9 +1216,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -1294,9 +1240,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -1321,9 +1264,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedNotaries($linked_notaries)
     {
-        if (is_null($linked_notaries)) {
-            throw new \InvalidArgumentException('non-nullable linked_notaries cannot be null');
-        }
         $this->container['linked_notaries'] = $linked_notaries;
 
         return $this;
@@ -1348,9 +1288,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedOffice($linked_office)
     {
-        if (is_null($linked_office)) {
-            throw new \InvalidArgumentException('non-nullable linked_office cannot be null');
-        }
         $this->container['linked_office'] = $linked_office;
 
         return $this;
@@ -1375,9 +1312,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedPropertyManagers($linked_property_managers)
     {
-        if (is_null($linked_property_managers)) {
-            throw new \InvalidArgumentException('non-nullable linked_property_managers cannot be null');
-        }
         $this->container['linked_property_managers'] = $linked_property_managers;
 
         return $this;
@@ -1402,9 +1336,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedVendors($linked_vendors)
     {
-        if (is_null($linked_vendors)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendors cannot be null');
-        }
         $this->container['linked_vendors'] = $linked_vendors;
 
         return $this;
@@ -1429,9 +1360,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedClients($linked_clients)
     {
-        if (is_null($linked_clients)) {
-            throw new \InvalidArgumentException('non-nullable linked_clients cannot be null');
-        }
         $this->container['linked_clients'] = $linked_clients;
 
         return $this;
@@ -1456,9 +1384,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setListingType($listing_type)
     {
-        if (is_null($listing_type)) {
-            throw new \InvalidArgumentException('non-nullable listing_type cannot be null');
-        }
         $this->container['listing_type'] = $listing_type;
 
         return $this;
@@ -1483,9 +1408,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -1510,9 +1432,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setMandateDateTime($mandate_date_time)
     {
-        if (is_null($mandate_date_time)) {
-            throw new \InvalidArgumentException('non-nullable mandate_date_time cannot be null');
-        }
         $this->container['mandate_date_time'] = $mandate_date_time;
 
         return $this;
@@ -1537,9 +1456,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPhoto1Url($photo1_url)
     {
-        if (is_null($photo1_url)) {
-            throw new \InvalidArgumentException('non-nullable photo1_url cannot be null');
-        }
         $this->container['photo1_url'] = $photo1_url;
 
         return $this;
@@ -1564,9 +1480,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPhoto2Url($photo2_url)
     {
-        if (is_null($photo2_url)) {
-            throw new \InvalidArgumentException('non-nullable photo2_url cannot be null');
-        }
         $this->container['photo2_url'] = $photo2_url;
 
         return $this;
@@ -1591,9 +1504,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPhoto3Url($photo3_url)
     {
-        if (is_null($photo3_url)) {
-            throw new \InvalidArgumentException('non-nullable photo3_url cannot be null');
-        }
         $this->container['photo3_url'] = $photo3_url;
 
         return $this;
@@ -1618,9 +1528,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -1645,9 +1552,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedProjectAssignment($linked_project_assignment)
     {
-        if (is_null($linked_project_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_project_assignment cannot be null');
-        }
         $this->container['linked_project_assignment'] = $linked_project_assignment;
 
         return $this;
@@ -1672,9 +1576,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedObjectTypeAssignment($linked_object_type_assignment)
     {
-        if (is_null($linked_object_type_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_object_type_assignment cannot be null');
-        }
         $this->container['linked_object_type_assignment'] = $linked_object_type_assignment;
 
         return $this;
@@ -1699,9 +1600,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedBids($linked_bids)
     {
-        if (is_null($linked_bids)) {
-            throw new \InvalidArgumentException('non-nullable linked_bids cannot be null');
-        }
         $this->container['linked_bids'] = $linked_bids;
 
         return $this;
@@ -1726,9 +1624,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setPublicReference($public_reference)
     {
-        if (is_null($public_reference)) {
-            throw new \InvalidArgumentException('non-nullable public_reference cannot be null');
-        }
         $this->container['public_reference'] = $public_reference;
 
         return $this;
@@ -1753,9 +1648,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1780,9 +1672,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;
@@ -1807,9 +1696,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRentCommissionTotal($rent_commission_total)
     {
-        if (is_null($rent_commission_total)) {
-            throw new \InvalidArgumentException('non-nullable rent_commission_total cannot be null');
-        }
         $this->container['rent_commission_total'] = $rent_commission_total;
 
         return $this;
@@ -1834,9 +1720,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRentCondition($rent_condition)
     {
-        if (is_null($rent_condition)) {
-            throw new \InvalidArgumentException('non-nullable rent_condition cannot be null');
-        }
         $this->container['rent_condition'] = $rent_condition;
 
         return $this;
@@ -1861,9 +1744,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRentedFrom($rented_from)
     {
-        if (is_null($rented_from)) {
-            throw new \InvalidArgumentException('non-nullable rented_from cannot be null');
-        }
         $this->container['rented_from'] = $rented_from;
 
         return $this;
@@ -1888,9 +1768,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRentPrice($rent_price)
     {
-        if (is_null($rent_price)) {
-            throw new \InvalidArgumentException('non-nullable rent_price cannot be null');
-        }
         $this->container['rent_price'] = $rent_price;
 
         return $this;
@@ -1915,9 +1792,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRentPricePerUnit($rent_price_per_unit)
     {
-        if (is_null($rent_price_per_unit)) {
-            throw new \InvalidArgumentException('non-nullable rent_price_per_unit cannot be null');
-        }
         $this->container['rent_price_per_unit'] = $rent_price_per_unit;
 
         return $this;
@@ -1942,9 +1816,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRentPriceMax($rent_price_max)
     {
-        if (is_null($rent_price_max)) {
-            throw new \InvalidArgumentException('non-nullable rent_price_max cannot be null');
-        }
         $this->container['rent_price_max'] = $rent_price_max;
 
         return $this;
@@ -1969,9 +1840,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setRentVatCondition($rent_vat_condition)
     {
-        if (is_null($rent_vat_condition)) {
-            throw new \InvalidArgumentException('non-nullable rent_vat_condition cannot be null');
-        }
         $this->container['rent_vat_condition'] = $rent_vat_condition;
 
         return $this;
@@ -1996,9 +1864,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSaleCommissionTotal($sale_commission_total)
     {
-        if (is_null($sale_commission_total)) {
-            throw new \InvalidArgumentException('non-nullable sale_commission_total cannot be null');
-        }
         $this->container['sale_commission_total'] = $sale_commission_total;
 
         return $this;
@@ -2023,9 +1888,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSaleCondition($sale_condition)
     {
-        if (is_null($sale_condition)) {
-            throw new \InvalidArgumentException('non-nullable sale_condition cannot be null');
-        }
         $this->container['sale_condition'] = $sale_condition;
 
         return $this;
@@ -2050,9 +1912,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSalePrice($sale_price)
     {
-        if (is_null($sale_price)) {
-            throw new \InvalidArgumentException('non-nullable sale_price cannot be null');
-        }
         $this->container['sale_price'] = $sale_price;
 
         return $this;
@@ -2077,9 +1936,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSalePricePerUnit($sale_price_per_unit)
     {
-        if (is_null($sale_price_per_unit)) {
-            throw new \InvalidArgumentException('non-nullable sale_price_per_unit cannot be null');
-        }
         $this->container['sale_price_per_unit'] = $sale_price_per_unit;
 
         return $this;
@@ -2104,9 +1960,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSalePriceMax($sale_price_max)
     {
-        if (is_null($sale_price_max)) {
-            throw new \InvalidArgumentException('non-nullable sale_price_max cannot be null');
-        }
         $this->container['sale_price_max'] = $sale_price_max;
 
         return $this;
@@ -2131,9 +1984,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setSaleVatCondition($sale_vat_condition)
     {
-        if (is_null($sale_vat_condition)) {
-            throw new \InvalidArgumentException('non-nullable sale_vat_condition cannot be null');
-        }
         $this->container['sale_vat_condition'] = $sale_vat_condition;
 
         return $this;
@@ -2158,9 +2008,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setStreetNameAndNumber($street_name_and_number)
     {
-        if (is_null($street_name_and_number)) {
-            throw new \InvalidArgumentException('non-nullable street_name_and_number cannot be null');
-        }
         $this->container['street_name_and_number'] = $street_name_and_number;
 
         return $this;
@@ -2185,9 +2032,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTotalNrOfPhotos($total_nr_of_photos)
     {
-        if (is_null($total_nr_of_photos)) {
-            throw new \InvalidArgumentException('non-nullable total_nr_of_photos cannot be null');
-        }
         $this->container['total_nr_of_photos'] = $total_nr_of_photos;
 
         return $this;
@@ -2212,9 +2056,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTotalNrOfVideos($total_nr_of_videos)
     {
-        if (is_null($total_nr_of_videos)) {
-            throw new \InvalidArgumentException('non-nullable total_nr_of_videos cannot be null');
-        }
         $this->container['total_nr_of_videos'] = $total_nr_of_videos;
 
         return $this;
@@ -2239,9 +2080,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTypeOfAssignment($type_of_assignment)
     {
-        if (is_null($type_of_assignment)) {
-            throw new \InvalidArgumentException('non-nullable type_of_assignment cannot be null');
-        }
         $this->container['type_of_assignment'] = $type_of_assignment;
 
         return $this;
@@ -2266,9 +2104,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setVideo1Url($video1_url)
     {
-        if (is_null($video1_url)) {
-            throw new \InvalidArgumentException('non-nullable video1_url cannot be null');
-        }
         $this->container['video1_url'] = $video1_url;
 
         return $this;
@@ -2293,9 +2128,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setWithdrawnDateTime($withdrawn_date_time)
     {
-        if (is_null($withdrawn_date_time)) {
-            throw new \InvalidArgumentException('non-nullable withdrawn_date_time cannot be null');
-        }
         $this->container['withdrawn_date_time'] = $withdrawn_date_time;
 
         return $this;
@@ -2320,9 +2152,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setWithdrawReason($withdraw_reason)
     {
-        if (is_null($withdraw_reason)) {
-            throw new \InvalidArgumentException('non-nullable withdraw_reason cannot be null');
-        }
         $this->container['withdraw_reason'] = $withdraw_reason;
 
         return $this;
@@ -2347,9 +2176,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -2374,9 +2200,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLatitude($latitude)
     {
-        if (is_null($latitude)) {
-            throw new \InvalidArgumentException('non-nullable latitude cannot be null');
-        }
         $this->container['latitude'] = $latitude;
 
         return $this;
@@ -2401,9 +2224,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLongitude($longitude)
     {
-        if (is_null($longitude)) {
-            throw new \InvalidArgumentException('non-nullable longitude cannot be null');
-        }
         $this->container['longitude'] = $longitude;
 
         return $this;
@@ -2428,9 +2248,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -2455,9 +2272,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -2482,9 +2296,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -2509,9 +2320,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setFurnishing($furnishing)
     {
-        if (is_null($furnishing)) {
-            throw new \InvalidArgumentException('non-nullable furnishing cannot be null');
-        }
         $this->container['furnishing'] = $furnishing;
 
         return $this;
@@ -2536,9 +2344,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setNumberOfBedrooms($number_of_bedrooms)
     {
-        if (is_null($number_of_bedrooms)) {
-            throw new \InvalidArgumentException('non-nullable number_of_bedrooms cannot be null');
-        }
         $this->container['number_of_bedrooms'] = $number_of_bedrooms;
 
         return $this;
@@ -2563,9 +2368,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setNumberOfBathRooms($number_of_bath_rooms)
     {
-        if (is_null($number_of_bath_rooms)) {
-            throw new \InvalidArgumentException('non-nullable number_of_bath_rooms cannot be null');
-        }
         $this->container['number_of_bath_rooms'] = $number_of_bath_rooms;
 
         return $this;
@@ -2590,9 +2392,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setAcquisitionStatus($acquisition_status)
     {
-        if (is_null($acquisition_status)) {
-            throw new \InvalidArgumentException('non-nullable acquisition_status cannot be null');
-        }
         $this->container['acquisition_status'] = $acquisition_status;
 
         return $this;
@@ -2617,9 +2416,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setIsConfidential($is_confidential)
     {
-        if (is_null($is_confidential)) {
-            throw new \InvalidArgumentException('non-nullable is_confidential cannot be null');
-        }
         $this->container['is_confidential'] = $is_confidential;
 
         return $this;
@@ -2644,9 +2440,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setAvailableFrom($available_from)
     {
-        if (is_null($available_from)) {
-            throw new \InvalidArgumentException('non-nullable available_from cannot be null');
-        }
         $this->container['available_from'] = $available_from;
 
         return $this;
@@ -2671,9 +2464,6 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setAvailableUntil($available_until)
     {
-        if (is_null($available_until)) {
-            throw new \InvalidArgumentException('non-nullable available_until cannot be null');
-        }
         $this->container['available_until'] = $available_until;
 
         return $this;
@@ -2698,11 +2488,7 @@ class AssignmentSnapShot implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling AssignmentSnapShot., must be bigger than or equal to 1.');
         }
 

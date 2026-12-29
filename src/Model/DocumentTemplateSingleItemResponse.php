@@ -284,9 +284,6 @@ class DocumentTemplateSingleItemResponse implements ModelInterface, ArrayAccess,
      */
     public function setDocumentTemplate($document_template)
     {
-        if (is_null($document_template)) {
-            throw new \InvalidArgumentException('non-nullable document_template cannot be null');
-        }
         $this->container['document_template'] = $document_template;
 
         return $this;

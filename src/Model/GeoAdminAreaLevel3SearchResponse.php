@@ -284,9 +284,6 @@ class GeoAdminAreaLevel3SearchResponse implements ModelInterface, ArrayAccess, \
      */
     public function setResults($results)
     {
-        if (is_null($results)) {
-            throw new \InvalidArgumentException('non-nullable results cannot be null');
-        }
         $this->container['results'] = $results;
 
         return $this;

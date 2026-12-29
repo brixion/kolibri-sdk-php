@@ -294,9 +294,6 @@ class PublicationsSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setResults($results)
     {
-        if (is_null($results)) {
-            throw new \InvalidArgumentException('non-nullable results cannot be null');
-        }
         $this->container['results'] = $results;
 
         return $this;
@@ -321,9 +318,6 @@ class PublicationsSearchResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setTotalResults($total_results)
     {
-        if (is_null($total_results)) {
-            throw new \InvalidArgumentException('non-nullable total_results cannot be null');
-        }
         $this->container['total_results'] = $total_results;
 
         return $this;

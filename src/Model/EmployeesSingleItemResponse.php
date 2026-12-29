@@ -284,9 +284,6 @@ class EmployeesSingleItemResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setEmployee($employee)
     {
-        if (is_null($employee)) {
-            throw new \InvalidArgumentException('non-nullable employee cannot be null');
-        }
         $this->container['employee'] = $employee;
 
         return $this;

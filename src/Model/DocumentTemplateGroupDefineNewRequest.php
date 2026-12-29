@@ -287,9 +287,6 @@ class DocumentTemplateGroupDefineNewRequest implements ModelInterface, ArrayAcce
      */
     public function setGroupId($group_id)
     {
-        if (is_null($group_id)) {
-            throw new \InvalidArgumentException('non-nullable group_id cannot be null');
-        }
         $this->container['group_id'] = $group_id;
 
         return $this;

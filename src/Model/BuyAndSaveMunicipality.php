@@ -294,9 +294,6 @@ class BuyAndSaveMunicipality implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setMunicipalityId($municipality_id)
     {
-        if (is_null($municipality_id)) {
-            throw new \InvalidArgumentException('non-nullable municipality_id cannot be null');
-        }
         $this->container['municipality_id'] = $municipality_id;
 
         return $this;
@@ -321,9 +318,6 @@ class BuyAndSaveMunicipality implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setMunicipalityName($municipality_name)
     {
-        if (is_null($municipality_name)) {
-            throw new \InvalidArgumentException('non-nullable municipality_name cannot be null');
-        }
         $this->container['municipality_name'] = $municipality_name;
 
         return $this;

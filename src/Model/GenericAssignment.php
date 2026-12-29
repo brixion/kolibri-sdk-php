@@ -480,9 +480,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setGenericAssignmentStatus($generic_assignment_status)
     {
-        if (is_null($generic_assignment_status)) {
-            throw new \InvalidArgumentException('non-nullable generic_assignment_status cannot be null');
-        }
         $this->container['generic_assignment_status'] = $generic_assignment_status;
 
         return $this;
@@ -507,9 +504,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setGenericAssignmentCategoryId($generic_assignment_category_id)
     {
-        if (is_null($generic_assignment_category_id)) {
-            throw new \InvalidArgumentException('non-nullable generic_assignment_category_id cannot be null');
-        }
         $this->container['generic_assignment_category_id'] = $generic_assignment_category_id;
 
         return $this;
@@ -534,9 +528,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setStartDateTime($start_date_time)
     {
-        if (is_null($start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable start_date_time cannot be null');
-        }
         $this->container['start_date_time'] = $start_date_time;
 
         return $this;
@@ -561,9 +552,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setEndDateTime($end_date_time)
     {
-        if (is_null($end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable end_date_time cannot be null');
-        }
         $this->container['end_date_time'] = $end_date_time;
 
         return $this;
@@ -588,13 +576,10 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setTitle($title)
     {
-        if (is_null($title)) {
-            throw new \InvalidArgumentException('non-nullable title cannot be null');
-        }
-        if ((mb_strlen($title) > 1000)) {
+        if ($title !== null && (mb_strlen($title) > 1000)) {
             throw new \InvalidArgumentException('invalid length for $title when calling GenericAssignment., must be smaller than or equal to 1000.');
         }
-        if ((mb_strlen($title) < 1)) {
+        if ($title !== null && (mb_strlen($title) < 1)) {
             throw new \InvalidArgumentException('invalid length for $title when calling GenericAssignment., must be bigger than or equal to 1.');
         }
 
@@ -622,10 +607,7 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
-        if ((mb_strlen($description) > 100000)) {
+        if ($description !== null && (mb_strlen($description) > 100000)) {
             throw new \InvalidArgumentException('invalid length for $description when calling GenericAssignment., must be smaller than or equal to 100000.');
         }
 
@@ -653,9 +635,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setPublicReference($public_reference)
     {
-        if (is_null($public_reference)) {
-            throw new \InvalidArgumentException('non-nullable public_reference cannot be null');
-        }
         $this->container['public_reference'] = $public_reference;
 
         return $this;
@@ -680,9 +659,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedEmployees($linked_employees)
     {
-        if (is_null($linked_employees)) {
-            throw new \InvalidArgumentException('non-nullable linked_employees cannot be null');
-        }
         $this->container['linked_employees'] = $linked_employees;
 
         return $this;
@@ -707,9 +683,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedAssignments($linked_assignments)
     {
-        if (is_null($linked_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignments cannot be null');
-        }
         $this->container['linked_assignments'] = $linked_assignments;
 
         return $this;
@@ -734,9 +707,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedOffice($linked_office)
     {
-        if (is_null($linked_office)) {
-            throw new \InvalidArgumentException('non-nullable linked_office cannot be null');
-        }
         $this->container['linked_office'] = $linked_office;
 
         return $this;
@@ -761,9 +731,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -788,9 +755,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedFolderTree($linked_folder_tree)
     {
-        if (is_null($linked_folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable linked_folder_tree cannot be null');
-        }
         $this->container['linked_folder_tree'] = $linked_folder_tree;
 
         return $this;
@@ -815,9 +779,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setPhotos($photos)
     {
-        if (is_null($photos)) {
-            throw new \InvalidArgumentException('non-nullable photos cannot be null');
-        }
         $this->container['photos'] = $photos;
 
         return $this;
@@ -842,9 +803,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsPrivate($is_private)
     {
-        if (is_null($is_private)) {
-            throw new \InvalidArgumentException('non-nullable is_private cannot be null');
-        }
         $this->container['is_private'] = $is_private;
 
         return $this;
@@ -869,9 +827,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -896,9 +851,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -923,9 +875,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -950,9 +899,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -977,9 +923,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1004,9 +947,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1031,9 +971,6 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1058,11 +995,7 @@ class GenericAssignment implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling GenericAssignment., must be bigger than or equal to 1.');
         }
 

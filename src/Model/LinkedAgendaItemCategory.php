@@ -347,9 +347,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setBackColor($back_color)
     {
-        if (is_null($back_color)) {
-            throw new \InvalidArgumentException('non-nullable back_color cannot be null');
-        }
         $this->container['back_color'] = $back_color;
 
         return $this;
@@ -374,9 +371,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFrontColor($front_color)
     {
-        if (is_null($front_color)) {
-            throw new \InvalidArgumentException('non-nullable front_color cannot be null');
-        }
         $this->container['front_color'] = $front_color;
 
         return $this;
@@ -401,9 +395,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -428,9 +419,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setNeedsToBeConfirmed($needs_to_be_confirmed)
     {
-        if (is_null($needs_to_be_confirmed)) {
-            throw new \InvalidArgumentException('non-nullable needs_to_be_confirmed cannot be null');
-        }
         $this->container['needs_to_be_confirmed'] = $needs_to_be_confirmed;
 
         return $this;
@@ -455,9 +443,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setCategoryType($category_type)
     {
-        if (is_null($category_type)) {
-            throw new \InvalidArgumentException('non-nullable category_type cannot be null');
-        }
         $this->container['category_type'] = $category_type;
 
         return $this;
@@ -482,9 +467,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -509,9 +491,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -536,9 +515,6 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -563,11 +539,7 @@ class LinkedAgendaItemCategory implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling LinkedAgendaItemCategory., must be bigger than or equal to 1.');
         }
 

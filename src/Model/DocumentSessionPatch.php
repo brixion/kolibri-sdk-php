@@ -284,9 +284,6 @@ class DocumentSessionPatch implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;

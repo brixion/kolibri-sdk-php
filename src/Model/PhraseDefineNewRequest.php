@@ -287,9 +287,6 @@ class PhraseDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setCategoryId($category_id)
     {
-        if (is_null($category_id)) {
-            throw new \InvalidArgumentException('non-nullable category_id cannot be null');
-        }
         $this->container['category_id'] = $category_id;
 
         return $this;

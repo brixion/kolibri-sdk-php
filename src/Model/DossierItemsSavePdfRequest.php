@@ -308,9 +308,6 @@ class DossierItemsSavePdfRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setHtmlString($html_string)
     {
-        if (is_null($html_string)) {
-            throw new \InvalidArgumentException('non-nullable html_string cannot be null');
-        }
         $this->container['html_string'] = $html_string;
 
         return $this;
@@ -335,9 +332,6 @@ class DossierItemsSavePdfRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setHeaderHtml($header_html)
     {
-        if (is_null($header_html)) {
-            throw new \InvalidArgumentException('non-nullable header_html cannot be null');
-        }
         $this->container['header_html'] = $header_html;
 
         return $this;
@@ -362,9 +356,6 @@ class DossierItemsSavePdfRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
         $this->container['file_name'] = $file_name;
 
         return $this;
@@ -389,9 +380,6 @@ class DossierItemsSavePdfRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;
