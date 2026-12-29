@@ -284,9 +284,6 @@ class AcquisitionObjectAssignmentsSingleItemResponse implements ModelInterface, 
      */
     public function setAcquisitionObjectAssignment($acquisition_object_assignment)
     {
-        if (is_null($acquisition_object_assignment)) {
-            throw new \InvalidArgumentException('non-nullable acquisition_object_assignment cannot be null');
-        }
         $this->container['acquisition_object_assignment'] = $acquisition_object_assignment;
 
         return $this;

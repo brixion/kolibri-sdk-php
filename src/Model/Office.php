@@ -487,9 +487,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAboutMe($about_me)
     {
-        if (is_null($about_me)) {
-            throw new \InvalidArgumentException('non-nullable about_me cannot be null');
-        }
         $this->container['about_me'] = $about_me;
 
         return $this;
@@ -514,9 +511,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssociationInfo($association_info)
     {
-        if (is_null($association_info)) {
-            throw new \InvalidArgumentException('non-nullable association_info cannot be null');
-        }
         $this->container['association_info'] = $association_info;
 
         return $this;
@@ -541,9 +535,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssociationInfoAlt($association_info_alt)
     {
-        if (is_null($association_info_alt)) {
-            throw new \InvalidArgumentException('non-nullable association_info_alt cannot be null');
-        }
         $this->container['association_info_alt'] = $association_info_alt;
 
         return $this;
@@ -568,9 +559,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -595,9 +583,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailAddresses($email_addresses)
     {
-        if (is_null($email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable email_addresses cannot be null');
-        }
         $this->container['email_addresses'] = $email_addresses;
 
         return $this;
@@ -622,9 +607,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsMainOffice($is_main_office)
     {
-        if (is_null($is_main_office)) {
-            throw new \InvalidArgumentException('non-nullable is_main_office cannot be null');
-        }
         $this->container['is_main_office'] = $is_main_office;
 
         return $this;
@@ -649,9 +631,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployees($linked_employees)
     {
-        if (is_null($linked_employees)) {
-            throw new \InvalidArgumentException('non-nullable linked_employees cannot be null');
-        }
         $this->container['linked_employees'] = $linked_employees;
 
         return $this;
@@ -676,9 +655,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLogo($logo)
     {
-        if (is_null($logo)) {
-            throw new \InvalidArgumentException('non-nullable logo cannot be null');
-        }
         $this->container['logo'] = $logo;
 
         return $this;
@@ -703,9 +679,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -730,9 +703,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumbers($phone_numbers)
     {
-        if (is_null($phone_numbers)) {
-            throw new \InvalidArgumentException('non-nullable phone_numbers cannot be null');
-        }
         $this->container['phone_numbers'] = $phone_numbers;
 
         return $this;
@@ -757,9 +727,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalAddress($postal_address)
     {
-        if (is_null($postal_address)) {
-            throw new \InvalidArgumentException('non-nullable postal_address cannot be null');
-        }
         $this->container['postal_address'] = $postal_address;
 
         return $this;
@@ -784,9 +751,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalAddressDiffersVisitAddress($postal_address_differs_visit_address)
     {
-        if (is_null($postal_address_differs_visit_address)) {
-            throw new \InvalidArgumentException('non-nullable postal_address_differs_visit_address cannot be null');
-        }
         $this->container['postal_address_differs_visit_address'] = $postal_address_differs_visit_address;
 
         return $this;
@@ -811,9 +775,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSocialMedia($social_media)
     {
-        if (is_null($social_media)) {
-            throw new \InvalidArgumentException('non-nullable social_media cannot be null');
-        }
         $this->container['social_media'] = $social_media;
 
         return $this;
@@ -838,9 +799,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSpokenLanguages($spoken_languages)
     {
-        if (is_null($spoken_languages)) {
-            throw new \InvalidArgumentException('non-nullable spoken_languages cannot be null');
-        }
         $this->container['spoken_languages'] = $spoken_languages;
 
         return $this;
@@ -865,9 +823,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVisitAddress($visit_address)
     {
-        if (is_null($visit_address)) {
-            throw new \InvalidArgumentException('non-nullable visit_address cannot be null');
-        }
         $this->container['visit_address'] = $visit_address;
 
         return $this;
@@ -892,9 +847,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWebAddress($web_address)
     {
-        if (is_null($web_address)) {
-            throw new \InvalidArgumentException('non-nullable web_address cannot be null');
-        }
         $this->container['web_address'] = $web_address;
 
         return $this;
@@ -919,9 +871,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedFolderTree($linked_folder_tree)
     {
-        if (is_null($linked_folder_tree)) {
-            throw new \InvalidArgumentException('non-nullable linked_folder_tree cannot be null');
-        }
         $this->container['linked_folder_tree'] = $linked_folder_tree;
 
         return $this;
@@ -946,9 +895,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLetterAvatar($letter_avatar)
     {
-        if (is_null($letter_avatar)) {
-            throw new \InvalidArgumentException('non-nullable letter_avatar cannot be null');
-        }
         $this->container['letter_avatar'] = $letter_avatar;
 
         return $this;
@@ -973,9 +919,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1000,9 +943,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1027,9 +967,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1054,9 +991,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1081,9 +1015,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1108,9 +1039,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1135,9 +1063,6 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1162,11 +1087,7 @@ class Office implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling Office., must be bigger than or equal to 1.');
         }
 

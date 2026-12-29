@@ -297,9 +297,6 @@ class MatchGetPropertiesRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setObjectAssignmentIds($object_assignment_ids)
     {
-        if (is_null($object_assignment_ids)) {
-            throw new \InvalidArgumentException('non-nullable object_assignment_ids cannot be null');
-        }
         $this->container['object_assignment_ids'] = $object_assignment_ids;
 
         return $this;
@@ -324,9 +321,6 @@ class MatchGetPropertiesRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setSearchAssignmentId($search_assignment_id)
     {
-        if (is_null($search_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable search_assignment_id cannot be null');
-        }
         $this->container['search_assignment_id'] = $search_assignment_id;
 
         return $this;

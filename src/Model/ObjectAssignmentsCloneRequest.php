@@ -315,9 +315,6 @@ class ObjectAssignmentsCloneRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setDuplicateAsForSale($duplicate_as_for_sale)
     {
-        if (is_null($duplicate_as_for_sale)) {
-            throw new \InvalidArgumentException('non-nullable duplicate_as_for_sale cannot be null');
-        }
         $this->container['duplicate_as_for_sale'] = $duplicate_as_for_sale;
 
         return $this;
@@ -342,11 +339,7 @@ class ObjectAssignmentsCloneRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ObjectAssignmentsCloneRequest., must be bigger than or equal to 1.');
         }
 
@@ -374,9 +367,6 @@ class ObjectAssignmentsCloneRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setIncludeLinkedContacts($include_linked_contacts)
     {
-        if (is_null($include_linked_contacts)) {
-            throw new \InvalidArgumentException('non-nullable include_linked_contacts cannot be null');
-        }
         $this->container['include_linked_contacts'] = $include_linked_contacts;
 
         return $this;
@@ -401,9 +391,6 @@ class ObjectAssignmentsCloneRequest implements ModelInterface, ArrayAccess, \Jso
      */
     public function setDetachFromProject($detach_from_project)
     {
-        if (is_null($detach_from_project)) {
-            throw new \InvalidArgumentException('non-nullable detach_from_project cannot be null');
-        }
         $this->container['detach_from_project'] = $detach_from_project;
 
         return $this;

@@ -431,9 +431,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssociation($association)
     {
-        if (is_null($association)) {
-            throw new \InvalidArgumentException('non-nullable association cannot be null');
-        }
         $this->container['association'] = $association;
 
         return $this;
@@ -458,9 +455,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAvatarUrl($avatar_url)
     {
-        if (is_null($avatar_url)) {
-            throw new \InvalidArgumentException('non-nullable avatar_url cannot be null');
-        }
         $this->container['avatar_url'] = $avatar_url;
 
         return $this;
@@ -485,9 +479,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateOfBirth($date_of_birth)
     {
-        if (is_null($date_of_birth)) {
-            throw new \InvalidArgumentException('non-nullable date_of_birth cannot be null');
-        }
         $this->container['date_of_birth'] = $date_of_birth;
 
         return $this;
@@ -512,9 +503,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -539,9 +527,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmail($email)
     {
-        if (is_null($email)) {
-            throw new \InvalidArgumentException('non-nullable email cannot be null');
-        }
         $this->container['email'] = $email;
 
         return $this;
@@ -566,9 +551,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGender($gender)
     {
-        if (is_null($gender)) {
-            throw new \InvalidArgumentException('non-nullable gender cannot be null');
-        }
         $this->container['gender'] = $gender;
 
         return $this;
@@ -593,9 +575,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedPartner($linked_partner)
     {
-        if (is_null($linked_partner)) {
-            throw new \InvalidArgumentException('non-nullable linked_partner cannot be null');
-        }
         $this->container['linked_partner'] = $linked_partner;
 
         return $this;
@@ -620,9 +599,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLetterAvatar($letter_avatar)
     {
-        if (is_null($letter_avatar)) {
-            throw new \InvalidArgumentException('non-nullable letter_avatar cannot be null');
-        }
         $this->container['letter_avatar'] = $letter_avatar;
 
         return $this;
@@ -647,9 +623,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -674,9 +647,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMembershipNumber($membership_number)
     {
-        if (is_null($membership_number)) {
-            throw new \InvalidArgumentException('non-nullable membership_number cannot be null');
-        }
         $this->container['membership_number'] = $membership_number;
 
         return $this;
@@ -701,9 +671,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhone($phone)
     {
-        if (is_null($phone)) {
-            throw new \InvalidArgumentException('non-nullable phone cannot be null');
-        }
         $this->container['phone'] = $phone;
 
         return $this;
@@ -728,9 +695,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneMobile($phone_mobile)
     {
-        if (is_null($phone_mobile)) {
-            throw new \InvalidArgumentException('non-nullable phone_mobile cannot be null');
-        }
         $this->container['phone_mobile'] = $phone_mobile;
 
         return $this;
@@ -755,9 +719,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneWork($phone_work)
     {
-        if (is_null($phone_work)) {
-            throw new \InvalidArgumentException('non-nullable phone_work cannot be null');
-        }
         $this->container['phone_work'] = $phone_work;
 
         return $this;
@@ -782,9 +743,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -809,9 +767,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreetNameAndNumber($street_name_and_number)
     {
-        if (is_null($street_name_and_number)) {
-            throw new \InvalidArgumentException('non-nullable street_name_and_number cannot be null');
-        }
         $this->container['street_name_and_number'] = $street_name_and_number;
 
         return $this;
@@ -836,9 +791,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTogetherWithPartner($together_with_partner)
     {
-        if (is_null($together_with_partner)) {
-            throw new \InvalidArgumentException('non-nullable together_with_partner cannot be null');
-        }
         $this->container['together_with_partner'] = $together_with_partner;
 
         return $this;
@@ -863,9 +815,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTypeOfRelation($type_of_relation)
     {
-        if (is_null($type_of_relation)) {
-            throw new \InvalidArgumentException('non-nullable type_of_relation cannot be null');
-        }
         $this->container['type_of_relation'] = $type_of_relation;
 
         return $this;
@@ -890,9 +839,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -917,9 +863,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -944,9 +887,6 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -971,11 +911,7 @@ class LinkedRelation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling LinkedRelation., must be bigger than or equal to 1.');
         }
 

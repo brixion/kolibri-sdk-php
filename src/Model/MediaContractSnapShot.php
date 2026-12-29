@@ -409,9 +409,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setIsFavorite($is_favorite)
     {
-        if (is_null($is_favorite)) {
-            throw new \InvalidArgumentException('non-nullable is_favorite cannot be null');
-        }
         $this->container['is_favorite'] = $is_favorite;
 
         return $this;
@@ -436,9 +433,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setIsAutoPublish($is_auto_publish)
     {
-        if (is_null($is_auto_publish)) {
-            throw new \InvalidArgumentException('non-nullable is_auto_publish cannot be null');
-        }
         $this->container['is_auto_publish'] = $is_auto_publish;
 
         return $this;
@@ -463,9 +457,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setCategory($category)
     {
-        if (is_null($category)) {
-            throw new \InvalidArgumentException('non-nullable category cannot be null');
-        }
         $this->container['category'] = $category;
 
         return $this;
@@ -490,9 +481,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -517,9 +505,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMediaPartnerLogoUrl($media_partner_logo_url)
     {
-        if (is_null($media_partner_logo_url)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_logo_url cannot be null');
-        }
         $this->container['media_partner_logo_url'] = $media_partner_logo_url;
 
         return $this;
@@ -544,9 +529,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMediaPartnerName($media_partner_name)
     {
-        if (is_null($media_partner_name)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_name cannot be null');
-        }
         $this->container['media_partner_name'] = $media_partner_name;
 
         return $this;
@@ -571,9 +553,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMediaPartnerId($media_partner_id)
     {
-        if (is_null($media_partner_id)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_id cannot be null');
-        }
         $this->container['media_partner_id'] = $media_partner_id;
 
         return $this;
@@ -598,9 +577,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setIsPaid($is_paid)
     {
-        if (is_null($is_paid)) {
-            throw new \InvalidArgumentException('non-nullable is_paid cannot be null');
-        }
         $this->container['is_paid'] = $is_paid;
 
         return $this;
@@ -625,9 +601,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMediaPartnerWebsiteUrl($media_partner_website_url)
     {
-        if (is_null($media_partner_website_url)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_website_url cannot be null');
-        }
         $this->container['media_partner_website_url'] = $media_partner_website_url;
 
         return $this;
@@ -652,9 +625,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setMediaPartnerDescription($media_partner_description)
     {
-        if (is_null($media_partner_description)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_description cannot be null');
-        }
         $this->container['media_partner_description'] = $media_partner_description;
 
         return $this;
@@ -679,9 +649,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setPublicationCount($publication_count)
     {
-        if (is_null($publication_count)) {
-            throw new \InvalidArgumentException('non-nullable publication_count cannot be null');
-        }
         $this->container['publication_count'] = $publication_count;
 
         return $this;
@@ -706,9 +673,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setAutoPublishAvailable($auto_publish_available)
     {
-        if (is_null($auto_publish_available)) {
-            throw new \InvalidArgumentException('non-nullable auto_publish_available cannot be null');
-        }
         $this->container['auto_publish_available'] = $auto_publish_available;
 
         return $this;
@@ -733,9 +697,6 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setManualPublishAvailable($manual_publish_available)
     {
-        if (is_null($manual_publish_available)) {
-            throw new \InvalidArgumentException('non-nullable manual_publish_available cannot be null');
-        }
         $this->container['manual_publish_available'] = $manual_publish_available;
 
         return $this;
@@ -760,11 +721,7 @@ class MediaContractSnapShot implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling MediaContractSnapShot., must be bigger than or equal to 1.');
         }
 

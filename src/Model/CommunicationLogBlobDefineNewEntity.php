@@ -312,11 +312,7 @@ class CommunicationLogBlobDefineNewEntity implements ModelInterface, ArrayAccess
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
-
-        if ((mb_strlen($file_name) < 1)) {
+        if ($file_name !== null && (mb_strlen($file_name) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_name when calling CommunicationLogBlobDefineNewEntity., must be bigger than or equal to 1.');
         }
 
@@ -344,11 +340,7 @@ class CommunicationLogBlobDefineNewEntity implements ModelInterface, ArrayAccess
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
-
-        if ((mb_strlen($file_extension) < 1)) {
+        if ($file_extension !== null && (mb_strlen($file_extension) < 1)) {
             throw new \InvalidArgumentException('invalid length for $file_extension when calling CommunicationLogBlobDefineNewEntity., must be bigger than or equal to 1.');
         }
 
@@ -376,9 +368,6 @@ class CommunicationLogBlobDefineNewEntity implements ModelInterface, ArrayAccess
      */
     public function setContentId($content_id)
     {
-        if (is_null($content_id)) {
-            throw new \InvalidArgumentException('non-nullable content_id cannot be null');
-        }
         $this->container['content_id'] = $content_id;
 
         return $this;

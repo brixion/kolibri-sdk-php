@@ -452,11 +452,7 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
-
-        if ((mb_strlen($office_id) < 1)) {
+        if ($office_id !== null && (mb_strlen($office_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $office_id when calling OfficeBrandingSettings., must be bigger than or equal to 1.');
         }
 
@@ -484,9 +480,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setMainColor($main_color)
     {
-        if (is_null($main_color)) {
-            throw new \InvalidArgumentException('non-nullable main_color cannot be null');
-        }
         $this->container['main_color'] = $main_color;
 
         return $this;
@@ -511,9 +504,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setSupportColor($support_color)
     {
-        if (is_null($support_color)) {
-            throw new \InvalidArgumentException('non-nullable support_color cannot be null');
-        }
         $this->container['support_color'] = $support_color;
 
         return $this;
@@ -538,9 +528,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setButtonsTextColor($buttons_text_color)
     {
-        if (is_null($buttons_text_color)) {
-            throw new \InvalidArgumentException('non-nullable buttons_text_color cannot be null');
-        }
         $this->container['buttons_text_color'] = $buttons_text_color;
 
         return $this;
@@ -565,9 +552,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTextLetterType($text_letter_type)
     {
-        if (is_null($text_letter_type)) {
-            throw new \InvalidArgumentException('non-nullable text_letter_type cannot be null');
-        }
         $this->container['text_letter_type'] = $text_letter_type;
 
         return $this;
@@ -592,9 +576,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTextSize($text_size)
     {
-        if (is_null($text_size)) {
-            throw new \InvalidArgumentException('non-nullable text_size cannot be null');
-        }
         $this->container['text_size'] = $text_size;
 
         return $this;
@@ -619,9 +600,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTextThickness($text_thickness)
     {
-        if (is_null($text_thickness)) {
-            throw new \InvalidArgumentException('non-nullable text_thickness cannot be null');
-        }
         $this->container['text_thickness'] = $text_thickness;
 
         return $this;
@@ -646,9 +624,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTextColor($text_color)
     {
-        if (is_null($text_color)) {
-            throw new \InvalidArgumentException('non-nullable text_color cannot be null');
-        }
         $this->container['text_color'] = $text_color;
 
         return $this;
@@ -673,9 +648,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setEmailSenderName($email_sender_name)
     {
-        if (is_null($email_sender_name)) {
-            throw new \InvalidArgumentException('non-nullable email_sender_name cannot be null');
-        }
         $this->container['email_sender_name'] = $email_sender_name;
 
         return $this;
@@ -700,9 +672,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setEmailReplyTo($email_reply_to)
     {
-        if (is_null($email_reply_to)) {
-            throw new \InvalidArgumentException('non-nullable email_reply_to cannot be null');
-        }
         $this->container['email_reply_to'] = $email_reply_to;
 
         return $this;
@@ -727,9 +696,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setSmsSenderName($sms_sender_name)
     {
-        if (is_null($sms_sender_name)) {
-            throw new \InvalidArgumentException('non-nullable sms_sender_name cannot be null');
-        }
         $this->container['sms_sender_name'] = $sms_sender_name;
 
         return $this;
@@ -754,9 +720,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDateTimeDeleted($date_time_deleted)
     {
-        if (is_null($date_time_deleted)) {
-            throw new \InvalidArgumentException('non-nullable date_time_deleted cannot be null');
-        }
         $this->container['date_time_deleted'] = $date_time_deleted;
 
         return $this;
@@ -781,9 +744,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -808,9 +768,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -835,9 +792,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -862,9 +816,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -889,9 +840,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -916,9 +864,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -943,9 +888,6 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -970,11 +912,7 @@ class OfficeBrandingSettings implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling OfficeBrandingSettings., must be bigger than or equal to 1.');
         }
 

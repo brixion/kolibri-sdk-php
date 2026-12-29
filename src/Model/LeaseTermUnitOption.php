@@ -311,9 +311,6 @@ class LeaseTermUnitOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDisplayNamePlural($display_name_plural)
     {
-        if (is_null($display_name_plural)) {
-            throw new \InvalidArgumentException('non-nullable display_name_plural cannot be null');
-        }
         $this->container['display_name_plural'] = $display_name_plural;
 
         return $this;
@@ -338,9 +335,6 @@ class LeaseTermUnitOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDisplayNameSingular($display_name_singular)
     {
-        if (is_null($display_name_singular)) {
-            throw new \InvalidArgumentException('non-nullable display_name_singular cannot be null');
-        }
         $this->container['display_name_singular'] = $display_name_singular;
 
         return $this;
@@ -365,9 +359,6 @@ class LeaseTermUnitOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -392,9 +383,6 @@ class LeaseTermUnitOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

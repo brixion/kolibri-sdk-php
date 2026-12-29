@@ -287,9 +287,6 @@ class AROSimpleSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setAroSimple($aro_simple)
     {
-        if (is_null($aro_simple)) {
-            throw new \InvalidArgumentException('non-nullable aro_simple cannot be null');
-        }
         $this->container['aro_simple'] = $aro_simple;
 
         return $this;

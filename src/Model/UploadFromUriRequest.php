@@ -315,11 +315,7 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setUri($uri)
     {
-        if (is_null($uri)) {
-            throw new \InvalidArgumentException('non-nullable uri cannot be null');
-        }
-
-        if ((mb_strlen($uri) < 1)) {
+        if ($uri !== null && (mb_strlen($uri) < 1)) {
             throw new \InvalidArgumentException('invalid length for $uri when calling UploadFromUriRequest., must be bigger than or equal to 1.');
         }
 
@@ -347,9 +343,6 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setIsPrivate($is_private)
     {
-        if (is_null($is_private)) {
-            throw new \InvalidArgumentException('non-nullable is_private cannot be null');
-        }
         $this->container['is_private'] = $is_private;
 
         return $this;
@@ -374,9 +367,6 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
         $this->container['file_name'] = $file_name;
 
         return $this;
@@ -401,9 +391,6 @@ class UploadFromUriRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
         $this->container['file_extension'] = $file_extension;
 
         return $this;

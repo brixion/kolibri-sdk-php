@@ -367,9 +367,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssociationInfo($association_info)
     {
-        if (is_null($association_info)) {
-            throw new \InvalidArgumentException('non-nullable association_info cannot be null');
-        }
         $this->container['association_info'] = $association_info;
 
         return $this;
@@ -394,9 +391,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAssociationInfoAlt($association_info_alt)
     {
-        if (is_null($association_info_alt)) {
-            throw new \InvalidArgumentException('non-nullable association_info_alt cannot be null');
-        }
         $this->container['association_info_alt'] = $association_info_alt;
 
         return $this;
@@ -421,9 +415,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -448,9 +439,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -475,9 +463,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -502,9 +487,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmailAddress($email_address)
     {
-        if (is_null($email_address)) {
-            throw new \InvalidArgumentException('non-nullable email_address cannot be null');
-        }
         $this->container['email_address'] = $email_address;
 
         return $this;
@@ -529,11 +511,7 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling BusinessPartner., must be bigger than or equal to 1.');
         }
 
@@ -561,9 +539,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPhoneNumber($phone_number)
     {
-        if (is_null($phone_number)) {
-            throw new \InvalidArgumentException('non-nullable phone_number cannot be null');
-        }
         $this->container['phone_number'] = $phone_number;
 
         return $this;
@@ -588,9 +563,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalAddress($postal_address)
     {
-        if (is_null($postal_address)) {
-            throw new \InvalidArgumentException('non-nullable postal_address cannot be null');
-        }
         $this->container['postal_address'] = $postal_address;
 
         return $this;
@@ -615,9 +587,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVisitAddress($visit_address)
     {
-        if (is_null($visit_address)) {
-            throw new \InvalidArgumentException('non-nullable visit_address cannot be null');
-        }
         $this->container['visit_address'] = $visit_address;
 
         return $this;
@@ -642,9 +611,6 @@ class BusinessPartner implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setWebAddress($web_address)
     {
-        if (is_null($web_address)) {
-            throw new \InvalidArgumentException('non-nullable web_address cannot be null');
-        }
         $this->container['web_address'] = $web_address;
 
         return $this;

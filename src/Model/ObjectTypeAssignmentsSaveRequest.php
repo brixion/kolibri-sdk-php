@@ -287,9 +287,6 @@ class ObjectTypeAssignmentsSaveRequest implements ModelInterface, ArrayAccess, \
      */
     public function setObjectTypeAssignment($object_type_assignment)
     {
-        if (is_null($object_type_assignment)) {
-            throw new \InvalidArgumentException('non-nullable object_type_assignment cannot be null');
-        }
         $this->container['object_type_assignment'] = $object_type_assignment;
 
         return $this;

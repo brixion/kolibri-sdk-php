@@ -311,9 +311,6 @@ class AssignmentsSearchResponse implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setResultCount($result_count)
     {
-        if (is_null($result_count)) {
-            throw new \InvalidArgumentException('non-nullable result_count cannot be null');
-        }
         $this->container['result_count'] = $result_count;
 
         return $this;
@@ -338,9 +335,6 @@ class AssignmentsSearchResponse implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setResults($results)
     {
-        if (is_null($results)) {
-            throw new \InvalidArgumentException('non-nullable results cannot be null');
-        }
         $this->container['results'] = $results;
 
         return $this;
@@ -365,9 +359,6 @@ class AssignmentsSearchResponse implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setStatistics($statistics)
     {
-        if (is_null($statistics)) {
-            throw new \InvalidArgumentException('non-nullable statistics cannot be null');
-        }
         $this->container['statistics'] = $statistics;
 
         return $this;
@@ -392,9 +383,6 @@ class AssignmentsSearchResponse implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setTotalResults($total_results)
     {
-        if (is_null($total_results)) {
-            throw new \InvalidArgumentException('non-nullable total_results cannot be null');
-        }
         $this->container['total_results'] = $total_results;
 
         return $this;

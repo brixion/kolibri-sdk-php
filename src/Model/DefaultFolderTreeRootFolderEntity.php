@@ -298,9 +298,6 @@ class DefaultFolderTreeRootFolderEntity implements ModelInterface, ArrayAccess, 
      */
     public function setDossierItems($dossier_items)
     {
-        if (is_null($dossier_items)) {
-            throw new \InvalidArgumentException('non-nullable dossier_items cannot be null');
-        }
         $this->container['dossier_items'] = $dossier_items;
 
         return $this;
@@ -325,9 +322,6 @@ class DefaultFolderTreeRootFolderEntity implements ModelInterface, ArrayAccess, 
      */
     public function setInvoices($invoices)
     {
-        if (is_null($invoices)) {
-            throw new \InvalidArgumentException('non-nullable invoices cannot be null');
-        }
         $this->container['invoices'] = $invoices;
 
         return $this;
@@ -352,9 +346,6 @@ class DefaultFolderTreeRootFolderEntity implements ModelInterface, ArrayAccess, 
      */
     public function setDocumentSessions($document_sessions)
     {
-        if (is_null($document_sessions)) {
-            throw new \InvalidArgumentException('non-nullable document_sessions cannot be null');
-        }
         $this->container['document_sessions'] = $document_sessions;
 
         return $this;

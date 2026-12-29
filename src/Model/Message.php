@@ -462,9 +462,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasBeenRead($has_been_read)
     {
-        if (is_null($has_been_read)) {
-            throw new \InvalidArgumentException('non-nullable has_been_read cannot be null');
-        }
         $this->container['has_been_read'] = $has_been_read;
 
         return $this;
@@ -489,9 +486,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInfoUrl($info_url)
     {
-        if (is_null($info_url)) {
-            throw new \InvalidArgumentException('non-nullable info_url cannot be null');
-        }
         $this->container['info_url'] = $info_url;
 
         return $this;
@@ -516,9 +510,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -543,9 +534,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelation($linked_relation)
     {
-        if (is_null($linked_relation)) {
-            throw new \InvalidArgumentException('non-nullable linked_relation cannot be null');
-        }
         $this->container['linked_relation'] = $linked_relation;
 
         return $this;
@@ -570,9 +558,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedMediaContract($linked_media_contract)
     {
-        if (is_null($linked_media_contract)) {
-            throw new \InvalidArgumentException('non-nullable linked_media_contract cannot be null');
-        }
         $this->container['linked_media_contract'] = $linked_media_contract;
 
         return $this;
@@ -597,9 +582,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedSearchAssignment($linked_search_assignment)
     {
-        if (is_null($linked_search_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_search_assignment cannot be null');
-        }
         $this->container['linked_search_assignment'] = $linked_search_assignment;
 
         return $this;
@@ -624,9 +606,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -651,9 +630,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMessageType($message_type)
     {
-        if (is_null($message_type)) {
-            throw new \InvalidArgumentException('non-nullable message_type cannot be null');
-        }
         $this->container['message_type'] = $message_type;
 
         return $this;
@@ -678,9 +654,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRegion($region)
     {
-        if (is_null($region)) {
-            throw new \InvalidArgumentException('non-nullable region cannot be null');
-        }
         $this->container['region'] = $region;
 
         return $this;
@@ -705,9 +678,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSender($sender)
     {
-        if (is_null($sender)) {
-            throw new \InvalidArgumentException('non-nullable sender cannot be null');
-        }
         $this->container['sender'] = $sender;
 
         return $this;
@@ -732,9 +702,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -759,9 +726,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setContent($content)
     {
-        if (is_null($content)) {
-            throw new \InvalidArgumentException('non-nullable content cannot be null');
-        }
         $this->container['content'] = $content;
 
         return $this;
@@ -786,9 +750,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeSent($date_time_sent)
     {
-        if (is_null($date_time_sent)) {
-            throw new \InvalidArgumentException('non-nullable date_time_sent cannot be null');
-        }
         $this->container['date_time_sent'] = $date_time_sent;
 
         return $this;
@@ -813,9 +774,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUserData($user_data)
     {
-        if (is_null($user_data)) {
-            throw new \InvalidArgumentException('non-nullable user_data cannot be null');
-        }
         $this->container['user_data'] = $user_data;
 
         return $this;
@@ -840,9 +798,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -867,9 +822,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -894,9 +846,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -921,9 +870,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -948,9 +894,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -975,9 +918,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1002,9 +942,6 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1029,11 +966,7 @@ class Message implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling Message., must be bigger than or equal to 1.');
         }
 

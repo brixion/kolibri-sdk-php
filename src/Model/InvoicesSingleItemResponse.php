@@ -284,9 +284,6 @@ class InvoicesSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setInvoice($invoice)
     {
-        if (is_null($invoice)) {
-            throw new \InvalidArgumentException('non-nullable invoice cannot be null');
-        }
         $this->container['invoice'] = $invoice;
 
         return $this;

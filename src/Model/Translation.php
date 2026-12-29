@@ -294,9 +294,6 @@ class Translation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLanguage($language)
     {
-        if (is_null($language)) {
-            throw new \InvalidArgumentException('non-nullable language cannot be null');
-        }
         $this->container['language'] = $language;
 
         return $this;
@@ -321,9 +318,6 @@ class Translation implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setText($text)
     {
-        if (is_null($text)) {
-            throw new \InvalidArgumentException('non-nullable text cannot be null');
-        }
         $this->container['text'] = $text;
 
         return $this;

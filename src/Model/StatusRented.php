@@ -298,9 +298,6 @@ class StatusRented implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsPartiallyRented($is_partially_rented)
     {
-        if (is_null($is_partially_rented)) {
-            throw new \InvalidArgumentException('non-nullable is_partially_rented cannot be null');
-        }
         $this->container['is_partially_rented'] = $is_partially_rented;
 
         return $this;
@@ -325,9 +322,6 @@ class StatusRented implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPercentageRented($percentage_rented)
     {
-        if (is_null($percentage_rented)) {
-            throw new \InvalidArgumentException('non-nullable percentage_rented cannot be null');
-        }
         $this->container['percentage_rented'] = $percentage_rented;
 
         return $this;
@@ -352,9 +346,6 @@ class StatusRented implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPricePerYear($price_per_year)
     {
-        if (is_null($price_per_year)) {
-            throw new \InvalidArgumentException('non-nullable price_per_year cannot be null');
-        }
         $this->container['price_per_year'] = $price_per_year;
 
         return $this;

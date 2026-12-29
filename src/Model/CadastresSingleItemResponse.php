@@ -284,9 +284,6 @@ class CadastresSingleItemResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCadastre($cadastre)
     {
-        if (is_null($cadastre)) {
-            throw new \InvalidArgumentException('non-nullable cadastre cannot be null');
-        }
         $this->container['cadastre'] = $cadastre;
 
         return $this;

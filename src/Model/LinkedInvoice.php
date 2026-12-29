@@ -375,9 +375,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCurrency($currency)
     {
-        if (is_null($currency)) {
-            throw new \InvalidArgumentException('non-nullable currency cannot be null');
-        }
         $this->container['currency'] = $currency;
 
         return $this;
@@ -402,9 +399,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDueDate($due_date)
     {
-        if (is_null($due_date)) {
-            throw new \InvalidArgumentException('non-nullable due_date cannot be null');
-        }
         $this->container['due_date'] = $due_date;
 
         return $this;
@@ -429,9 +423,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceDate($invoice_date)
     {
-        if (is_null($invoice_date)) {
-            throw new \InvalidArgumentException('non-nullable invoice_date cannot be null');
-        }
         $this->container['invoice_date'] = $invoice_date;
 
         return $this;
@@ -456,9 +447,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNumber($number)
     {
-        if (is_null($number)) {
-            throw new \InvalidArgumentException('non-nullable number cannot be null');
-        }
         $this->container['number'] = $number;
 
         return $this;
@@ -483,9 +471,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPurpose($purpose)
     {
-        if (is_null($purpose)) {
-            throw new \InvalidArgumentException('non-nullable purpose cannot be null');
-        }
         $this->container['purpose'] = $purpose;
 
         return $this;
@@ -510,9 +495,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -537,9 +519,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalPriceGross($total_price_gross)
     {
-        if (is_null($total_price_gross)) {
-            throw new \InvalidArgumentException('non-nullable total_price_gross cannot be null');
-        }
         $this->container['total_price_gross'] = $total_price_gross;
 
         return $this;
@@ -564,9 +543,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalPriceNet($total_price_net)
     {
-        if (is_null($total_price_net)) {
-            throw new \InvalidArgumentException('non-nullable total_price_net cannot be null');
-        }
         $this->container['total_price_net'] = $total_price_net;
 
         return $this;
@@ -591,9 +567,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalTax($total_tax)
     {
-        if (is_null($total_tax)) {
-            throw new \InvalidArgumentException('non-nullable total_tax cannot be null');
-        }
         $this->container['total_tax'] = $total_tax;
 
         return $this;
@@ -618,9 +591,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -645,9 +615,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -672,9 +639,6 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -699,11 +663,7 @@ class LinkedInvoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling LinkedInvoice., must be bigger than or equal to 1.');
         }
 

@@ -301,9 +301,6 @@ class PresenceEventUpdateDetails implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -328,11 +325,7 @@ class PresenceEventUpdateDetails implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setEntityId($entity_id)
     {
-        if (is_null($entity_id)) {
-            throw new \InvalidArgumentException('non-nullable entity_id cannot be null');
-        }
-
-        if ((mb_strlen($entity_id) < 1)) {
+        if ($entity_id !== null && (mb_strlen($entity_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $entity_id when calling PresenceEventUpdateDetails., must be bigger than or equal to 1.');
         }
 

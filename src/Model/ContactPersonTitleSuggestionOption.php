@@ -314,9 +314,6 @@ class ContactPersonTitleSuggestionOption implements ModelInterface, ArrayAccess,
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -341,9 +338,6 @@ class ContactPersonTitleSuggestionOption implements ModelInterface, ArrayAccess,
      */
     public function setUsedForFemales($used_for_females)
     {
-        if (is_null($used_for_females)) {
-            throw new \InvalidArgumentException('non-nullable used_for_females cannot be null');
-        }
         $this->container['used_for_females'] = $used_for_females;
 
         return $this;
@@ -368,9 +362,6 @@ class ContactPersonTitleSuggestionOption implements ModelInterface, ArrayAccess,
      */
     public function setUsedForMales($used_for_males)
     {
-        if (is_null($used_for_males)) {
-            throw new \InvalidArgumentException('non-nullable used_for_males cannot be null');
-        }
         $this->container['used_for_males'] = $used_for_males;
 
         return $this;
@@ -395,9 +386,6 @@ class ContactPersonTitleSuggestionOption implements ModelInterface, ArrayAccess,
      */
     public function setUsedForUnknownGender($used_for_unknown_gender)
     {
-        if (is_null($used_for_unknown_gender)) {
-            throw new \InvalidArgumentException('non-nullable used_for_unknown_gender cannot be null');
-        }
         $this->container['used_for_unknown_gender'] = $used_for_unknown_gender;
 
         return $this;

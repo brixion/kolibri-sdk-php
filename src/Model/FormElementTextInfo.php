@@ -298,9 +298,6 @@ class FormElementTextInfo implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;
@@ -325,9 +322,6 @@ class FormElementTextInfo implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setMaxLength($max_length)
     {
-        if (is_null($max_length)) {
-            throw new \InvalidArgumentException('non-nullable max_length cannot be null');
-        }
         $this->container['max_length'] = $max_length;
 
         return $this;
@@ -352,9 +346,6 @@ class FormElementTextInfo implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setPhraseCategoryId($phrase_category_id)
     {
-        if (is_null($phrase_category_id)) {
-            throw new \InvalidArgumentException('non-nullable phrase_category_id cannot be null');
-        }
         $this->container['phrase_category_id'] = $phrase_category_id;
 
         return $this;

@@ -376,13 +376,10 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
-        if ((mb_strlen($description) > 500)) {
+        if ($description !== null && (mb_strlen($description) > 500)) {
             throw new \InvalidArgumentException('invalid length for $description when calling FinancialAdministrationProduct., must be smaller than or equal to 500.');
         }
-        if ((mb_strlen($description) < 0)) {
+        if ($description !== null && (mb_strlen($description) < 0)) {
             throw new \InvalidArgumentException('invalid length for $description when calling FinancialAdministrationProduct., must be bigger than or equal to 0.');
         }
 
@@ -410,13 +407,10 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setDescriptionShort($description_short)
     {
-        if (is_null($description_short)) {
-            throw new \InvalidArgumentException('non-nullable description_short cannot be null');
-        }
-        if ((mb_strlen($description_short) > 50)) {
+        if ($description_short !== null && (mb_strlen($description_short) > 50)) {
             throw new \InvalidArgumentException('invalid length for $description_short when calling FinancialAdministrationProduct., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($description_short) < 0)) {
+        if ($description_short !== null && (mb_strlen($description_short) < 0)) {
             throw new \InvalidArgumentException('invalid length for $description_short when calling FinancialAdministrationProduct., must be bigger than or equal to 0.');
         }
 
@@ -444,13 +438,10 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setExportLedgerAccountCode($export_ledger_account_code)
     {
-        if (is_null($export_ledger_account_code)) {
-            throw new \InvalidArgumentException('non-nullable export_ledger_account_code cannot be null');
-        }
-        if ((mb_strlen($export_ledger_account_code) > 10)) {
+        if ($export_ledger_account_code !== null && (mb_strlen($export_ledger_account_code) > 10)) {
             throw new \InvalidArgumentException('invalid length for $export_ledger_account_code when calling FinancialAdministrationProduct., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($export_ledger_account_code) < 0)) {
+        if ($export_ledger_account_code !== null && (mb_strlen($export_ledger_account_code) < 0)) {
             throw new \InvalidArgumentException('invalid length for $export_ledger_account_code when calling FinancialAdministrationProduct., must be bigger than or equal to 0.');
         }
 
@@ -478,9 +469,6 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setGroupId($group_id)
     {
-        if (is_null($group_id)) {
-            throw new \InvalidArgumentException('non-nullable group_id cannot be null');
-        }
         $this->container['group_id'] = $group_id;
 
         return $this;
@@ -505,9 +493,6 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -532,9 +517,6 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -559,9 +541,6 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setIsMarketingProduct($is_marketing_product)
     {
-        if (is_null($is_marketing_product)) {
-            throw new \InvalidArgumentException('non-nullable is_marketing_product cannot be null');
-        }
         $this->container['is_marketing_product'] = $is_marketing_product;
 
         return $this;
@@ -586,9 +565,6 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setTaxRateId($tax_rate_id)
     {
-        if (is_null($tax_rate_id)) {
-            throw new \InvalidArgumentException('non-nullable tax_rate_id cannot be null');
-        }
         $this->container['tax_rate_id'] = $tax_rate_id;
 
         return $this;
@@ -613,9 +589,6 @@ class FinancialAdministrationProduct implements ModelInterface, ArrayAccess, \Js
      */
     public function setUnitPriceNet($unit_price_net)
     {
-        if (is_null($unit_price_net)) {
-            throw new \InvalidArgumentException('non-nullable unit_price_net cannot be null');
-        }
         $this->container['unit_price_net'] = $unit_price_net;
 
         return $this;

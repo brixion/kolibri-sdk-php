@@ -284,9 +284,6 @@ class SearchAssignmentsSingleItemResponse implements ModelInterface, ArrayAccess
      */
     public function setSearchAssignment($search_assignment)
     {
-        if (is_null($search_assignment)) {
-            throw new \InvalidArgumentException('non-nullable search_assignment cannot be null');
-        }
         $this->container['search_assignment'] = $search_assignment;
 
         return $this;

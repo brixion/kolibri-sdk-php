@@ -298,9 +298,6 @@ class Roof implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -325,9 +322,6 @@ class Roof implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRoofMaterials($roof_materials)
     {
-        if (is_null($roof_materials)) {
-            throw new \InvalidArgumentException('non-nullable roof_materials cannot be null');
-        }
         $this->container['roof_materials'] = $roof_materials;
 
         return $this;
@@ -352,9 +346,6 @@ class Roof implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRoofType($roof_type)
     {
-        if (is_null($roof_type)) {
-            throw new \InvalidArgumentException('non-nullable roof_type cannot be null');
-        }
         $this->container['roof_type'] = $roof_type;
 
         return $this;

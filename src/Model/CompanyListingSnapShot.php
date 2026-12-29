@@ -401,9 +401,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -428,9 +425,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -455,9 +449,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -482,9 +473,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -509,9 +497,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -536,9 +521,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setSituatedType($situated_type)
     {
-        if (is_null($situated_type)) {
-            throw new \InvalidArgumentException('non-nullable situated_type cannot be null');
-        }
         $this->container['situated_type'] = $situated_type;
 
         return $this;
@@ -563,9 +545,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setUseSurface($use_surface)
     {
-        if (is_null($use_surface)) {
-            throw new \InvalidArgumentException('non-nullable use_surface cannot be null');
-        }
         $this->container['use_surface'] = $use_surface;
 
         return $this;
@@ -590,9 +569,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setRoomNumber($room_number)
     {
-        if (is_null($room_number)) {
-            throw new \InvalidArgumentException('non-nullable room_number cannot be null');
-        }
         $this->container['room_number'] = $room_number;
 
         return $this;
@@ -617,9 +593,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setBedroomNumber($bedroom_number)
     {
-        if (is_null($bedroom_number)) {
-            throw new \InvalidArgumentException('non-nullable bedroom_number cannot be null');
-        }
         $this->container['bedroom_number'] = $bedroom_number;
 
         return $this;
@@ -644,9 +617,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setParcelSurface($parcel_surface)
     {
-        if (is_null($parcel_surface)) {
-            throw new \InvalidArgumentException('non-nullable parcel_surface cannot be null');
-        }
         $this->container['parcel_surface'] = $parcel_surface;
 
         return $this;
@@ -671,9 +641,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setContent($content)
     {
-        if (is_null($content)) {
-            throw new \InvalidArgumentException('non-nullable content cannot be null');
-        }
         $this->container['content'] = $content;
 
         return $this;
@@ -698,9 +665,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setHasGarden($has_garden)
     {
-        if (is_null($has_garden)) {
-            throw new \InvalidArgumentException('non-nullable has_garden cannot be null');
-        }
         $this->container['has_garden'] = $has_garden;
 
         return $this;
@@ -725,9 +689,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setHasGarage($has_garage)
     {
-        if (is_null($has_garage)) {
-            throw new \InvalidArgumentException('non-nullable has_garage cannot be null');
-        }
         $this->container['has_garage'] = $has_garage;
 
         return $this;
@@ -752,9 +713,6 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setHouseType($house_type)
     {
-        if (is_null($house_type)) {
-            throw new \InvalidArgumentException('non-nullable house_type cannot be null');
-        }
         $this->container['house_type'] = $house_type;
 
         return $this;
@@ -779,11 +737,7 @@ class CompanyListingSnapShot implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling CompanyListingSnapShot., must be bigger than or equal to 1.');
         }
 

@@ -308,9 +308,6 @@ class ContactPersonPartner implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -335,9 +332,6 @@ class ContactPersonPartner implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setKeepAddressesInSyncWithPartner($keep_addresses_in_sync_with_partner)
     {
-        if (is_null($keep_addresses_in_sync_with_partner)) {
-            throw new \InvalidArgumentException('non-nullable keep_addresses_in_sync_with_partner cannot be null');
-        }
         $this->container['keep_addresses_in_sync_with_partner'] = $keep_addresses_in_sync_with_partner;
 
         return $this;
@@ -362,11 +356,7 @@ class ContactPersonPartner implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ContactPersonPartner., must be bigger than or equal to 1.');
         }
 

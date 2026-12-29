@@ -439,9 +439,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setAssignmentId($assignment_id)
     {
-        if (is_null($assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable assignment_id cannot be null');
-        }
         $this->container['assignment_id'] = $assignment_id;
 
         return $this;
@@ -466,9 +463,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFilterByActionTypes($filter_by_action_types)
     {
-        if (is_null($filter_by_action_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_action_types cannot be null');
-        }
         $this->container['filter_by_action_types'] = $filter_by_action_types;
 
         return $this;
@@ -493,9 +487,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIncludeStatistics($include_statistics)
     {
-        if (is_null($include_statistics)) {
-            throw new \InvalidArgumentException('non-nullable include_statistics cannot be null');
-        }
         $this->container['include_statistics'] = $include_statistics;
 
         return $this;
@@ -520,9 +511,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMaxDateTime($max_date_time)
     {
-        if (is_null($max_date_time)) {
-            throw new \InvalidArgumentException('non-nullable max_date_time cannot be null');
-        }
         $this->container['max_date_time'] = $max_date_time;
 
         return $this;
@@ -547,9 +535,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMinDateTime($min_date_time)
     {
-        if (is_null($min_date_time)) {
-            throw new \InvalidArgumentException('non-nullable min_date_time cannot be null');
-        }
         $this->container['min_date_time'] = $min_date_time;
 
         return $this;
@@ -574,9 +559,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -601,9 +583,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setRelationId($relation_id)
     {
-        if (is_null($relation_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_id cannot be null');
-        }
         $this->container['relation_id'] = $relation_id;
 
         return $this;
@@ -628,9 +607,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -655,13 +631,10 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling TimelineEventsSearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling TimelineEventsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -689,9 +662,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIncludeTimelineEventsOfVersions($include_timeline_events_of_versions)
     {
-        if (is_null($include_timeline_events_of_versions)) {
-            throw new \InvalidArgumentException('non-nullable include_timeline_events_of_versions cannot be null');
-        }
         $this->container['include_timeline_events_of_versions'] = $include_timeline_events_of_versions;
 
         return $this;
@@ -716,9 +686,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setIncludeTimelineEventsOfChildItems($include_timeline_events_of_child_items)
     {
-        if (is_null($include_timeline_events_of_child_items)) {
-            throw new \InvalidArgumentException('non-nullable include_timeline_events_of_child_items cannot be null');
-        }
         $this->container['include_timeline_events_of_child_items'] = $include_timeline_events_of_child_items;
 
         return $this;
@@ -743,9 +710,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -770,9 +734,6 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -797,14 +758,10 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling TimelineEventsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling TimelineEventsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -832,14 +789,10 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling TimelineEventsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling TimelineEventsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -867,13 +820,10 @@ class TimelineEventsSearchRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling TimelineEventsSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling TimelineEventsSearchRequest., must be bigger than or equal to 0.');
         }
 

@@ -322,9 +322,6 @@ class PriceHistory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -349,9 +346,6 @@ class PriceHistory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEvent($event)
     {
-        if (is_null($event)) {
-            throw new \InvalidArgumentException('non-nullable event cannot be null');
-        }
         $this->container['event'] = $event;
 
         return $this;
@@ -376,9 +370,6 @@ class PriceHistory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNewPrice($new_price)
     {
-        if (is_null($new_price)) {
-            throw new \InvalidArgumentException('non-nullable new_price cannot be null');
-        }
         $this->container['new_price'] = $new_price;
 
         return $this;
@@ -403,9 +394,6 @@ class PriceHistory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNewPriceMax($new_price_max)
     {
-        if (is_null($new_price_max)) {
-            throw new \InvalidArgumentException('non-nullable new_price_max cannot be null');
-        }
         $this->container['new_price_max'] = $new_price_max;
 
         return $this;
@@ -430,9 +418,6 @@ class PriceHistory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOldPrice($old_price)
     {
-        if (is_null($old_price)) {
-            throw new \InvalidArgumentException('non-nullable old_price cannot be null');
-        }
         $this->container['old_price'] = $old_price;
 
         return $this;
@@ -457,9 +442,6 @@ class PriceHistory implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOldPriceMax($old_price_max)
     {
-        if (is_null($old_price_max)) {
-            throw new \InvalidArgumentException('non-nullable old_price_max cannot be null');
-        }
         $this->container['old_price_max'] = $old_price_max;
 
         return $this;

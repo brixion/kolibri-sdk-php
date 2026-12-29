@@ -305,9 +305,6 @@ class AssignmentsStatistics implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setCommissionTotal($commission_total)
     {
-        if (is_null($commission_total)) {
-            throw new \InvalidArgumentException('non-nullable commission_total cannot be null');
-        }
         $this->container['commission_total'] = $commission_total;
 
         return $this;
@@ -332,9 +329,6 @@ class AssignmentsStatistics implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setListingTypes($listing_types)
     {
-        if (is_null($listing_types)) {
-            throw new \InvalidArgumentException('non-nullable listing_types cannot be null');
-        }
         $this->container['listing_types'] = $listing_types;
 
         return $this;
@@ -359,9 +353,6 @@ class AssignmentsStatistics implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setLocalities($localities)
     {
-        if (is_null($localities)) {
-            throw new \InvalidArgumentException('non-nullable localities cannot be null');
-        }
         $this->container['localities'] = $localities;
 
         return $this;
@@ -386,9 +377,6 @@ class AssignmentsStatistics implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setKeyNumbers($key_numbers)
     {
-        if (is_null($key_numbers)) {
-            throw new \InvalidArgumentException('non-nullable key_numbers cannot be null');
-        }
         $this->container['key_numbers'] = $key_numbers;
 
         return $this;

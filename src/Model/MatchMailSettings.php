@@ -325,9 +325,6 @@ class MatchMailSettings implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setHasMatchMail($has_match_mail)
     {
-        if (is_null($has_match_mail)) {
-            throw new \InvalidArgumentException('non-nullable has_match_mail cannot be null');
-        }
         $this->container['has_match_mail'] = $has_match_mail;
 
         return $this;
@@ -352,9 +349,6 @@ class MatchMailSettings implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setWebsiteProvider($website_provider)
     {
-        if (is_null($website_provider)) {
-            throw new \InvalidArgumentException('non-nullable website_provider cannot be null');
-        }
         $this->container['website_provider'] = $website_provider;
 
         return $this;
@@ -379,9 +373,6 @@ class MatchMailSettings implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setCollegialListingNeedsCompanyAuthorisationToken($collegial_listing_needs_company_authorisation_token)
     {
-        if (is_null($collegial_listing_needs_company_authorisation_token)) {
-            throw new \InvalidArgumentException('non-nullable collegial_listing_needs_company_authorisation_token cannot be null');
-        }
         $this->container['collegial_listing_needs_company_authorisation_token'] = $collegial_listing_needs_company_authorisation_token;
 
         return $this;
@@ -406,9 +397,6 @@ class MatchMailSettings implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setCollegialListingsLink($collegial_listings_link)
     {
-        if (is_null($collegial_listings_link)) {
-            throw new \InvalidArgumentException('non-nullable collegial_listings_link cannot be null');
-        }
         $this->container['collegial_listings_link'] = $collegial_listings_link;
 
         return $this;
@@ -433,9 +421,6 @@ class MatchMailSettings implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setCollegialListingsEnabled($collegial_listings_enabled)
     {
-        if (is_null($collegial_listings_enabled)) {
-            throw new \InvalidArgumentException('non-nullable collegial_listings_enabled cannot be null');
-        }
         $this->container['collegial_listings_enabled'] = $collegial_listings_enabled;
 
         return $this;
@@ -460,9 +445,6 @@ class MatchMailSettings implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setCollegialListingsAuthorisedUntil($collegial_listings_authorised_until)
     {
-        if (is_null($collegial_listings_authorised_until)) {
-            throw new \InvalidArgumentException('non-nullable collegial_listings_authorised_until cannot be null');
-        }
         $this->container['collegial_listings_authorised_until'] = $collegial_listings_authorised_until;
 
         return $this;

@@ -291,9 +291,6 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
      */
     public function setDateOfIssue($date_of_issue)
     {
-        if (is_null($date_of_issue)) {
-            throw new \InvalidArgumentException('non-nullable date_of_issue cannot be null');
-        }
         $this->container['date_of_issue'] = $date_of_issue;
 
         return $this;
@@ -318,9 +315,6 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

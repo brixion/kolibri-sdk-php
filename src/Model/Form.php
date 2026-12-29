@@ -284,9 +284,6 @@ class Form implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSections($sections)
     {
-        if (is_null($sections)) {
-            throw new \InvalidArgumentException('non-nullable sections cannot be null');
-        }
         $this->container['sections'] = $sections;
 
         return $this;

@@ -323,9 +323,6 @@ class MergeTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -350,13 +347,10 @@ class MergeTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKey($key)
     {
-        if (is_null($key)) {
-            throw new \InvalidArgumentException('non-nullable key cannot be null');
-        }
-        if ((mb_strlen($key) > 200)) {
+        if ($key !== null && (mb_strlen($key) > 200)) {
             throw new \InvalidArgumentException('invalid length for $key when calling MergeTemplate., must be smaller than or equal to 200.');
         }
-        if ((mb_strlen($key) < 1)) {
+        if ($key !== null && (mb_strlen($key) < 1)) {
             throw new \InvalidArgumentException('invalid length for $key when calling MergeTemplate., must be bigger than or equal to 1.');
         }
 
@@ -384,9 +378,6 @@ class MergeTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;
@@ -411,10 +402,7 @@ class MergeTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 20)) {
+        if ($culture !== null && (mb_strlen($culture) > 20)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling MergeTemplate., must be smaller than or equal to 20.');
         }
 

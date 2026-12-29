@@ -284,9 +284,6 @@ class AcquisitionAssignmentsSingleItemResponse implements ModelInterface, ArrayA
      */
     public function setAcquisitionAssignment($acquisition_assignment)
     {
-        if (is_null($acquisition_assignment)) {
-            throw new \InvalidArgumentException('non-nullable acquisition_assignment cannot be null');
-        }
         $this->container['acquisition_assignment'] = $acquisition_assignment;
 
         return $this;

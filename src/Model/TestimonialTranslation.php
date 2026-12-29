@@ -312,9 +312,6 @@ class TestimonialTranslation implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setCustomerName($customer_name)
     {
-        if (is_null($customer_name)) {
-            throw new \InvalidArgumentException('non-nullable customer_name cannot be null');
-        }
         $this->container['customer_name'] = $customer_name;
 
         return $this;
@@ -339,9 +336,6 @@ class TestimonialTranslation implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -366,9 +360,6 @@ class TestimonialTranslation implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setLanguage($language)
     {
-        if (is_null($language)) {
-            throw new \InvalidArgumentException('non-nullable language cannot be null');
-        }
         $this->container['language'] = $language;
 
         return $this;
@@ -393,10 +384,7 @@ class TestimonialTranslation implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTitle($title)
     {
-        if (is_null($title)) {
-            throw new \InvalidArgumentException('non-nullable title cannot be null');
-        }
-        if ((mb_strlen($title) > 250)) {
+        if ($title !== null && (mb_strlen($title) > 250)) {
             throw new \InvalidArgumentException('invalid length for $title when calling TestimonialTranslation., must be smaller than or equal to 250.');
         }
 

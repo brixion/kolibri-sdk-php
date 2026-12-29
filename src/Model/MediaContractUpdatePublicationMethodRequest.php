@@ -301,11 +301,7 @@ class MediaContractUpdatePublicationMethodRequest implements ModelInterface, Arr
      */
     public function setMediaContractId($media_contract_id)
     {
-        if (is_null($media_contract_id)) {
-            throw new \InvalidArgumentException('non-nullable media_contract_id cannot be null');
-        }
-
-        if ((mb_strlen($media_contract_id) < 1)) {
+        if ($media_contract_id !== null && (mb_strlen($media_contract_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $media_contract_id when calling MediaContractUpdatePublicationMethodRequest., must be bigger than or equal to 1.');
         }
 
@@ -333,9 +329,6 @@ class MediaContractUpdatePublicationMethodRequest implements ModelInterface, Arr
      */
     public function setPublicationMethod($publication_method)
     {
-        if (is_null($publication_method)) {
-            throw new \InvalidArgumentException('non-nullable publication_method cannot be null');
-        }
         $this->container['publication_method'] = $publication_method;
 
         return $this;

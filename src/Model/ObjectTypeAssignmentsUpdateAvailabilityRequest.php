@@ -308,9 +308,6 @@ class ObjectTypeAssignmentsUpdateAvailabilityRequest implements ModelInterface, 
      */
     public function setHideOnFundaUntil($hide_on_funda_until)
     {
-        if (is_null($hide_on_funda_until)) {
-            throw new \InvalidArgumentException('non-nullable hide_on_funda_until cannot be null');
-        }
         $this->container['hide_on_funda_until'] = $hide_on_funda_until;
 
         return $this;
@@ -335,11 +332,7 @@ class ObjectTypeAssignmentsUpdateAvailabilityRequest implements ModelInterface, 
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ObjectTypeAssignmentsUpdateAvailabilityRequest., must be bigger than or equal to 1.');
         }
 
@@ -367,9 +360,6 @@ class ObjectTypeAssignmentsUpdateAvailabilityRequest implements ModelInterface, 
      */
     public function setUpdateAvailabilityAction($update_availability_action)
     {
-        if (is_null($update_availability_action)) {
-            throw new \InvalidArgumentException('non-nullable update_availability_action cannot be null');
-        }
         $this->container['update_availability_action'] = $update_availability_action;
 
         return $this;

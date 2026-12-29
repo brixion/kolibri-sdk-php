@@ -477,9 +477,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBedroomNumber($bedroom_number)
     {
-        if (is_null($bedroom_number)) {
-            throw new \InvalidArgumentException('non-nullable bedroom_number cannot be null');
-        }
         $this->container['bedroom_number'] = $bedroom_number;
 
         return $this;
@@ -504,9 +501,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBuildingLayerNumber($building_layer_number)
     {
-        if (is_null($building_layer_number)) {
-            throw new \InvalidArgumentException('non-nullable building_layer_number cannot be null');
-        }
         $this->container['building_layer_number'] = $building_layer_number;
 
         return $this;
@@ -531,9 +525,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setContent($content)
     {
-        if (is_null($content)) {
-            throw new \InvalidArgumentException('non-nullable content cannot be null');
-        }
         $this->container['content'] = $content;
 
         return $this;
@@ -558,9 +549,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGarage($garage)
     {
-        if (is_null($garage)) {
-            throw new \InvalidArgumentException('non-nullable garage cannot be null');
-        }
         $this->container['garage'] = $garage;
 
         return $this;
@@ -585,9 +573,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGarden($garden)
     {
-        if (is_null($garden)) {
-            throw new \InvalidArgumentException('non-nullable garden cannot be null');
-        }
         $this->container['garden'] = $garden;
 
         return $this;
@@ -612,9 +597,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHouseType($house_type)
     {
-        if (is_null($house_type)) {
-            throw new \InvalidArgumentException('non-nullable house_type cannot be null');
-        }
         $this->container['house_type'] = $house_type;
 
         return $this;
@@ -639,9 +621,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParcelSurface($parcel_surface)
     {
-        if (is_null($parcel_surface)) {
-            throw new \InvalidArgumentException('non-nullable parcel_surface cannot be null');
-        }
         $this->container['parcel_surface'] = $parcel_surface;
 
         return $this;
@@ -666,9 +645,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRoomNumber($room_number)
     {
-        if (is_null($room_number)) {
-            throw new \InvalidArgumentException('non-nullable room_number cannot be null');
-        }
         $this->container['room_number'] = $room_number;
 
         return $this;
@@ -693,9 +669,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSituatedType($situated_type)
     {
-        if (is_null($situated_type)) {
-            throw new \InvalidArgumentException('non-nullable situated_type cannot be null');
-        }
         $this->container['situated_type'] = $situated_type;
 
         return $this;
@@ -720,9 +693,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUseSurface($use_surface)
     {
-        if (is_null($use_surface)) {
-            throw new \InvalidArgumentException('non-nullable use_surface cannot be null');
-        }
         $this->container['use_surface'] = $use_surface;
 
         return $this;
@@ -747,9 +717,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setYearOfConstruction($year_of_construction)
     {
-        if (is_null($year_of_construction)) {
-            throw new \InvalidArgumentException('non-nullable year_of_construction cannot be null');
-        }
         $this->container['year_of_construction'] = $year_of_construction;
 
         return $this;
@@ -774,9 +741,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -801,11 +765,7 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setObjectAssignmentId($object_assignment_id)
     {
-        if (is_null($object_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable object_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($object_assignment_id) < 1)) {
+        if ($object_assignment_id !== null && (mb_strlen($object_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $object_assignment_id when calling CompanyListing., must be bigger than or equal to 1.');
         }
 
@@ -833,9 +793,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsMainBuilding($is_main_building)
     {
-        if (is_null($is_main_building)) {
-            throw new \InvalidArgumentException('non-nullable is_main_building cannot be null');
-        }
         $this->container['is_main_building'] = $is_main_building;
 
         return $this;
@@ -860,9 +817,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaintenanceInside($maintenance_inside)
     {
-        if (is_null($maintenance_inside)) {
-            throw new \InvalidArgumentException('non-nullable maintenance_inside cannot be null');
-        }
         $this->container['maintenance_inside'] = $maintenance_inside;
 
         return $this;
@@ -887,9 +841,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaintenanceOutside($maintenance_outside)
     {
-        if (is_null($maintenance_outside)) {
-            throw new \InvalidArgumentException('non-nullable maintenance_outside cannot be null');
-        }
         $this->container['maintenance_outside'] = $maintenance_outside;
 
         return $this;
@@ -914,9 +865,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -941,9 +889,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -968,9 +913,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -995,9 +937,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1022,9 +961,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1049,9 +985,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1076,9 +1009,6 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1103,11 +1033,7 @@ class CompanyListing implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling CompanyListing., must be bigger than or equal to 1.');
         }
 

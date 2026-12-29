@@ -339,9 +339,6 @@ class FinancialAdministrationSnapShot implements ModelInterface, ArrayAccess, \J
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -366,9 +363,6 @@ class FinancialAdministrationSnapShot implements ModelInterface, ArrayAccess, \J
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -393,9 +387,6 @@ class FinancialAdministrationSnapShot implements ModelInterface, ArrayAccess, \J
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -420,9 +411,6 @@ class FinancialAdministrationSnapShot implements ModelInterface, ArrayAccess, \J
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -447,9 +435,6 @@ class FinancialAdministrationSnapShot implements ModelInterface, ArrayAccess, \J
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -474,9 +459,6 @@ class FinancialAdministrationSnapShot implements ModelInterface, ArrayAccess, \J
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -501,11 +483,7 @@ class FinancialAdministrationSnapShot implements ModelInterface, ArrayAccess, \J
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling FinancialAdministrationSnapShot., must be bigger than or equal to 1.');
         }
 

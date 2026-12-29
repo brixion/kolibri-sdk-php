@@ -618,9 +618,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaxNumberBroker($tax_number_broker)
     {
-        if (is_null($tax_number_broker)) {
-            throw new \InvalidArgumentException('non-nullable tax_number_broker cannot be null');
-        }
         $this->container['tax_number_broker'] = $tax_number_broker;
 
         return $this;
@@ -645,9 +642,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaxNumberCustomer($tax_number_customer)
     {
-        if (is_null($tax_number_customer)) {
-            throw new \InvalidArgumentException('non-nullable tax_number_customer cannot be null');
-        }
         $this->container['tax_number_customer'] = $tax_number_customer;
 
         return $this;
@@ -672,9 +666,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCurrency($currency)
     {
-        if (is_null($currency)) {
-            throw new \InvalidArgumentException('non-nullable currency cannot be null');
-        }
         $this->container['currency'] = $currency;
 
         return $this;
@@ -699,9 +690,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCustomerAddress($customer_address)
     {
-        if (is_null($customer_address)) {
-            throw new \InvalidArgumentException('non-nullable customer_address cannot be null');
-        }
         $this->container['customer_address'] = $customer_address;
 
         return $this;
@@ -726,9 +714,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCustomerName($customer_name)
     {
-        if (is_null($customer_name)) {
-            throw new \InvalidArgumentException('non-nullable customer_name cannot be null');
-        }
         $this->container['customer_name'] = $customer_name;
 
         return $this;
@@ -753,9 +738,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDebtorNumberFormatPre($debtor_number_format_pre)
     {
-        if (is_null($debtor_number_format_pre)) {
-            throw new \InvalidArgumentException('non-nullable debtor_number_format_pre cannot be null');
-        }
         $this->container['debtor_number_format_pre'] = $debtor_number_format_pre;
 
         return $this;
@@ -780,9 +762,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDebtorNumber($debtor_number)
     {
-        if (is_null($debtor_number)) {
-            throw new \InvalidArgumentException('non-nullable debtor_number cannot be null');
-        }
         $this->container['debtor_number'] = $debtor_number;
 
         return $this;
@@ -807,9 +786,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDebtorNumberFormatPost($debtor_number_format_post)
     {
-        if (is_null($debtor_number_format_post)) {
-            throw new \InvalidArgumentException('non-nullable debtor_number_format_post cannot be null');
-        }
         $this->container['debtor_number_format_post'] = $debtor_number_format_post;
 
         return $this;
@@ -834,9 +810,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceNumberFormatPre($invoice_number_format_pre)
     {
-        if (is_null($invoice_number_format_pre)) {
-            throw new \InvalidArgumentException('non-nullable invoice_number_format_pre cannot be null');
-        }
         $this->container['invoice_number_format_pre'] = $invoice_number_format_pre;
 
         return $this;
@@ -861,9 +834,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceNumber($invoice_number)
     {
-        if (is_null($invoice_number)) {
-            throw new \InvalidArgumentException('non-nullable invoice_number cannot be null');
-        }
         $this->container['invoice_number'] = $invoice_number;
 
         return $this;
@@ -888,9 +858,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceNumberFormatPost($invoice_number_format_post)
     {
-        if (is_null($invoice_number_format_post)) {
-            throw new \InvalidArgumentException('non-nullable invoice_number_format_post cannot be null');
-        }
         $this->container['invoice_number_format_post'] = $invoice_number_format_post;
 
         return $this;
@@ -915,9 +882,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDueDate($due_date)
     {
-        if (is_null($due_date)) {
-            throw new \InvalidArgumentException('non-nullable due_date cannot be null');
-        }
         $this->container['due_date'] = $due_date;
 
         return $this;
@@ -942,13 +906,10 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDueDateText($due_date_text)
     {
-        if (is_null($due_date_text)) {
-            throw new \InvalidArgumentException('non-nullable due_date_text cannot be null');
-        }
-        if ((mb_strlen($due_date_text) > 1024)) {
+        if ($due_date_text !== null && (mb_strlen($due_date_text) > 1024)) {
             throw new \InvalidArgumentException('invalid length for $due_date_text when calling Invoice., must be smaller than or equal to 1024.');
         }
-        if ((mb_strlen($due_date_text) < 0)) {
+        if ($due_date_text !== null && (mb_strlen($due_date_text) < 0)) {
             throw new \InvalidArgumentException('invalid length for $due_date_text when calling Invoice., must be bigger than or equal to 0.');
         }
 
@@ -976,9 +937,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFinancialAdministrationExportBatchId($financial_administration_export_batch_id)
     {
-        if (is_null($financial_administration_export_batch_id)) {
-            throw new \InvalidArgumentException('non-nullable financial_administration_export_batch_id cannot be null');
-        }
         $this->container['financial_administration_export_batch_id'] = $financial_administration_export_batch_id;
 
         return $this;
@@ -1003,9 +961,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFinancialAdministrationId($financial_administration_id)
     {
-        if (is_null($financial_administration_id)) {
-            throw new \InvalidArgumentException('non-nullable financial_administration_id cannot be null');
-        }
         $this->container['financial_administration_id'] = $financial_administration_id;
 
         return $this;
@@ -1030,9 +985,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceDate($invoice_date)
     {
-        if (is_null($invoice_date)) {
-            throw new \InvalidArgumentException('non-nullable invoice_date cannot be null');
-        }
         $this->container['invoice_date'] = $invoice_date;
 
         return $this;
@@ -1057,9 +1009,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -1084,9 +1033,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInvoiceType($invoice_type)
     {
-        if (is_null($invoice_type)) {
-            throw new \InvalidArgumentException('non-nullable invoice_type cannot be null');
-        }
         $this->container['invoice_type'] = $invoice_type;
 
         return $this;
@@ -1111,9 +1057,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setKvkNumber($kvk_number)
     {
-        if (is_null($kvk_number)) {
-            throw new \InvalidArgumentException('non-nullable kvk_number cannot be null');
-        }
         $this->container['kvk_number'] = $kvk_number;
 
         return $this;
@@ -1138,9 +1081,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLines($lines)
     {
-        if (is_null($lines)) {
-            throw new \InvalidArgumentException('non-nullable lines cannot be null');
-        }
         $this->container['lines'] = $lines;
 
         return $this;
@@ -1165,9 +1105,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setProductsToPassOn($products_to_pass_on)
     {
-        if (is_null($products_to_pass_on)) {
-            throw new \InvalidArgumentException('non-nullable products_to_pass_on cannot be null');
-        }
         $this->container['products_to_pass_on'] = $products_to_pass_on;
 
         return $this;
@@ -1192,9 +1129,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPurpose($purpose)
     {
-        if (is_null($purpose)) {
-            throw new \InvalidArgumentException('non-nullable purpose cannot be null');
-        }
         $this->container['purpose'] = $purpose;
 
         return $this;
@@ -1219,9 +1153,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReference($reference)
     {
-        if (is_null($reference)) {
-            throw new \InvalidArgumentException('non-nullable reference cannot be null');
-        }
         $this->container['reference'] = $reference;
 
         return $this;
@@ -1246,9 +1177,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRemarks($remarks)
     {
-        if (is_null($remarks)) {
-            throw new \InvalidArgumentException('non-nullable remarks cannot be null');
-        }
         $this->container['remarks'] = $remarks;
 
         return $this;
@@ -1273,9 +1201,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStatus($status)
     {
-        if (is_null($status)) {
-            throw new \InvalidArgumentException('non-nullable status cannot be null');
-        }
         $this->container['status'] = $status;
 
         return $this;
@@ -1300,9 +1225,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTavCustomer($tav_customer)
     {
-        if (is_null($tav_customer)) {
-            throw new \InvalidArgumentException('non-nullable tav_customer cannot be null');
-        }
         $this->container['tav_customer'] = $tav_customer;
 
         return $this;
@@ -1327,9 +1249,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalPriceGross($total_price_gross)
     {
-        if (is_null($total_price_gross)) {
-            throw new \InvalidArgumentException('non-nullable total_price_gross cannot be null');
-        }
         $this->container['total_price_gross'] = $total_price_gross;
 
         return $this;
@@ -1354,9 +1273,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalPriceNet($total_price_net)
     {
-        if (is_null($total_price_net)) {
-            throw new \InvalidArgumentException('non-nullable total_price_net cannot be null');
-        }
         $this->container['total_price_net'] = $total_price_net;
 
         return $this;
@@ -1381,9 +1297,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalTax($total_tax)
     {
-        if (is_null($total_tax)) {
-            throw new \InvalidArgumentException('non-nullable total_tax cannot be null');
-        }
         $this->container['total_tax'] = $total_tax;
 
         return $this;
@@ -1408,9 +1321,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsOverdue($is_overdue)
     {
-        if (is_null($is_overdue)) {
-            throw new \InvalidArgumentException('non-nullable is_overdue cannot be null');
-        }
         $this->container['is_overdue'] = $is_overdue;
 
         return $this;
@@ -1435,9 +1345,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -1462,9 +1369,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelation($linked_relation)
     {
-        if (is_null($linked_relation)) {
-            throw new \InvalidArgumentException('non-nullable linked_relation cannot be null');
-        }
         $this->container['linked_relation'] = $linked_relation;
 
         return $this;
@@ -1489,9 +1393,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -1516,9 +1417,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1543,9 +1441,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1570,9 +1465,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1597,9 +1489,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1624,9 +1513,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1651,9 +1537,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1678,9 +1561,6 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1705,11 +1585,7 @@ class Invoice implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling Invoice., must be bigger than or equal to 1.');
         }
 

@@ -361,9 +361,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCountryCode($country_code)
     {
-        if (is_null($country_code)) {
-            throw new \InvalidArgumentException('non-nullable country_code cannot be null');
-        }
         $this->container['country_code'] = $country_code;
 
         return $this;
@@ -388,9 +385,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -415,9 +409,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -442,9 +433,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMapDocumentUrl($map_document_url)
     {
-        if (is_null($map_document_url)) {
-            throw new \InvalidArgumentException('non-nullable map_document_url cannot be null');
-        }
         $this->container['map_document_url'] = $map_document_url;
 
         return $this;
@@ -469,9 +457,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMessageDocumentUrl($message_document_url)
     {
-        if (is_null($message_document_url)) {
-            throw new \InvalidArgumentException('non-nullable message_document_url cannot be null');
-        }
         $this->container['message_document_url'] = $message_document_url;
 
         return $this;
@@ -496,9 +481,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -523,9 +505,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStreetNameAndNumber($street_name_and_number)
     {
-        if (is_null($street_name_and_number)) {
-            throw new \InvalidArgumentException('non-nullable street_name_and_number cannot be null');
-        }
         $this->container['street_name_and_number'] = $street_name_and_number;
 
         return $this;
@@ -550,9 +529,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -577,9 +553,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -604,9 +577,6 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -631,11 +601,7 @@ class LinkedCadastre implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling LinkedCadastre., must be bigger than or equal to 1.');
         }
 

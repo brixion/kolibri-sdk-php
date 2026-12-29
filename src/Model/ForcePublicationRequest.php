@@ -298,11 +298,7 @@ class ForcePublicationRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setAssignmentId($assignment_id)
     {
-        if (is_null($assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($assignment_id) < 1)) {
+        if ($assignment_id !== null && (mb_strlen($assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $assignment_id when calling ForcePublicationRequest., must be bigger than or equal to 1.');
         }
 
@@ -330,9 +326,6 @@ class ForcePublicationRequest implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIgnoreIsAcceptableForPublication($ignore_is_acceptable_for_publication)
     {
-        if (is_null($ignore_is_acceptable_for_publication)) {
-            throw new \InvalidArgumentException('non-nullable ignore_is_acceptable_for_publication cannot be null');
-        }
         $this->container['ignore_is_acceptable_for_publication'] = $ignore_is_acceptable_for_publication;
 
         return $this;

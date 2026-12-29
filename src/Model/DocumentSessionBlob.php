@@ -339,9 +339,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -366,9 +363,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -393,9 +387,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -420,9 +411,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
         $this->container['file_extension'] = $file_extension;
 
         return $this;
@@ -447,9 +435,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
         $this->container['file_name'] = $file_name;
 
         return $this;
@@ -474,9 +459,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setFileSize($file_size)
     {
-        if (is_null($file_size)) {
-            throw new \InvalidArgumentException('non-nullable file_size cannot be null');
-        }
         $this->container['file_size'] = $file_size;
 
         return $this;
@@ -501,9 +483,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setMd5Hash($md5_hash)
     {
-        if (is_null($md5_hash)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash cannot be null');
-        }
         $this->container['md5_hash'] = $md5_hash;
 
         return $this;
@@ -528,9 +507,6 @@ class DocumentSessionBlob implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setUrl($url)
     {
-        if (is_null($url)) {
-            throw new \InvalidArgumentException('non-nullable url cannot be null');
-        }
         $this->container['url'] = $url;
 
         return $this;

@@ -328,9 +328,6 @@ class HttpError implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMessage($message)
     {
-        if (is_null($message)) {
-            throw new \InvalidArgumentException('non-nullable message cannot be null');
-        }
         $this->container['message'] = $message;
 
         return $this;
@@ -355,9 +352,6 @@ class HttpError implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setModelState($model_state)
     {
-        if (is_null($model_state)) {
-            throw new \InvalidArgumentException('non-nullable model_state cannot be null');
-        }
         $this->container['model_state'] = $model_state;
 
         return $this;
@@ -382,9 +376,6 @@ class HttpError implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMessageDetail($message_detail)
     {
-        if (is_null($message_detail)) {
-            throw new \InvalidArgumentException('non-nullable message_detail cannot be null');
-        }
         $this->container['message_detail'] = $message_detail;
 
         return $this;
@@ -409,9 +400,6 @@ class HttpError implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExceptionMessage($exception_message)
     {
-        if (is_null($exception_message)) {
-            throw new \InvalidArgumentException('non-nullable exception_message cannot be null');
-        }
         $this->container['exception_message'] = $exception_message;
 
         return $this;
@@ -436,9 +424,6 @@ class HttpError implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExceptionType($exception_type)
     {
-        if (is_null($exception_type)) {
-            throw new \InvalidArgumentException('non-nullable exception_type cannot be null');
-        }
         $this->container['exception_type'] = $exception_type;
 
         return $this;
@@ -463,9 +448,6 @@ class HttpError implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStackTrace($stack_trace)
     {
-        if (is_null($stack_trace)) {
-            throw new \InvalidArgumentException('non-nullable stack_trace cannot be null');
-        }
         $this->container['stack_trace'] = $stack_trace;
 
         return $this;
@@ -490,9 +472,6 @@ class HttpError implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setInnerException($inner_exception)
     {
-        if (is_null($inner_exception)) {
-            throw new \InvalidArgumentException('non-nullable inner_exception cannot be null');
-        }
         $this->container['inner_exception'] = $inner_exception;
 
         return $this;

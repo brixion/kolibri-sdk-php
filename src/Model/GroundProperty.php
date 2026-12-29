@@ -298,9 +298,6 @@ class GroundProperty implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDate($end_date)
     {
-        if (is_null($end_date)) {
-            throw new \InvalidArgumentException('non-nullable end_date cannot be null');
-        }
         $this->container['end_date'] = $end_date;
 
         return $this;
@@ -325,9 +322,6 @@ class GroundProperty implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGroundOwnershipType($ground_ownership_type)
     {
-        if (is_null($ground_ownership_type)) {
-            throw new \InvalidArgumentException('non-nullable ground_ownership_type cannot be null');
-        }
         $this->container['ground_ownership_type'] = $ground_ownership_type;
 
         return $this;
@@ -352,9 +346,6 @@ class GroundProperty implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setYearlyAmount($yearly_amount)
     {
-        if (is_null($yearly_amount)) {
-            throw new \InvalidArgumentException('non-nullable yearly_amount cannot be null');
-        }
         $this->container['yearly_amount'] = $yearly_amount;
 
         return $this;

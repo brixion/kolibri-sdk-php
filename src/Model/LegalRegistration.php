@@ -312,9 +312,6 @@ class LegalRegistration implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setCountryIso2($country_iso2)
     {
-        if (is_null($country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2 cannot be null');
-        }
         $this->container['country_iso2'] = $country_iso2;
 
         return $this;
@@ -339,9 +336,6 @@ class LegalRegistration implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setDate($date)
     {
-        if (is_null($date)) {
-            throw new \InvalidArgumentException('non-nullable date cannot be null');
-        }
         $this->container['date'] = $date;
 
         return $this;
@@ -366,9 +360,6 @@ class LegalRegistration implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -393,9 +384,6 @@ class LegalRegistration implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -420,9 +408,6 @@ class LegalRegistration implements ModelInterface, ArrayAccess, \JsonSerializabl
      */
     public function setNumber($number)
     {
-        if (is_null($number)) {
-            throw new \InvalidArgumentException('non-nullable number cannot be null');
-        }
         $this->container['number'] = $number;
 
         return $this;

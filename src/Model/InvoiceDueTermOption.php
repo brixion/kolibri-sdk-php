@@ -324,9 +324,6 @@ class InvoiceDueTermOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setNumberOfDays($number_of_days)
     {
-        if (is_null($number_of_days)) {
-            throw new \InvalidArgumentException('non-nullable number_of_days cannot be null');
-        }
         $this->container['number_of_days'] = $number_of_days;
 
         return $this;
@@ -351,9 +348,6 @@ class InvoiceDueTermOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setNumberOfMonths($number_of_months)
     {
-        if (is_null($number_of_months)) {
-            throw new \InvalidArgumentException('non-nullable number_of_months cannot be null');
-        }
         $this->container['number_of_months'] = $number_of_months;
 
         return $this;
@@ -378,9 +372,6 @@ class InvoiceDueTermOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -405,9 +396,6 @@ class InvoiceDueTermOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -432,9 +420,6 @@ class InvoiceDueTermOption implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

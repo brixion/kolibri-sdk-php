@@ -589,9 +589,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setBackGroundImageFirstPage($back_ground_image_first_page)
     {
-        if (is_null($back_ground_image_first_page)) {
-            throw new \InvalidArgumentException('non-nullable back_ground_image_first_page cannot be null');
-        }
         $this->container['back_ground_image_first_page'] = $back_ground_image_first_page;
 
         return $this;
@@ -616,9 +613,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setBackGroundImageFollowingPages($back_ground_image_following_pages)
     {
-        if (is_null($back_ground_image_following_pages)) {
-            throw new \InvalidArgumentException('non-nullable back_ground_image_following_pages cannot be null');
-        }
         $this->container['back_ground_image_following_pages'] = $back_ground_image_following_pages;
 
         return $this;
@@ -643,13 +637,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDebtorNumberFormatPost($debtor_number_format_post)
     {
-        if (is_null($debtor_number_format_post)) {
-            throw new \InvalidArgumentException('non-nullable debtor_number_format_post cannot be null');
-        }
-        if ((mb_strlen($debtor_number_format_post) > 10)) {
+        if ($debtor_number_format_post !== null && (mb_strlen($debtor_number_format_post) > 10)) {
             throw new \InvalidArgumentException('invalid length for $debtor_number_format_post when calling FinancialAdministration., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($debtor_number_format_post) < 0)) {
+        if ($debtor_number_format_post !== null && (mb_strlen($debtor_number_format_post) < 0)) {
             throw new \InvalidArgumentException('invalid length for $debtor_number_format_post when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -677,13 +668,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDebtorNumberFormatPre($debtor_number_format_pre)
     {
-        if (is_null($debtor_number_format_pre)) {
-            throw new \InvalidArgumentException('non-nullable debtor_number_format_pre cannot be null');
-        }
-        if ((mb_strlen($debtor_number_format_pre) > 10)) {
+        if ($debtor_number_format_pre !== null && (mb_strlen($debtor_number_format_pre) > 10)) {
             throw new \InvalidArgumentException('invalid length for $debtor_number_format_pre when calling FinancialAdministration., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($debtor_number_format_pre) < 0)) {
+        if ($debtor_number_format_pre !== null && (mb_strlen($debtor_number_format_pre) < 0)) {
             throw new \InvalidArgumentException('invalid length for $debtor_number_format_pre when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -711,13 +699,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setExportCode($export_code)
     {
-        if (is_null($export_code)) {
-            throw new \InvalidArgumentException('non-nullable export_code cannot be null');
-        }
-        if ((mb_strlen($export_code) > 10)) {
+        if ($export_code !== null && (mb_strlen($export_code) > 10)) {
             throw new \InvalidArgumentException('invalid length for $export_code when calling FinancialAdministration., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($export_code) < 0)) {
+        if ($export_code !== null && (mb_strlen($export_code) < 0)) {
             throw new \InvalidArgumentException('invalid length for $export_code when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -745,13 +730,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setExportJournalCode($export_journal_code)
     {
-        if (is_null($export_journal_code)) {
-            throw new \InvalidArgumentException('non-nullable export_journal_code cannot be null');
-        }
-        if ((mb_strlen($export_journal_code) > 10)) {
+        if ($export_journal_code !== null && (mb_strlen($export_journal_code) > 10)) {
             throw new \InvalidArgumentException('invalid length for $export_journal_code when calling FinancialAdministration., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($export_journal_code) < 0)) {
+        if ($export_journal_code !== null && (mb_strlen($export_journal_code) < 0)) {
             throw new \InvalidArgumentException('invalid length for $export_journal_code when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -779,9 +761,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setGroups($groups)
     {
-        if (is_null($groups)) {
-            throw new \InvalidArgumentException('non-nullable groups cannot be null');
-        }
         $this->container['groups'] = $groups;
 
         return $this;
@@ -806,13 +785,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setInvoiceNumberFormatPost($invoice_number_format_post)
     {
-        if (is_null($invoice_number_format_post)) {
-            throw new \InvalidArgumentException('non-nullable invoice_number_format_post cannot be null');
-        }
-        if ((mb_strlen($invoice_number_format_post) > 10)) {
+        if ($invoice_number_format_post !== null && (mb_strlen($invoice_number_format_post) > 10)) {
             throw new \InvalidArgumentException('invalid length for $invoice_number_format_post when calling FinancialAdministration., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($invoice_number_format_post) < 0)) {
+        if ($invoice_number_format_post !== null && (mb_strlen($invoice_number_format_post) < 0)) {
             throw new \InvalidArgumentException('invalid length for $invoice_number_format_post when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -840,13 +816,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setInvoiceNumberFormatPre($invoice_number_format_pre)
     {
-        if (is_null($invoice_number_format_pre)) {
-            throw new \InvalidArgumentException('non-nullable invoice_number_format_pre cannot be null');
-        }
-        if ((mb_strlen($invoice_number_format_pre) > 10)) {
+        if ($invoice_number_format_pre !== null && (mb_strlen($invoice_number_format_pre) > 10)) {
             throw new \InvalidArgumentException('invalid length for $invoice_number_format_pre when calling FinancialAdministration., must be smaller than or equal to 10.');
         }
-        if ((mb_strlen($invoice_number_format_pre) < 0)) {
+        if ($invoice_number_format_pre !== null && (mb_strlen($invoice_number_format_pre) < 0)) {
             throw new \InvalidArgumentException('invalid length for $invoice_number_format_pre when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -874,13 +847,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDefaultBusinessInvoiceTemplate($default_business_invoice_template)
     {
-        if (is_null($default_business_invoice_template)) {
-            throw new \InvalidArgumentException('non-nullable default_business_invoice_template cannot be null');
-        }
-        if ((mb_strlen($default_business_invoice_template) > 100)) {
+        if ($default_business_invoice_template !== null && (mb_strlen($default_business_invoice_template) > 100)) {
             throw new \InvalidArgumentException('invalid length for $default_business_invoice_template when calling FinancialAdministration., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($default_business_invoice_template) < 0)) {
+        if ($default_business_invoice_template !== null && (mb_strlen($default_business_invoice_template) < 0)) {
             throw new \InvalidArgumentException('invalid length for $default_business_invoice_template when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -908,13 +878,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDefaultConsumerInvoiceTemplate($default_consumer_invoice_template)
     {
-        if (is_null($default_consumer_invoice_template)) {
-            throw new \InvalidArgumentException('non-nullable default_consumer_invoice_template cannot be null');
-        }
-        if ((mb_strlen($default_consumer_invoice_template) > 100)) {
+        if ($default_consumer_invoice_template !== null && (mb_strlen($default_consumer_invoice_template) > 100)) {
             throw new \InvalidArgumentException('invalid length for $default_consumer_invoice_template when calling FinancialAdministration., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($default_consumer_invoice_template) < 0)) {
+        if ($default_consumer_invoice_template !== null && (mb_strlen($default_consumer_invoice_template) < 0)) {
             throw new \InvalidArgumentException('invalid length for $default_consumer_invoice_template when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -942,9 +909,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsLinkedToSoftwareAdministration($is_linked_to_software_administration)
     {
-        if (is_null($is_linked_to_software_administration)) {
-            throw new \InvalidArgumentException('non-nullable is_linked_to_software_administration cannot be null');
-        }
         $this->container['is_linked_to_software_administration'] = $is_linked_to_software_administration;
 
         return $this;
@@ -969,9 +933,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedExpiration($linked_expiration)
     {
-        if (is_null($linked_expiration)) {
-            throw new \InvalidArgumentException('non-nullable linked_expiration cannot be null');
-        }
         $this->container['linked_expiration'] = $linked_expiration;
 
         return $this;
@@ -996,9 +957,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkToSoftwareAdministration($link_to_software_administration)
     {
-        if (is_null($link_to_software_administration)) {
-            throw new \InvalidArgumentException('non-nullable link_to_software_administration cannot be null');
-        }
         $this->container['link_to_software_administration'] = $link_to_software_administration;
 
         return $this;
@@ -1023,13 +981,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
-        if ((mb_strlen($name) > 100)) {
+        if ($name !== null && (mb_strlen($name) > 100)) {
             throw new \InvalidArgumentException('invalid length for $name when calling FinancialAdministration., must be smaller than or equal to 100.');
         }
-        if ((mb_strlen($name) < 0)) {
+        if ($name !== null && (mb_strlen($name) < 0)) {
             throw new \InvalidArgumentException('invalid length for $name when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -1057,13 +1012,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setNextDebtorNumber($next_debtor_number)
     {
-        if (is_null($next_debtor_number)) {
-            throw new \InvalidArgumentException('non-nullable next_debtor_number cannot be null');
-        }
-        if ((mb_strlen($next_debtor_number) > 15)) {
+        if ($next_debtor_number !== null && (mb_strlen($next_debtor_number) > 15)) {
             throw new \InvalidArgumentException('invalid length for $next_debtor_number when calling FinancialAdministration., must be smaller than or equal to 15.');
         }
-        if ((mb_strlen($next_debtor_number) < 0)) {
+        if ($next_debtor_number !== null && (mb_strlen($next_debtor_number) < 0)) {
             throw new \InvalidArgumentException('invalid length for $next_debtor_number when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -1091,13 +1043,10 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setNextInvoiceNumber($next_invoice_number)
     {
-        if (is_null($next_invoice_number)) {
-            throw new \InvalidArgumentException('non-nullable next_invoice_number cannot be null');
-        }
-        if ((mb_strlen($next_invoice_number) > 15)) {
+        if ($next_invoice_number !== null && (mb_strlen($next_invoice_number) > 15)) {
             throw new \InvalidArgumentException('invalid length for $next_invoice_number when calling FinancialAdministration., must be smaller than or equal to 15.');
         }
-        if ((mb_strlen($next_invoice_number) < 0)) {
+        if ($next_invoice_number !== null && (mb_strlen($next_invoice_number) < 0)) {
             throw new \InvalidArgumentException('invalid length for $next_invoice_number when calling FinancialAdministration., must be bigger than or equal to 0.');
         }
 
@@ -1125,9 +1074,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setProducts($products)
     {
-        if (is_null($products)) {
-            throw new \InvalidArgumentException('non-nullable products cannot be null');
-        }
         $this->container['products'] = $products;
 
         return $this;
@@ -1152,9 +1098,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setTaxRates($tax_rates)
     {
-        if (is_null($tax_rates)) {
-            throw new \InvalidArgumentException('non-nullable tax_rates cannot be null');
-        }
         $this->container['tax_rates'] = $tax_rates;
 
         return $this;
@@ -1179,9 +1122,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setUseBackGroundImagesByDefault($use_back_ground_images_by_default)
     {
-        if (is_null($use_back_ground_images_by_default)) {
-            throw new \InvalidArgumentException('non-nullable use_back_ground_images_by_default cannot be null');
-        }
         $this->container['use_back_ground_images_by_default'] = $use_back_ground_images_by_default;
 
         return $this;
@@ -1206,9 +1146,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -1233,9 +1170,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -1260,9 +1194,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1287,9 +1218,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1314,9 +1242,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1341,9 +1266,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1368,9 +1290,6 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1395,11 +1314,7 @@ class FinancialAdministration implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling FinancialAdministration., must be bigger than or equal to 1.');
         }
 

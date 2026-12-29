@@ -291,9 +291,6 @@ class CommunicationLogBlobEmailAddress implements ModelInterface, ArrayAccess, \
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -318,9 +315,6 @@ class CommunicationLogBlobEmailAddress implements ModelInterface, ArrayAccess, \
      */
     public function setEmail($email)
     {
-        if (is_null($email)) {
-            throw new \InvalidArgumentException('non-nullable email cannot be null');
-        }
         $this->container['email'] = $email;
 
         return $this;

@@ -297,9 +297,6 @@ class GlobalSearchSearchResultBase implements ModelInterface, ArrayAccess, \Json
      */
     public function setResultCount($result_count)
     {
-        if (is_null($result_count)) {
-            throw new \InvalidArgumentException('non-nullable result_count cannot be null');
-        }
         $this->container['result_count'] = $result_count;
 
         return $this;
@@ -324,9 +321,6 @@ class GlobalSearchSearchResultBase implements ModelInterface, ArrayAccess, \Json
      */
     public function setTotalResults($total_results)
     {
-        if (is_null($total_results)) {
-            throw new \InvalidArgumentException('non-nullable total_results cannot be null');
-        }
         $this->container['total_results'] = $total_results;
 
         return $this;

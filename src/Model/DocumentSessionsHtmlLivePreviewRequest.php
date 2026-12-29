@@ -294,9 +294,6 @@ class DocumentSessionsHtmlLivePreviewRequest implements ModelInterface, ArrayAcc
      */
     public function setDocumentSession($document_session)
     {
-        if (is_null($document_session)) {
-            throw new \InvalidArgumentException('non-nullable document_session cannot be null');
-        }
         $this->container['document_session'] = $document_session;
 
         return $this;
@@ -321,9 +318,6 @@ class DocumentSessionsHtmlLivePreviewRequest implements ModelInterface, ArrayAcc
      */
     public function setSectionId($section_id)
     {
-        if (is_null($section_id)) {
-            throw new \InvalidArgumentException('non-nullable section_id cannot be null');
-        }
         $this->container['section_id'] = $section_id;
 
         return $this;

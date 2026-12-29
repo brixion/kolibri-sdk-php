@@ -284,9 +284,6 @@ class AgendaItemCategoryStatistics implements ModelInterface, ArrayAccess, \Json
      */
     public function setCounts($counts)
     {
-        if (is_null($counts)) {
-            throw new \InvalidArgumentException('non-nullable counts cannot be null');
-        }
         $this->container['counts'] = $counts;
 
         return $this;

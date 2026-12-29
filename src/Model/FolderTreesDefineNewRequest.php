@@ -306,11 +306,7 @@ class FolderTreesDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
-
-        if ((mb_strlen($parent_id) < 1)) {
+        if ($parent_id !== null && (mb_strlen($parent_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $parent_id when calling FolderTreesDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -338,13 +334,10 @@ class FolderTreesDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling FolderTreesDefineNewRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling FolderTreesDefineNewRequest., must be bigger than or equal to 0.');
         }
 

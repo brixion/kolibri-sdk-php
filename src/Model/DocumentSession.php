@@ -460,9 +460,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setApplicantsSigningInfo($applicants_signing_info)
     {
-        if (is_null($applicants_signing_info)) {
-            throw new \InvalidArgumentException('non-nullable applicants_signing_info cannot be null');
-        }
         $this->container['applicants_signing_info'] = $applicants_signing_info;
 
         return $this;
@@ -487,9 +484,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFormElementValues($form_element_values)
     {
-        if (is_null($form_element_values)) {
-            throw new \InvalidArgumentException('non-nullable form_element_values cannot be null');
-        }
         $this->container['form_element_values'] = $form_element_values;
 
         return $this;
@@ -514,9 +508,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -541,9 +532,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -568,9 +556,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedDocumentTemplate($linked_document_template)
     {
-        if (is_null($linked_document_template)) {
-            throw new \InvalidArgumentException('non-nullable linked_document_template cannot be null');
-        }
         $this->container['linked_document_template'] = $linked_document_template;
 
         return $this;
@@ -595,9 +580,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedNotary($linked_notary)
     {
-        if (is_null($linked_notary)) {
-            throw new \InvalidArgumentException('non-nullable linked_notary cannot be null');
-        }
         $this->container['linked_notary'] = $linked_notary;
 
         return $this;
@@ -622,9 +604,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedPropertyManagers($linked_property_managers)
     {
-        if (is_null($linked_property_managers)) {
-            throw new \InvalidArgumentException('non-nullable linked_property_managers cannot be null');
-        }
         $this->container['linked_property_managers'] = $linked_property_managers;
 
         return $this;
@@ -649,9 +628,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedVendors($linked_vendors)
     {
-        if (is_null($linked_vendors)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendors cannot be null');
-        }
         $this->container['linked_vendors'] = $linked_vendors;
 
         return $this;
@@ -676,9 +652,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setListOfGoods($list_of_goods)
     {
-        if (is_null($list_of_goods)) {
-            throw new \InvalidArgumentException('non-nullable list_of_goods cannot be null');
-        }
         $this->container['list_of_goods'] = $list_of_goods;
 
         return $this;
@@ -703,9 +676,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMd5HashGeneratedDocument($md5_hash_generated_document)
     {
-        if (is_null($md5_hash_generated_document)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash_generated_document cannot be null');
-        }
         $this->container['md5_hash_generated_document'] = $md5_hash_generated_document;
 
         return $this;
@@ -730,9 +700,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -757,9 +724,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNumberOfSignings($number_of_signings)
     {
-        if (is_null($number_of_signings)) {
-            throw new \InvalidArgumentException('non-nullable number_of_signings cannot be null');
-        }
         $this->container['number_of_signings'] = $number_of_signings;
 
         return $this;
@@ -784,9 +748,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUrl($url)
     {
-        if (is_null($url)) {
-            throw new \InvalidArgumentException('non-nullable url cannot be null');
-        }
         $this->container['url'] = $url;
 
         return $this;
@@ -811,9 +772,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setVendorsSigningInfo($vendors_signing_info)
     {
-        if (is_null($vendors_signing_info)) {
-            throw new \InvalidArgumentException('non-nullable vendors_signing_info cannot be null');
-        }
         $this->container['vendors_signing_info'] = $vendors_signing_info;
 
         return $this;
@@ -838,9 +796,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBlobDetails($blob_details)
     {
-        if (is_null($blob_details)) {
-            throw new \InvalidArgumentException('non-nullable blob_details cannot be null');
-        }
         $this->container['blob_details'] = $blob_details;
 
         return $this;
@@ -865,9 +820,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -892,9 +844,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -919,9 +868,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -946,9 +892,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -973,9 +916,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1000,9 +940,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1027,9 +964,6 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1054,11 +988,7 @@ class DocumentSession implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling DocumentSession., must be bigger than or equal to 1.');
         }
 

@@ -297,9 +297,6 @@ class AgendaItemCategoryCounts implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAgendaItemCategoryId($agenda_item_category_id)
     {
-        if (is_null($agenda_item_category_id)) {
-            throw new \InvalidArgumentException('non-nullable agenda_item_category_id cannot be null');
-        }
         $this->container['agenda_item_category_id'] = $agenda_item_category_id;
 
         return $this;
@@ -324,9 +321,6 @@ class AgendaItemCategoryCounts implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setTotalCount($total_count)
     {
-        if (is_null($total_count)) {
-            throw new \InvalidArgumentException('non-nullable total_count cannot be null');
-        }
         $this->container['total_count'] = $total_count;
 
         return $this;

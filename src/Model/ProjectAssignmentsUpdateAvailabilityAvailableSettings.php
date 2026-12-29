@@ -284,9 +284,6 @@ class ProjectAssignmentsUpdateAvailabilityAvailableSettings implements ModelInte
      */
     public function setLinkedVendors($linked_vendors)
     {
-        if (is_null($linked_vendors)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendors cannot be null');
-        }
         $this->container['linked_vendors'] = $linked_vendors;
 
         return $this;

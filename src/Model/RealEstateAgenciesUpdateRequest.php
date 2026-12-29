@@ -284,9 +284,6 @@ class RealEstateAgenciesUpdateRequest implements ModelInterface, ArrayAccess, \J
      */
     public function setRealEstateAgency($real_estate_agency)
     {
-        if (is_null($real_estate_agency)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency cannot be null');
-        }
         $this->container['real_estate_agency'] = $real_estate_agency;
 
         return $this;

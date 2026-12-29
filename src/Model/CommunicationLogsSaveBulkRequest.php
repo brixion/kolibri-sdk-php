@@ -294,9 +294,6 @@ class CommunicationLogsSaveBulkRequest implements ModelInterface, ArrayAccess, \
      */
     public function setCommunicationLog($communication_log)
     {
-        if (is_null($communication_log)) {
-            throw new \InvalidArgumentException('non-nullable communication_log cannot be null');
-        }
         $this->container['communication_log'] = $communication_log;
 
         return $this;
@@ -321,9 +318,6 @@ class CommunicationLogsSaveBulkRequest implements ModelInterface, ArrayAccess, \
      */
     public function setBlobs($blobs)
     {
-        if (is_null($blobs)) {
-            throw new \InvalidArgumentException('non-nullable blobs cannot be null');
-        }
         $this->container['blobs'] = $blobs;
 
         return $this;

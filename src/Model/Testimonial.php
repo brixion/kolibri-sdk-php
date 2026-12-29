@@ -356,9 +356,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeOffMarket($date_time_off_market)
     {
-        if (is_null($date_time_off_market)) {
-            throw new \InvalidArgumentException('non-nullable date_time_off_market cannot be null');
-        }
         $this->container['date_time_off_market'] = $date_time_off_market;
 
         return $this;
@@ -383,9 +380,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeOnMarket($date_time_on_market)
     {
-        if (is_null($date_time_on_market)) {
-            throw new \InvalidArgumentException('non-nullable date_time_on_market cannot be null');
-        }
         $this->container['date_time_on_market'] = $date_time_on_market;
 
         return $this;
@@ -410,9 +404,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsForRent($is_for_rent)
     {
-        if (is_null($is_for_rent)) {
-            throw new \InvalidArgumentException('non-nullable is_for_rent cannot be null');
-        }
         $this->container['is_for_rent'] = $is_for_rent;
 
         return $this;
@@ -437,9 +428,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsForSale($is_for_sale)
     {
-        if (is_null($is_for_sale)) {
-            throw new \InvalidArgumentException('non-nullable is_for_sale cannot be null');
-        }
         $this->container['is_for_sale'] = $is_for_sale;
 
         return $this;
@@ -464,9 +452,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setListingPhoto($listing_photo)
     {
-        if (is_null($listing_photo)) {
-            throw new \InvalidArgumentException('non-nullable listing_photo cannot be null');
-        }
         $this->container['listing_photo'] = $listing_photo;
 
         return $this;
@@ -491,9 +476,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setShowFrom($show_from)
     {
-        if (is_null($show_from)) {
-            throw new \InvalidArgumentException('non-nullable show_from cannot be null');
-        }
         $this->container['show_from'] = $show_from;
 
         return $this;
@@ -518,9 +500,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setShowNrOfDaysOnMarket($show_nr_of_days_on_market)
     {
-        if (is_null($show_nr_of_days_on_market)) {
-            throw new \InvalidArgumentException('non-nullable show_nr_of_days_on_market cannot be null');
-        }
         $this->container['show_nr_of_days_on_market'] = $show_nr_of_days_on_market;
 
         return $this;
@@ -545,9 +524,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setShowUntil($show_until)
     {
-        if (is_null($show_until)) {
-            throw new \InvalidArgumentException('non-nullable show_until cannot be null');
-        }
         $this->container['show_until'] = $show_until;
 
         return $this;
@@ -572,9 +548,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTestimonialPhoto($testimonial_photo)
     {
-        if (is_null($testimonial_photo)) {
-            throw new \InvalidArgumentException('non-nullable testimonial_photo cannot be null');
-        }
         $this->container['testimonial_photo'] = $testimonial_photo;
 
         return $this;
@@ -599,9 +572,6 @@ class Testimonial implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIList($i_list)
     {
-        if (is_null($i_list)) {
-            throw new \InvalidArgumentException('non-nullable i_list cannot be null');
-        }
         $this->container['i_list'] = $i_list;
 
         return $this;

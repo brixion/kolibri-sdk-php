@@ -291,9 +291,6 @@ class OfficeBrandingSettingsResponse implements ModelInterface, ArrayAccess, \Js
      */
     public function setBrandingSettings($branding_settings)
     {
-        if (is_null($branding_settings)) {
-            throw new \InvalidArgumentException('non-nullable branding_settings cannot be null');
-        }
         $this->container['branding_settings'] = $branding_settings;
 
         return $this;
@@ -318,9 +315,6 @@ class OfficeBrandingSettingsResponse implements ModelInterface, ArrayAccess, \Js
      */
     public function setLogo($logo)
     {
-        if (is_null($logo)) {
-            throw new \InvalidArgumentException('non-nullable logo cannot be null');
-        }
         $this->container['logo'] = $logo;
 
         return $this;

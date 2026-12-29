@@ -298,9 +298,6 @@ class SigningInfo implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -325,9 +322,6 @@ class SigningInfo implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeSigning($date_time_signing)
     {
-        if (is_null($date_time_signing)) {
-            throw new \InvalidArgumentException('non-nullable date_time_signing cannot be null');
-        }
         $this->container['date_time_signing'] = $date_time_signing;
 
         return $this;
@@ -352,9 +346,6 @@ class SigningInfo implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setActingOnBehalfOf($acting_on_behalf_of)
     {
-        if (is_null($acting_on_behalf_of)) {
-            throw new \InvalidArgumentException('non-nullable acting_on_behalf_of cannot be null');
-        }
         $this->container['acting_on_behalf_of'] = $acting_on_behalf_of;
 
         return $this;

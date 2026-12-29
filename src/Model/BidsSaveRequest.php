@@ -287,9 +287,6 @@ class BidsSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBid($bid)
     {
-        if (is_null($bid)) {
-            throw new \InvalidArgumentException('non-nullable bid cannot be null');
-        }
         $this->container['bid'] = $bid;
 
         return $this;

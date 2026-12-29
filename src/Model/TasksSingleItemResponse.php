@@ -284,9 +284,6 @@ class TasksSingleItemResponse implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setTask($task)
     {
-        if (is_null($task)) {
-            throw new \InvalidArgumentException('non-nullable task cannot be null');
-        }
         $this->container['task'] = $task;
 
         return $this;

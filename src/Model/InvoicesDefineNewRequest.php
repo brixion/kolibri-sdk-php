@@ -301,11 +301,7 @@ class InvoicesDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setFinancialAdministrationId($financial_administration_id)
     {
-        if (is_null($financial_administration_id)) {
-            throw new \InvalidArgumentException('non-nullable financial_administration_id cannot be null');
-        }
-
-        if ((mb_strlen($financial_administration_id) < 1)) {
+        if ($financial_administration_id !== null && (mb_strlen($financial_administration_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $financial_administration_id when calling InvoicesDefineNewRequest., must be bigger than or equal to 1.');
         }
 
@@ -333,9 +329,6 @@ class InvoicesDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setInvoiceType($invoice_type)
     {
-        if (is_null($invoice_type)) {
-            throw new \InvalidArgumentException('non-nullable invoice_type cannot be null');
-        }
         $this->container['invoice_type'] = $invoice_type;
 
         return $this;

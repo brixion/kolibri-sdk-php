@@ -400,9 +400,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -427,9 +424,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;
@@ -454,9 +448,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setParentIds($parent_ids)
     {
-        if (is_null($parent_ids)) {
-            throw new \InvalidArgumentException('non-nullable parent_ids cannot be null');
-        }
         $this->container['parent_ids'] = $parent_ids;
 
         return $this;
@@ -481,9 +472,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -508,9 +496,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setIds($ids)
     {
-        if (is_null($ids)) {
-            throw new \InvalidArgumentException('non-nullable ids cannot be null');
-        }
         $this->container['ids'] = $ids;
 
         return $this;
@@ -535,9 +520,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -562,9 +544,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setDossierItemType($dossier_item_type)
     {
-        if (is_null($dossier_item_type)) {
-            throw new \InvalidArgumentException('non-nullable dossier_item_type cannot be null');
-        }
         $this->container['dossier_item_type'] = $dossier_item_type;
 
         return $this;
@@ -589,9 +568,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -616,9 +592,6 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -643,14 +616,10 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling DossierItemsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling DossierItemsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -678,14 +647,10 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling DossierItemsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling DossierItemsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -713,13 +678,10 @@ class DossierItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling DossierItemsSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling DossierItemsSearchRequest., must be bigger than or equal to 0.');
         }
 

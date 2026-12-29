@@ -474,9 +474,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setFilterByRelationGroupIds($filter_by_relation_group_ids)
     {
-        if (is_null($filter_by_relation_group_ids)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_relation_group_ids cannot be null');
-        }
         $this->container['filter_by_relation_group_ids'] = $filter_by_relation_group_ids;
 
         return $this;
@@ -501,9 +498,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setFilterByRelationTypes($filter_by_relation_types)
     {
-        if (is_null($filter_by_relation_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_relation_types cannot be null');
-        }
         $this->container['filter_by_relation_types'] = $filter_by_relation_types;
 
         return $this;
@@ -528,9 +522,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setIncludeStatistics($include_statistics)
     {
-        if (is_null($include_statistics)) {
-            throw new \InvalidArgumentException('non-nullable include_statistics cannot be null');
-        }
         $this->container['include_statistics'] = $include_statistics;
 
         return $this;
@@ -555,9 +546,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setIncludeBackOfficeEmployees($include_back_office_employees)
     {
-        if (is_null($include_back_office_employees)) {
-            throw new \InvalidArgumentException('non-nullable include_back_office_employees cannot be null');
-        }
         $this->container['include_back_office_employees'] = $include_back_office_employees;
 
         return $this;
@@ -582,9 +570,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -609,9 +594,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setRelationId($relation_id)
     {
-        if (is_null($relation_id)) {
-            throw new \InvalidArgumentException('non-nullable relation_id cannot be null');
-        }
         $this->container['relation_id'] = $relation_id;
 
         return $this;
@@ -636,9 +618,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTermFields($term_fields)
     {
-        if (is_null($term_fields)) {
-            throw new \InvalidArgumentException('non-nullable term_fields cannot be null');
-        }
         $this->container['term_fields'] = $term_fields;
 
         return $this;
@@ -663,13 +642,10 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling RelationsSearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling RelationsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -697,9 +673,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setMinDateTimeCreated($min_date_time_created)
     {
-        if (is_null($min_date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable min_date_time_created cannot be null');
-        }
         $this->container['min_date_time_created'] = $min_date_time_created;
 
         return $this;
@@ -724,9 +697,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setMaxDateTimeCreated($max_date_time_created)
     {
-        if (is_null($max_date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable max_date_time_created cannot be null');
-        }
         $this->container['max_date_time_created'] = $max_date_time_created;
 
         return $this;
@@ -751,9 +721,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setMinDateTimeModified($min_date_time_modified)
     {
-        if (is_null($min_date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable min_date_time_modified cannot be null');
-        }
         $this->container['min_date_time_modified'] = $min_date_time_modified;
 
         return $this;
@@ -778,9 +745,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setMaxDateTimeModified($max_date_time_modified)
     {
-        if (is_null($max_date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable max_date_time_modified cannot be null');
-        }
         $this->container['max_date_time_modified'] = $max_date_time_modified;
 
         return $this;
@@ -805,9 +769,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setEmailAddresses($email_addresses)
     {
-        if (is_null($email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable email_addresses cannot be null');
-        }
         $this->container['email_addresses'] = $email_addresses;
 
         return $this;
@@ -832,9 +793,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setRelationIds($relation_ids)
     {
-        if (is_null($relation_ids)) {
-            throw new \InvalidArgumentException('non-nullable relation_ids cannot be null');
-        }
         $this->container['relation_ids'] = $relation_ids;
 
         return $this;
@@ -859,9 +817,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setPhoneNumber($phone_number)
     {
-        if (is_null($phone_number)) {
-            throw new \InvalidArgumentException('non-nullable phone_number cannot be null');
-        }
         $this->container['phone_number'] = $phone_number;
 
         return $this;
@@ -886,9 +841,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setHasPhoneNumber($has_phone_number)
     {
-        if (is_null($has_phone_number)) {
-            throw new \InvalidArgumentException('non-nullable has_phone_number cannot be null');
-        }
         $this->container['has_phone_number'] = $has_phone_number;
 
         return $this;
@@ -913,9 +865,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -940,9 +889,6 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -967,14 +913,10 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling RelationsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling RelationsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -1002,14 +944,10 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling RelationsSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling RelationsSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -1037,13 +975,10 @@ class RelationsSearchRequest implements ModelInterface, ArrayAccess, \JsonSerial
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling RelationsSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling RelationsSearchRequest., must be bigger than or equal to 0.');
         }
 

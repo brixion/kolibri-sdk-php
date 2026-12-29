@@ -345,9 +345,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setChargeToCustomerBudget($charge_to_customer_budget)
     {
-        if (is_null($charge_to_customer_budget)) {
-            throw new \InvalidArgumentException('non-nullable charge_to_customer_budget cannot be null');
-        }
         $this->container['charge_to_customer_budget'] = $charge_to_customer_budget;
 
         return $this;
@@ -372,9 +369,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTime($date_time)
     {
-        if (is_null($date_time)) {
-            throw new \InvalidArgumentException('non-nullable date_time cannot be null');
-        }
         $this->container['date_time'] = $date_time;
 
         return $this;
@@ -399,9 +393,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -426,9 +417,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFinancialAdministrationId($financial_administration_id)
     {
-        if (is_null($financial_administration_id)) {
-            throw new \InvalidArgumentException('non-nullable financial_administration_id cannot be null');
-        }
         $this->container['financial_administration_id'] = $financial_administration_id;
 
         return $this;
@@ -453,9 +441,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFinancialAdministrationProductId($financial_administration_product_id)
     {
-        if (is_null($financial_administration_product_id)) {
-            throw new \InvalidArgumentException('non-nullable financial_administration_product_id cannot be null');
-        }
         $this->container['financial_administration_product_id'] = $financial_administration_product_id;
 
         return $this;
@@ -480,9 +465,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -507,9 +489,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedInvoice($linked_invoice)
     {
-        if (is_null($linked_invoice)) {
-            throw new \InvalidArgumentException('non-nullable linked_invoice cannot be null');
-        }
         $this->container['linked_invoice'] = $linked_invoice;
 
         return $this;
@@ -534,9 +513,6 @@ class ProductOrder implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitPriceNet($unit_price_net)
     {
-        if (is_null($unit_price_net)) {
-            throw new \InvalidArgumentException('non-nullable unit_price_net cannot be null');
-        }
         $this->container['unit_price_net'] = $unit_price_net;
 
         return $this;

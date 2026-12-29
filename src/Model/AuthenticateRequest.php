@@ -287,9 +287,6 @@ class AuthenticateRequest implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setChannels($channels)
     {
-        if (is_null($channels)) {
-            throw new \InvalidArgumentException('non-nullable channels cannot be null');
-        }
         $this->container['channels'] = $channels;
 
         return $this;

@@ -284,9 +284,6 @@ class RelationsStatistics implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLocalities($localities)
     {
-        if (is_null($localities)) {
-            throw new \InvalidArgumentException('non-nullable localities cannot be null');
-        }
         $this->container['localities'] = $localities;
 
         return $this;

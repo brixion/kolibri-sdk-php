@@ -291,11 +291,7 @@ class MediaContractActivateRequest implements ModelInterface, ArrayAccess, \Json
      */
     public function setMediaContractId($media_contract_id)
     {
-        if (is_null($media_contract_id)) {
-            throw new \InvalidArgumentException('non-nullable media_contract_id cannot be null');
-        }
-
-        if ((mb_strlen($media_contract_id) < 1)) {
+        if ($media_contract_id !== null && (mb_strlen($media_contract_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $media_contract_id when calling MediaContractActivateRequest., must be bigger than or equal to 1.');
         }
 

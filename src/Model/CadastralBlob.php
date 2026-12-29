@@ -364,9 +364,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setContentType($content_type)
     {
-        if (is_null($content_type)) {
-            throw new \InvalidArgumentException('non-nullable content_type cannot be null');
-        }
         $this->container['content_type'] = $content_type;
 
         return $this;
@@ -391,9 +388,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -418,9 +412,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -445,9 +436,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -472,9 +460,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileDataId($file_data_id)
     {
-        if (is_null($file_data_id)) {
-            throw new \InvalidArgumentException('non-nullable file_data_id cannot be null');
-        }
         $this->container['file_data_id'] = $file_data_id;
 
         return $this;
@@ -499,9 +484,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
         $this->container['file_extension'] = $file_extension;
 
         return $this;
@@ -526,9 +508,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
         $this->container['file_name'] = $file_name;
 
         return $this;
@@ -553,9 +532,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileSize($file_size)
     {
-        if (is_null($file_size)) {
-            throw new \InvalidArgumentException('non-nullable file_size cannot be null');
-        }
         $this->container['file_size'] = $file_size;
 
         return $this;
@@ -580,9 +556,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMd5Hash($md5_hash)
     {
-        if (is_null($md5_hash)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash cannot be null');
-        }
         $this->container['md5_hash'] = $md5_hash;
 
         return $this;
@@ -607,9 +580,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -634,9 +604,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUrlOriginal($url_original)
     {
-        if (is_null($url_original)) {
-            throw new \InvalidArgumentException('non-nullable url_original cannot be null');
-        }
         $this->container['url_original'] = $url_original;
 
         return $this;
@@ -661,9 +628,6 @@ class CadastralBlob implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUrlPreview($url_preview)
     {
-        if (is_null($url_preview)) {
-            throw new \InvalidArgumentException('non-nullable url_preview cannot be null');
-        }
         $this->container['url_preview'] = $url_preview;
 
         return $this;

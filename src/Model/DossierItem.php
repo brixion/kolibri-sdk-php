@@ -451,9 +451,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
         $this->container['parent_id'] = $parent_id;
 
         return $this;
@@ -478,9 +475,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
         $this->container['file_name'] = $file_name;
 
         return $this;
@@ -505,9 +499,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
         $this->container['file_extension'] = $file_extension;
 
         return $this;
@@ -532,9 +523,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -559,9 +547,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -586,9 +571,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMd5Hash($md5_hash)
     {
-        if (is_null($md5_hash)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash cannot be null');
-        }
         $this->container['md5_hash'] = $md5_hash;
 
         return $this;
@@ -613,9 +595,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSerialNumber($serial_number)
     {
-        if (is_null($serial_number)) {
-            throw new \InvalidArgumentException('non-nullable serial_number cannot be null');
-        }
         $this->container['serial_number'] = $serial_number;
 
         return $this;
@@ -640,9 +619,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileSize($file_size)
     {
-        if (is_null($file_size)) {
-            throw new \InvalidArgumentException('non-nullable file_size cannot be null');
-        }
         $this->container['file_size'] = $file_size;
 
         return $this;
@@ -667,9 +643,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileDataId($file_data_id)
     {
-        if (is_null($file_data_id)) {
-            throw new \InvalidArgumentException('non-nullable file_data_id cannot be null');
-        }
         $this->container['file_data_id'] = $file_data_id;
 
         return $this;
@@ -694,9 +667,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaId($media_id)
     {
-        if (is_null($media_id)) {
-            throw new \InvalidArgumentException('non-nullable media_id cannot be null');
-        }
         $this->container['media_id'] = $media_id;
 
         return $this;
@@ -721,9 +691,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUrl($url)
     {
-        if (is_null($url)) {
-            throw new \InvalidArgumentException('non-nullable url cannot be null');
-        }
         $this->container['url'] = $url;
 
         return $this;
@@ -748,9 +715,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDossierItemType($dossier_item_type)
     {
-        if (is_null($dossier_item_type)) {
-            throw new \InvalidArgumentException('non-nullable dossier_item_type cannot be null');
-        }
         $this->container['dossier_item_type'] = $dossier_item_type;
 
         return $this;
@@ -775,9 +739,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -802,9 +763,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -829,9 +787,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -856,9 +811,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -883,9 +835,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -910,9 +859,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -937,9 +883,6 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -964,11 +907,7 @@ class DossierItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling DossierItem., must be bigger than or equal to 1.');
         }
 

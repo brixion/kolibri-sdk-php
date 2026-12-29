@@ -308,9 +308,6 @@ class TaskCategoryOption implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setCategoryBackColor($category_back_color)
     {
-        if (is_null($category_back_color)) {
-            throw new \InvalidArgumentException('non-nullable category_back_color cannot be null');
-        }
         $this->container['category_back_color'] = $category_back_color;
 
         return $this;
@@ -335,9 +332,6 @@ class TaskCategoryOption implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setCategoryFrontColor($category_front_color)
     {
-        if (is_null($category_front_color)) {
-            throw new \InvalidArgumentException('non-nullable category_front_color cannot be null');
-        }
         $this->container['category_front_color'] = $category_front_color;
 
         return $this;
@@ -362,9 +356,6 @@ class TaskCategoryOption implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -389,9 +380,6 @@ class TaskCategoryOption implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

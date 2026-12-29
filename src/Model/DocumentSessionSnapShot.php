@@ -415,9 +415,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -442,9 +439,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -469,9 +463,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -496,9 +487,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -523,9 +511,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -550,9 +535,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedCadastres($linked_cadastres)
     {
-        if (is_null($linked_cadastres)) {
-            throw new \InvalidArgumentException('non-nullable linked_cadastres cannot be null');
-        }
         $this->container['linked_cadastres'] = $linked_cadastres;
 
         return $this;
@@ -577,9 +559,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -604,9 +583,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedDocumentTemplate($linked_document_template)
     {
-        if (is_null($linked_document_template)) {
-            throw new \InvalidArgumentException('non-nullable linked_document_template cannot be null');
-        }
         $this->container['linked_document_template'] = $linked_document_template;
 
         return $this;
@@ -631,9 +607,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -658,9 +631,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -685,9 +655,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedNotary($linked_notary)
     {
-        if (is_null($linked_notary)) {
-            throw new \InvalidArgumentException('non-nullable linked_notary cannot be null');
-        }
         $this->container['linked_notary'] = $linked_notary;
 
         return $this;
@@ -712,9 +679,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedPropertyManagers($linked_property_managers)
     {
-        if (is_null($linked_property_managers)) {
-            throw new \InvalidArgumentException('non-nullable linked_property_managers cannot be null');
-        }
         $this->container['linked_property_managers'] = $linked_property_managers;
 
         return $this;
@@ -739,9 +703,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setLinkedVendors($linked_vendors)
     {
-        if (is_null($linked_vendors)) {
-            throw new \InvalidArgumentException('non-nullable linked_vendors cannot be null');
-        }
         $this->container['linked_vendors'] = $linked_vendors;
 
         return $this;
@@ -766,9 +727,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -793,9 +751,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -820,9 +775,6 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setUrl($url)
     {
-        if (is_null($url)) {
-            throw new \InvalidArgumentException('non-nullable url cannot be null');
-        }
         $this->container['url'] = $url;
 
         return $this;
@@ -847,11 +799,7 @@ class DocumentSessionSnapShot implements ModelInterface, ArrayAccess, \JsonSeria
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling DocumentSessionSnapShot., must be bigger than or equal to 1.');
         }
 

@@ -294,9 +294,6 @@ class PresenceEventDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -321,9 +318,6 @@ class PresenceEventDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setUpdate($update)
     {
-        if (is_null($update)) {
-            throw new \InvalidArgumentException('non-nullable update cannot be null');
-        }
         $this->container['update'] = $update;
 
         return $this;

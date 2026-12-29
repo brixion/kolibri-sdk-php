@@ -374,9 +374,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -401,9 +398,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAdminAreaLevel1($admin_area_level1)
     {
-        if (is_null($admin_area_level1)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level1 cannot be null');
-        }
         $this->container['admin_area_level1'] = $admin_area_level1;
 
         return $this;
@@ -428,9 +422,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAdminAreaLevel2($admin_area_level2)
     {
-        if (is_null($admin_area_level2)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level2 cannot be null');
-        }
         $this->container['admin_area_level2'] = $admin_area_level2;
 
         return $this;
@@ -455,9 +446,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setAdminAreaLevel3($admin_area_level3)
     {
-        if (is_null($admin_area_level3)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level3 cannot be null');
-        }
         $this->container['admin_area_level3'] = $admin_area_level3;
 
         return $this;
@@ -482,9 +470,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -509,9 +494,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setSublocality($sublocality)
     {
-        if (is_null($sublocality)) {
-            throw new \InvalidArgumentException('non-nullable sublocality cannot be null');
-        }
         $this->container['sublocality'] = $sublocality;
 
         return $this;
@@ -536,9 +518,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setStreet($street)
     {
-        if (is_null($street)) {
-            throw new \InvalidArgumentException('non-nullable street cannot be null');
-        }
         $this->container['street'] = $street;
 
         return $this;
@@ -563,9 +542,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setSearchForLocationType($search_for_location_type)
     {
-        if (is_null($search_for_location_type)) {
-            throw new \InvalidArgumentException('non-nullable search_for_location_type cannot be null');
-        }
         $this->container['search_for_location_type'] = $search_for_location_type;
 
         return $this;
@@ -590,9 +566,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setPostalCode($postal_code)
     {
-        if (is_null($postal_code)) {
-            throw new \InvalidArgumentException('non-nullable postal_code cannot be null');
-        }
         $this->container['postal_code'] = $postal_code;
 
         return $this;
@@ -617,9 +590,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setCountryIso2($country_iso2)
     {
-        if (is_null($country_iso2)) {
-            throw new \InvalidArgumentException('non-nullable country_iso2 cannot be null');
-        }
         $this->container['country_iso2'] = $country_iso2;
 
         return $this;
@@ -644,9 +614,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setRadius($radius)
     {
-        if (is_null($radius)) {
-            throw new \InvalidArgumentException('non-nullable radius cannot be null');
-        }
         $this->container['radius'] = $radius;
 
         return $this;
@@ -671,9 +638,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setGeoLocation($geo_location)
     {
-        if (is_null($geo_location)) {
-            throw new \InvalidArgumentException('non-nullable geo_location cannot be null');
-        }
         $this->container['geo_location'] = $geo_location;
 
         return $this;
@@ -698,9 +662,6 @@ class SearchAssignmentLocation implements ModelInterface, ArrayAccess, \JsonSeri
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;

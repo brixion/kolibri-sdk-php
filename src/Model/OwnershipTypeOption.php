@@ -314,9 +314,6 @@ class OwnershipTypeOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsLeasehold($is_leasehold)
     {
-        if (is_null($is_leasehold)) {
-            throw new \InvalidArgumentException('non-nullable is_leasehold cannot be null');
-        }
         $this->container['is_leasehold'] = $is_leasehold;
 
         return $this;
@@ -341,9 +338,6 @@ class OwnershipTypeOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -368,9 +362,6 @@ class OwnershipTypeOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -395,9 +386,6 @@ class OwnershipTypeOption implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setValue($value)
     {
-        if (is_null($value)) {
-            throw new \InvalidArgumentException('non-nullable value cannot be null');
-        }
         $this->container['value'] = $value;
 
         return $this;

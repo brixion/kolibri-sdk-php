@@ -347,9 +347,6 @@ class InvoicesStatistics implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setNoEndDateCount($no_end_date_count)
     {
-        if (is_null($no_end_date_count)) {
-            throw new \InvalidArgumentException('non-nullable no_end_date_count cannot be null');
-        }
         $this->container['no_end_date_count'] = $no_end_date_count;
 
         return $this;
@@ -374,9 +371,6 @@ class InvoicesStatistics implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setExpiredCount($expired_count)
     {
-        if (is_null($expired_count)) {
-            throw new \InvalidArgumentException('non-nullable expired_count cannot be null');
-        }
         $this->container['expired_count'] = $expired_count;
 
         return $this;
@@ -401,9 +395,6 @@ class InvoicesStatistics implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setExpiresTodayCount($expires_today_count)
     {
-        if (is_null($expires_today_count)) {
-            throw new \InvalidArgumentException('non-nullable expires_today_count cannot be null');
-        }
         $this->container['expires_today_count'] = $expires_today_count;
 
         return $this;
@@ -428,9 +419,6 @@ class InvoicesStatistics implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setExpiresTomorrowCount($expires_tomorrow_count)
     {
-        if (is_null($expires_tomorrow_count)) {
-            throw new \InvalidArgumentException('non-nullable expires_tomorrow_count cannot be null');
-        }
         $this->container['expires_tomorrow_count'] = $expires_tomorrow_count;
 
         return $this;
@@ -455,9 +443,6 @@ class InvoicesStatistics implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setExpiresNextWeekCount($expires_next_week_count)
     {
-        if (is_null($expires_next_week_count)) {
-            throw new \InvalidArgumentException('non-nullable expires_next_week_count cannot be null');
-        }
         $this->container['expires_next_week_count'] = $expires_next_week_count;
 
         return $this;
@@ -482,9 +467,6 @@ class InvoicesStatistics implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setExpiresAfterTwoWeeksCount($expires_after_two_weeks_count)
     {
-        if (is_null($expires_after_two_weeks_count)) {
-            throw new \InvalidArgumentException('non-nullable expires_after_two_weeks_count cannot be null');
-        }
         $this->container['expires_after_two_weeks_count'] = $expires_after_two_weeks_count;
 
         return $this;
@@ -509,9 +491,6 @@ class InvoicesStatistics implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setCompletedCount($completed_count)
     {
-        if (is_null($completed_count)) {
-            throw new \InvalidArgumentException('non-nullable completed_count cannot be null');
-        }
         $this->container['completed_count'] = $completed_count;
 
         return $this;

@@ -312,9 +312,6 @@ class EnergyLabel implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCertificateNumber($certificate_number)
     {
-        if (is_null($certificate_number)) {
-            throw new \InvalidArgumentException('non-nullable certificate_number cannot be null');
-        }
         $this->container['certificate_number'] = $certificate_number;
 
         return $this;
@@ -339,9 +336,6 @@ class EnergyLabel implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDate($end_date)
     {
-        if (is_null($end_date)) {
-            throw new \InvalidArgumentException('non-nullable end_date cannot be null');
-        }
         $this->container['end_date'] = $end_date;
 
         return $this;
@@ -366,9 +360,6 @@ class EnergyLabel implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnergyClass($energy_class)
     {
-        if (is_null($energy_class)) {
-            throw new \InvalidArgumentException('non-nullable energy_class cannot be null');
-        }
         $this->container['energy_class'] = $energy_class;
 
         return $this;
@@ -393,9 +384,6 @@ class EnergyLabel implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEnergyIndex($energy_index)
     {
-        if (is_null($energy_index)) {
-            throw new \InvalidArgumentException('non-nullable energy_index cannot be null');
-        }
         $this->container['energy_index'] = $energy_index;
 
         return $this;
@@ -420,9 +408,6 @@ class EnergyLabel implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsCertificateAvailable($is_certificate_available)
     {
-        if (is_null($is_certificate_available)) {
-            throw new \InvalidArgumentException('non-nullable is_certificate_available cannot be null');
-        }
         $this->container['is_certificate_available'] = $is_certificate_available;
 
         return $this;

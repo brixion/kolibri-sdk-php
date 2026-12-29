@@ -319,11 +319,7 @@ class BatchItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling BatchItem., must be bigger than or equal to 1.');
         }
 
@@ -351,9 +347,6 @@ class BatchItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -378,9 +371,6 @@ class BatchItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOptions($options)
     {
-        if (is_null($options)) {
-            throw new \InvalidArgumentException('non-nullable options cannot be null');
-        }
         $this->container['options'] = $options;
 
         return $this;
@@ -405,10 +395,7 @@ class BatchItem implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
-        if ((mb_strlen($file_name) > 256)) {
+        if ($file_name !== null && (mb_strlen($file_name) > 256)) {
             throw new \InvalidArgumentException('invalid length for $file_name when calling BatchItem., must be smaller than or equal to 256.');
         }
 

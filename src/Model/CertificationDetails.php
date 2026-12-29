@@ -328,9 +328,6 @@ class CertificationDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setCertification($certification)
     {
-        if (is_null($certification)) {
-            throw new \InvalidArgumentException('non-nullable certification cannot be null');
-        }
         $this->container['certification'] = $certification;
 
         return $this;
@@ -355,9 +352,6 @@ class CertificationDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setDate($date)
     {
-        if (is_null($date)) {
-            throw new \InvalidArgumentException('non-nullable date cannot be null');
-        }
         $this->container['date'] = $date;
 
         return $this;
@@ -382,9 +376,6 @@ class CertificationDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setIsActiveAppraiser($is_active_appraiser)
     {
-        if (is_null($is_active_appraiser)) {
-            throw new \InvalidArgumentException('non-nullable is_active_appraiser cannot be null');
-        }
         $this->container['is_active_appraiser'] = $is_active_appraiser;
 
         return $this;
@@ -409,9 +400,6 @@ class CertificationDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setIsAppraiser($is_appraiser)
     {
-        if (is_null($is_appraiser)) {
-            throw new \InvalidArgumentException('non-nullable is_appraiser cannot be null');
-        }
         $this->container['is_appraiser'] = $is_appraiser;
 
         return $this;
@@ -436,9 +424,6 @@ class CertificationDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setLocality($locality)
     {
-        if (is_null($locality)) {
-            throw new \InvalidArgumentException('non-nullable locality cannot be null');
-        }
         $this->container['locality'] = $locality;
 
         return $this;
@@ -463,9 +448,6 @@ class CertificationDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setNumber($number)
     {
-        if (is_null($number)) {
-            throw new \InvalidArgumentException('non-nullable number cannot be null');
-        }
         $this->container['number'] = $number;
 
         return $this;

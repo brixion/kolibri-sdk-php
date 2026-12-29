@@ -301,9 +301,6 @@ class OfficesArchiveRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setForceUnlinkEmployees($force_unlink_employees)
     {
-        if (is_null($force_unlink_employees)) {
-            throw new \InvalidArgumentException('non-nullable force_unlink_employees cannot be null');
-        }
         $this->container['force_unlink_employees'] = $force_unlink_employees;
 
         return $this;
@@ -328,11 +325,7 @@ class OfficesArchiveRequest implements ModelInterface, ArrayAccess, \JsonSeriali
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling OfficesArchiveRequest., must be bigger than or equal to 1.');
         }
 

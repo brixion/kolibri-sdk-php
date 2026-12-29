@@ -333,9 +333,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGardenQuality($garden_quality)
     {
-        if (is_null($garden_quality)) {
-            throw new \InvalidArgumentException('non-nullable garden_quality cannot be null');
-        }
         $this->container['garden_quality'] = $garden_quality;
 
         return $this;
@@ -360,9 +357,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setGardenType($garden_type)
     {
-        if (is_null($garden_type)) {
-            throw new \InvalidArgumentException('non-nullable garden_type cannot be null');
-        }
         $this->container['garden_type'] = $garden_type;
 
         return $this;
@@ -387,9 +381,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setHasBackEntrance($has_back_entrance)
     {
-        if (is_null($has_back_entrance)) {
-            throw new \InvalidArgumentException('non-nullable has_back_entrance cannot be null');
-        }
         $this->container['has_back_entrance'] = $has_back_entrance;
 
         return $this;
@@ -414,9 +405,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsMainGarden($is_main_garden)
     {
-        if (is_null($is_main_garden)) {
-            throw new \InvalidArgumentException('non-nullable is_main_garden cannot be null');
-        }
         $this->container['is_main_garden'] = $is_main_garden;
 
         return $this;
@@ -441,9 +429,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
         $this->container['name'] = $name;
 
         return $this;
@@ -468,9 +453,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setOrientation($orientation)
     {
-        if (is_null($orientation)) {
-            throw new \InvalidArgumentException('non-nullable orientation cannot be null');
-        }
         $this->container['orientation'] = $orientation;
 
         return $this;
@@ -495,9 +477,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSize($size)
     {
-        if (is_null($size)) {
-            throw new \InvalidArgumentException('non-nullable size cannot be null');
-        }
         $this->container['size'] = $size;
 
         return $this;
@@ -522,9 +501,6 @@ class Garden implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;

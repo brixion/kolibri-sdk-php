@@ -291,9 +291,6 @@ class PartialChange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -318,9 +315,6 @@ class PartialChange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMutationValue($mutation_value)
     {
-        if (is_null($mutation_value)) {
-            throw new \InvalidArgumentException('non-nullable mutation_value cannot be null');
-        }
         $this->container['mutation_value'] = $mutation_value;
 
         return $this;

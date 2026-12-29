@@ -357,11 +357,7 @@ class ObjectAssignmentsDefineNewFromObjectTypeRequest implements ModelInterface,
      */
     public function setEmployeeId($employee_id)
     {
-        if (is_null($employee_id)) {
-            throw new \InvalidArgumentException('non-nullable employee_id cannot be null');
-        }
-
-        if ((mb_strlen($employee_id) < 1)) {
+        if ($employee_id !== null && (mb_strlen($employee_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $employee_id when calling ObjectAssignmentsDefineNewFromObjectTypeRequest., must be bigger than or equal to 1.');
         }
 
@@ -389,11 +385,7 @@ class ObjectAssignmentsDefineNewFromObjectTypeRequest implements ModelInterface,
      */
     public function setOfficeId($office_id)
     {
-        if (is_null($office_id)) {
-            throw new \InvalidArgumentException('non-nullable office_id cannot be null');
-        }
-
-        if ((mb_strlen($office_id) < 1)) {
+        if ($office_id !== null && (mb_strlen($office_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $office_id when calling ObjectAssignmentsDefineNewFromObjectTypeRequest., must be bigger than or equal to 1.');
         }
 
@@ -421,11 +413,7 @@ class ObjectAssignmentsDefineNewFromObjectTypeRequest implements ModelInterface,
      */
     public function setObjectTypeId($object_type_id)
     {
-        if (is_null($object_type_id)) {
-            throw new \InvalidArgumentException('non-nullable object_type_id cannot be null');
-        }
-
-        if ((mb_strlen($object_type_id) < 1)) {
+        if ($object_type_id !== null && (mb_strlen($object_type_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $object_type_id when calling ObjectAssignmentsDefineNewFromObjectTypeRequest., must be bigger than or equal to 1.');
         }
 
@@ -453,11 +441,7 @@ class ObjectAssignmentsDefineNewFromObjectTypeRequest implements ModelInterface,
      */
     public function setProjectId($project_id)
     {
-        if (is_null($project_id)) {
-            throw new \InvalidArgumentException('non-nullable project_id cannot be null');
-        }
-
-        if ((mb_strlen($project_id) < 1)) {
+        if ($project_id !== null && (mb_strlen($project_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $project_id when calling ObjectAssignmentsDefineNewFromObjectTypeRequest., must be bigger than or equal to 1.');
         }
 
@@ -485,11 +469,7 @@ class ObjectAssignmentsDefineNewFromObjectTypeRequest implements ModelInterface,
      */
     public function setConstructionNr($construction_nr)
     {
-        if (is_null($construction_nr)) {
-            throw new \InvalidArgumentException('non-nullable construction_nr cannot be null');
-        }
-
-        if ((mb_strlen($construction_nr) < 1)) {
+        if ($construction_nr !== null && (mb_strlen($construction_nr) < 1)) {
             throw new \InvalidArgumentException('invalid length for $construction_nr when calling ObjectAssignmentsDefineNewFromObjectTypeRequest., must be bigger than or equal to 1.');
         }
 
@@ -517,9 +497,6 @@ class ObjectAssignmentsDefineNewFromObjectTypeRequest implements ModelInterface,
      */
     public function setRealEstateGroup($real_estate_group)
     {
-        if (is_null($real_estate_group)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_group cannot be null');
-        }
         $this->container['real_estate_group'] = $real_estate_group;
 
         return $this;

@@ -287,9 +287,6 @@ class AccountSettingsSaveRequest implements ModelInterface, ArrayAccess, \JsonSe
      */
     public function setAccountSettings($account_settings)
     {
-        if (is_null($account_settings)) {
-            throw new \InvalidArgumentException('non-nullable account_settings cannot be null');
-        }
         $this->container['account_settings'] = $account_settings;
 
         return $this;

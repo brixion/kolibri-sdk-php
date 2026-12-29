@@ -346,9 +346,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setDateOfTransfer($date_of_transfer)
     {
-        if (is_null($date_of_transfer)) {
-            throw new \InvalidArgumentException('non-nullable date_of_transfer cannot be null');
-        }
         $this->container['date_of_transfer'] = $date_of_transfer;
 
         return $this;
@@ -373,9 +370,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setDateReservation($date_reservation)
     {
-        if (is_null($date_reservation)) {
-            throw new \InvalidArgumentException('non-nullable date_reservation cannot be null');
-        }
         $this->container['date_reservation'] = $date_reservation;
 
         return $this;
@@ -400,9 +394,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setDateAgreement($date_agreement)
     {
-        if (is_null($date_agreement)) {
-            throw new \InvalidArgumentException('non-nullable date_agreement cannot be null');
-        }
         $this->container['date_agreement'] = $date_agreement;
 
         return $this;
@@ -427,9 +418,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setDateSold($date_sold)
     {
-        if (is_null($date_sold)) {
-            throw new \InvalidArgumentException('non-nullable date_sold cannot be null');
-        }
         $this->container['date_sold'] = $date_sold;
 
         return $this;
@@ -454,9 +442,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setEndDateBankWarranty($end_date_bank_warranty)
     {
-        if (is_null($end_date_bank_warranty)) {
-            throw new \InvalidArgumentException('non-nullable end_date_bank_warranty cannot be null');
-        }
         $this->container['end_date_bank_warranty'] = $end_date_bank_warranty;
 
         return $this;
@@ -481,9 +466,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -508,9 +490,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setLinkedNotaries($linked_notaries)
     {
-        if (is_null($linked_notaries)) {
-            throw new \InvalidArgumentException('non-nullable linked_notaries cannot be null');
-        }
         $this->container['linked_notaries'] = $linked_notaries;
 
         return $this;
@@ -535,9 +514,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setTransactionPrice($transaction_price)
     {
-        if (is_null($transaction_price)) {
-            throw new \InvalidArgumentException('non-nullable transaction_price cannot be null');
-        }
         $this->container['transaction_price'] = $transaction_price;
 
         return $this;
@@ -562,9 +538,6 @@ class UpdateAvailabilitySoldSettings implements ModelInterface, ArrayAccess, \Js
      */
     public function setIsSaleAndLeaseBack($is_sale_and_lease_back)
     {
-        if (is_null($is_sale_and_lease_back)) {
-            throw new \InvalidArgumentException('non-nullable is_sale_and_lease_back cannot be null');
-        }
         $this->container['is_sale_and_lease_back'] = $is_sale_and_lease_back;
 
         return $this;

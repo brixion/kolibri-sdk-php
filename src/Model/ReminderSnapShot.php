@@ -429,11 +429,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParentRootEntityId($parent_root_entity_id)
     {
-        if (is_null($parent_root_entity_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_root_entity_id cannot be null');
-        }
-
-        if ((mb_strlen($parent_root_entity_id) < 1)) {
+        if ($parent_root_entity_id !== null && (mb_strlen($parent_root_entity_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $parent_root_entity_id when calling ReminderSnapShot., must be bigger than or equal to 1.');
         }
 
@@ -461,11 +457,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
-
-        if ((mb_strlen($real_estate_agency_id) < 1)) {
+        if ($real_estate_agency_id !== null && (mb_strlen($real_estate_agency_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $real_estate_agency_id when calling ReminderSnapShot., must be bigger than or equal to 1.');
         }
 
@@ -493,11 +485,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEmployeeId($employee_id)
     {
-        if (is_null($employee_id)) {
-            throw new \InvalidArgumentException('non-nullable employee_id cannot be null');
-        }
-
-        if ((mb_strlen($employee_id) < 1)) {
+        if ($employee_id !== null && (mb_strlen($employee_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $employee_id when calling ReminderSnapShot., must be bigger than or equal to 1.');
         }
 
@@ -525,9 +513,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReminderType($reminder_type)
     {
-        if (is_null($reminder_type)) {
-            throw new \InvalidArgumentException('non-nullable reminder_type cannot be null');
-        }
         $this->container['reminder_type'] = $reminder_type;
 
         return $this;
@@ -552,9 +537,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -579,9 +561,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLocation($location)
     {
-        if (is_null($location)) {
-            throw new \InvalidArgumentException('non-nullable location cannot be null');
-        }
         $this->container['location'] = $location;
 
         return $this;
@@ -606,9 +585,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStartDateTime($start_date_time)
     {
-        if (is_null($start_date_time)) {
-            throw new \InvalidArgumentException('non-nullable start_date_time cannot be null');
-        }
         $this->container['start_date_time'] = $start_date_time;
 
         return $this;
@@ -633,9 +609,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReminderTime($reminder_time)
     {
-        if (is_null($reminder_time)) {
-            throw new \InvalidArgumentException('non-nullable reminder_time cannot be null');
-        }
         $this->container['reminder_time'] = $reminder_time;
 
         return $this;
@@ -660,9 +633,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -687,9 +657,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -714,9 +681,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployee($linked_employee)
     {
-        if (is_null($linked_employee)) {
-            throw new \InvalidArgumentException('non-nullable linked_employee cannot be null');
-        }
         $this->container['linked_employee'] = $linked_employee;
 
         return $this;
@@ -741,9 +705,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -768,9 +729,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignments($linked_assignments)
     {
-        if (is_null($linked_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignments cannot be null');
-        }
         $this->container['linked_assignments'] = $linked_assignments;
 
         return $this;
@@ -795,9 +753,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setEndDateTime($end_date_time)
     {
-        if (is_null($end_date_time)) {
-            throw new \InvalidArgumentException('non-nullable end_date_time cannot be null');
-        }
         $this->container['end_date_time'] = $end_date_time;
 
         return $this;
@@ -822,9 +777,6 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCategoryId($category_id)
     {
-        if (is_null($category_id)) {
-            throw new \InvalidArgumentException('non-nullable category_id cannot be null');
-        }
         $this->container['category_id'] = $category_id;
 
         return $this;
@@ -849,11 +801,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling ReminderSnapShot., must be bigger than or equal to 1.');
         }
 

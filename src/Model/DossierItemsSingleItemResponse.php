@@ -291,9 +291,6 @@ class DossierItemsSingleItemResponse implements ModelInterface, ArrayAccess, \Js
      */
     public function setDossierItem($dossier_item)
     {
-        if (is_null($dossier_item)) {
-            throw new \InvalidArgumentException('non-nullable dossier_item cannot be null');
-        }
         $this->container['dossier_item'] = $dossier_item;
 
         return $this;
@@ -318,9 +315,6 @@ class DossierItemsSingleItemResponse implements ModelInterface, ArrayAccess, \Js
      */
     public function setDossierItemSnapShot($dossier_item_snap_shot)
     {
-        if (is_null($dossier_item_snap_shot)) {
-            throw new \InvalidArgumentException('non-nullable dossier_item_snap_shot cannot be null');
-        }
         $this->container['dossier_item_snap_shot'] = $dossier_item_snap_shot;
 
         return $this;

@@ -310,10 +310,7 @@ class CommunicationLogBlobSmsMessage implements ModelInterface, ArrayAccess, \Js
      */
     public function setPhoneNumber($phone_number)
     {
-        if (is_null($phone_number)) {
-            throw new \InvalidArgumentException('non-nullable phone_number cannot be null');
-        }
-        if ((mb_strlen($phone_number) > 15)) {
+        if ($phone_number !== null && (mb_strlen($phone_number) > 15)) {
             throw new \InvalidArgumentException('invalid length for $phone_number when calling CommunicationLogBlobSmsMessage., must be smaller than or equal to 15.');
         }
 
@@ -341,10 +338,7 @@ class CommunicationLogBlobSmsMessage implements ModelInterface, ArrayAccess, \Js
      */
     public function setMessageText($message_text)
     {
-        if (is_null($message_text)) {
-            throw new \InvalidArgumentException('non-nullable message_text cannot be null');
-        }
-        if ((mb_strlen($message_text) > 640)) {
+        if ($message_text !== null && (mb_strlen($message_text) > 640)) {
             throw new \InvalidArgumentException('invalid length for $message_text when calling CommunicationLogBlobSmsMessage., must be smaller than or equal to 640.');
         }
 
@@ -372,10 +366,7 @@ class CommunicationLogBlobSmsMessage implements ModelInterface, ArrayAccess, \Js
      */
     public function setSenderName($sender_name)
     {
-        if (is_null($sender_name)) {
-            throw new \InvalidArgumentException('non-nullable sender_name cannot be null');
-        }
-        if ((mb_strlen($sender_name) > 64)) {
+        if ($sender_name !== null && (mb_strlen($sender_name) > 64)) {
             throw new \InvalidArgumentException('invalid length for $sender_name when calling CommunicationLogBlobSmsMessage., must be smaller than or equal to 64.');
         }
 

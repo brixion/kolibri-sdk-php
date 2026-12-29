@@ -361,9 +361,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxArea($max_area)
     {
-        if (is_null($max_area)) {
-            throw new \InvalidArgumentException('non-nullable max_area cannot be null');
-        }
         $this->container['max_area'] = $max_area;
 
         return $this;
@@ -388,9 +385,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxHeight($max_height)
     {
-        if (is_null($max_height)) {
-            throw new \InvalidArgumentException('non-nullable max_height cannot be null');
-        }
         $this->container['max_height'] = $max_height;
 
         return $this;
@@ -415,9 +409,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxLength($max_length)
     {
-        if (is_null($max_length)) {
-            throw new \InvalidArgumentException('non-nullable max_length cannot be null');
-        }
         $this->container['max_length'] = $max_length;
 
         return $this;
@@ -442,9 +433,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxVolume($max_volume)
     {
-        if (is_null($max_volume)) {
-            throw new \InvalidArgumentException('non-nullable max_volume cannot be null');
-        }
         $this->container['max_volume'] = $max_volume;
 
         return $this;
@@ -469,9 +457,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMaxWidth($max_width)
     {
-        if (is_null($max_width)) {
-            throw new \InvalidArgumentException('non-nullable max_width cannot be null');
-        }
         $this->container['max_width'] = $max_width;
 
         return $this;
@@ -496,9 +481,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinArea($min_area)
     {
-        if (is_null($min_area)) {
-            throw new \InvalidArgumentException('non-nullable min_area cannot be null');
-        }
         $this->container['min_area'] = $min_area;
 
         return $this;
@@ -523,9 +505,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinHeight($min_height)
     {
-        if (is_null($min_height)) {
-            throw new \InvalidArgumentException('non-nullable min_height cannot be null');
-        }
         $this->container['min_height'] = $min_height;
 
         return $this;
@@ -550,9 +529,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinLength($min_length)
     {
-        if (is_null($min_length)) {
-            throw new \InvalidArgumentException('non-nullable min_length cannot be null');
-        }
         $this->container['min_length'] = $min_length;
 
         return $this;
@@ -577,9 +553,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinVolume($min_volume)
     {
-        if (is_null($min_volume)) {
-            throw new \InvalidArgumentException('non-nullable min_volume cannot be null');
-        }
         $this->container['min_volume'] = $min_volume;
 
         return $this;
@@ -604,9 +577,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMinWidth($min_width)
     {
-        if (is_null($min_width)) {
-            throw new \InvalidArgumentException('non-nullable min_width cannot be null');
-        }
         $this->container['min_width'] = $min_width;
 
         return $this;
@@ -631,9 +601,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitOfMeasurement($unit_of_measurement)
     {
-        if (is_null($unit_of_measurement)) {
-            throw new \InvalidArgumentException('non-nullable unit_of_measurement cannot be null');
-        }
         $this->container['unit_of_measurement'] = $unit_of_measurement;
 
         return $this;
@@ -658,9 +625,6 @@ class DimensionsRange implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitOfVolume($unit_of_volume)
     {
-        if (is_null($unit_of_volume)) {
-            throw new \InvalidArgumentException('non-nullable unit_of_volume cannot be null');
-        }
         $this->container['unit_of_volume'] = $unit_of_volume;
 
         return $this;

@@ -325,9 +325,6 @@ class ContactLinkSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsPartnerLink($is_partner_link)
     {
-        if (is_null($is_partner_link)) {
-            throw new \InvalidArgumentException('non-nullable is_partner_link cannot be null');
-        }
         $this->container['is_partner_link'] = $is_partner_link;
 
         return $this;
@@ -352,9 +349,6 @@ class ContactLinkSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLinkDescription($link_description)
     {
-        if (is_null($link_description)) {
-            throw new \InvalidArgumentException('non-nullable link_description cannot be null');
-        }
         $this->container['link_description'] = $link_description;
 
         return $this;
@@ -379,9 +373,6 @@ class ContactLinkSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setLinkType($link_type)
     {
-        if (is_null($link_type)) {
-            throw new \InvalidArgumentException('non-nullable link_type cannot be null');
-        }
         $this->container['link_type'] = $link_type;
 
         return $this;
@@ -406,9 +397,6 @@ class ContactLinkSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setSourceRelation($source_relation)
     {
-        if (is_null($source_relation)) {
-            throw new \InvalidArgumentException('non-nullable source_relation cannot be null');
-        }
         $this->container['source_relation'] = $source_relation;
 
         return $this;
@@ -433,9 +421,6 @@ class ContactLinkSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setTargetRelation($target_relation)
     {
-        if (is_null($target_relation)) {
-            throw new \InvalidArgumentException('non-nullable target_relation cannot be null');
-        }
         $this->container['target_relation'] = $target_relation;
 
         return $this;
@@ -460,9 +445,6 @@ class ContactLinkSnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;

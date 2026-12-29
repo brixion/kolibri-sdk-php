@@ -305,11 +305,7 @@ class MakeVersionOfRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setSourceAssignmentId($source_assignment_id)
     {
-        if (is_null($source_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable source_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($source_assignment_id) < 1)) {
+        if ($source_assignment_id !== null && (mb_strlen($source_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $source_assignment_id when calling MakeVersionOfRequest., must be bigger than or equal to 1.');
         }
 
@@ -337,11 +333,7 @@ class MakeVersionOfRequest implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setTargetAssignmentId($target_assignment_id)
     {
-        if (is_null($target_assignment_id)) {
-            throw new \InvalidArgumentException('non-nullable target_assignment_id cannot be null');
-        }
-
-        if ((mb_strlen($target_assignment_id) < 1)) {
+        if ($target_assignment_id !== null && (mb_strlen($target_assignment_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $target_assignment_id when calling MakeVersionOfRequest., must be bigger than or equal to 1.');
         }
 

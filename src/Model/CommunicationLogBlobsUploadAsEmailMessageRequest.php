@@ -301,11 +301,7 @@ class CommunicationLogBlobsUploadAsEmailMessageRequest implements ModelInterface
      */
     public function setCommunicationLogBlobId($communication_log_blob_id)
     {
-        if (is_null($communication_log_blob_id)) {
-            throw new \InvalidArgumentException('non-nullable communication_log_blob_id cannot be null');
-        }
-
-        if ((mb_strlen($communication_log_blob_id) < 1)) {
+        if ($communication_log_blob_id !== null && (mb_strlen($communication_log_blob_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $communication_log_blob_id when calling CommunicationLogBlobsUploadAsEmailMessageRequest., must be bigger than or equal to 1.');
         }
 
@@ -333,9 +329,6 @@ class CommunicationLogBlobsUploadAsEmailMessageRequest implements ModelInterface
      */
     public function setEmailMessage($email_message)
     {
-        if (is_null($email_message)) {
-            throw new \InvalidArgumentException('non-nullable email_message cannot be null');
-        }
         $this->container['email_message'] = $email_message;
 
         return $this;

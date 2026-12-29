@@ -372,9 +372,6 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setOrderBy($order_by)
     {
-        if (is_null($order_by)) {
-            throw new \InvalidArgumentException('non-nullable order_by cannot be null');
-        }
         $this->container['order_by'] = $order_by;
 
         return $this;
@@ -399,9 +396,6 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setIds($ids)
     {
-        if (is_null($ids)) {
-            throw new \InvalidArgumentException('non-nullable ids cannot be null');
-        }
         $this->container['ids'] = $ids;
 
         return $this;
@@ -426,9 +420,6 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setTemplateDefinitionCategoryIds($template_definition_category_ids)
     {
-        if (is_null($template_definition_category_ids)) {
-            throw new \InvalidArgumentException('non-nullable template_definition_category_ids cannot be null');
-        }
         $this->container['template_definition_category_ids'] = $template_definition_category_ids;
 
         return $this;
@@ -453,9 +444,6 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -480,9 +468,6 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setOrder($order)
     {
-        if (is_null($order)) {
-            throw new \InvalidArgumentException('non-nullable order cannot be null');
-        }
         $this->container['order'] = $order;
 
         return $this;
@@ -507,14 +492,10 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setSkip($skip)
     {
-        if (is_null($skip)) {
-            throw new \InvalidArgumentException('non-nullable skip cannot be null');
-        }
-
-        if (($skip > 2147483647)) {
+        if ($skip !== null && ($skip > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling TransactionMetaDataSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($skip < 0)) {
+        if ($skip !== null && ($skip < 0)) {
             throw new \InvalidArgumentException('invalid value for $skip when calling TransactionMetaDataSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -542,14 +523,10 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setTake($take)
     {
-        if (is_null($take)) {
-            throw new \InvalidArgumentException('non-nullable take cannot be null');
-        }
-
-        if (($take > 2147483647)) {
+        if ($take !== null && ($take > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take when calling TransactionMetaDataSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take < 0)) {
+        if ($take !== null && ($take < 0)) {
             throw new \InvalidArgumentException('invalid value for $take when calling TransactionMetaDataSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -577,13 +554,10 @@ class TransactionMetaDataSearchRequest implements ModelInterface, ArrayAccess, \
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling TransactionMetaDataSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling TransactionMetaDataSearchRequest., must be bigger than or equal to 0.');
         }
 

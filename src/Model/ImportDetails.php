@@ -305,9 +305,6 @@ class ImportDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setImportTags($import_tags)
     {
-        if (is_null($import_tags)) {
-            throw new \InvalidArgumentException('non-nullable import_tags cannot be null');
-        }
         $this->container['import_tags'] = $import_tags;
 
         return $this;
@@ -332,9 +329,6 @@ class ImportDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setImportUniqueId($import_unique_id)
     {
-        if (is_null($import_unique_id)) {
-            throw new \InvalidArgumentException('non-nullable import_unique_id cannot be null');
-        }
         $this->container['import_unique_id'] = $import_unique_id;
 
         return $this;
@@ -359,9 +353,6 @@ class ImportDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setImportUniqueObjectTypeId($import_unique_object_type_id)
     {
-        if (is_null($import_unique_object_type_id)) {
-            throw new \InvalidArgumentException('non-nullable import_unique_object_type_id cannot be null');
-        }
         $this->container['import_unique_object_type_id'] = $import_unique_object_type_id;
 
         return $this;
@@ -386,9 +377,6 @@ class ImportDetails implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setImportUniqueProjectId($import_unique_project_id)
     {
-        if (is_null($import_unique_project_id)) {
-            throw new \InvalidArgumentException('non-nullable import_unique_project_id cannot be null');
-        }
         $this->container['import_unique_project_id'] = $import_unique_project_id;
 
         return $this;

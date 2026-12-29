@@ -311,9 +311,6 @@ class ReminderEventDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -338,9 +335,6 @@ class ReminderEventDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setStart($start)
     {
-        if (is_null($start)) {
-            throw new \InvalidArgumentException('non-nullable start cannot be null');
-        }
         $this->container['start'] = $start;
 
         return $this;
@@ -365,9 +359,6 @@ class ReminderEventDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setSubj($subj)
     {
-        if (is_null($subj)) {
-            throw new \InvalidArgumentException('non-nullable subj cannot be null');
-        }
         $this->container['subj'] = $subj;
 
         return $this;
@@ -392,9 +383,6 @@ class ReminderEventDetails implements ModelInterface, ArrayAccess, \JsonSerializ
      */
     public function setLocation($location)
     {
-        if (is_null($location)) {
-            throw new \InvalidArgumentException('non-nullable location cannot be null');
-        }
         $this->container['location'] = $location;
 
         return $this;

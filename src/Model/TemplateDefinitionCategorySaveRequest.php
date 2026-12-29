@@ -284,9 +284,6 @@ class TemplateDefinitionCategorySaveRequest implements ModelInterface, ArrayAcce
      */
     public function setTemplateDefinitionCategory($template_definition_category)
     {
-        if (is_null($template_definition_category)) {
-            throw new \InvalidArgumentException('non-nullable template_definition_category cannot be null');
-        }
         $this->container['template_definition_category'] = $template_definition_category;
 
         return $this;

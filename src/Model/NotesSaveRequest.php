@@ -312,9 +312,6 @@ class NotesSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -339,9 +336,6 @@ class NotesSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
         $this->container['id'] = $id;
 
         return $this;
@@ -366,11 +360,7 @@ class NotesSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setParentId($parent_id)
     {
-        if (is_null($parent_id)) {
-            throw new \InvalidArgumentException('non-nullable parent_id cannot be null');
-        }
-
-        if ((mb_strlen($parent_id) < 1)) {
+        if ($parent_id !== null && (mb_strlen($parent_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $parent_id when calling NotesSaveRequest., must be bigger than or equal to 1.');
         }
 
@@ -398,9 +388,6 @@ class NotesSaveRequest implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsImportant($is_important)
     {
-        if (is_null($is_important)) {
-            throw new \InvalidArgumentException('non-nullable is_important cannot be null');
-        }
         $this->container['is_important'] = $is_important;
 
         return $this;

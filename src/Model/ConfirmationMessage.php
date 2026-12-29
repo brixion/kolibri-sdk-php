@@ -318,9 +318,6 @@ class ConfirmationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsConfirmedEmailEnabled($is_confirmed_email_enabled)
     {
-        if (is_null($is_confirmed_email_enabled)) {
-            throw new \InvalidArgumentException('non-nullable is_confirmed_email_enabled cannot be null');
-        }
         $this->container['is_confirmed_email_enabled'] = $is_confirmed_email_enabled;
 
         return $this;
@@ -345,9 +342,6 @@ class ConfirmationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsConfirmedSmsEnabled($is_confirmed_sms_enabled)
     {
-        if (is_null($is_confirmed_sms_enabled)) {
-            throw new \InvalidArgumentException('non-nullable is_confirmed_sms_enabled cannot be null');
-        }
         $this->container['is_confirmed_sms_enabled'] = $is_confirmed_sms_enabled;
 
         return $this;
@@ -372,9 +366,6 @@ class ConfirmationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setConfirmedEmailText($confirmed_email_text)
     {
-        if (is_null($confirmed_email_text)) {
-            throw new \InvalidArgumentException('non-nullable confirmed_email_text cannot be null');
-        }
         $this->container['confirmed_email_text'] = $confirmed_email_text;
 
         return $this;
@@ -399,9 +390,6 @@ class ConfirmationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setConfirmedEmailSubject($confirmed_email_subject)
     {
-        if (is_null($confirmed_email_subject)) {
-            throw new \InvalidArgumentException('non-nullable confirmed_email_subject cannot be null');
-        }
         $this->container['confirmed_email_subject'] = $confirmed_email_subject;
 
         return $this;
@@ -426,9 +414,6 @@ class ConfirmationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setConfirmedSmsText($confirmed_sms_text)
     {
-        if (is_null($confirmed_sms_text)) {
-            throw new \InvalidArgumentException('non-nullable confirmed_sms_text cannot be null');
-        }
         $this->container['confirmed_sms_text'] = $confirmed_sms_text;
 
         return $this;

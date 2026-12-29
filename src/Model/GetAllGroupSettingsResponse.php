@@ -284,9 +284,6 @@ class GetAllGroupSettingsResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setGroupSettings($group_settings)
     {
-        if (is_null($group_settings)) {
-            throw new \InvalidArgumentException('non-nullable group_settings cannot be null');
-        }
         $this->container['group_settings'] = $group_settings;
 
         return $this;

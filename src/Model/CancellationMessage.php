@@ -318,9 +318,6 @@ class CancellationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsCancelledEmailEnabled($is_cancelled_email_enabled)
     {
-        if (is_null($is_cancelled_email_enabled)) {
-            throw new \InvalidArgumentException('non-nullable is_cancelled_email_enabled cannot be null');
-        }
         $this->container['is_cancelled_email_enabled'] = $is_cancelled_email_enabled;
 
         return $this;
@@ -345,9 +342,6 @@ class CancellationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setIsCancelledSmsEnabled($is_cancelled_sms_enabled)
     {
-        if (is_null($is_cancelled_sms_enabled)) {
-            throw new \InvalidArgumentException('non-nullable is_cancelled_sms_enabled cannot be null');
-        }
         $this->container['is_cancelled_sms_enabled'] = $is_cancelled_sms_enabled;
 
         return $this;
@@ -372,9 +366,6 @@ class CancellationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setCancelledEmailText($cancelled_email_text)
     {
-        if (is_null($cancelled_email_text)) {
-            throw new \InvalidArgumentException('non-nullable cancelled_email_text cannot be null');
-        }
         $this->container['cancelled_email_text'] = $cancelled_email_text;
 
         return $this;
@@ -399,9 +390,6 @@ class CancellationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setCancelledEmailSubject($cancelled_email_subject)
     {
-        if (is_null($cancelled_email_subject)) {
-            throw new \InvalidArgumentException('non-nullable cancelled_email_subject cannot be null');
-        }
         $this->container['cancelled_email_subject'] = $cancelled_email_subject;
 
         return $this;
@@ -426,9 +414,6 @@ class CancellationMessage implements ModelInterface, ArrayAccess, \JsonSerializa
      */
     public function setCancelledSmsText($cancelled_sms_text)
     {
-        if (is_null($cancelled_sms_text)) {
-            throw new \InvalidArgumentException('non-nullable cancelled_sms_text cannot be null');
-        }
         $this->container['cancelled_sms_text'] = $cancelled_sms_text;
 
         return $this;

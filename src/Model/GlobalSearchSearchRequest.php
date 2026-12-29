@@ -348,9 +348,6 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setFilterByActive($filter_by_active)
     {
-        if (is_null($filter_by_active)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_active cannot be null');
-        }
         $this->container['filter_by_active'] = $filter_by_active;
 
         return $this;
@@ -375,9 +372,6 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setFilterByRelationTypes($filter_by_relation_types)
     {
-        if (is_null($filter_by_relation_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_relation_types cannot be null');
-        }
         $this->container['filter_by_relation_types'] = $filter_by_relation_types;
 
         return $this;
@@ -402,9 +396,6 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setFilterByAssignmentTypes($filter_by_assignment_types)
     {
-        if (is_null($filter_by_assignment_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_assignment_types cannot be null');
-        }
         $this->container['filter_by_assignment_types'] = $filter_by_assignment_types;
 
         return $this;
@@ -429,9 +420,6 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setFilterByRealEstateGroups($filter_by_real_estate_groups)
     {
-        if (is_null($filter_by_real_estate_groups)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_real_estate_groups cannot be null');
-        }
         $this->container['filter_by_real_estate_groups'] = $filter_by_real_estate_groups;
 
         return $this;
@@ -456,9 +444,6 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setFilterByTypes($filter_by_types)
     {
-        if (is_null($filter_by_types)) {
-            throw new \InvalidArgumentException('non-nullable filter_by_types cannot be null');
-        }
         $this->container['filter_by_types'] = $filter_by_types;
 
         return $this;
@@ -483,14 +468,10 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setTakePerType($take_per_type)
     {
-        if (is_null($take_per_type)) {
-            throw new \InvalidArgumentException('non-nullable take_per_type cannot be null');
-        }
-
-        if (($take_per_type > 2147483647)) {
+        if ($take_per_type !== null && ($take_per_type > 2147483647)) {
             throw new \InvalidArgumentException('invalid value for $take_per_type when calling GlobalSearchSearchRequest., must be smaller than or equal to 2147483647.');
         }
-        if (($take_per_type < 0)) {
+        if ($take_per_type !== null && ($take_per_type < 0)) {
             throw new \InvalidArgumentException('invalid value for $take_per_type when calling GlobalSearchSearchRequest., must be bigger than or equal to 0.');
         }
 
@@ -518,13 +499,10 @@ class GlobalSearchSearchRequest implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setTerm($term)
     {
-        if (is_null($term)) {
-            throw new \InvalidArgumentException('non-nullable term cannot be null');
-        }
-        if ((mb_strlen($term) > 50)) {
+        if ($term !== null && (mb_strlen($term) > 50)) {
             throw new \InvalidArgumentException('invalid length for $term when calling GlobalSearchSearchRequest., must be smaller than or equal to 50.');
         }
-        if ((mb_strlen($term) < 0)) {
+        if ($term !== null && (mb_strlen($term) < 0)) {
             throw new \InvalidArgumentException('invalid length for $term when calling GlobalSearchSearchRequest., must be bigger than or equal to 0.');
         }
 

@@ -291,9 +291,6 @@ class StatisticsSingleItemResponse implements ModelInterface, ArrayAccess, \Json
      */
     public function setWeekStats($week_stats)
     {
-        if (is_null($week_stats)) {
-            throw new \InvalidArgumentException('non-nullable week_stats cannot be null');
-        }
         $this->container['week_stats'] = $week_stats;
 
         return $this;
@@ -318,9 +315,6 @@ class StatisticsSingleItemResponse implements ModelInterface, ArrayAccess, \Json
      */
     public function setMonthStats($month_stats)
     {
-        if (is_null($month_stats)) {
-            throw new \InvalidArgumentException('non-nullable month_stats cannot be null');
-        }
         $this->container['month_stats'] = $month_stats;
 
         return $this;

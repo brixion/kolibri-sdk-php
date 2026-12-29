@@ -325,9 +325,6 @@ class DossierItemsSavePdfResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFileExtension($file_extension)
     {
-        if (is_null($file_extension)) {
-            throw new \InvalidArgumentException('non-nullable file_extension cannot be null');
-        }
         $this->container['file_extension'] = $file_extension;
 
         return $this;
@@ -352,9 +349,6 @@ class DossierItemsSavePdfResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFileName($file_name)
     {
-        if (is_null($file_name)) {
-            throw new \InvalidArgumentException('non-nullable file_name cannot be null');
-        }
         $this->container['file_name'] = $file_name;
 
         return $this;
@@ -379,9 +373,6 @@ class DossierItemsSavePdfResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setMd5Hash($md5_hash)
     {
-        if (is_null($md5_hash)) {
-            throw new \InvalidArgumentException('non-nullable md5_hash cannot be null');
-        }
         $this->container['md5_hash'] = $md5_hash;
 
         return $this;
@@ -406,9 +397,6 @@ class DossierItemsSavePdfResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFileDataId($file_data_id)
     {
-        if (is_null($file_data_id)) {
-            throw new \InvalidArgumentException('non-nullable file_data_id cannot be null');
-        }
         $this->container['file_data_id'] = $file_data_id;
 
         return $this;
@@ -433,9 +421,6 @@ class DossierItemsSavePdfResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setFileSize($file_size)
     {
-        if (is_null($file_size)) {
-            throw new \InvalidArgumentException('non-nullable file_size cannot be null');
-        }
         $this->container['file_size'] = $file_size;
 
         return $this;
@@ -460,9 +445,6 @@ class DossierItemsSavePdfResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setUrl($url)
     {
-        if (is_null($url)) {
-            throw new \InvalidArgumentException('non-nullable url cannot be null');
-        }
         $this->container['url'] = $url;
 
         return $this;

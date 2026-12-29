@@ -413,9 +413,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAmount($amount)
     {
-        if (is_null($amount)) {
-            throw new \InvalidArgumentException('non-nullable amount cannot be null');
-        }
         $this->container['amount'] = $amount;
 
         return $this;
@@ -440,9 +437,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -467,9 +461,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExportLedgerAccountCodeProduct($export_ledger_account_code_product)
     {
-        if (is_null($export_ledger_account_code_product)) {
-            throw new \InvalidArgumentException('non-nullable export_ledger_account_code_product cannot be null');
-        }
         $this->container['export_ledger_account_code_product'] = $export_ledger_account_code_product;
 
         return $this;
@@ -494,9 +485,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExportLedgerAccountCodeTax($export_ledger_account_code_tax)
     {
-        if (is_null($export_ledger_account_code_tax)) {
-            throw new \InvalidArgumentException('non-nullable export_ledger_account_code_tax cannot be null');
-        }
         $this->container['export_ledger_account_code_tax'] = $export_ledger_account_code_tax;
 
         return $this;
@@ -521,9 +509,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExportProductCode($export_product_code)
     {
-        if (is_null($export_product_code)) {
-            throw new \InvalidArgumentException('non-nullable export_product_code cannot be null');
-        }
         $this->container['export_product_code'] = $export_product_code;
 
         return $this;
@@ -548,9 +533,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setExportTexCode($export_tex_code)
     {
-        if (is_null($export_tex_code)) {
-            throw new \InvalidArgumentException('non-nullable export_tex_code cannot be null');
-        }
         $this->container['export_tex_code'] = $export_tex_code;
 
         return $this;
@@ -575,9 +557,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setProductId($product_id)
     {
-        if (is_null($product_id)) {
-            throw new \InvalidArgumentException('non-nullable product_id cannot be null');
-        }
         $this->container['product_id'] = $product_id;
 
         return $this;
@@ -602,9 +581,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaxPercentage($tax_percentage)
     {
-        if (is_null($tax_percentage)) {
-            throw new \InvalidArgumentException('non-nullable tax_percentage cannot be null');
-        }
         $this->container['tax_percentage'] = $tax_percentage;
 
         return $this;
@@ -629,9 +605,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalPriceGross($total_price_gross)
     {
-        if (is_null($total_price_gross)) {
-            throw new \InvalidArgumentException('non-nullable total_price_gross cannot be null');
-        }
         $this->container['total_price_gross'] = $total_price_gross;
 
         return $this;
@@ -656,9 +629,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTaxRateId($tax_rate_id)
     {
-        if (is_null($tax_rate_id)) {
-            throw new \InvalidArgumentException('non-nullable tax_rate_id cannot be null');
-        }
         $this->container['tax_rate_id'] = $tax_rate_id;
 
         return $this;
@@ -683,9 +653,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalPriceNet($total_price_net)
     {
-        if (is_null($total_price_net)) {
-            throw new \InvalidArgumentException('non-nullable total_price_net cannot be null');
-        }
         $this->container['total_price_net'] = $total_price_net;
 
         return $this;
@@ -710,9 +677,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setTotalTax($total_tax)
     {
-        if (is_null($total_tax)) {
-            throw new \InvalidArgumentException('non-nullable total_tax cannot be null');
-        }
         $this->container['total_tax'] = $total_tax;
 
         return $this;
@@ -737,9 +701,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitPriceGross($unit_price_gross)
     {
-        if (is_null($unit_price_gross)) {
-            throw new \InvalidArgumentException('non-nullable unit_price_gross cannot be null');
-        }
         $this->container['unit_price_gross'] = $unit_price_gross;
 
         return $this;
@@ -764,9 +725,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitPriceNet($unit_price_net)
     {
-        if (is_null($unit_price_net)) {
-            throw new \InvalidArgumentException('non-nullable unit_price_net cannot be null');
-        }
         $this->container['unit_price_net'] = $unit_price_net;
 
         return $this;
@@ -791,9 +749,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setUnitTax($unit_tax)
     {
-        if (is_null($unit_tax)) {
-            throw new \InvalidArgumentException('non-nullable unit_tax cannot be null');
-        }
         $this->container['unit_tax'] = $unit_tax;
 
         return $this;
@@ -818,9 +773,6 @@ class InvoiceLine implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setProductToPassOnId($product_to_pass_on_id)
     {
-        if (is_null($product_to_pass_on_id)) {
-            throw new \InvalidArgumentException('non-nullable product_to_pass_on_id cannot be null');
-        }
         $this->container['product_to_pass_on_id'] = $product_to_pass_on_id;
 
         return $this;

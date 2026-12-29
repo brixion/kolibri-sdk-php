@@ -284,9 +284,6 @@ class CadastresBuyAndSaveResponse implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setCadastres($cadastres)
     {
-        if (is_null($cadastres)) {
-            throw new \InvalidArgumentException('non-nullable cadastres cannot be null');
-        }
         $this->container['cadastres'] = $cadastres;
 
         return $this;

@@ -304,9 +304,6 @@ class BusinessToTakeOver implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setBusiness($business)
     {
-        if (is_null($business)) {
-            throw new \InvalidArgumentException('non-nullable business cannot be null');
-        }
         $this->container['business'] = $business;
 
         return $this;
@@ -331,9 +328,6 @@ class BusinessToTakeOver implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTakeOver($take_over)
     {
-        if (is_null($take_over)) {
-            throw new \InvalidArgumentException('non-nullable take_over cannot be null');
-        }
         $this->container['take_over'] = $take_over;
 
         return $this;
@@ -358,9 +352,6 @@ class BusinessToTakeOver implements ModelInterface, ArrayAccess, \JsonSerializab
      */
     public function setTakeOverAmount($take_over_amount)
     {
-        if (is_null($take_over_amount)) {
-            throw new \InvalidArgumentException('non-nullable take_over_amount cannot be null');
-        }
         $this->container['take_over_amount'] = $take_over_amount;
 
         return $this;

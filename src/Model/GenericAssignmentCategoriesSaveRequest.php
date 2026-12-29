@@ -287,9 +287,6 @@ class GenericAssignmentCategoriesSaveRequest implements ModelInterface, ArrayAcc
      */
     public function setGenericAssignmentCategory($generic_assignment_category)
     {
-        if (is_null($generic_assignment_category)) {
-            throw new \InvalidArgumentException('non-nullable generic_assignment_category cannot be null');
-        }
         $this->container['generic_assignment_category'] = $generic_assignment_category;
 
         return $this;

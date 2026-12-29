@@ -301,11 +301,7 @@ class Channel implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setName($name)
     {
-        if (is_null($name)) {
-            throw new \InvalidArgumentException('non-nullable name cannot be null');
-        }
-
-        if ((mb_strlen($name) < 1)) {
+        if ($name !== null && (mb_strlen($name) < 1)) {
             throw new \InvalidArgumentException('invalid length for $name when calling Channel., must be bigger than or equal to 1.');
         }
 
@@ -333,9 +329,6 @@ class Channel implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;

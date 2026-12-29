@@ -497,9 +497,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCategory($category)
     {
-        if (is_null($category)) {
-            throw new \InvalidArgumentException('non-nullable category cannot be null');
-        }
         $this->container['category'] = $category;
 
         return $this;
@@ -524,9 +521,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeConfirmed($date_time_confirmed)
     {
-        if (is_null($date_time_confirmed)) {
-            throw new \InvalidArgumentException('non-nullable date_time_confirmed cannot be null');
-        }
         $this->container['date_time_confirmed'] = $date_time_confirmed;
 
         return $this;
@@ -551,9 +545,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDetailsUrl($details_url)
     {
-        if (is_null($details_url)) {
-            throw new \InvalidArgumentException('non-nullable details_url cannot be null');
-        }
         $this->container['details_url'] = $details_url;
 
         return $this;
@@ -578,9 +569,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsFavorite($is_favorite)
     {
-        if (is_null($is_favorite)) {
-            throw new \InvalidArgumentException('non-nullable is_favorite cannot be null');
-        }
         $this->container['is_favorite'] = $is_favorite;
 
         return $this;
@@ -605,9 +593,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsObligatory($is_obligatory)
     {
-        if (is_null($is_obligatory)) {
-            throw new \InvalidArgumentException('non-nullable is_obligatory cannot be null');
-        }
         $this->container['is_obligatory'] = $is_obligatory;
 
         return $this;
@@ -632,9 +617,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsPaidService($is_paid_service)
     {
-        if (is_null($is_paid_service)) {
-            throw new \InvalidArgumentException('non-nullable is_paid_service cannot be null');
-        }
         $this->container['is_paid_service'] = $is_paid_service;
 
         return $this;
@@ -659,9 +641,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLogoUrl($logo_url)
     {
-        if (is_null($logo_url)) {
-            throw new \InvalidArgumentException('non-nullable logo_url cannot be null');
-        }
         $this->container['logo_url'] = $logo_url;
 
         return $this;
@@ -686,9 +665,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerId($media_partner_id)
     {
-        if (is_null($media_partner_id)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_id cannot be null');
-        }
         $this->container['media_partner_id'] = $media_partner_id;
 
         return $this;
@@ -713,9 +689,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerIsActive($media_partner_is_active)
     {
-        if (is_null($media_partner_is_active)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_is_active cannot be null');
-        }
         $this->container['media_partner_is_active'] = $media_partner_is_active;
 
         return $this;
@@ -740,9 +713,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaPartnerName($media_partner_name)
     {
-        if (is_null($media_partner_name)) {
-            throw new \InvalidArgumentException('non-nullable media_partner_name cannot be null');
-        }
         $this->container['media_partner_name'] = $media_partner_name;
 
         return $this;
@@ -767,9 +737,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPublicationStatus($publication_status)
     {
-        if (is_null($publication_status)) {
-            throw new \InvalidArgumentException('non-nullable publication_status cannot be null');
-        }
         $this->container['publication_status'] = $publication_status;
 
         return $this;
@@ -794,9 +761,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setPublicationWithdrawalAllowed($publication_withdrawal_allowed)
     {
-        if (is_null($publication_withdrawal_allowed)) {
-            throw new \InvalidArgumentException('non-nullable publication_withdrawal_allowed cannot be null');
-        }
         $this->container['publication_withdrawal_allowed'] = $publication_withdrawal_allowed;
 
         return $this;
@@ -821,9 +785,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setStatusMessage($status_message)
     {
-        if (is_null($status_message)) {
-            throw new \InvalidArgumentException('non-nullable status_message cannot be null');
-        }
         $this->container['status_message'] = $status_message;
 
         return $this;
@@ -848,9 +809,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMediaContractStatus($media_contract_status)
     {
-        if (is_null($media_contract_status)) {
-            throw new \InvalidArgumentException('non-nullable media_contract_status cannot be null');
-        }
         $this->container['media_contract_status'] = $media_contract_status;
 
         return $this;
@@ -875,9 +833,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsAutoPublish($is_auto_publish)
     {
-        if (is_null($is_auto_publish)) {
-            throw new \InvalidArgumentException('non-nullable is_auto_publish cannot be null');
-        }
         $this->container['is_auto_publish'] = $is_auto_publish;
 
         return $this;
@@ -902,9 +857,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignment($linked_assignment)
     {
-        if (is_null($linked_assignment)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignment cannot be null');
-        }
         $this->container['linked_assignment'] = $linked_assignment;
 
         return $this;
@@ -929,9 +881,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -956,9 +905,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -983,9 +929,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -1010,9 +953,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -1037,9 +977,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -1064,9 +1001,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1091,9 +1025,6 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1118,11 +1049,7 @@ class Publication implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling Publication., must be bigger than or equal to 1.');
         }
 

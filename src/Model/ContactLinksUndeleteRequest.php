@@ -305,11 +305,7 @@ class ContactLinksUndeleteRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setSourceRelationId($source_relation_id)
     {
-        if (is_null($source_relation_id)) {
-            throw new \InvalidArgumentException('non-nullable source_relation_id cannot be null');
-        }
-
-        if ((mb_strlen($source_relation_id) < 1)) {
+        if ($source_relation_id !== null && (mb_strlen($source_relation_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $source_relation_id when calling ContactLinksUndeleteRequest., must be bigger than or equal to 1.');
         }
 
@@ -337,11 +333,7 @@ class ContactLinksUndeleteRequest implements ModelInterface, ArrayAccess, \JsonS
      */
     public function setTargetRelationId($target_relation_id)
     {
-        if (is_null($target_relation_id)) {
-            throw new \InvalidArgumentException('non-nullable target_relation_id cannot be null');
-        }
-
-        if ((mb_strlen($target_relation_id) < 1)) {
+        if ($target_relation_id !== null && (mb_strlen($target_relation_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $target_relation_id when calling ContactLinksUndeleteRequest., must be bigger than or equal to 1.');
         }
 

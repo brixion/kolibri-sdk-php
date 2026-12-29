@@ -294,9 +294,6 @@ class ContactLinkTypeSuggestion implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -321,9 +318,6 @@ class ContactLinkTypeSuggestion implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setIsPartnerLink($is_partner_link)
     {
-        if (is_null($is_partner_link)) {
-            throw new \InvalidArgumentException('non-nullable is_partner_link cannot be null');
-        }
         $this->container['is_partner_link'] = $is_partner_link;
 
         return $this;

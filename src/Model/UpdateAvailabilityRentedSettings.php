@@ -332,9 +332,6 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
      */
     public function setDateRentedFrom($date_rented_from)
     {
-        if (is_null($date_rented_from)) {
-            throw new \InvalidArgumentException('non-nullable date_rented_from cannot be null');
-        }
         $this->container['date_rented_from'] = $date_rented_from;
 
         return $this;
@@ -359,9 +356,6 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
      */
     public function setDateRentedUntil($date_rented_until)
     {
-        if (is_null($date_rented_until)) {
-            throw new \InvalidArgumentException('non-nullable date_rented_until cannot be null');
-        }
         $this->container['date_rented_until'] = $date_rented_until;
 
         return $this;
@@ -386,9 +380,6 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
      */
     public function setDateReservation($date_reservation)
     {
-        if (is_null($date_reservation)) {
-            throw new \InvalidArgumentException('non-nullable date_reservation cannot be null');
-        }
         $this->container['date_reservation'] = $date_reservation;
 
         return $this;
@@ -413,9 +404,6 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
      */
     public function setDateSignDeed($date_sign_deed)
     {
-        if (is_null($date_sign_deed)) {
-            throw new \InvalidArgumentException('non-nullable date_sign_deed cannot be null');
-        }
         $this->container['date_sign_deed'] = $date_sign_deed;
 
         return $this;
@@ -440,9 +428,6 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
      */
     public function setLinkedApplicants($linked_applicants)
     {
-        if (is_null($linked_applicants)) {
-            throw new \InvalidArgumentException('non-nullable linked_applicants cannot be null');
-        }
         $this->container['linked_applicants'] = $linked_applicants;
 
         return $this;
@@ -467,9 +452,6 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
      */
     public function setTransactionPrice($transaction_price)
     {
-        if (is_null($transaction_price)) {
-            throw new \InvalidArgumentException('non-nullable transaction_price cannot be null');
-        }
         $this->container['transaction_price'] = $transaction_price;
 
         return $this;
@@ -494,9 +476,6 @@ class UpdateAvailabilityRentedSettings implements ModelInterface, ArrayAccess, \
      */
     public function setIsVacancyLaw($is_vacancy_law)
     {
-        if (is_null($is_vacancy_law)) {
-            throw new \InvalidArgumentException('non-nullable is_vacancy_law cannot be null');
-        }
         $this->container['is_vacancy_law'] = $is_vacancy_law;
 
         return $this;

@@ -291,11 +291,7 @@ class SearchAssignmentsDefineNewRequest implements ModelInterface, ArrayAccess, 
      */
     public function setEmployeeId($employee_id)
     {
-        if (is_null($employee_id)) {
-            throw new \InvalidArgumentException('non-nullable employee_id cannot be null');
-        }
-
-        if ((mb_strlen($employee_id) < 1)) {
+        if ($employee_id !== null && (mb_strlen($employee_id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $employee_id when calling SearchAssignmentsDefineNewRequest., must be bigger than or equal to 1.');
         }
 

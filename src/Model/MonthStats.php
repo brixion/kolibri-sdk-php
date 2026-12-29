@@ -357,9 +357,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setYear($year)
     {
-        if (is_null($year)) {
-            throw new \InvalidArgumentException('non-nullable year cannot be null');
-        }
         $this->container['year'] = $year;
 
         return $this;
@@ -384,9 +381,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setMonth($month)
     {
-        if (is_null($month)) {
-            throw new \InvalidArgumentException('non-nullable month cannot be null');
-        }
         $this->container['month'] = $month;
 
         return $this;
@@ -411,9 +405,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSumSaleAskingPrice($sum_sale_asking_price)
     {
-        if (is_null($sum_sale_asking_price)) {
-            throw new \InvalidArgumentException('non-nullable sum_sale_asking_price cannot be null');
-        }
         $this->container['sum_sale_asking_price'] = $sum_sale_asking_price;
 
         return $this;
@@ -438,9 +429,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSumRentAskingPrice($sum_rent_asking_price)
     {
-        if (is_null($sum_rent_asking_price)) {
-            throw new \InvalidArgumentException('non-nullable sum_rent_asking_price cannot be null');
-        }
         $this->container['sum_rent_asking_price'] = $sum_rent_asking_price;
 
         return $this;
@@ -465,9 +453,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSumSaleRealisedPrice($sum_sale_realised_price)
     {
-        if (is_null($sum_sale_realised_price)) {
-            throw new \InvalidArgumentException('non-nullable sum_sale_realised_price cannot be null');
-        }
         $this->container['sum_sale_realised_price'] = $sum_sale_realised_price;
 
         return $this;
@@ -492,9 +477,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSumRentRealisedPrice($sum_rent_realised_price)
     {
-        if (is_null($sum_rent_realised_price)) {
-            throw new \InvalidArgumentException('non-nullable sum_rent_realised_price cannot be null');
-        }
         $this->container['sum_rent_realised_price'] = $sum_rent_realised_price;
 
         return $this;
@@ -519,9 +501,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setAvgProcessingTimeInDays($avg_processing_time_in_days)
     {
-        if (is_null($avg_processing_time_in_days)) {
-            throw new \InvalidArgumentException('non-nullable avg_processing_time_in_days cannot be null');
-        }
         $this->container['avg_processing_time_in_days'] = $avg_processing_time_in_days;
 
         return $this;
@@ -546,9 +525,6 @@ class MonthStats implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setNrOfTransactions($nr_of_transactions)
     {
-        if (is_null($nr_of_transactions)) {
-            throw new \InvalidArgumentException('non-nullable nr_of_transactions cannot be null');
-        }
         $this->container['nr_of_transactions'] = $nr_of_transactions;
 
         return $this;

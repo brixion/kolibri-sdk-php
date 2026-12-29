@@ -333,9 +333,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setAssociationInfo($association_info)
     {
-        if (is_null($association_info)) {
-            throw new \InvalidArgumentException('non-nullable association_info cannot be null');
-        }
         $this->container['association_info'] = $association_info;
 
         return $this;
@@ -360,9 +357,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setAssociationInfoAlt($association_info_alt)
     {
-        if (is_null($association_info_alt)) {
-            throw new \InvalidArgumentException('non-nullable association_info_alt cannot be null');
-        }
         $this->container['association_info_alt'] = $association_info_alt;
 
         return $this;
@@ -387,9 +381,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setDisplayName($display_name)
     {
-        if (is_null($display_name)) {
-            throw new \InvalidArgumentException('non-nullable display_name cannot be null');
-        }
         $this->container['display_name'] = $display_name;
 
         return $this;
@@ -414,9 +405,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setEmailAddress($email_address)
     {
-        if (is_null($email_address)) {
-            throw new \InvalidArgumentException('non-nullable email_address cannot be null');
-        }
         $this->container['email_address'] = $email_address;
 
         return $this;
@@ -441,9 +429,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setPhoneNumber($phone_number)
     {
-        if (is_null($phone_number)) {
-            throw new \InvalidArgumentException('non-nullable phone_number cannot be null');
-        }
         $this->container['phone_number'] = $phone_number;
 
         return $this;
@@ -468,9 +453,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setPostalAddress($postal_address)
     {
-        if (is_null($postal_address)) {
-            throw new \InvalidArgumentException('non-nullable postal_address cannot be null');
-        }
         $this->container['postal_address'] = $postal_address;
 
         return $this;
@@ -495,9 +477,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setVisitAddress($visit_address)
     {
-        if (is_null($visit_address)) {
-            throw new \InvalidArgumentException('non-nullable visit_address cannot be null');
-        }
         $this->container['visit_address'] = $visit_address;
 
         return $this;
@@ -522,9 +501,6 @@ class AssignmentBusinessPartner implements ModelInterface, ArrayAccess, \JsonSer
      */
     public function setWebAddress($web_address)
     {
-        if (is_null($web_address)) {
-            throw new \InvalidArgumentException('non-nullable web_address cannot be null');
-        }
         $this->container['web_address'] = $web_address;
 
         return $this;

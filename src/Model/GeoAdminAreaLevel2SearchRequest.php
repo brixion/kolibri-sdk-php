@@ -302,9 +302,6 @@ class GeoAdminAreaLevel2SearchRequest implements ModelInterface, ArrayAccess, \J
      */
     public function setAdminAreaLevel1Id($admin_area_level1_id)
     {
-        if (is_null($admin_area_level1_id)) {
-            throw new \InvalidArgumentException('non-nullable admin_area_level1_id cannot be null');
-        }
         $this->container['admin_area_level1_id'] = $admin_area_level1_id;
 
         return $this;
@@ -329,13 +326,10 @@ class GeoAdminAreaLevel2SearchRequest implements ModelInterface, ArrayAccess, \J
      */
     public function setCulture($culture)
     {
-        if (is_null($culture)) {
-            throw new \InvalidArgumentException('non-nullable culture cannot be null');
-        }
-        if ((mb_strlen($culture) > 5)) {
+        if ($culture !== null && (mb_strlen($culture) > 5)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling GeoAdminAreaLevel2SearchRequest., must be smaller than or equal to 5.');
         }
-        if ((mb_strlen($culture) < 0)) {
+        if ($culture !== null && (mb_strlen($culture) < 0)) {
             throw new \InvalidArgumentException('invalid length for $culture when calling GeoAdminAreaLevel2SearchRequest., must be bigger than or equal to 0.');
         }
 

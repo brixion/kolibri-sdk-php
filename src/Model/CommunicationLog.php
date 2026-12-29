@@ -462,9 +462,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDate($date)
     {
-        if (is_null($date)) {
-            throw new \InvalidArgumentException('non-nullable date cannot be null');
-        }
         $this->container['date'] = $date;
 
         return $this;
@@ -489,9 +486,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setType($type)
     {
-        if (is_null($type)) {
-            throw new \InvalidArgumentException('non-nullable type cannot be null');
-        }
         $this->container['type'] = $type;
 
         return $this;
@@ -516,9 +510,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubType($sub_type)
     {
-        if (is_null($sub_type)) {
-            throw new \InvalidArgumentException('non-nullable sub_type cannot be null');
-        }
         $this->container['sub_type'] = $sub_type;
 
         return $this;
@@ -543,9 +534,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDirection($direction)
     {
-        if (is_null($direction)) {
-            throw new \InvalidArgumentException('non-nullable direction cannot be null');
-        }
         $this->container['direction'] = $direction;
 
         return $this;
@@ -570,9 +558,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSubject($subject)
     {
-        if (is_null($subject)) {
-            throw new \InvalidArgumentException('non-nullable subject cannot be null');
-        }
         $this->container['subject'] = $subject;
 
         return $this;
@@ -597,9 +582,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSummary($summary)
     {
-        if (is_null($summary)) {
-            throw new \InvalidArgumentException('non-nullable summary cannot be null');
-        }
         $this->container['summary'] = $summary;
 
         return $this;
@@ -624,9 +606,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDescription($description)
     {
-        if (is_null($description)) {
-            throw new \InvalidArgumentException('non-nullable description cannot be null');
-        }
         $this->container['description'] = $description;
 
         return $this;
@@ -651,9 +630,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setSendersEmailAddresses($senders_email_addresses)
     {
-        if (is_null($senders_email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable senders_email_addresses cannot be null');
-        }
         $this->container['senders_email_addresses'] = $senders_email_addresses;
 
         return $this;
@@ -678,9 +654,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setReceiversEmailAddresses($receivers_email_addresses)
     {
-        if (is_null($receivers_email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable receivers_email_addresses cannot be null');
-        }
         $this->container['receivers_email_addresses'] = $receivers_email_addresses;
 
         return $this;
@@ -705,9 +678,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setCcEmailAddresses($cc_email_addresses)
     {
-        if (is_null($cc_email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable cc_email_addresses cannot be null');
-        }
         $this->container['cc_email_addresses'] = $cc_email_addresses;
 
         return $this;
@@ -732,9 +702,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setBccEmailAddresses($bcc_email_addresses)
     {
-        if (is_null($bcc_email_addresses)) {
-            throw new \InvalidArgumentException('non-nullable bcc_email_addresses cannot be null');
-        }
         $this->container['bcc_email_addresses'] = $bcc_email_addresses;
 
         return $this;
@@ -759,9 +726,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedAssignments($linked_assignments)
     {
-        if (is_null($linked_assignments)) {
-            throw new \InvalidArgumentException('non-nullable linked_assignments cannot be null');
-        }
         $this->container['linked_assignments'] = $linked_assignments;
 
         return $this;
@@ -786,9 +750,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedRelations($linked_relations)
     {
-        if (is_null($linked_relations)) {
-            throw new \InvalidArgumentException('non-nullable linked_relations cannot be null');
-        }
         $this->container['linked_relations'] = $linked_relations;
 
         return $this;
@@ -813,9 +774,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedEmployees($linked_employees)
     {
-        if (is_null($linked_employees)) {
-            throw new \InvalidArgumentException('non-nullable linked_employees cannot be null');
-        }
         $this->container['linked_employees'] = $linked_employees;
 
         return $this;
@@ -840,9 +798,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeCreated($date_time_created)
     {
-        if (is_null($date_time_created)) {
-            throw new \InvalidArgumentException('non-nullable date_time_created cannot be null');
-        }
         $this->container['date_time_created'] = $date_time_created;
 
         return $this;
@@ -867,9 +822,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setDateTimeModified($date_time_modified)
     {
-        if (is_null($date_time_modified)) {
-            throw new \InvalidArgumentException('non-nullable date_time_modified cannot be null');
-        }
         $this->container['date_time_modified'] = $date_time_modified;
 
         return $this;
@@ -894,9 +846,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsActive($is_active)
     {
-        if (is_null($is_active)) {
-            throw new \InvalidArgumentException('non-nullable is_active cannot be null');
-        }
         $this->container['is_active'] = $is_active;
 
         return $this;
@@ -921,9 +870,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setIsNew($is_new)
     {
-        if (is_null($is_new)) {
-            throw new \InvalidArgumentException('non-nullable is_new cannot be null');
-        }
         $this->container['is_new'] = $is_new;
 
         return $this;
@@ -948,9 +894,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedCreatedBy($linked_created_by)
     {
-        if (is_null($linked_created_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_created_by cannot be null');
-        }
         $this->container['linked_created_by'] = $linked_created_by;
 
         return $this;
@@ -975,9 +918,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setLinkedModifiedBy($linked_modified_by)
     {
-        if (is_null($linked_modified_by)) {
-            throw new \InvalidArgumentException('non-nullable linked_modified_by cannot be null');
-        }
         $this->container['linked_modified_by'] = $linked_modified_by;
 
         return $this;
@@ -1002,9 +942,6 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setRealEstateAgencyId($real_estate_agency_id)
     {
-        if (is_null($real_estate_agency_id)) {
-            throw new \InvalidArgumentException('non-nullable real_estate_agency_id cannot be null');
-        }
         $this->container['real_estate_agency_id'] = $real_estate_agency_id;
 
         return $this;
@@ -1029,11 +966,7 @@ class CommunicationLog implements ModelInterface, ArrayAccess, \JsonSerializable
      */
     public function setId($id)
     {
-        if (is_null($id)) {
-            throw new \InvalidArgumentException('non-nullable id cannot be null');
-        }
-
-        if ((mb_strlen($id) < 1)) {
+        if ($id !== null && (mb_strlen($id) < 1)) {
             throw new \InvalidArgumentException('invalid length for $id when calling CommunicationLog., must be bigger than or equal to 1.');
         }
 
