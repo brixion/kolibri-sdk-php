@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SaleCondition.
  *
  *
  */
-class SaleCondition
+enum SaleCondition: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const COSTS_BUYER = 'CostsBuyer';
+    case COSTS_BUYER = 'CostsBuyer';
 
-    public const FREE_ON_NAME = 'FreeOnName';
+    case FREE_ON_NAME = 'FreeOnName';
 
-    public const COSTS_SPLIT = 'CostsSplit';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::COSTS_BUYER,
-            self::FREE_ON_NAME,
-            self::COSTS_SPLIT,
-        ];
-    }
+    case COSTS_SPLIT = 'CostsSplit';
 }

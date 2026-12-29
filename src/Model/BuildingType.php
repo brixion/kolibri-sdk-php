@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BuildingType.
  *
  *
  */
-class BuildingType
+enum BuildingType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const EXISTING = 'Existing';
+    case EXISTING = 'Existing';
 
-    public const _NEW = 'New';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::EXISTING,
-            self::_NEW,
-        ];
-    }
+    case _NEW = 'New';
 }

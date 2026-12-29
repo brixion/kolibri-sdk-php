@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AgendaItemCategoryType.
  *
  *
  */
-class AgendaItemCategoryType
+enum AgendaItemCategoryType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const SURVEY = 'Survey';
+    case SURVEY = 'Survey';
 
-    public const VIEWING = 'Viewing';
+    case VIEWING = 'Viewing';
 
-    public const SIGNING_DEED = 'SigningDeed';
+    case SIGNING_DEED = 'SigningDeed';
 
-    public const INSPECTION = 'Inspection';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OTHER,
-            self::SURVEY,
-            self::VIEWING,
-            self::SIGNING_DEED,
-            self::INSPECTION,
-        ];
-    }
+    case INSPECTION = 'Inspection';
 }

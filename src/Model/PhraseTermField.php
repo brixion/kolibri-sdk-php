@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PhraseTermField.
  *
  *
  */
-class PhraseTermField
+enum PhraseTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const TITLE = 'Title';
+    case TITLE = 'Title';
 
-    public const DESCRIPTION = 'Description';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::TITLE,
-            self::DESCRIPTION,
-        ];
-    }
+    case DESCRIPTION = 'Description';
 }

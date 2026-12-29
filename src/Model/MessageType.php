@@ -9,79 +9,46 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MessageType.
  *
  *
  */
-class MessageType
+enum MessageType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const BACK_OFFICE = 'BackOffice';
+    case BACK_OFFICE = 'BackOffice';
 
-    public const CONNECTOR = 'Connector';
+    case CONNECTOR = 'Connector';
 
-    public const SUPPORT = 'Support';
+    case SUPPORT = 'Support';
 
-    public const MEMBER = 'Member';
+    case MEMBER = 'Member';
 
-    public const SEARCH_PROFILE = 'SearchProfile';
+    case SEARCH_PROFILE = 'SearchProfile';
 
-    public const CONTACT_ME = 'ContactMe';
+    case CONTACT_ME = 'ContactMe';
 
-    public const BOOK_A_VISIT = 'BookAVisit';
+    case BOOK_A_VISIT = 'BookAVisit';
 
-    public const DOWNLOAD_BROCHURE = 'DownloadBrochure';
+    case DOWNLOAD_BROCHURE = 'DownloadBrochure';
 
-    public const OFFER_LISTING = 'OfferListing';
+    case OFFER_LISTING = 'OfferListing';
 
-    public const FAILED_PUBLICATION = 'FailedPublication';
+    case FAILED_PUBLICATION = 'FailedPublication';
 
-    public const SUCCESSFUL_PUBLICATION = 'SuccessfulPublication';
+    case SUCCESSFUL_PUBLICATION = 'SuccessfulPublication';
 
-    public const MEMBER_DELETED = 'MemberDeleted';
+    case MEMBER_DELETED = 'MemberDeleted';
 
-    public const PERSONAL = 'Personal';
+    case PERSONAL = 'Personal';
 
-    public const COMPANY = 'Company';
+    case COMPANY = 'Company';
 
-    public const CONTACT_FORM = 'ContactForm';
+    case CONTACT_FORM = 'ContactForm';
 
-    public const DOCUMENT_SIGNED = 'DocumentSigned';
+    case DOCUMENT_SIGNED = 'DocumentSigned';
 
-    public const DOCUMENT_SIGN_DECLINED = 'DocumentSignDeclined';
+    case DOCUMENT_SIGN_DECLINED = 'DocumentSignDeclined';
 
-    public const SIGN_DOCUMENT_EXPIRED = 'SignDocumentExpired';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::BACK_OFFICE,
-            self::CONNECTOR,
-            self::SUPPORT,
-            self::MEMBER,
-            self::SEARCH_PROFILE,
-            self::CONTACT_ME,
-            self::BOOK_A_VISIT,
-            self::DOWNLOAD_BROCHURE,
-            self::OFFER_LISTING,
-            self::FAILED_PUBLICATION,
-            self::SUCCESSFUL_PUBLICATION,
-            self::MEMBER_DELETED,
-            self::PERSONAL,
-            self::COMPANY,
-            self::CONTACT_FORM,
-            self::DOCUMENT_SIGNED,
-            self::DOCUMENT_SIGN_DECLINED,
-            self::SIGN_DOCUMENT_EXPIRED,
-        ];
-    }
+    case SIGN_DOCUMENT_EXPIRED = 'SignDocumentExpired';
 }

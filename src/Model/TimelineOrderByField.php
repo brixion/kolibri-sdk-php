@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TimelineOrderByField.
  *
  *
  */
-class TimelineOrderByField
+enum TimelineOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DATE = 'Date';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DATE,
-        ];
-    }
+    case DATE = 'Date';
 }

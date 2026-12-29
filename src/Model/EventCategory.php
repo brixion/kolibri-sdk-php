@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EventCategory.
  *
  *
  */
-class EventCategory
+enum EventCategory: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const REMINDER = 'Reminder';
+    case REMINDER = 'Reminder';
 
-    public const MESSAGE = 'Message';
+    case MESSAGE = 'Message';
 
-    public const PUBLICATION = 'Publication';
+    case PUBLICATION = 'Publication';
 
-    public const PRESENCE = 'Presence';
+    case PRESENCE = 'Presence';
 
-    public const ENTITY = 'Entity';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::REMINDER,
-            self::MESSAGE,
-            self::PUBLICATION,
-            self::PRESENCE,
-            self::ENTITY,
-        ];
-    }
+    case ENTITY = 'Entity';
 }

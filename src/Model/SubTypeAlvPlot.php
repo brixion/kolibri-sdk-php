@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SubTypeAlvPlot.
  *
  *
  */
-class SubTypeAlvPlot
+enum SubTypeAlvPlot: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ARABLE = 'Arable';
+    case ARABLE = 'Arable';
 
-    public const LAKE = 'Lake';
+    case LAKE = 'Lake';
 
-    public const MIX_USE = 'MixUse';
+    case MIX_USE = 'MixUse';
 
-    public const ORCHARDS = 'Orchards';
+    case ORCHARDS = 'Orchards';
 
-    public const PASTURE = 'Pasture';
+    case PASTURE = 'Pasture';
 
-    public const VINEYARDS = 'Vineyards';
+    case VINEYARDS = 'Vineyards';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ARABLE,
-            self::LAKE,
-            self::MIX_USE,
-            self::ORCHARDS,
-            self::PASTURE,
-            self::VINEYARDS,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

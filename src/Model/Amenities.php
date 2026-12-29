@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Amenities.
  *
  *
  */
-class Amenities
+enum Amenities: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CENTRAL_HEATING = 'CentralHeating';
+    case CENTRAL_HEATING = 'CentralHeating';
 
-    public const ELECTRICITY = 'Electricity';
+    case ELECTRICITY = 'Electricity';
 
-    public const WATER = 'Water';
+    case WATER = 'Water';
 
-    public const ATTIC = 'Attic';
+    case ATTIC = 'Attic';
 
-    public const ELECTRIC_DOOR = 'ElectricDoor';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CENTRAL_HEATING,
-            self::ELECTRICITY,
-            self::WATER,
-            self::ATTIC,
-            self::ELECTRIC_DOOR,
-        ];
-    }
+    case ELECTRIC_DOOR = 'ElectricDoor';
 }

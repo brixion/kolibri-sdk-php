@@ -9,67 +9,38 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Language.
  *
  *
  */
-class Language
+enum Language: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DUTCH = 'Dutch';
+    case DUTCH = 'Dutch';
 
-    public const ENGLISH = 'English';
+    case ENGLISH = 'English';
 
-    public const GEORGIAN = 'Georgian';
+    case GEORGIAN = 'Georgian';
 
-    public const GERMAN = 'German';
+    case GERMAN = 'German';
 
-    public const FRENCH = 'French';
+    case FRENCH = 'French';
 
-    public const SPANISH = 'Spanish';
+    case SPANISH = 'Spanish';
 
-    public const ITALIAN = 'Italian';
+    case ITALIAN = 'Italian';
 
-    public const CROATIAN = 'Croatian';
+    case CROATIAN = 'Croatian';
 
-    public const RUSSIAN = 'Russian';
+    case RUSSIAN = 'Russian';
 
-    public const ESTONIAN = 'Estonian';
+    case ESTONIAN = 'Estonian';
 
-    public const FINNISH = 'Finnish';
+    case FINNISH = 'Finnish';
 
-    public const POLISH = 'Polish';
+    case POLISH = 'Polish';
 
-    public const TURKISH = 'Turkish';
+    case TURKISH = 'Turkish';
 
-    public const SWEDISH = 'Swedish';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DUTCH,
-            self::ENGLISH,
-            self::GEORGIAN,
-            self::GERMAN,
-            self::FRENCH,
-            self::SPANISH,
-            self::ITALIAN,
-            self::CROATIAN,
-            self::RUSSIAN,
-            self::ESTONIAN,
-            self::FINNISH,
-            self::POLISH,
-            self::TURKISH,
-            self::SWEDISH,
-        ];
-    }
+    case SWEDISH = 'Swedish';
 }

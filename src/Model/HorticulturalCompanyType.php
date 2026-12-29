@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HorticulturalCompanyType.
  *
  *
  */
-class HorticulturalCompanyType
+enum HorticulturalCompanyType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const GREENHOUSE = 'Greenhouse';
+    case GREENHOUSE = 'Greenhouse';
 
-    public const GROUND = 'Ground';
+    case GROUND = 'Ground';
 
-    public const FRUIT_GROWING = 'FruitGrowing';
+    case FRUIT_GROWING = 'FruitGrowing';
 
-    public const MUSHROOM_CULTIVATION = 'MushroomCultivation';
+    case MUSHROOM_CULTIVATION = 'MushroomCultivation';
 
-    public const TREE_NURSERY = 'TreeNursery';
+    case TREE_NURSERY = 'TreeNursery';
 
-    public const FLOWER_BULBS = 'FlowerBulbs';
+    case FLOWER_BULBS = 'FlowerBulbs';
 
-    public const GREENHOUSE_HORTICULTURE = 'GreenhouseHorticulture';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::GREENHOUSE,
-            self::GROUND,
-            self::FRUIT_GROWING,
-            self::MUSHROOM_CULTIVATION,
-            self::TREE_NURSERY,
-            self::FLOWER_BULBS,
-            self::GREENHOUSE_HORTICULTURE,
-        ];
-    }
+    case GREENHOUSE_HORTICULTURE = 'GreenhouseHorticulture';
 }

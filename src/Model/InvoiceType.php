@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * InvoiceType.
  *
  *
  */
-class InvoiceType
+enum InvoiceType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const BUSINESS_TO_CONSUMER_INVOICE = 'BusinessToConsumerInvoice';
+    case BUSINESS_TO_CONSUMER_INVOICE = 'BusinessToConsumerInvoice';
 
-    public const BUSINESS_TO_BUSINESS_INVOICE = 'BusinessToBusinessInvoice';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::BUSINESS_TO_CONSUMER_INVOICE,
-            self::BUSINESS_TO_BUSINESS_INVOICE,
-        ];
-    }
+    case BUSINESS_TO_BUSINESS_INVOICE = 'BusinessToBusinessInvoice';
 }

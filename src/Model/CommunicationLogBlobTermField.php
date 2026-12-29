@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CommunicationLogBlobTermField.
  *
  * Search for a text in one of the fields indicated by the CommunicationLogBlobTermField.
  */
-class CommunicationLogBlobTermField
+enum CommunicationLogBlobTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FILE_NAME = 'FileName';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FILE_NAME,
-        ];
-    }
+    case FILE_NAME = 'FileName';
 }

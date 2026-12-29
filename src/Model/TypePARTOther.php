@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TypePARTOther.
  *
  *
  */
-class TypePARTOther
+enum TypePARTOther: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const STORAGE = 'Storage';
+    case STORAGE = 'Storage';
 
-    public const BERTH = 'Berth';
+    case BERTH = 'Berth';
 
-    public const MOBILE_HOUSE_PLACE = 'MobileHousePlace';
+    case MOBILE_HOUSE_PLACE = 'MobileHousePlace';
 
-    public const CARAVAN_PLACE = 'CaravanPlace';
+    case CARAVAN_PLACE = 'CaravanPlace';
 
-    public const HOME_STORE = 'HomeStore';
+    case HOME_STORE = 'HomeStore';
 
-    public const BOTTOM = 'Bottom';
+    case BOTTOM = 'Bottom';
 
-    public const STORAGE_SPACE = 'StorageSpace';
+    case STORAGE_SPACE = 'StorageSpace';
 
-    public const PARKING_SPACE = 'ParkingSpace';
+    case PARKING_SPACE = 'ParkingSpace';
 
-    public const GARAGE = 'Garage';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::STORAGE,
-            self::BERTH,
-            self::MOBILE_HOUSE_PLACE,
-            self::CARAVAN_PLACE,
-            self::HOME_STORE,
-            self::BOTTOM,
-            self::STORAGE_SPACE,
-            self::PARKING_SPACE,
-            self::GARAGE,
-        ];
-    }
+    case GARAGE = 'Garage';
 }

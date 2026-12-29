@@ -9,49 +9,26 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SocialMediaType.
  *
  *
  */
-class SocialMediaType
+enum SocialMediaType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FACEBOOK = 'Facebook';
+    case FACEBOOK = 'Facebook';
 
-    public const TWITTER = 'Twitter';
+    case TWITTER = 'Twitter';
 
-    public const TWITTER_WIDGET = 'TwitterWidget';
+    case TWITTER_WIDGET = 'TwitterWidget';
 
-    public const YOU_TUBE = 'YouTube';
+    case YOU_TUBE = 'YouTube';
 
-    public const LINKED_IN = 'LinkedIn';
+    case LINKED_IN = 'LinkedIn';
 
-    public const GOOGLE_PLUS = 'GooglePlus';
+    case GOOGLE_PLUS = 'GooglePlus';
 
-    public const PINTEREST = 'Pinterest';
+    case PINTEREST = 'Pinterest';
 
-    public const VIDEO = 'Video';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FACEBOOK,
-            self::TWITTER,
-            self::TWITTER_WIDGET,
-            self::YOU_TUBE,
-            self::LINKED_IN,
-            self::GOOGLE_PLUS,
-            self::PINTEREST,
-            self::VIDEO,
-        ];
-    }
+    case VIDEO = 'Video';
 }

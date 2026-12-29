@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * NatureRegistration.
  *
  *
  */
-class NatureRegistration
+enum NatureRegistration: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const VOLUNTARILY_FOR_BUSINESS_ECONOMIC_REASONS = 'VoluntarilyForBusinessEconomicReasons';
+    case VOLUNTARILY_FOR_BUSINESS_ECONOMIC_REASONS = 'VoluntarilyForBusinessEconomicReasons';
 
-    public const VOLUNTARILY_FOR_PERSONAL_REASONS = 'VoluntarilyForPersonalReasons';
+    case VOLUNTARILY_FOR_PERSONAL_REASONS = 'VoluntarilyForPersonalReasons';
 
-    public const FORCED_DUE_TO_BUSINESS_ECONOMIC_REASONS = 'ForcedDueToBusinessEconomicReasons';
+    case FORCED_DUE_TO_BUSINESS_ECONOMIC_REASONS = 'ForcedDueToBusinessEconomicReasons';
 
-    public const FORCED_DUE_TO_PERSONAL_REASONS = 'ForcedDueToPersonalReasons';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::VOLUNTARILY_FOR_BUSINESS_ECONOMIC_REASONS,
-            self::VOLUNTARILY_FOR_PERSONAL_REASONS,
-            self::FORCED_DUE_TO_BUSINESS_ECONOMIC_REASONS,
-            self::FORCED_DUE_TO_PERSONAL_REASONS,
-        ];
-    }
+    case FORCED_DUE_TO_PERSONAL_REASONS = 'ForcedDueToPersonalReasons';
 }

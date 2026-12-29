@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CommissionType.
  *
  *
  */
-class CommissionType
+enum CommissionType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FIXED = 'Fixed';
+    case FIXED = 'Fixed';
 
-    public const PERCENTAGE = 'Percentage';
+    case PERCENTAGE = 'Percentage';
 
-    public const FIXED_AND_PERCENTAGE = 'FixedAndPercentage';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FIXED,
-            self::PERCENTAGE,
-            self::FIXED_AND_PERCENTAGE,
-        ];
-    }
+    case FIXED_AND_PERCENTAGE = 'FixedAndPercentage';
 }

@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AssignmentSource.
  *
  *
  */
-class AssignmentSource
+enum AssignmentSource: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FRIEND = 'Friend';
+    case FRIEND = 'Friend';
 
-    public const HOUSENET3 = 'Housenet3';
+    case HOUSENET3 = 'Housenet3';
 
-    public const INTERNET = 'Internet';
+    case INTERNET = 'Internet';
 
-    public const WALK_IN = 'WalkIn';
+    case WALK_IN = 'WalkIn';
 
-    public const COLLEAGUE = 'Colleague';
+    case COLLEAGUE = 'Colleague';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FRIEND,
-            self::HOUSENET3,
-            self::INTERNET,
-            self::WALK_IN,
-            self::COLLEAGUE,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

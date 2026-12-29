@@ -9,64 +9,36 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TimelineActionType.
  *
  *
  */
-class TimelineActionType
+enum TimelineActionType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const UNKNOWN = 'Unknown';
+    case UNKNOWN = 'Unknown';
 
-    public const AGENDA_ITEM = 'AgendaItem';
+    case AGENDA_ITEM = 'AgendaItem';
 
-    public const INVOICE = 'Invoice';
+    case INVOICE = 'Invoice';
 
-    public const TASK = 'Task';
+    case TASK = 'Task';
 
-    public const EMAIL = 'Email';
+    case EMAIL = 'Email';
 
-    public const SEARCH_PROFILE = 'SearchProfile';
+    case SEARCH_PROFILE = 'SearchProfile';
 
-    public const CONTACT_ME = 'ContactMe';
+    case CONTACT_ME = 'ContactMe';
 
-    public const WEBSITE = 'Website';
+    case WEBSITE = 'Website';
 
-    public const TRANSACTION = 'Transaction';
+    case TRANSACTION = 'Transaction';
 
-    public const COMMUNICATION_LOG = 'CommunicationLog';
+    case COMMUNICATION_LOG = 'CommunicationLog';
 
-    public const RELOCATION = 'Relocation';
+    case RELOCATION = 'Relocation';
 
-    public const BID = 'Bid';
+    case BID = 'Bid';
 
-    public const KEY_NR_CHANGE = 'KeyNrChange';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::UNKNOWN,
-            self::AGENDA_ITEM,
-            self::INVOICE,
-            self::TASK,
-            self::EMAIL,
-            self::SEARCH_PROFILE,
-            self::CONTACT_ME,
-            self::WEBSITE,
-            self::TRANSACTION,
-            self::COMMUNICATION_LOG,
-            self::RELOCATION,
-            self::BID,
-            self::KEY_NR_CHANGE,
-        ];
-    }
+    case KEY_NR_CHANGE = 'KeyNrChange';
 }

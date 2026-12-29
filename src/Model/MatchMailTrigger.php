@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MatchMailTrigger.
  *
  *
  */
-class MatchMailTrigger
+enum MatchMailTrigger: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ALL_CHANGES = 'AllChanges';
+    case ALL_CHANGES = 'AllChanges';
 
-    public const PRICE_CHANGES = 'PriceChanges';
+    case PRICE_CHANGES = 'PriceChanges';
 
-    public const PICTURE_CHANGES = 'PictureChanges';
+    case PICTURE_CHANGES = 'PictureChanges';
 
-    public const PICTURE_AND_PRICE_CHANGES = 'PictureAndPriceChanges';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ALL_CHANGES,
-            self::PRICE_CHANGES,
-            self::PICTURE_CHANGES,
-            self::PICTURE_AND_PRICE_CHANGES,
-        ];
-    }
+    case PICTURE_AND_PRICE_CHANGES = 'PictureAndPriceChanges';
 }

@@ -9,49 +9,26 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RentSpecification.
  *
  *
  */
-class RentSpecification
+enum RentSpecification: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SERVICE_CHARGES = 'ServiceCharges';
+    case SERVICE_CHARGES = 'ServiceCharges';
 
-    public const GAS = 'Gas';
+    case GAS = 'Gas';
 
-    public const WATER = 'Water';
+    case WATER = 'Water';
 
-    public const ELECTRICITY = 'Electricity';
+    case ELECTRICITY = 'Electricity';
 
-    public const FURNISHED = 'Furnished';
+    case FURNISHED = 'Furnished';
 
-    public const UPHOLSTERED = 'Upholstered';
+    case UPHOLSTERED = 'Upholstered';
 
-    public const INTERNET = 'Internet';
+    case INTERNET = 'Internet';
 
-    public const TELEVISION = 'Television';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SERVICE_CHARGES,
-            self::GAS,
-            self::WATER,
-            self::ELECTRICITY,
-            self::FURNISHED,
-            self::UPHOLSTERED,
-            self::INTERNET,
-            self::TELEVISION,
-        ];
-    }
+    case TELEVISION = 'Television';
 }

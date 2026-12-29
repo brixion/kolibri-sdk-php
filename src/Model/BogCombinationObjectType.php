@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BogCombinationObjectType.
  *
  *
  */
-class BogCombinationObjectType
+enum BogCombinationObjectType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PRACTICE_ROOM = 'PracticeRoom';
+    case PRACTICE_ROOM = 'PracticeRoom';
 
-    public const OFFICE_SPACE = 'OfficeSpace';
+    case OFFICE_SPACE = 'OfficeSpace';
 
-    public const BUSINESS_SPACE = 'BusinessSpace';
+    case BUSINESS_SPACE = 'BusinessSpace';
 
-    public const RETAIL_SPACE = 'RetailSpace';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PRACTICE_ROOM,
-            self::OFFICE_SPACE,
-            self::BUSINESS_SPACE,
-            self::RETAIL_SPACE,
-        ];
-    }
+    case RETAIL_SPACE = 'RetailSpace';
 }

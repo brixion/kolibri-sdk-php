@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TimelineTermField.
  *
  *
  */
-class TimelineTermField
+enum TimelineTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SUBJECT = 'Subject';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SUBJECT,
-        ];
-    }
+    case SUBJECT = 'Subject';
 }

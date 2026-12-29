@@ -9,61 +9,34 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TimelineActionSubType.
  *
  *
  */
-class TimelineActionSubType
+enum TimelineActionSubType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const MANDATE = 'Mandate';
+    case MANDATE = 'Mandate';
 
-    public const DATE_WITHDRAWN = 'DateWithdrawn';
+    case DATE_WITHDRAWN = 'DateWithdrawn';
 
-    public const DATE_AUCTION = 'DateAuction';
+    case DATE_AUCTION = 'DateAuction';
 
-    public const ENDDATE_RESERVATION = 'EnddateReservation';
+    case ENDDATE_RESERVATION = 'EnddateReservation';
 
-    public const DATE_AGREEMENTDATE = 'DateAgreementdate';
+    case DATE_AGREEMENTDATE = 'DateAgreementdate';
 
-    public const DATE_SOLD = 'DateSold';
+    case DATE_SOLD = 'DateSold';
 
-    public const DATE_TRANSFER = 'DateTransfer';
+    case DATE_TRANSFER = 'DateTransfer';
 
-    public const ENDDATE_BANK_WARRANTY = 'EnddateBankWarranty';
+    case ENDDATE_BANK_WARRANTY = 'EnddateBankWarranty';
 
-    public const DATE_RENTED = 'DateRented';
+    case DATE_RENTED = 'DateRented';
 
-    public const PRICE_CHANGE = 'PriceChange';
+    case PRICE_CHANGE = 'PriceChange';
 
-    public const EMAIL = 'Email';
+    case EMAIL = 'Email';
 
-    public const PHONE_CALL = 'PhoneCall';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::MANDATE,
-            self::DATE_WITHDRAWN,
-            self::DATE_AUCTION,
-            self::ENDDATE_RESERVATION,
-            self::DATE_AGREEMENTDATE,
-            self::DATE_SOLD,
-            self::DATE_TRANSFER,
-            self::ENDDATE_BANK_WARRANTY,
-            self::DATE_RENTED,
-            self::PRICE_CHANGE,
-            self::EMAIL,
-            self::PHONE_CALL,
-        ];
-    }
+    case PHONE_CALL = 'PhoneCall';
 }

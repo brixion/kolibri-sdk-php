@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * LogoType.
  *
  *
  */
-class LogoType
+enum LogoType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LIGHT = 'Light';
+    case LIGHT = 'Light';
 
-    public const DARK = 'Dark';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LIGHT,
-            self::DARK,
-        ];
-    }
+    case DARK = 'Dark';
 }

@@ -9,61 +9,34 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TypeOfBusinessLaw.
  *
  *
  */
-class TypeOfBusinessLaw
+enum TypeOfBusinessLaw: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const BP_RIGHTS = 'BpRights';
+    case BP_RIGHTS = 'BpRights';
 
-    public const HORIZONTAL = 'Horizontal';
+    case HORIZONTAL = 'Horizontal';
 
-    public const COOPERATIVE = 'Cooperative';
+    case COOPERATIVE = 'Cooperative';
 
-    public const LEASEHOLD_ESTATE = 'LeaseholdEstate';
+    case LEASEHOLD_ESTATE = 'LeaseholdEstate';
 
-    public const EASEMENTS = 'Easements';
+    case EASEMENTS = 'Easements';
 
-    public const PROTECTED_MONUMENT = 'ProtectedMonument';
+    case PROTECTED_MONUMENT = 'ProtectedMonument';
 
-    public const PROTECTED_CITY_VILLAGE_SCAPE = 'ProtectedCityVillageScape';
+    case PROTECTED_CITY_VILLAGE_SCAPE = 'ProtectedCityVillageScape';
 
-    public const CATERING_CONCENTRATION_AREA = 'CateringConcentrationArea';
+    case CATERING_CONCENTRATION_AREA = 'CateringConcentrationArea';
 
-    public const INDUSTRY_LIMITATION = 'IndustryLimitation';
+    case INDUSTRY_LIMITATION = 'IndustryLimitation';
 
-    public const CATEGRING_ALLOWED = 'CategringAllowed';
+    case CATEGRING_ALLOWED = 'CategringAllowed';
 
-    public const SELF_INTEREST = 'SelfInterest';
+    case SELF_INTEREST = 'SelfInterest';
 
-    public const CLEARED = 'Cleared';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::BP_RIGHTS,
-            self::HORIZONTAL,
-            self::COOPERATIVE,
-            self::LEASEHOLD_ESTATE,
-            self::EASEMENTS,
-            self::PROTECTED_MONUMENT,
-            self::PROTECTED_CITY_VILLAGE_SCAPE,
-            self::CATERING_CONCENTRATION_AREA,
-            self::INDUSTRY_LIMITATION,
-            self::CATEGRING_ALLOWED,
-            self::SELF_INTEREST,
-            self::CLEARED,
-        ];
-    }
+    case CLEARED = 'Cleared';
 }

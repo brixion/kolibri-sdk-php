@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SearchAssignmentTermField.
  *
  *
  */
-class SearchAssignmentTermField
+enum SearchAssignmentTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NAME = 'Name';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NAME,
-        ];
-    }
+    case NAME = 'Name';
 }

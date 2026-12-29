@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HouseholdComposition.
  *
  *
  */
-class HouseholdComposition
+enum HouseholdComposition: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PARTNERS_WITHOUT_KIDS_LIVING_AT_HOME = 'PartnersWithoutKidsLivingAtHome';
+    case PARTNERS_WITHOUT_KIDS_LIVING_AT_HOME = 'PartnersWithoutKidsLivingAtHome';
 
-    public const PARTNERS_WITH_KIDS_LIVING_AT_HOME = 'PartnersWithKidsLivingAtHome';
+    case PARTNERS_WITH_KIDS_LIVING_AT_HOME = 'PartnersWithKidsLivingAtHome';
 
-    public const PARTNERS_WITH_KIDS_LIVING_AT_HOME_AND_OTHERS = 'PartnersWithKidsLivingAtHomeAndOthers';
+    case PARTNERS_WITH_KIDS_LIVING_AT_HOME_AND_OTHERS = 'PartnersWithKidsLivingAtHomeAndOthers';
 
-    public const PARTNERS_AND_OTHERS = 'PartnersAndOthers';
+    case PARTNERS_AND_OTHERS = 'PartnersAndOthers';
 
-    public const SINGLE_PARENT_WITH_KIDS = 'SingleParentWithKids';
+    case SINGLE_PARENT_WITH_KIDS = 'SingleParentWithKids';
 
-    public const SINGLE_PARENT_WITH_KIDS_AND_OTHERS = 'SingleParentWithKidsAndOthers';
+    case SINGLE_PARENT_WITH_KIDS_AND_OTHERS = 'SingleParentWithKidsAndOthers';
 
-    public const OTHER_COMPOSITION = 'OtherComposition';
+    case OTHER_COMPOSITION = 'OtherComposition';
 
-    public const UNKNOWN = 'Unknown';
+    case UNKNOWN = 'Unknown';
 
-    public const REFUSED = 'Refused';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PARTNERS_WITHOUT_KIDS_LIVING_AT_HOME,
-            self::PARTNERS_WITH_KIDS_LIVING_AT_HOME,
-            self::PARTNERS_WITH_KIDS_LIVING_AT_HOME_AND_OTHERS,
-            self::PARTNERS_AND_OTHERS,
-            self::SINGLE_PARENT_WITH_KIDS,
-            self::SINGLE_PARENT_WITH_KIDS_AND_OTHERS,
-            self::OTHER_COMPOSITION,
-            self::UNKNOWN,
-            self::REFUSED,
-        ];
-    }
+    case REFUSED = 'Refused';
 }

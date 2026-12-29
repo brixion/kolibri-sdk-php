@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * VatCondition.
  *
  *
  */
-class VatCondition
+enum VatCondition: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INCLUDED = 'Included';
+    case INCLUDED = 'Included';
 
-    public const EXCLUDED = 'Excluded';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INCLUDED,
-            self::EXCLUDED,
-        ];
-    }
+    case EXCLUDED = 'Excluded';
 }

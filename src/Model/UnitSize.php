@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * UnitSize.
  *
  *
  */
-class UnitSize
+enum UnitSize: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const M2 = 'M2';
+    case M2 = 'M2';
 
-    public const HECTARE = 'Hectare';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::M2,
-            self::HECTARE,
-        ];
-    }
+    case HECTARE = 'Hectare';
 }

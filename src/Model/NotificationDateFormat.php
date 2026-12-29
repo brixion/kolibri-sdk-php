@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * NotificationDateFormat.
  *
  *
  */
-class NotificationDateFormat
+enum NotificationDateFormat: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DAYS = 'Days';
+    case DAYS = 'Days';
 
-    public const WEEKS = 'Weeks';
+    case WEEKS = 'Weeks';
 
-    public const MONTHS = 'Months';
+    case MONTHS = 'Months';
 
-    public const YEARS = 'Years';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DAYS,
-            self::WEEKS,
-            self::MONTHS,
-            self::YEARS,
-        ];
-    }
+    case YEARS = 'Years';
 }

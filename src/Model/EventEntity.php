@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EventEntity.
  *
  *
  */
-class EventEntity
+enum EventEntity: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const TASK = 'Task';
+    case TASK = 'Task';
 
-    public const OBJECT_ASSIGNMENT = 'ObjectAssignment';
+    case OBJECT_ASSIGNMENT = 'ObjectAssignment';
 
-    public const DOCUMENT_SESSION = 'DocumentSession';
+    case DOCUMENT_SESSION = 'DocumentSession';
 
-    public const COMMUNICATION_LOG = 'CommunicationLog';
+    case COMMUNICATION_LOG = 'CommunicationLog';
 
-    public const COMMUNICATION_LOG_BLOB = 'CommunicationLogBlob';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::TASK,
-            self::OBJECT_ASSIGNMENT,
-            self::DOCUMENT_SESSION,
-            self::COMMUNICATION_LOG,
-            self::COMMUNICATION_LOG_BLOB,
-        ];
-    }
+    case COMMUNICATION_LOG_BLOB = 'CommunicationLogBlob';
 }

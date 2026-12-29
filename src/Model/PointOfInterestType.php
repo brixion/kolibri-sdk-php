@@ -9,70 +9,40 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PointOfInterestType.
  *
  *
  */
-class PointOfInterestType
+enum PointOfInterestType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const HIGHWAY_EXIT = 'HighwayExit';
+    case HIGHWAY_EXIT = 'HighwayExit';
 
-    public const RAILWAY_STATION = 'RailwayStation';
+    case RAILWAY_STATION = 'RailwayStation';
 
-    public const NS_CONTENT = 'NsContent';
+    case NS_CONTENT = 'NsContent';
 
-    public const BUS_HUB = 'BusHub';
+    case BUS_HUB = 'BusHub';
 
-    public const TRAM_HUB = 'TramHub';
+    case TRAM_HUB = 'TramHub';
 
-    public const METRO_HUB = 'MetroHub';
+    case METRO_HUB = 'MetroHub';
 
-    public const BUS_STOP = 'BusStop';
+    case BUS_STOP = 'BusStop';
 
-    public const TRAM_STOP = 'TramStop';
+    case TRAM_STOP = 'TramStop';
 
-    public const METRO_STOP = 'MetroStop';
+    case METRO_STOP = 'MetroStop';
 
-    public const BANK_BRANCH = 'BankBranch';
+    case BANK_BRANCH = 'BankBranch';
 
-    public const ATM = 'ATM';
+    case ATM = 'ATM';
 
-    public const RECREATION = 'Recreation';
+    case RECREATION = 'Recreation';
 
-    public const SUPERMARKET = 'Supermarket';
+    case SUPERMARKET = 'Supermarket';
 
-    public const SHOP = 'Shop';
+    case SHOP = 'Shop';
 
-    public const RESTAURANT = 'Restaurant';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::HIGHWAY_EXIT,
-            self::RAILWAY_STATION,
-            self::NS_CONTENT,
-            self::BUS_HUB,
-            self::TRAM_HUB,
-            self::METRO_HUB,
-            self::BUS_STOP,
-            self::TRAM_STOP,
-            self::METRO_STOP,
-            self::BANK_BRANCH,
-            self::ATM,
-            self::RECREATION,
-            self::SUPERMARKET,
-            self::SHOP,
-            self::RESTAURANT,
-        ];
-    }
+    case RESTAURANT = 'Restaurant';
 }

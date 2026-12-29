@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * FileFormat.
  *
  *
  */
-class FileFormat
+enum FileFormat: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DOCX = 'Docx';
+    case DOCX = 'Docx';
 
-    public const HTML = 'Html';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DOCX,
-            self::HTML,
-        ];
-    }
+    case HTML = 'Html';
 }

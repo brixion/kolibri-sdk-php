@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PollutionType.
  *
  *
  */
-class PollutionType
+enum PollutionType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const REMOVED = 'Removed';
+    case REMOVED = 'Removed';
 
-    public const CERTIFIED = 'Certified';
+    case CERTIFIED = 'Certified';
 
-    public const FILLED = 'Filled';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::REMOVED,
-            self::CERTIFIED,
-            self::FILLED,
-        ];
-    }
+    case FILLED = 'Filled';
 }

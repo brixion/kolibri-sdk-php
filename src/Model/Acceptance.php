@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Acceptance.
  *
  *
  */
-class Acceptance
+enum Acceptance: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const IN_CONSULTATION = 'InConsultation';
+    case IN_CONSULTATION = 'InConsultation';
 
-    public const PER_DATE = 'PerDate';
+    case PER_DATE = 'PerDate';
 
-    public const DIRECTLY = 'Directly';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::IN_CONSULTATION,
-            self::PER_DATE,
-            self::DIRECTLY,
-        ];
-    }
+    case DIRECTLY = 'Directly';
 }

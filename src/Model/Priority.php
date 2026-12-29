@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Priority.
  *
  *
  */
-class Priority
+enum Priority: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LOW = 'Low';
+    case LOW = 'Low';
 
-    public const MEDIUM = 'Medium';
+    case MEDIUM = 'Medium';
 
-    public const HIGH = 'High';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LOW,
-            self::MEDIUM,
-            self::HIGH,
-        ];
-    }
+    case HIGH = 'High';
 }

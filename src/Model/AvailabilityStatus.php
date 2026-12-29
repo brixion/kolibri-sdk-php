@@ -9,61 +9,34 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AvailabilityStatus.
  *
  *
  */
-class AvailabilityStatus
+enum AvailabilityStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const AVAILABLE = 'Available';
+    case AVAILABLE = 'Available';
 
-    public const UNDER_BID = 'UnderBid';
+    case UNDER_BID = 'UnderBid';
 
-    public const UNDER_OPTION = 'UnderOption';
+    case UNDER_OPTION = 'UnderOption';
 
-    public const SOLD_UNDER_CONDITION = 'SoldUnderCondition';
+    case SOLD_UNDER_CONDITION = 'SoldUnderCondition';
 
-    public const RENTED_UNDER_CONDITION = 'RentedUnderCondition';
+    case RENTED_UNDER_CONDITION = 'RentedUnderCondition';
 
-    public const SOLD = 'Sold';
+    case SOLD = 'Sold';
 
-    public const RENTED = 'Rented';
+    case RENTED = 'Rented';
 
-    public const WITHDRAWN = 'Withdrawn';
+    case WITHDRAWN = 'Withdrawn';
 
-    public const FARMED_UNDER_CONDITION = 'FarmedUnderCondition';
+    case FARMED_UNDER_CONDITION = 'FarmedUnderCondition';
 
-    public const FARMED = 'Farmed';
+    case FARMED = 'Farmed';
 
-    public const LEASED_UNDER_CONDITION = 'LeasedUnderCondition';
+    case LEASED_UNDER_CONDITION = 'LeasedUnderCondition';
 
-    public const LEASED = 'Leased';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::AVAILABLE,
-            self::UNDER_BID,
-            self::UNDER_OPTION,
-            self::SOLD_UNDER_CONDITION,
-            self::RENTED_UNDER_CONDITION,
-            self::SOLD,
-            self::RENTED,
-            self::WITHDRAWN,
-            self::FARMED_UNDER_CONDITION,
-            self::FARMED,
-            self::LEASED_UNDER_CONDITION,
-            self::LEASED,
-        ];
-    }
+    case LEASED = 'Leased';
 }

@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CommunicationLogSubType.
  *
  *
  */
-class CommunicationLogSubType
+enum CommunicationLogSubType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CONFIRMATION = 'Confirmation';
+    case CONFIRMATION = 'Confirmation';
 
-    public const CANCELLATION = 'Cancellation';
+    case CANCELLATION = 'Cancellation';
 
-    public const REMINDER = 'Reminder';
+    case REMINDER = 'Reminder';
 
-    public const INVITATION = 'Invitation';
+    case INVITATION = 'Invitation';
 
-    public const FOLLOW_UP = 'FollowUp';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CONFIRMATION,
-            self::CANCELLATION,
-            self::REMINDER,
-            self::INVITATION,
-            self::FOLLOW_UP,
-        ];
-    }
+    case FOLLOW_UP = 'FollowUp';
 }

@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MediaContractStatus.
  *
  *
  */
-class MediaContractStatus
+enum MediaContractStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INACTIVE = 'Inactive';
+    case INACTIVE = 'Inactive';
 
-    public const PENDING_ACTIVATION = 'PendingActivation';
+    case PENDING_ACTIVATION = 'PendingActivation';
 
-    public const ACTIVE = 'Active';
+    case ACTIVE = 'Active';
 
-    public const DENIED = 'Denied';
+    case DENIED = 'Denied';
 
-    public const SUSPENDED = 'Suspended';
+    case SUSPENDED = 'Suspended';
 
-    public const PENDING_DEACTIVATION = 'PendingDeactivation';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INACTIVE,
-            self::PENDING_ACTIVATION,
-            self::ACTIVE,
-            self::DENIED,
-            self::SUSPENDED,
-            self::PENDING_DEACTIVATION,
-        ];
-    }
+    case PENDING_DEACTIVATION = 'PendingDeactivation';
 }

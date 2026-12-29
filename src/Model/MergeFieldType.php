@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MergeFieldType.
  *
  *
  */
-class MergeFieldType
+enum MergeFieldType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const TEXT = 'Text';
+    case TEXT = 'Text';
 
-    public const IMAGE_URL = 'ImageUrl';
+    case IMAGE_URL = 'ImageUrl';
 
-    public const PHONE_NUMBER = 'PhoneNumber';
+    case PHONE_NUMBER = 'PhoneNumber';
 
-    public const URL = 'Url';
+    case URL = 'Url';
 
-    public const EMAIL_ADDRESS = 'EmailAddress';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::TEXT,
-            self::IMAGE_URL,
-            self::PHONE_NUMBER,
-            self::URL,
-            self::EMAIL_ADDRESS,
-        ];
-    }
+    case EMAIL_ADDRESS = 'EmailAddress';
 }

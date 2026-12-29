@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TakeOverSpecification.
  *
  *
  */
-class TakeOverSpecification
+enum TakeOverSpecification: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const STAYS_BEHIND = 'StaysBehind';
+    case STAYS_BEHIND = 'StaysBehind';
 
-    public const GOES_ALONG = 'GoesAlong';
+    case GOES_ALONG = 'GoesAlong';
 
-    public const DOES_NOT_APPLY = 'DoesNotApply';
+    case DOES_NOT_APPLY = 'DoesNotApply';
 
-    public const FOR_ACQUISITION = 'ForAcquisition';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::STAYS_BEHIND,
-            self::GOES_ALONG,
-            self::DOES_NOT_APPLY,
-            self::FOR_ACQUISITION,
-        ];
-    }
+    case FOR_ACQUISITION = 'ForAcquisition';
 }

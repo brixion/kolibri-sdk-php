@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HorseCompanySubtype.
  *
  *
  */
-class HorseCompanySubtype
+enum HorseCompanySubtype: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const RIDING_SCHOOL = 'RidingSchool';
+    case RIDING_SCHOOL = 'RidingSchool';
 
-    public const PENSION = 'Pension';
+    case PENSION = 'Pension';
 
-    public const TRAINING_FARM = 'TrainingFarm';
+    case TRAINING_FARM = 'TrainingFarm';
 
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const STUD_FARM = 'StudFarm';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::RIDING_SCHOOL,
-            self::PENSION,
-            self::TRAINING_FARM,
-            self::OTHER,
-            self::STUD_FARM,
-        ];
-    }
+    case STUD_FARM = 'StudFarm';
 }

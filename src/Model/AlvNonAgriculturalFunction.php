@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AlvNonAgriculturalFunction.
  *
  *
  */
-class AlvNonAgriculturalFunction
+enum AlvNonAgriculturalFunction: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INHABIT = 'Inhabit';
+    case INHABIT = 'Inhabit';
 
-    public const CARE_FUNCTION = 'CareFunction';
+    case CARE_FUNCTION = 'CareFunction';
 
-    public const CATERING_OR_RECREATION = 'CateringOrRecreation';
+    case CATERING_OR_RECREATION = 'CateringOrRecreation';
 
-    public const NON_AGRICULTURAL_COMPANY = 'NonAgriculturalCompany';
+    case NON_AGRICULTURAL_COMPANY = 'NonAgriculturalCompany';
 
-    public const STORAGE_OR_CARAVAN_STORAGE = 'StorageOrCaravanStorage';
+    case STORAGE_OR_CARAVAN_STORAGE = 'StorageOrCaravanStorage';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INHABIT,
-            self::CARE_FUNCTION,
-            self::CATERING_OR_RECREATION,
-            self::NON_AGRICULTURAL_COMPANY,
-            self::STORAGE_OR_CARAVAN_STORAGE,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

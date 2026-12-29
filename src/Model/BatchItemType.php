@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BatchItemType.
  *
  *
  */
-class BatchItemType
+enum BatchItemType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DOCUMENT_SESSION = 'DocumentSession';
+    case DOCUMENT_SESSION = 'DocumentSession';
 
-    public const DOSSIER_ITEM = 'DossierItem';
+    case DOSSIER_ITEM = 'DossierItem';
 
-    public const INVOICE = 'Invoice';
+    case INVOICE = 'Invoice';
 
-    public const FILE = 'File';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DOCUMENT_SESSION,
-            self::DOSSIER_ITEM,
-            self::INVOICE,
-            self::FILE,
-        ];
-    }
+    case FILE = 'File';
 }

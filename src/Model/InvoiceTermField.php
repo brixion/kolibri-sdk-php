@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * InvoiceTermField.
  *
  *
  */
-class InvoiceTermField
+enum InvoiceTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PURPOSE = 'Purpose';
+    case PURPOSE = 'Purpose';
 
-    public const INVOICE_NUMBER = 'InvoiceNumber';
+    case INVOICE_NUMBER = 'InvoiceNumber';
 
-    public const STREET_NAME = 'StreetName';
+    case STREET_NAME = 'StreetName';
 
-    public const CUSTOMER_NAME = 'CustomerName';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PURPOSE,
-            self::INVOICE_NUMBER,
-            self::STREET_NAME,
-            self::CUSTOMER_NAME,
-        ];
-    }
+    case CUSTOMER_NAME = 'CustomerName';
 }

@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * LeaseholdPeriod.
  *
  *
  */
-class LeaseholdPeriod
+enum LeaseholdPeriod: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const MONTH = 'Month';
+    case MONTH = 'Month';
 
-    public const QUARTER = 'Quarter';
+    case QUARTER = 'Quarter';
 
-    public const HALF_YEAR = 'HalfYear';
+    case HALF_YEAR = 'HalfYear';
 
-    public const YEAR = 'Year';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::MONTH,
-            self::QUARTER,
-            self::HALF_YEAR,
-            self::YEAR,
-        ];
-    }
+    case YEAR = 'Year';
 }

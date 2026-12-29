@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EventMessageType.
  *
  *
  */
-class EventMessageType
+enum EventMessageType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const MAIL = 'Mail';
+    case MAIL = 'Mail';
 
-    public const SUPPORT = 'Support';
+    case SUPPORT = 'Support';
 
-    public const VIEWING = 'Viewing';
+    case VIEWING = 'Viewing';
 
-    public const CONTACT = 'Contact';
+    case CONTACT = 'Contact';
 
-    public const WEBSITE_VISITOR = 'WebsiteVisitor';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::MAIL,
-            self::SUPPORT,
-            self::VIEWING,
-            self::CONTACT,
-            self::WEBSITE_VISITOR,
-        ];
-    }
+    case WEBSITE_VISITOR = 'WebsiteVisitor';
 }

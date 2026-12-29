@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SituatedType.
  *
  *
  */
-class SituatedType
+enum SituatedType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INDOOR = 'Indoor';
+    case INDOOR = 'Indoor';
 
-    public const EXTENSION = 'Extension';
+    case EXTENSION = 'Extension';
 
-    public const DETACHED = 'Detached';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INDOOR,
-            self::EXTENSION,
-            self::DETACHED,
-        ];
-    }
+    case DETACHED = 'Detached';
 }

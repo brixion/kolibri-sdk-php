@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RealEstateAssociation.
  *
  *
  */
-class RealEstateAssociation
+enum RealEstateAssociation: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INDEPENDENT = 'Independent';
+    case INDEPENDENT = 'Independent';
 
-    public const VBO = 'Vbo';
+    case VBO = 'Vbo';
 
-    public const VASTGOED_PRO = 'VastgoedPro';
+    case VASTGOED_PRO = 'VastgoedPro';
 
-    public const NVM = 'Nvm';
+    case NVM = 'Nvm';
 
-    public const UNKNOWN = 'Unknown';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INDEPENDENT,
-            self::VBO,
-            self::VASTGOED_PRO,
-            self::NVM,
-            self::UNKNOWN,
-        ];
-    }
+    case UNKNOWN = 'Unknown';
 }

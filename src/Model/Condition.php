@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Condition.
  *
  *
  */
-class Condition
+enum Condition: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const POOR = 'Poor';
+    case POOR = 'Poor';
 
-    public const POOR_TO_MODERATE = 'PoorToModerate';
+    case POOR_TO_MODERATE = 'PoorToModerate';
 
-    public const MODERATE = 'Moderate';
+    case MODERATE = 'Moderate';
 
-    public const MODERATE_TO_HABITABLE = 'ModerateToHabitable';
+    case MODERATE_TO_HABITABLE = 'ModerateToHabitable';
 
-    public const HABITABLE = 'Habitable';
+    case HABITABLE = 'Habitable';
 
-    public const HABITABLE_TO_GOOD = 'HabitableToGood';
+    case HABITABLE_TO_GOOD = 'HabitableToGood';
 
-    public const GOOD = 'Good';
+    case GOOD = 'Good';
 
-    public const GOOD_TO_EXCELLENT = 'GoodToExcellent';
+    case GOOD_TO_EXCELLENT = 'GoodToExcellent';
 
-    public const EXCELLENT = 'Excellent';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::POOR,
-            self::POOR_TO_MODERATE,
-            self::MODERATE,
-            self::MODERATE_TO_HABITABLE,
-            self::HABITABLE,
-            self::HABITABLE_TO_GOOD,
-            self::GOOD,
-            self::GOOD_TO_EXCELLENT,
-            self::EXCELLENT,
-        ];
-    }
+    case EXCELLENT = 'Excellent';
 }

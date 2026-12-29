@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * OutdoorAreaFacility.
  *
  *
  */
-class OutdoorAreaFacility
+enum OutdoorAreaFacility: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CLOSEABLE = 'Closeable';
+    case CLOSEABLE = 'Closeable';
 
-    public const FENCE = 'Fence';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CLOSEABLE,
-            self::FENCE,
-        ];
-    }
+    case FENCE = 'Fence';
 }

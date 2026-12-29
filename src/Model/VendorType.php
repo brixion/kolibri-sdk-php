@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * VendorType.
  *
  *
  */
-class VendorType
+enum VendorType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SELLER = 'Seller';
+    case SELLER = 'Seller';
 
-    public const VENDOR = 'Vendor';
+    case VENDOR = 'Vendor';
 
-    public const PROVIDER = 'Provider';
+    case PROVIDER = 'Provider';
 
-    public const CLIENT = 'Client';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SELLER,
-            self::VENDOR,
-            self::PROVIDER,
-            self::CLIENT,
-        ];
-    }
+    case CLIENT = 'Client';
 }

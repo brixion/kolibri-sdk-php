@@ -9,70 +9,40 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TypeBOG.
  *
  *
  */
-class TypeBOG
+enum TypeBOG: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SOCIAL_PROPERTY = 'SocialProperty';
+    case SOCIAL_PROPERTY = 'SocialProperty';
 
-    public const INVESTMENT = 'Investment';
+    case INVESTMENT = 'Investment';
 
-    public const LEISURE = 'Leisure';
+    case LEISURE = 'Leisure';
 
-    public const GARAGEBOX = 'Garagebox';
+    case GARAGEBOX = 'Garagebox';
 
-    public const SERVICES = 'Services';
+    case SERVICES = 'Services';
 
-    public const WAREHOUSE = 'Warehouse';
+    case WAREHOUSE = 'Warehouse';
 
-    public const RETAIL_AREA = 'RetailArea';
+    case RETAIL_AREA = 'RetailArea';
 
-    public const WAREHOUSE_PRODUCTION = 'WarehouseProduction';
+    case WAREHOUSE_PRODUCTION = 'WarehouseProduction';
 
-    public const LOT = 'Lot';
+    case LOT = 'Lot';
 
-    public const OFFICE = 'Office';
+    case OFFICE = 'Office';
 
-    public const HORECA_LISTING = 'HorecaListing';
+    case HORECA_LISTING = 'HorecaListing';
 
-    public const OUTDOOR_AREA = 'OutdoorArea';
+    case OUTDOOR_AREA = 'OutdoorArea';
 
-    public const BUSINESS_HALL = 'BusinessHall';
+    case BUSINESS_HALL = 'BusinessHall';
 
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const PRACTIC_AREA = 'PracticArea';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SOCIAL_PROPERTY,
-            self::INVESTMENT,
-            self::LEISURE,
-            self::GARAGEBOX,
-            self::SERVICES,
-            self::WAREHOUSE,
-            self::RETAIL_AREA,
-            self::WAREHOUSE_PRODUCTION,
-            self::LOT,
-            self::OFFICE,
-            self::HORECA_LISTING,
-            self::OUTDOOR_AREA,
-            self::BUSINESS_HALL,
-            self::OTHER,
-            self::PRACTIC_AREA,
-        ];
-    }
+    case PRACTIC_AREA = 'PracticArea';
 }

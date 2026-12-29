@@ -9,154 +9,96 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SubTypeBog.
  *
  *
  */
-class SubTypeBog
+enum SubTypeBog: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CAFE = 'Cafe';
+    case CAFE = 'Cafe';
 
-    public const EAT_CAFE = 'EatCafe';
+    case EAT_CAFE = 'EatCafe';
 
-    public const DISCO = 'Disco';
+    case DISCO = 'Disco';
 
-    public const CAFE_HALL_CENTER = 'CafeHallCenter';
+    case CAFE_HALL_CENTER = 'CafeHallCenter';
 
-    public const SNACKBAR = 'Snackbar';
+    case SNACKBAR = 'Snackbar';
 
-    public const CAFETERIA_RESTARIA = 'CafeteriaRestaria';
+    case CAFETERIA_RESTARIA = 'CafeteriaRestaria';
 
-    public const LUNCHROOM_SANDWICH_SHOP = 'LunchroomSandwichShop';
+    case LUNCHROOM_SANDWICH_SHOP = 'LunchroomSandwichShop';
 
-    public const ICE_CREAM_PARLOR = 'IceCreamParlor';
+    case ICE_CREAM_PARLOR = 'IceCreamParlor';
 
-    public const CONGRESS_HALL = 'CongressHall';
+    case CONGRESS_HALL = 'CongressHall';
 
-    public const RESTAURANT_PARTY_CENTER = 'RestaurantPartyCenter';
+    case RESTAURANT_PARTY_CENTER = 'RestaurantPartyCenter';
 
-    public const PANCAKE_HOUSE = 'PancakeHouse';
+    case PANCAKE_HOUSE = 'PancakeHouse';
 
-    public const CHINESE_INDIAN_RESTAURANT = 'ChineseIndianRestaurant';
+    case CHINESE_INDIAN_RESTAURANT = 'ChineseIndianRestaurant';
 
-    public const LUXURY_RESTAURANT = 'LuxuryRestaurant';
+    case LUXURY_RESTAURANT = 'LuxuryRestaurant';
 
-    public const CAFE_RESTAURANT = 'CafeRestaurant';
+    case CAFE_RESTAURANT = 'CafeRestaurant';
 
-    public const ROADHOUSE = 'Roadhouse';
+    case ROADHOUSE = 'Roadhouse';
 
-    public const RESTAURANT = 'Restaurant';
+    case RESTAURANT = 'Restaurant';
 
-    public const HOTEL = 'Hotel';
+    case HOTEL = 'Hotel';
 
-    public const LUXURY_HOTEL = 'LuxuryHotel';
+    case LUXURY_HOTEL = 'LuxuryHotel';
 
-    public const CONGRESS_HOTEL = 'CongressHotel';
+    case CONGRESS_HOTEL = 'CongressHotel';
 
-    public const HOTEL_GARNI = 'HotelGarni';
+    case HOTEL_GARNI = 'HotelGarni';
 
-    public const CAMPING = 'Camping';
+    case CAMPING = 'Camping';
 
-    public const BUNGALOW_PARK = 'BungalowPark';
+    case BUNGALOW_PARK = 'BungalowPark';
 
-    public const DAY_RECREATION = 'DayRecreation';
+    case DAY_RECREATION = 'DayRecreation';
 
-    public const WELLNESS = 'Wellness';
+    case WELLNESS = 'Wellness';
 
-    public const RETAIL = 'Retail';
+    case RETAIL = 'Retail';
 
-    public const OFFICE = 'Office';
+    case OFFICE = 'Office';
 
-    public const BUSINESS = 'Business';
+    case BUSINESS = 'Business';
 
-    public const HOTEL_RESTAURANT_CAFE = 'HotelRestaurantCafe';
+    case HOTEL_RESTAURANT_CAFE = 'HotelRestaurantCafe';
 
-    public const LEISURE = 'Leisure';
+    case LEISURE = 'Leisure';
 
-    public const SOCIAL_PROPERTY = 'SocialProperty';
+    case SOCIAL_PROPERTY = 'SocialProperty';
 
-    public const RESIDENTIAL = 'Residential';
+    case RESIDENTIAL = 'Residential';
 
-    public const LOT = 'Lot';
+    case LOT = 'Lot';
 
-    public const LOOSE_SOIL = 'LooseSoil';
+    case LOOSE_SOIL = 'LooseSoil';
 
-    public const OUTDOOR_AREA = 'OutdoorArea';
+    case OUTDOOR_AREA = 'OutdoorArea';
 
-    public const AGRICULTURAL = 'Agricultural';
+    case AGRICULTURAL = 'Agricultural';
 
-    public const HEALTHCARE = 'Healthcare';
+    case HEALTHCARE = 'Healthcare';
 
-    public const SPORTS = 'Sports';
+    case SPORTS = 'Sports';
 
-    public const CULTURAL = 'Cultural';
+    case CULTURAL = 'Cultural';
 
-    public const RELIGIOUS = 'Religious';
+    case RELIGIOUS = 'Religious';
 
-    public const EDUCATIONAL = 'Educational';
+    case EDUCATIONAL = 'Educational';
 
-    public const OFFICE_SPACE = 'OfficeSpace';
+    case OFFICE_SPACE = 'OfficeSpace';
 
-    public const TERRAIN = 'Terrain';
+    case TERRAIN = 'Terrain';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CAFE,
-            self::EAT_CAFE,
-            self::DISCO,
-            self::CAFE_HALL_CENTER,
-            self::SNACKBAR,
-            self::CAFETERIA_RESTARIA,
-            self::LUNCHROOM_SANDWICH_SHOP,
-            self::ICE_CREAM_PARLOR,
-            self::CONGRESS_HALL,
-            self::RESTAURANT_PARTY_CENTER,
-            self::PANCAKE_HOUSE,
-            self::CHINESE_INDIAN_RESTAURANT,
-            self::LUXURY_RESTAURANT,
-            self::CAFE_RESTAURANT,
-            self::ROADHOUSE,
-            self::RESTAURANT,
-            self::HOTEL,
-            self::LUXURY_HOTEL,
-            self::CONGRESS_HOTEL,
-            self::HOTEL_GARNI,
-            self::CAMPING,
-            self::BUNGALOW_PARK,
-            self::DAY_RECREATION,
-            self::WELLNESS,
-            self::RETAIL,
-            self::OFFICE,
-            self::BUSINESS,
-            self::HOTEL_RESTAURANT_CAFE,
-            self::LEISURE,
-            self::SOCIAL_PROPERTY,
-            self::RESIDENTIAL,
-            self::LOT,
-            self::LOOSE_SOIL,
-            self::OUTDOOR_AREA,
-            self::AGRICULTURAL,
-            self::HEALTHCARE,
-            self::SPORTS,
-            self::CULTURAL,
-            self::RELIGIOUS,
-            self::EDUCATIONAL,
-            self::OFFICE_SPACE,
-            self::TERRAIN,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

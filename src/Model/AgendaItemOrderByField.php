@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AgendaItemOrderByField.
  *
  * Order AgendaItem search results by the field indicated by AgendaItemOrderByField.
  */
-class AgendaItemOrderByField
+enum AgendaItemOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const START_DATE_TIME = 'StartDateTime';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::START_DATE_TIME,
-        ];
-    }
+    case START_DATE_TIME = 'StartDateTime';
 }

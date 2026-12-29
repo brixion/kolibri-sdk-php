@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * CommunicationLogType.
  *
  *
  */
-class CommunicationLogType
+enum CommunicationLogType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const UNKNOWN = 'Unknown';
+    case UNKNOWN = 'Unknown';
 
-    public const EMAIL = 'Email';
+    case EMAIL = 'Email';
 
-    public const PHONE_CALL = 'PhoneCall';
+    case PHONE_CALL = 'PhoneCall';
 
-    public const SMS = 'Sms';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::UNKNOWN,
-            self::EMAIL,
-            self::PHONE_CALL,
-            self::SMS,
-        ];
-    }
+    case SMS = 'Sms';
 }

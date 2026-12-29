@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EmployeeRole.
  *
  *
  */
-class EmployeeRole
+enum EmployeeRole: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const STANDARD = 'Standard';
+    case STANDARD = 'Standard';
 
-    public const BACK_OFFICE = 'BackOffice';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::STANDARD,
-            self::BACK_OFFICE,
-        ];
-    }
+    case BACK_OFFICE = 'BackOffice';
 }

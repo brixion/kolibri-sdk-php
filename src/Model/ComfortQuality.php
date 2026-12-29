@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ComfortQuality.
  *
  *
  */
-class ComfortQuality
+enum ComfortQuality: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LUXURY = 'Luxury';
+    case LUXURY = 'Luxury';
 
-    public const NORMAL = 'Normal';
+    case NORMAL = 'Normal';
 
-    public const SIMPLE = 'Simple';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LUXURY,
-            self::NORMAL,
-            self::SIMPLE,
-        ];
-    }
+    case SIMPLE = 'Simple';
 }

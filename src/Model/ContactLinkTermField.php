@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ContactLinkTermField.
  *
  *
  */
-class ContactLinkTermField
+enum ContactLinkTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LINK_TYPE = 'LinkType';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LINK_TYPE,
-        ];
-    }
+    case LINK_TYPE = 'LinkType';
 }

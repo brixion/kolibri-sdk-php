@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RealEstateGroup.
  *
  *
  */
-class RealEstateGroup
+enum RealEstateGroup: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const RESIDENTIAL = 'Residential';
+    case RESIDENTIAL = 'Residential';
 
-    public const COMMERCIAL = 'Commercial';
+    case COMMERCIAL = 'Commercial';
 
-    public const AGRICULTURAL = 'Agricultural';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::RESIDENTIAL,
-            self::COMMERCIAL,
-            self::AGRICULTURAL,
-        ];
-    }
+    case AGRICULTURAL = 'Agricultural';
 }

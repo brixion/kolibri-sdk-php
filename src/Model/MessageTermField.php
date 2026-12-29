@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MessageTermField.
  *
  * Search for a text in one of the fields indicated by the MessageTermField.
  */
-class MessageTermField
+enum MessageTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SUBJECT = 'Subject';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SUBJECT,
-        ];
-    }
+    case SUBJECT = 'Subject';
 }

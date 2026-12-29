@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EventReminderType.
  *
  *
  */
-class EventReminderType
+enum EventReminderType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const AGENDA = 'Agenda';
+    case AGENDA = 'Agenda';
 
-    public const TASK = 'Task';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::AGENDA,
-            self::TASK,
-        ];
-    }
+    case TASK = 'Task';
 }

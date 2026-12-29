@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RegisterReason.
  *
  *
  */
-class RegisterReason
+enum RegisterReason: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const RELOCATION_WITHIN_SAME_COUNTRY = 'RelocationWithinSameCountry';
+    case RELOCATION_WITHIN_SAME_COUNTRY = 'RelocationWithinSameCountry';
 
-    public const RELOCATION_TO_OTHER_COUNTRY = 'RelocationToOtherCountry';
+    case RELOCATION_TO_OTHER_COUNTRY = 'RelocationToOtherCountry';
 
-    public const BUSINESS_TERMINATION = 'BusinessTermination';
+    case BUSINESS_TERMINATION = 'BusinessTermination';
 
-    public const DIVEST_BUSINESS_UNIT_OR_LAND = 'DivestBusinessUnitOrLand';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::RELOCATION_WITHIN_SAME_COUNTRY,
-            self::RELOCATION_TO_OTHER_COUNTRY,
-            self::BUSINESS_TERMINATION,
-            self::DIVEST_BUSINESS_UNIT_OR_LAND,
-        ];
-    }
+    case DIVEST_BUSINESS_UNIT_OR_LAND = 'DivestBusinessUnitOrLand';
 }

@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SearchForLocationType.
  *
  *
  */
-class SearchForLocationType
+enum SearchForLocationType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PLACE = 'Place';
+    case PLACE = 'Place';
 
-    public const POSTAL_CODE = 'PostalCode';
+    case POSTAL_CODE = 'PostalCode';
 
-    public const POSTAL_CODE_RANGE = 'PostalCodeRange';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PLACE,
-            self::POSTAL_CODE,
-            self::POSTAL_CODE_RANGE,
-        ];
-    }
+    case POSTAL_CODE_RANGE = 'PostalCodeRange';
 }

@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MeasurementUnit.
  *
  *
  */
-class MeasurementUnit
+enum MeasurementUnit: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const METRIC = 'Metric';
+    case METRIC = 'Metric';
 
-    public const IMPERIAL = 'Imperial';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::METRIC,
-            self::IMPERIAL,
-        ];
-    }
+    case IMPERIAL = 'Imperial';
 }

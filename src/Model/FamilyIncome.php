@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * FamilyIncome.
  *
  *
  */
-class FamilyIncome
+enum FamilyIncome: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LESS_THEN_MINIMUM = 'LessThenMinimum';
+    case LESS_THEN_MINIMUM = 'LessThenMinimum';
 
-    public const MINIMUM_TO_MODAL = 'MinimumToModal';
+    case MINIMUM_TO_MODAL = 'MinimumToModal';
 
-    public const MODAL_TO_TWICE_MODAL = 'ModalToTwiceModal';
+    case MODAL_TO_TWICE_MODAL = 'ModalToTwiceModal';
 
-    public const TWICE_MODAL_TO_THRICE_MODAL = 'TwiceModalToThriceModal';
+    case TWICE_MODAL_TO_THRICE_MODAL = 'TwiceModalToThriceModal';
 
-    public const MORE_THEN_THRICE_MODAL = 'MoreThenThriceModal';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LESS_THEN_MINIMUM,
-            self::MINIMUM_TO_MODAL,
-            self::MODAL_TO_TWICE_MODAL,
-            self::TWICE_MODAL_TO_THRICE_MODAL,
-            self::MORE_THEN_THRICE_MODAL,
-        ];
-    }
+    case MORE_THEN_THRICE_MODAL = 'MoreThenThriceModal';
 }

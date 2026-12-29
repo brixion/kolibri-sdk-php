@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EmailAddressType.
  *
  *
  */
-class EmailAddressType
+enum EmailAddressType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const HOME = 'Home';
+    case HOME = 'Home';
 
-    public const WORK = 'Work';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OTHER,
-            self::HOME,
-            self::WORK,
-        ];
-    }
+    case WORK = 'Work';
 }
