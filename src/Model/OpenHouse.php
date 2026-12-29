@@ -306,7 +306,7 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets open_house_date
      *
-     * @param \DateTime|null $open_house_date open_house_date
+     * @param \DateTimeInterface|null $open_house_date open_house_date
      *
      * @return self
      */
@@ -333,7 +333,7 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets open_house_end_time
      *
-     * @param \DateTime|null $open_house_end_time open_house_end_time
+     * @param \DateTimeInterface|null $open_house_end_time open_house_end_time
      *
      * @return self
      */
@@ -360,7 +360,7 @@ class OpenHouse implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets open_house_start_time
      *
-     * @param \DateTime|null $open_house_start_time open_house_start_time
+     * @param \DateTimeInterface|null $open_house_start_time open_house_start_time
      *
      * @return self
      */

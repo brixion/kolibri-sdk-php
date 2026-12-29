@@ -285,7 +285,7 @@ class ValuationOfImmovablePropertyAct implements ModelInterface, ArrayAccess, \J
     /**
      * Sets date_of_issue
      *
-     * @param \DateTime|null $date_of_issue date_of_issue
+     * @param \DateTimeInterface|null $date_of_issue date_of_issue
      *
      * @return self
      */

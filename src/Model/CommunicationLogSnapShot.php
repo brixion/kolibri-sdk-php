@@ -399,7 +399,7 @@ class CommunicationLogSnapShot implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Sets date
      *
-     * @param \DateTime $date date
+     * @param \DateTimeInterface $date date
      *
      * @return self
      */

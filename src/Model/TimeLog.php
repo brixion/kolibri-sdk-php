@@ -424,7 +424,7 @@ class TimeLog implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets start_date_time
      *
-     * @param \DateTime $start_date_time start_date_time
+     * @param \DateTimeInterface $start_date_time start_date_time
      *
      * @return self
      */
@@ -451,7 +451,7 @@ class TimeLog implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date_time
      *
-     * @param \DateTime $end_date_time end_date_time
+     * @param \DateTimeInterface $end_date_time end_date_time
      *
      * @return self
      */
@@ -559,7 +559,7 @@ class TimeLog implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_created
      *
-     * @param \DateTime $date_time_created date_time_created
+     * @param \DateTimeInterface $date_time_created date_time_created
      *
      * @return self
      */
@@ -586,7 +586,7 @@ class TimeLog implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_modified
      *
-     * @param \DateTime $date_time_modified date_time_modified
+     * @param \DateTimeInterface $date_time_modified date_time_modified
      *
      * @return self
      */

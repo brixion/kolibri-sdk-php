@@ -356,7 +356,7 @@ class IdentificationCard implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets valid_until_date
      *
-     * @param \DateTime|null $valid_until_date valid_until_date
+     * @param \DateTimeInterface|null $valid_until_date valid_until_date
      *
      * @return self
      */

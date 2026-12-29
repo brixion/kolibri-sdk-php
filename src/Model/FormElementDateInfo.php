@@ -278,7 +278,7 @@ class FormElementDateInfo implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets value
      *
-     * @param \DateTime|null $value value
+     * @param \DateTimeInterface|null $value value
      *
      * @return self
      */

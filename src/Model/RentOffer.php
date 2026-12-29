@@ -843,7 +843,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets available_from
      *
-     * @param \DateTime|null $available_from available_from
+     * @param \DateTimeInterface|null $available_from available_from
      *
      * @return self
      */
@@ -870,7 +870,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets available_until
      *
-     * @param \DateTime|null $available_until available_until
+     * @param \DateTimeInterface|null $available_until available_until
      *
      * @return self
      */
@@ -1032,7 +1032,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_reservation
      *
-     * @param \DateTime|null $date_reservation date_reservation
+     * @param \DateTimeInterface|null $date_reservation date_reservation
      *
      * @return self
      */
@@ -1113,7 +1113,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets inspection_list
      *
-     * @param \DateTime|null $inspection_list inspection_list
+     * @param \DateTimeInterface|null $inspection_list inspection_list
      *
      * @return self
      */
@@ -1302,7 +1302,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets rented_from
      *
-     * @param \DateTime|null $rented_from rented_from
+     * @param \DateTimeInterface|null $rented_from rented_from
      *
      * @return self
      */
@@ -1329,7 +1329,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets rented_until
      *
-     * @param \DateTime|null $rented_until rented_until
+     * @param \DateTimeInterface|null $rented_until rented_until
      *
      * @return self
      */
@@ -1356,7 +1356,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_sign_deed
      *
-     * @param \DateTime|null $date_sign_deed date_sign_deed
+     * @param \DateTimeInterface|null $date_sign_deed date_sign_deed
      *
      * @return self
      */
@@ -1707,7 +1707,7 @@ class RentOffer implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets start_date_rent
      *
-     * @param \DateTime|null $start_date_rent start_date_rent
+     * @param \DateTimeInterface|null $start_date_rent start_date_rent
      *
      * @return self
      */

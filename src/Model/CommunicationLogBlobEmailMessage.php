@@ -489,7 +489,7 @@ class CommunicationLogBlobEmailMessage implements ModelInterface, ArrayAccess, \
     /**
      * Sets date
      *
-     * @param \DateTime|null $date date
+     * @param \DateTimeInterface|null $date date
      *
      * @return self
      */

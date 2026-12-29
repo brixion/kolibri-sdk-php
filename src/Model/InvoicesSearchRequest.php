@@ -629,7 +629,7 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets overdue_from
      *
-     * @param \DateTime|null $overdue_from overdue_from
+     * @param \DateTimeInterface|null $overdue_from overdue_from
      *
      * @return self
      */
@@ -656,7 +656,7 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets overdue_until
      *
-     * @param \DateTime|null $overdue_until overdue_until
+     * @param \DateTimeInterface|null $overdue_until overdue_until
      *
      * @return self
      */
@@ -683,7 +683,7 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets invoice_date_from
      *
-     * @param \DateTime|null $invoice_date_from invoice_date_from
+     * @param \DateTimeInterface|null $invoice_date_from invoice_date_from
      *
      * @return self
      */
@@ -710,7 +710,7 @@ class InvoicesSearchRequest implements ModelInterface, ArrayAccess, \JsonSeriali
     /**
      * Sets invoice_date_until
      *
-     * @param \DateTime|null $invoice_date_until invoice_date_until
+     * @param \DateTimeInterface|null $invoice_date_until invoice_date_until
      *
      * @return self
      */

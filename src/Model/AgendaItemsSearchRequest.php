@@ -552,7 +552,7 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Sets period_date_time_max
      *
-     * @param \DateTime|null $period_date_time_max Highest value agenda items should occur. Not required when searching by AgendaItemId.
+     * @param \DateTimeInterface|null $period_date_time_max Highest value agenda items should occur. Not required when searching by AgendaItemId.
      *
      * @return self
      */
@@ -579,7 +579,7 @@ class AgendaItemsSearchRequest implements ModelInterface, ArrayAccess, \JsonSeri
     /**
      * Sets period_date_time_min
      *
-     * @param \DateTime|null $period_date_time_min Lowest value agenda items should occur. Not required when searching by AgendaItemId.
+     * @param \DateTimeInterface|null $period_date_time_min Lowest value agenda items should occur. Not required when searching by AgendaItemId.
      *
      * @return self
      */

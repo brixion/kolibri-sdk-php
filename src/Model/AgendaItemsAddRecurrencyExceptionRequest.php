@@ -319,7 +319,7 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
     /**
      * Sets new_end_date_time
      *
-     * @param \DateTime|null $new_end_date_time new_end_date_time
+     * @param \DateTimeInterface|null $new_end_date_time new_end_date_time
      *
      * @return self
      */
@@ -346,7 +346,7 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
     /**
      * Sets new_start_date_time
      *
-     * @param \DateTime|null $new_start_date_time new_start_date_time
+     * @param \DateTimeInterface|null $new_start_date_time new_start_date_time
      *
      * @return self
      */
@@ -373,7 +373,7 @@ class AgendaItemsAddRecurrencyExceptionRequest implements ModelInterface, ArrayA
     /**
      * Sets original_start_date_time
      *
-     * @param \DateTime $original_start_date_time original_start_date_time
+     * @param \DateTimeInterface $original_start_date_time original_start_date_time
      *
      * @return self
      */

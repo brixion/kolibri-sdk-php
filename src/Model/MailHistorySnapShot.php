@@ -298,7 +298,7 @@ class MailHistorySnapShot implements ModelInterface, ArrayAccess, \JsonSerializa
     /**
      * Sets date_time_sent
      *
-     * @param \DateTime $date_time_sent date_time_sent
+     * @param \DateTimeInterface $date_time_sent date_time_sent
      *
      * @return self
      */

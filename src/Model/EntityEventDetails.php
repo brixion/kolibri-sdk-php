@@ -398,7 +398,7 @@ class EntityEventDetails implements ModelInterface, ArrayAccess, \JsonSerializab
     /**
      * Sets mod_date
      *
-     * @param \DateTime|null $mod_date mod_date
+     * @param \DateTimeInterface|null $mod_date mod_date
      *
      * @return self
      */

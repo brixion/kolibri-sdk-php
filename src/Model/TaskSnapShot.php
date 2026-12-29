@@ -459,7 +459,7 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets end_date
      *
-     * @param \DateTime|null $end_date end_date
+     * @param \DateTimeInterface|null $end_date end_date
      *
      * @return self
      */
@@ -729,7 +729,7 @@ class TaskSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets start_date
      *
-     * @param \DateTime|null $start_date start_date
+     * @param \DateTimeInterface|null $start_date start_date
      *
      * @return self
      */

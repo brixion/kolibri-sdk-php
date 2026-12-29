@@ -319,7 +319,7 @@ class SigningInfo implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets date_time_signing
      *
-     * @param \DateTime|null $date_time_signing date_time_signing
+     * @param \DateTimeInterface|null $date_time_signing date_time_signing
      *
      * @return self
      */
