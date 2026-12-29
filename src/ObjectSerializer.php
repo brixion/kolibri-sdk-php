@@ -258,8 +258,8 @@ class ObjectSerializer
             }
         }
 
-        # Handle DateTime objects in query
-        if ($openApiType === "\\DateTime" && $value instanceof \DateTimeInterface) {
+        # Handle DateTime objects in query, the generated clients pass them with type 'string'
+        if ($value instanceof \DateTimeInterface) {
             return ["{$paramName}" => $value->format(self::$dateTimeFormat)];
         }
 
