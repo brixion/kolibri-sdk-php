@@ -6,7 +6,7 @@ namespace Brixion\Kolibri;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
-use GuzzleHttp\Exception\GuzzleException;
+use GuzzleHttp\Exception\TransferException;
 use GuzzleHttp\HandlerStack;
 
 /**
@@ -68,8 +68,7 @@ final class ClientCredentials
     }
 
     /**
-     * @throws GuzzleException
-     * @throws \RuntimeException
+     * @throws ApiException when no usable token could be retrieved
      */
     public function getAccessToken(bool $forceRefresh = false): string
     {
@@ -87,22 +86,26 @@ final class ClientCredentials
             $formParams['scope'] = $this->scope;
         }
 
-        $response = $this->httpClient->request('POST', 'connect/token', [
-            'form_params' => $formParams,
-            'headers' => [
-                'Content-Type' => 'application/x-www-form-urlencoded',
-            ],
-        ]);
+        try {
+            $response = $this->httpClient->request('POST', 'connect/token', [
+                'form_params' => $formParams,
+                'headers' => [
+                    'Content-Type' => 'application/x-www-form-urlencoded',
+                ],
+            ]);
+        } catch (TransferException $exception) {
+            throw ApiException::fromTransferFailure($exception);
+        }
 
         $rawBody = (string) $response->getBody();
         $data = json_decode($rawBody, true);
 
         if (!is_array($data)) {
-            throw new \RuntimeException('Kolibri token response was not valid JSON.');
+            throw new ApiException('Kolibri token response was not valid JSON.');
         }
 
         if (!isset($data['access_token']) || !is_string($data['access_token']) || $data['access_token'] === '') {
-            throw new \RuntimeException('Kolibri token response did not contain access_token.');
+            throw new ApiException('Kolibri token response did not contain access_token.');
         }
 
         $this->accessToken = $data['access_token'];

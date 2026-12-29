@@ -59,6 +59,10 @@ class ApiException extends Exception
      */
     public static function fromTransferFailure(\Throwable $failure): self
     {
+        if ($failure instanceof self) {
+            return $failure;
+        }
+
         $response = self::responseFrom($failure);
 
         return new self(
