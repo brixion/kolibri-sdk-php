@@ -12,7 +12,7 @@ Sandbox spec: [https://sandbox-api.kolibri24.com/v3/swagger](https://sandbox-api
 
 - PHP 8.2+
 - Composer
-- [Guzzle](https://docs.guzzlephp.org/) 7
+- [Guzzle](https://docs.guzzlephp.org/) 7.9+ or 8
 
 ## Installation
 

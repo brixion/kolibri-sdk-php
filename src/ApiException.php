@@ -10,6 +10,7 @@ declare(strict_types=1);
 namespace Brixion\Kolibri;
 
 use Exception;
+use Psr\Http\Message\ResponseInterface;
 
 /**
  * API error raised for non-successful HTTP responses.
@@ -44,12 +45,47 @@ class ApiException extends Exception
      * @param int                   $code            HTTP status code
      * @param string[][]|null       $responseHeaders HTTP response header
      * @param \stdClass|string|null $responseBody    HTTP decoded body of the server response either as \stdClass or string
+     * @param \Throwable|null       $previous        Underlying failure
      */
-    public function __construct($message = "", $code = 0, $responseHeaders = [], $responseBody = null)
+    public function __construct($message = "", $code = 0, $responseHeaders = [], $responseBody = null, ?\Throwable $previous = null)
     {
-        parent::__construct($message, $code);
+        parent::__construct($message, $code, $previous);
         $this->responseHeaders = $responseHeaders;
         $this->responseBody = $responseBody;
+    }
+
+    /**
+     * Wraps an HTTP client failure, with or without a server response.
+     */
+    public static function fromTransferFailure(\Throwable $failure): self
+    {
+        $response = self::responseFrom($failure);
+
+        return new self(
+            "[{$failure->getCode()}] {$failure->getMessage()}",
+            (int) $failure->getCode(),
+            $response?->getHeaders(),
+            $response !== null ? (string) $response->getBody() : null,
+            $failure,
+        );
+    }
+
+    /**
+     * Finds the server response on a client exception.
+     *
+     * Guzzle 7 exposes getResponse() on RequestException, Guzzle 8 only on ResponseException.
+     *
+     * @internal
+     */
+    public static function responseFrom(\Throwable $failure): ?ResponseInterface
+    {
+        if (!method_exists($failure, 'getResponse')) {
+            return null;
+        }
+
+        $response = $failure->getResponse();
+
+        return $response instanceof ResponseInterface ? $response : null;
     }
 
     /**
