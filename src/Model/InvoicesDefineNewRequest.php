@@ -260,7 +260,7 @@ class InvoicesDefineNewRequest implements ModelInterface, ArrayAccess, \JsonSeri
         if ($this->container['financial_administration_id'] === null) {
             $invalidProperties[] = "'financial_administration_id' can't be null";
         }
-        if ((mb_strlen($this->container['financial_administration_id']) < 1)) {
+        if ($this->container['financial_administration_id'] !== null && (mb_strlen($this->container['financial_administration_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'financial_administration_id', the character length must be bigger than or equal to 1.";
         }
 

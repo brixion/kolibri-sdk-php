@@ -263,7 +263,7 @@ class GenericAssignmentsDefineNewRequest implements ModelInterface, ArrayAccess,
         if ($this->container['office_id'] === null) {
             $invalidProperties[] = "'office_id' can't be null";
         }
-        if ((mb_strlen($this->container['office_id']) < 1)) {
+        if ($this->container['office_id'] !== null && (mb_strlen($this->container['office_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'office_id', the character length must be bigger than or equal to 1.";
         }
 

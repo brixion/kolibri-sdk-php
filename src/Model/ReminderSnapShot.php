@@ -358,21 +358,21 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['parent_root_entity_id'] === null) {
             $invalidProperties[] = "'parent_root_entity_id' can't be null";
         }
-        if ((mb_strlen($this->container['parent_root_entity_id']) < 1)) {
+        if ($this->container['parent_root_entity_id'] !== null && (mb_strlen($this->container['parent_root_entity_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'parent_root_entity_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['real_estate_agency_id'] === null) {
             $invalidProperties[] = "'real_estate_agency_id' can't be null";
         }
-        if ((mb_strlen($this->container['real_estate_agency_id']) < 1)) {
+        if ($this->container['real_estate_agency_id'] !== null && (mb_strlen($this->container['real_estate_agency_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'real_estate_agency_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['employee_id'] === null) {
             $invalidProperties[] = "'employee_id' can't be null";
         }
-        if ((mb_strlen($this->container['employee_id']) < 1)) {
+        if ($this->container['employee_id'] !== null && (mb_strlen($this->container['employee_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'employee_id', the character length must be bigger than or equal to 1.";
         }
 
@@ -391,7 +391,7 @@ class ReminderSnapShot implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
         }
-        if ((mb_strlen($this->container['id']) < 1)) {
+        if ($this->container['id'] !== null && (mb_strlen($this->container['id']) < 1)) {
             $invalidProperties[] = "invalid value for 'id', the character length must be bigger than or equal to 1.";
         }
 

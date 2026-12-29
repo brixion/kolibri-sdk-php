@@ -260,7 +260,7 @@ class CommunicationLogBlobsUploadAsEmailMessageRequest implements ModelInterface
         if ($this->container['communication_log_blob_id'] === null) {
             $invalidProperties[] = "'communication_log_blob_id' can't be null";
         }
-        if ((mb_strlen($this->container['communication_log_blob_id']) < 1)) {
+        if ($this->container['communication_log_blob_id'] !== null && (mb_strlen($this->container['communication_log_blob_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'communication_log_blob_id', the character length must be bigger than or equal to 1.";
         }
 

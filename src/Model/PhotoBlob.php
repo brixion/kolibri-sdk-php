@@ -358,22 +358,22 @@ class PhotoBlob implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['height'] === null) {
             $invalidProperties[] = "'height' can't be null";
         }
-        if (($this->container['height'] > 10240)) {
+        if ($this->container['height'] !== null && ($this->container['height'] > 10240)) {
             $invalidProperties[] = "invalid value for 'height', must be smaller than or equal to 10240.";
         }
 
-        if (($this->container['height'] < 0)) {
+        if ($this->container['height'] !== null && ($this->container['height'] < 0)) {
             $invalidProperties[] = "invalid value for 'height', must be bigger than or equal to 0.";
         }
 
         if ($this->container['width'] === null) {
             $invalidProperties[] = "'width' can't be null";
         }
-        if (($this->container['width'] > 10240)) {
+        if ($this->container['width'] !== null && ($this->container['width'] > 10240)) {
             $invalidProperties[] = "invalid value for 'width', must be smaller than or equal to 10240.";
         }
 
-        if (($this->container['width'] < 0)) {
+        if ($this->container['width'] !== null && ($this->container['width'] < 0)) {
             $invalidProperties[] = "invalid value for 'width', must be bigger than or equal to 0.";
         }
 

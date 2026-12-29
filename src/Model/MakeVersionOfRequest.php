@@ -260,14 +260,14 @@ class MakeVersionOfRequest implements ModelInterface, ArrayAccess, \JsonSerializ
         if ($this->container['source_assignment_id'] === null) {
             $invalidProperties[] = "'source_assignment_id' can't be null";
         }
-        if ((mb_strlen($this->container['source_assignment_id']) < 1)) {
+        if ($this->container['source_assignment_id'] !== null && (mb_strlen($this->container['source_assignment_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'source_assignment_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['target_assignment_id'] === null) {
             $invalidProperties[] = "'target_assignment_id' can't be null";
         }
-        if ((mb_strlen($this->container['target_assignment_id']) < 1)) {
+        if ($this->container['target_assignment_id'] !== null && (mb_strlen($this->container['target_assignment_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'target_assignment_id', the character length must be bigger than or equal to 1.";
         }
 

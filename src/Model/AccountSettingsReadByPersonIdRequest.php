@@ -253,7 +253,7 @@ class AccountSettingsReadByPersonIdRequest implements ModelInterface, ArrayAcces
         if ($this->container['person_id'] === null) {
             $invalidProperties[] = "'person_id' can't be null";
         }
-        if ((mb_strlen($this->container['person_id']) < 1)) {
+        if ($this->container['person_id'] !== null && (mb_strlen($this->container['person_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'person_id', the character length must be bigger than or equal to 1.";
         }
 

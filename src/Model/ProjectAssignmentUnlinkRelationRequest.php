@@ -274,7 +274,7 @@ class ProjectAssignmentUnlinkRelationRequest implements ModelInterface, ArrayAcc
         if ($this->container['relation_id'] === null) {
             $invalidProperties[] = "'relation_id' can't be null";
         }
-        if ((mb_strlen($this->container['relation_id']) < 1)) {
+        if ($this->container['relation_id'] !== null && (mb_strlen($this->container['relation_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'relation_id', the character length must be bigger than or equal to 1.";
         }
 
@@ -284,7 +284,7 @@ class ProjectAssignmentUnlinkRelationRequest implements ModelInterface, ArrayAcc
         if ($this->container['project_assignment_id'] === null) {
             $invalidProperties[] = "'project_assignment_id' can't be null";
         }
-        if ((mb_strlen($this->container['project_assignment_id']) < 1)) {
+        if ($this->container['project_assignment_id'] !== null && (mb_strlen($this->container['project_assignment_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'project_assignment_id', the character length must be bigger than or equal to 1.";
         }
 

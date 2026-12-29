@@ -260,7 +260,7 @@ class FolderTreesDefineNewRequest implements ModelInterface, ArrayAccess, \JsonS
         if ($this->container['parent_id'] === null) {
             $invalidProperties[] = "'parent_id' can't be null";
         }
-        if ((mb_strlen($this->container['parent_id']) < 1)) {
+        if ($this->container['parent_id'] !== null && (mb_strlen($this->container['parent_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'parent_id', the character length must be bigger than or equal to 1.";
         }
 

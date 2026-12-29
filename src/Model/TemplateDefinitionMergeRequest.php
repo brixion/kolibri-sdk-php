@@ -358,7 +358,7 @@ class TemplateDefinitionMergeRequest implements ModelInterface, ArrayAccess, \Js
         if ($this->container['template_definition_id'] === null) {
             $invalidProperties[] = "'template_definition_id' can't be null";
         }
-        if ((mb_strlen($this->container['template_definition_id']) < 1)) {
+        if ($this->container['template_definition_id'] !== null && (mb_strlen($this->container['template_definition_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'template_definition_id', the character length must be bigger than or equal to 1.";
         }
 

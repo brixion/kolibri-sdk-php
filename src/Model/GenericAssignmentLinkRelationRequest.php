@@ -281,7 +281,7 @@ class GenericAssignmentLinkRelationRequest implements ModelInterface, ArrayAcces
         if ($this->container['relation_id'] === null) {
             $invalidProperties[] = "'relation_id' can't be null";
         }
-        if ((mb_strlen($this->container['relation_id']) < 1)) {
+        if ($this->container['relation_id'] !== null && (mb_strlen($this->container['relation_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'relation_id', the character length must be bigger than or equal to 1.";
         }
 
@@ -291,7 +291,7 @@ class GenericAssignmentLinkRelationRequest implements ModelInterface, ArrayAcces
         if ($this->container['generic_assignment_id'] === null) {
             $invalidProperties[] = "'generic_assignment_id' can't be null";
         }
-        if ((mb_strlen($this->container['generic_assignment_id']) < 1)) {
+        if ($this->container['generic_assignment_id'] !== null && (mb_strlen($this->container['generic_assignment_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'generic_assignment_id', the character length must be bigger than or equal to 1.";
         }
 

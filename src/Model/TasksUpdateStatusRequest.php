@@ -263,7 +263,7 @@ class TasksUpdateStatusRequest implements ModelInterface, ArrayAccess, \JsonSeri
         if ($this->container['task_id'] === null) {
             $invalidProperties[] = "'task_id' can't be null";
         }
-        if ((mb_strlen($this->container['task_id']) < 1)) {
+        if ($this->container['task_id'] !== null && (mb_strlen($this->container['task_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'task_id', the character length must be bigger than or equal to 1.";
         }
 

@@ -277,11 +277,11 @@ class MergeTemplate implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['key'] === null) {
             $invalidProperties[] = "'key' can't be null";
         }
-        if ((mb_strlen($this->container['key']) > 200)) {
+        if ($this->container['key'] !== null && (mb_strlen($this->container['key']) > 200)) {
             $invalidProperties[] = "invalid value for 'key', the character length must be smaller than or equal to 200.";
         }
 
-        if ((mb_strlen($this->container['key']) < 1)) {
+        if ($this->container['key'] !== null && (mb_strlen($this->container['key']) < 1)) {
             $invalidProperties[] = "invalid value for 'key', the character length must be bigger than or equal to 1.";
         }
 

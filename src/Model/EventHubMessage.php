@@ -323,14 +323,14 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['agency_id'] === null) {
             $invalidProperties[] = "'agency_id' can't be null";
         }
-        if ((mb_strlen($this->container['agency_id']) < 1)) {
+        if ($this->container['agency_id'] !== null && (mb_strlen($this->container['agency_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'agency_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['id'] === null) {
             $invalidProperties[] = "'id' can't be null";
         }
-        if ((mb_strlen($this->container['id']) < 1)) {
+        if ($this->container['id'] !== null && (mb_strlen($this->container['id']) < 1)) {
             $invalidProperties[] = "invalid value for 'id', the character length must be bigger than or equal to 1.";
         }
 
@@ -343,7 +343,7 @@ class EventHubMessage implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['version'] === null) {
             $invalidProperties[] = "'version' can't be null";
         }
-        if ((mb_strlen($this->container['version']) < 1)) {
+        if ($this->container['version'] !== null && (mb_strlen($this->container['version']) < 1)) {
             $invalidProperties[] = "invalid value for 'version', the character length must be bigger than or equal to 1.";
         }
 

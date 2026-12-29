@@ -302,28 +302,28 @@ class DocumentSessionsOverwriteBlobDetailsRequest implements ModelInterface, Arr
         if ($this->container['document_session_id'] === null) {
             $invalidProperties[] = "'document_session_id' can't be null";
         }
-        if ((mb_strlen($this->container['document_session_id']) < 1)) {
+        if ($this->container['document_session_id'] !== null && (mb_strlen($this->container['document_session_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'document_session_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['file_data_id'] === null) {
             $invalidProperties[] = "'file_data_id' can't be null";
         }
-        if ((mb_strlen($this->container['file_data_id']) < 1)) {
+        if ($this->container['file_data_id'] !== null && (mb_strlen($this->container['file_data_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_data_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['file_extension'] === null) {
             $invalidProperties[] = "'file_extension' can't be null";
         }
-        if ((mb_strlen($this->container['file_extension']) < 1)) {
+        if ($this->container['file_extension'] !== null && (mb_strlen($this->container['file_extension']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_extension', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['file_name'] === null) {
             $invalidProperties[] = "'file_name' can't be null";
         }
-        if ((mb_strlen($this->container['file_name']) < 1)) {
+        if ($this->container['file_name'] !== null && (mb_strlen($this->container['file_name']) < 1)) {
             $invalidProperties[] = "invalid value for 'file_name', the character length must be bigger than or equal to 1.";
         }
 
@@ -333,7 +333,7 @@ class DocumentSessionsOverwriteBlobDetailsRequest implements ModelInterface, Arr
         if ($this->container['md5_hash'] === null) {
             $invalidProperties[] = "'md5_hash' can't be null";
         }
-        if ((mb_strlen($this->container['md5_hash']) < 1)) {
+        if ($this->container['md5_hash'] !== null && (mb_strlen($this->container['md5_hash']) < 1)) {
             $invalidProperties[] = "invalid value for 'md5_hash', the character length must be bigger than or equal to 1.";
         }
 

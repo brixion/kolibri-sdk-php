@@ -253,7 +253,7 @@ class MediaContractActivateRequest implements ModelInterface, ArrayAccess, \Json
         if ($this->container['media_contract_id'] === null) {
             $invalidProperties[] = "'media_contract_id' can't be null";
         }
-        if ((mb_strlen($this->container['media_contract_id']) < 1)) {
+        if ($this->container['media_contract_id'] !== null && (mb_strlen($this->container['media_contract_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'media_contract_id', the character length must be bigger than or equal to 1.";
         }
 

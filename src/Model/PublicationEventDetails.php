@@ -297,7 +297,7 @@ class PublicationEventDetails implements ModelInterface, ArrayAccess, \JsonSeria
         if ($this->container['assignmentid'] === null) {
             $invalidProperties[] = "'assignmentid' can't be null";
         }
-        if ((mb_strlen($this->container['assignmentid']) < 1)) {
+        if ($this->container['assignmentid'] !== null && (mb_strlen($this->container['assignmentid']) < 1)) {
             $invalidProperties[] = "invalid value for 'assignmentid', the character length must be bigger than or equal to 1.";
         }
 

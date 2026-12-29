@@ -288,35 +288,35 @@ class ObjectAssignmentsDefineNewFromObjectTypeRequest implements ModelInterface,
         if ($this->container['employee_id'] === null) {
             $invalidProperties[] = "'employee_id' can't be null";
         }
-        if ((mb_strlen($this->container['employee_id']) < 1)) {
+        if ($this->container['employee_id'] !== null && (mb_strlen($this->container['employee_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'employee_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['office_id'] === null) {
             $invalidProperties[] = "'office_id' can't be null";
         }
-        if ((mb_strlen($this->container['office_id']) < 1)) {
+        if ($this->container['office_id'] !== null && (mb_strlen($this->container['office_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'office_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['object_type_id'] === null) {
             $invalidProperties[] = "'object_type_id' can't be null";
         }
-        if ((mb_strlen($this->container['object_type_id']) < 1)) {
+        if ($this->container['object_type_id'] !== null && (mb_strlen($this->container['object_type_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'object_type_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['project_id'] === null) {
             $invalidProperties[] = "'project_id' can't be null";
         }
-        if ((mb_strlen($this->container['project_id']) < 1)) {
+        if ($this->container['project_id'] !== null && (mb_strlen($this->container['project_id']) < 1)) {
             $invalidProperties[] = "invalid value for 'project_id', the character length must be bigger than or equal to 1.";
         }
 
         if ($this->container['construction_nr'] === null) {
             $invalidProperties[] = "'construction_nr' can't be null";
         }
-        if ((mb_strlen($this->container['construction_nr']) < 1)) {
+        if ($this->container['construction_nr'] !== null && (mb_strlen($this->container['construction_nr']) < 1)) {
             $invalidProperties[] = "invalid value for 'construction_nr', the character length must be bigger than or equal to 1.";
         }
 

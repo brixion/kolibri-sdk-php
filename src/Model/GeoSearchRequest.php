@@ -323,22 +323,22 @@ class GeoSearchRequest implements ModelInterface, ArrayAccess, \JsonSerializable
         if ($this->container['country_iso2'] === null) {
             $invalidProperties[] = "'country_iso2' can't be null";
         }
-        if ((mb_strlen($this->container['country_iso2']) > 2)) {
+        if ($this->container['country_iso2'] !== null && (mb_strlen($this->container['country_iso2']) > 2)) {
             $invalidProperties[] = "invalid value for 'country_iso2', the character length must be smaller than or equal to 2.";
         }
 
-        if ((mb_strlen($this->container['country_iso2']) < 0)) {
+        if ($this->container['country_iso2'] !== null && (mb_strlen($this->container['country_iso2']) < 0)) {
             $invalidProperties[] = "invalid value for 'country_iso2', the character length must be bigger than or equal to 0.";
         }
 
         if ($this->container['culture'] === null) {
             $invalidProperties[] = "'culture' can't be null";
         }
-        if ((mb_strlen($this->container['culture']) > 5)) {
+        if ($this->container['culture'] !== null && (mb_strlen($this->container['culture']) > 5)) {
             $invalidProperties[] = "invalid value for 'culture', the character length must be smaller than or equal to 5.";
         }
 
-        if ((mb_strlen($this->container['culture']) < 0)) {
+        if ($this->container['culture'] !== null && (mb_strlen($this->container['culture']) < 0)) {
             $invalidProperties[] = "invalid value for 'culture', the character length must be bigger than or equal to 0.";
         }
 
