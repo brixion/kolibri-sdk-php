@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * OfferType.
  *
  *
  */
-class OfferType
+enum OfferType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const RENT = 'Rent';
+    case RENT = 'Rent';
 
-    public const SALE = 'Sale';
+    case SALE = 'Sale';
 
-    public const MIXING_FORM = 'MixingForm';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::RENT,
-            self::SALE,
-            self::MIXING_FORM,
-        ];
-    }
+    case MIXING_FORM = 'MixingForm';
 }

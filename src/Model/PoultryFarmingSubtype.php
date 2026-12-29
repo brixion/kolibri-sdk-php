@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PoultryFarmingSubtype.
  *
  *
  */
-class PoultryFarmingSubtype
+enum PoultryFarmingSubtype: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const HENS = 'Hens';
+    case HENS = 'Hens';
 
-    public const BROILERS = 'Broilers';
+    case BROILERS = 'Broilers';
 
-    public const BREEDING_HENS = 'BreedingHens';
+    case BREEDING_HENS = 'BreedingHens';
 
-    public const BREEDING_BROILER = 'BreedingBroiler';
+    case BREEDING_BROILER = 'BreedingBroiler';
 
-    public const TURKEYS_GEESE_DUCKS_OSTRICHES = 'TurkeysGeeseDucksOstriches';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::HENS,
-            self::BROILERS,
-            self::BREEDING_HENS,
-            self::BREEDING_BROILER,
-            self::TURKEYS_GEESE_DUCKS_OSTRICHES,
-        ];
-    }
+    case TURKEYS_GEESE_DUCKS_OSTRICHES = 'TurkeysGeeseDucksOstriches';
 }

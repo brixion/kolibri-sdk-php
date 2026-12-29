@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EventPresenceUpdateType.
  *
  *
  */
-class EventPresenceUpdateType
+enum EventPresenceUpdateType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ENTER_VIEW = 'EnterView';
+    case ENTER_VIEW = 'EnterView';
 
-    public const LEAVE_VIEW = 'LeaveView';
+    case LEAVE_VIEW = 'LeaveView';
 
-    public const ENTER_EDIT = 'EnterEdit';
+    case ENTER_EDIT = 'EnterEdit';
 
-    public const LEAVE_EDIT = 'LeaveEdit';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ENTER_VIEW,
-            self::LEAVE_VIEW,
-            self::ENTER_EDIT,
-            self::LEAVE_EDIT,
-        ];
-    }
+    case LEAVE_EDIT = 'LeaveEdit';
 }

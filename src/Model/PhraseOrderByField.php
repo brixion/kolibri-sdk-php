@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PhraseOrderByField.
  *
  *
  */
-class PhraseOrderByField
+enum PhraseOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DATE_TIME_CREATED = 'DateTimeCreated';
+    case DATE_TIME_CREATED = 'DateTimeCreated';
 
-    public const TITLE = 'Title';
+    case TITLE = 'Title';
 
-    public const DATE_TIME_MODIFIED = 'DateTimeModified';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DATE_TIME_CREATED,
-            self::TITLE,
-            self::DATE_TIME_MODIFIED,
-        ];
-    }
+    case DATE_TIME_MODIFIED = 'DateTimeModified';
 }

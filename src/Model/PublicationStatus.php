@@ -9,49 +9,26 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PublicationStatus.
  *
  *
  */
-class PublicationStatus
+enum PublicationStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const INACTIVE = 'Inactive';
+    case INACTIVE = 'Inactive';
 
-    public const PUBLISH_REQUEST_ENQUEUED = 'PublishRequestEnqueued';
+    case PUBLISH_REQUEST_ENQUEUED = 'PublishRequestEnqueued';
 
-    public const WAITING_FOR_EXCHANGE_ENTITY_CONTRACT = 'WaitingForExchangeEntityContract';
+    case WAITING_FOR_EXCHANGE_ENTITY_CONTRACT = 'WaitingForExchangeEntityContract';
 
-    public const WAITING_FOR_OBLIGATORY_PUBLICATIONS = 'WaitingForObligatoryPublications';
+    case WAITING_FOR_OBLIGATORY_PUBLICATIONS = 'WaitingForObligatoryPublications';
 
-    public const PUBLISHED = 'Published';
+    case PUBLISHED = 'Published';
 
-    public const REJECTED = 'Rejected';
+    case REJECTED = 'Rejected';
 
-    public const WITHDRAWN = 'Withdrawn';
+    case WITHDRAWN = 'Withdrawn';
 
-    public const OFFERED = 'Offered';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::INACTIVE,
-            self::PUBLISH_REQUEST_ENQUEUED,
-            self::WAITING_FOR_EXCHANGE_ENTITY_CONTRACT,
-            self::WAITING_FOR_OBLIGATORY_PUBLICATIONS,
-            self::PUBLISHED,
-            self::REJECTED,
-            self::WITHDRAWN,
-            self::OFFERED,
-        ];
-    }
+    case OFFERED = 'Offered';
 }

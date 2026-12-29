@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ExclusiveStatus.
  *
  *
  */
-class ExclusiveStatus
+enum ExclusiveStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const EXCLUSIVE = 'Exclusive';
+    case EXCLUSIVE = 'Exclusive';
 
-    public const NON_EXCLUSIVE = 'NonExclusive';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::EXCLUSIVE,
-            self::NON_EXCLUSIVE,
-        ];
-    }
+    case NON_EXCLUSIVE = 'NonExclusive';
 }

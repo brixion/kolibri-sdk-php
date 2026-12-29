@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ContractReason.
  *
  *
  */
-class ContractReason
+enum ContractReason: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FOR_SALE = 'ForSale';
+    case FOR_SALE = 'ForSale';
 
-    public const FOR_RENT = 'ForRent';
+    case FOR_RENT = 'ForRent';
 
-    public const FOR_SALES_RENTAL = 'ForSalesRental';
+    case FOR_SALES_RENTAL = 'ForSalesRental';
 
-    public const SOLD = 'Sold';
+    case SOLD = 'Sold';
 
-    public const LEASE = 'Lease';
+    case LEASE = 'Lease';
 
-    public const THIRD_PARTY_SALE = 'ThirdPartySale';
+    case THIRD_PARTY_SALE = 'ThirdPartySale';
 
-    public const THIRD_PARTY_LEASE = 'ThirdPartyLease';
+    case THIRD_PARTY_LEASE = 'ThirdPartyLease';
 
-    public const SALES_AUCTION = 'SalesAuction';
+    case SALES_AUCTION = 'SalesAuction';
 
-    public const REGISTRATION = 'Registration';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FOR_SALE,
-            self::FOR_RENT,
-            self::FOR_SALES_RENTAL,
-            self::SOLD,
-            self::LEASE,
-            self::THIRD_PARTY_SALE,
-            self::THIRD_PARTY_LEASE,
-            self::SALES_AUCTION,
-            self::REGISTRATION,
-        ];
-    }
+    case REGISTRATION = 'Registration';
 }

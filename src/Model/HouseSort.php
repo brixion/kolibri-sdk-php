@@ -9,55 +9,30 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HouseSort.
  *
  *
  */
-class HouseSort
+enum HouseSort: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SINGLE_FAMILY_HOUSE = 'SingleFamilyHouse';
+    case SINGLE_FAMILY_HOUSE = 'SingleFamilyHouse';
 
-    public const MANSION = 'Mansion';
+    case MANSION = 'Mansion';
 
-    public const VILLA = 'Villa';
+    case VILLA = 'Villa';
 
-    public const COUNTRY_HOUSE = 'CountryHouse';
+    case COUNTRY_HOUSE = 'CountryHouse';
 
-    public const BUNGALOW = 'Bungalow';
+    case BUNGALOW = 'Bungalow';
 
-    public const RESIDENTIAL_FARM = 'ResidentialFarm';
+    case RESIDENTIAL_FARM = 'ResidentialFarm';
 
-    public const CANAL_HOUSE = 'CanalHouse';
+    case CANAL_HOUSE = 'CanalHouse';
 
-    public const HOUSE_BOAT = 'HouseBoat';
+    case HOUSE_BOAT = 'HouseBoat';
 
-    public const MOBILE_HOME = 'MobileHome';
+    case MOBILE_HOME = 'MobileHome';
 
-    public const GIPSY_CART = 'GipsyCart';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SINGLE_FAMILY_HOUSE,
-            self::MANSION,
-            self::VILLA,
-            self::COUNTRY_HOUSE,
-            self::BUNGALOW,
-            self::RESIDENTIAL_FARM,
-            self::CANAL_HOUSE,
-            self::HOUSE_BOAT,
-            self::MOBILE_HOME,
-            self::GIPSY_CART,
-        ];
-    }
+    case GIPSY_CART = 'GipsyCart';
 }

@@ -9,64 +9,36 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BuyerType.
  *
  *
  */
-class BuyerType
+enum BuyerType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const STARTER = 'Starter';
+    case STARTER = 'Starter';
 
-    public const MOVING_ON = 'MovingOn';
+    case MOVING_ON = 'MovingOn';
 
-    public const EXISTING_TENANT = 'ExistingTenant';
+    case EXISTING_TENANT = 'ExistingTenant';
 
-    public const INVESTOR = 'Investor';
+    case INVESTOR = 'Investor';
 
-    public const EXPAT = 'Expat';
+    case EXPAT = 'Expat';
 
-    public const PARENT = 'Parent';
+    case PARENT = 'Parent';
 
-    public const SECOND_HOUSE = 'SecondHouse';
+    case SECOND_HOUSE = 'SecondHouse';
 
-    public const FARMER = 'Farmer';
+    case FARMER = 'Farmer';
 
-    public const PRIVATE_INDIVIDUAL = 'PrivateIndividual';
+    case PRIVATE_INDIVIDUAL = 'PrivateIndividual';
 
-    public const PROJECT_DEVELOPER = 'ProjectDeveloper';
+    case PROJECT_DEVELOPER = 'ProjectDeveloper';
 
-    public const TENANT = 'Tenant';
+    case TENANT = 'Tenant';
 
-    public const GOVERNMENT = 'Government';
+    case GOVERNMENT = 'Government';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::STARTER,
-            self::MOVING_ON,
-            self::EXISTING_TENANT,
-            self::INVESTOR,
-            self::EXPAT,
-            self::PARENT,
-            self::SECOND_HOUSE,
-            self::FARMER,
-            self::PRIVATE_INDIVIDUAL,
-            self::PROJECT_DEVELOPER,
-            self::TENANT,
-            self::GOVERNMENT,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

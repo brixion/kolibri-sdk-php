@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BusinessPartnerOrderByField.
  *
  * Order BusinessPartners search results by the field indicated by BusinessPartnerOrderByField.
  */
-class BusinessPartnerOrderByField
+enum BusinessPartnerOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DISPLAY_NAME = 'DisplayName';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DISPLAY_NAME,
-        ];
-    }
+    case DISPLAY_NAME = 'DisplayName';
 }

@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * Gender.
  *
  *
  */
-class Gender
+enum Gender: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const UNKNOWN = 'Unknown';
+    case UNKNOWN = 'Unknown';
 
-    public const MALE = 'Male';
+    case MALE = 'Male';
 
-    public const FEMALE = 'Female';
+    case FEMALE = 'Female';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::UNKNOWN,
-            self::MALE,
-            self::FEMALE,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

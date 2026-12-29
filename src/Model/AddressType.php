@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AddressType.
  *
  *
  */
-class AddressType
+enum AddressType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PAST = 'Past';
+    case PAST = 'Past';
 
-    public const FUTURE = 'Future';
+    case FUTURE = 'Future';
 
-    public const CURRENT = 'Current';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PAST,
-            self::FUTURE,
-            self::CURRENT,
-        ];
-    }
+    case CURRENT = 'Current';
 }

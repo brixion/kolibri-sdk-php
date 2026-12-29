@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * OpenHouseRecurrence.
  *
  *
  */
-class OpenHouseRecurrence
+enum OpenHouseRecurrence: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DATE = 'Date';
+    case DATE = 'Date';
 
-    public const WEEKLY = 'Weekly';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DATE,
-            self::WEEKLY,
-        ];
-    }
+    case WEEKLY = 'Weekly';
 }

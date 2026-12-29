@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ChildAgeRange.
  *
  *
  */
-class ChildAgeRange
+enum ChildAgeRange: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const YOUNGER_THEN_SIX = 'YoungerThenSix';
+    case YOUNGER_THEN_SIX = 'YoungerThenSix';
 
-    public const SIX_TO_ELEVEN = 'SixToEleven';
+    case SIX_TO_ELEVEN = 'SixToEleven';
 
-    public const TWELVE_AND_OLDER = 'TwelveAndOlder';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::YOUNGER_THEN_SIX,
-            self::SIX_TO_ELEVEN,
-            self::TWELVE_AND_OLDER,
-        ];
-    }
+    case TWELVE_AND_OLDER = 'TwelveAndOlder';
 }

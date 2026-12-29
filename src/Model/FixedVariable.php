@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * FixedVariable.
  *
  *
  */
-class FixedVariable
+enum FixedVariable: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const FIXED = 'Fixed';
+    case FIXED = 'Fixed';
 
-    public const VARIABLE = 'Variable';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::FIXED,
-            self::VARIABLE,
-        ];
-    }
+    case VARIABLE = 'Variable';
 }

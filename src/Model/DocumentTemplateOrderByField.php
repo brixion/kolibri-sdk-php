@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * DocumentTemplateOrderByField.
  *
  * Order Document Template search results by the field indicated by DocumentTemplate OrderByField.
  */
-class DocumentTemplateOrderByField
+enum DocumentTemplateOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NAME = 'Name';
+    case NAME = 'Name';
 
-    public const RECENTLY_USED = 'RecentlyUsed';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NAME,
-            self::RECENTLY_USED,
-        ];
-    }
+    case RECENTLY_USED = 'RecentlyUsed';
 }

@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AtticOption.
  *
  *
  */
-class AtticOption
+enum AtticOption: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OPTION_FOR_ROOM = 'OptionForRoom';
+    case OPTION_FOR_ROOM = 'OptionForRoom';
 
-    public const STAIRCASE = 'Staircase';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OPTION_FOR_ROOM,
-            self::STAIRCASE,
-        ];
-    }
+    case STAIRCASE = 'Staircase';
 }

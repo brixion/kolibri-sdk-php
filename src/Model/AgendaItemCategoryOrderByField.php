@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AgendaItemCategoryOrderByField.
  *
  * Order AgendaItemCategories search results by the field indicated by AgendaItemCategoryOrderByField.
  */
-class AgendaItemCategoryOrderByField
+enum AgendaItemCategoryOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DISPLAY_NAME = 'DisplayName';
+    case DISPLAY_NAME = 'DisplayName';
 
-    public const PARENT_TYPE = 'ParentType';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DISPLAY_NAME,
-            self::PARENT_TYPE,
-        ];
-    }
+    case PARENT_TYPE = 'ParentType';
 }

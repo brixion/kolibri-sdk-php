@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TypeOfParkingFacility.
  *
  *
  */
-class TypeOfParkingFacility
+enum TypeOfParkingFacility: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PUBLIC_PARKING = 'PublicParking';
+    case PUBLIC_PARKING = 'PublicParking';
 
-    public const PAID_PARKING = 'PaidParking';
+    case PAID_PARKING = 'PaidParking';
 
-    public const CAR_PARK = 'CarPark';
+    case CAR_PARK = 'CarPark';
 
-    public const PERMIT_PARKING = 'PermitParking';
+    case PERMIT_PARKING = 'PermitParking';
 
-    public const ON_OWN_TERRAIN = 'OnOwnTerrain';
+    case ON_OWN_TERRAIN = 'OnOwnTerrain';
 
-    public const ON_CLOSED_GROUND = 'OnClosedGround';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PUBLIC_PARKING,
-            self::PAID_PARKING,
-            self::CAR_PARK,
-            self::PERMIT_PARKING,
-            self::ON_OWN_TERRAIN,
-            self::ON_CLOSED_GROUND,
-        ];
-    }
+    case ON_CLOSED_GROUND = 'OnClosedGround';
 }

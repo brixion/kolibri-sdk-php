@@ -9,115 +9,70 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HeatingMethod.
  *
  *
  */
-class HeatingMethod
+enum HeatingMethod: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const BOILER = 'Boiler';
+    case BOILER = 'Boiler';
 
-    public const COAL_STOVE = 'CoalStove';
+    case COAL_STOVE = 'CoalStove';
 
-    public const BLOCK_HEATING = 'BlockHeating';
+    case BLOCK_HEATING = 'BlockHeating';
 
-    public const DISTRICT_HEATING = 'DistrictHeating';
+    case DISTRICT_HEATING = 'DistrictHeating';
 
-    public const HEARTH = 'Hearth';
+    case HEARTH = 'Hearth';
 
-    public const HOT_AIR_HEATING = 'HotAirHeating';
+    case HOT_AIR_HEATING = 'HotAirHeating';
 
-    public const AIR_CONDITIONING = 'AirConditioning';
+    case AIR_CONDITIONING = 'AirConditioning';
 
-    public const GAS_STOVES = 'GasStoves';
+    case GAS_STOVES = 'GasStoves';
 
-    public const FIREPLACE = 'Fireplace';
+    case FIREPLACE = 'Fireplace';
 
-    public const FIREPLACE_OPTION = 'FireplaceOption';
+    case FIREPLACE_OPTION = 'FireplaceOption';
 
-    public const HEATED_FLOORS = 'HeatedFloors';
+    case HEATED_FLOORS = 'HeatedFloors';
 
-    public const PARTIAL_HEATED_FLOORS = 'PartialHeatedFloors';
+    case PARTIAL_HEATED_FLOORS = 'PartialHeatedFloors';
 
-    public const SOLAR_PANELS = 'SolarPanels';
+    case SOLAR_PANELS = 'SolarPanels';
 
-    public const NO_HEATING = 'NoHeating';
+    case NO_HEATING = 'NoHeating';
 
-    public const ELECTRIC_HEATING = 'ElectricHeating';
+    case ELECTRIC_HEATING = 'ElectricHeating';
 
-    public const WALL_HEATING = 'WallHeating';
+    case WALL_HEATING = 'WallHeating';
 
-    public const HEAT_PUMP = 'HeatPump';
+    case HEAT_PUMP = 'HeatPump';
 
-    public const HEAT_RECOVERY_INSTALLATION = 'HeatRecoveryInstallation';
+    case HEAT_RECOVERY_INSTALLATION = 'HeatRecoveryInstallation';
 
-    public const GEOTHERMAL_ENERGY = 'GeothermalEnergy';
+    case GEOTHERMAL_ENERGY = 'GeothermalEnergy';
 
-    public const WOOD_STOVE = 'WoodStove';
+    case WOOD_STOVE = 'WoodStove';
 
-    public const GAS_STOVE = 'GasStove';
+    case GAS_STOVE = 'GasStove';
 
-    public const FREE_STANDING_HEATING = 'FreeStandingHeating';
+    case FREE_STANDING_HEATING = 'FreeStandingHeating';
 
-    public const AUTOMATIC_HEATING = 'AutomaticHeating';
+    case AUTOMATIC_HEATING = 'AutomaticHeating';
 
-    public const STOVE = 'Stove';
+    case STOVE = 'Stove';
 
-    public const COMBINED_HEATING = 'CombinedHeating';
+    case COMBINED_HEATING = 'CombinedHeating';
 
-    public const SOLID_FUEL = 'SolidFuel';
+    case SOLID_FUEL = 'SolidFuel';
 
-    public const ION = 'Ion';
+    case ION = 'Ion';
 
-    public const WATER_HEATER = 'WaterHeater';
+    case WATER_HEATER = 'WaterHeater';
 
-    public const ALL_BURNER = 'AllBurner';
+    case ALL_BURNER = 'AllBurner';
 
-    public const PELLET_STOVE = 'PelletStove';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::BOILER,
-            self::COAL_STOVE,
-            self::BLOCK_HEATING,
-            self::DISTRICT_HEATING,
-            self::HEARTH,
-            self::HOT_AIR_HEATING,
-            self::AIR_CONDITIONING,
-            self::GAS_STOVES,
-            self::FIREPLACE,
-            self::FIREPLACE_OPTION,
-            self::HEATED_FLOORS,
-            self::PARTIAL_HEATED_FLOORS,
-            self::SOLAR_PANELS,
-            self::NO_HEATING,
-            self::ELECTRIC_HEATING,
-            self::WALL_HEATING,
-            self::HEAT_PUMP,
-            self::HEAT_RECOVERY_INSTALLATION,
-            self::GEOTHERMAL_ENERGY,
-            self::WOOD_STOVE,
-            self::GAS_STOVE,
-            self::FREE_STANDING_HEATING,
-            self::AUTOMATIC_HEATING,
-            self::STOVE,
-            self::COMBINED_HEATING,
-            self::SOLID_FUEL,
-            self::ION,
-            self::WATER_HEATER,
-            self::ALL_BURNER,
-            self::PELLET_STOVE,
-        ];
-    }
+    case PELLET_STOVE = 'PelletStove';
 }

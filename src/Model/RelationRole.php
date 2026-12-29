@@ -9,85 +9,50 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * RelationRole.
  *
  *
  */
-class RelationRole
+enum RelationRole: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const VENDOR = 'Vendor';
+    case VENDOR = 'Vendor';
 
-    public const APPLICANT = 'Applicant';
+    case APPLICANT = 'Applicant';
 
-    public const NOTARY = 'Notary';
+    case NOTARY = 'Notary';
 
-    public const PROPERTY_MANAGER = 'PropertyManager';
+    case PROPERTY_MANAGER = 'PropertyManager';
 
-    public const FINANCIAL_ADVISOR = 'FinancialAdvisor';
+    case FINANCIAL_ADVISOR = 'FinancialAdvisor';
 
-    public const APPRAISER = 'Appraiser';
+    case APPRAISER = 'Appraiser';
 
-    public const PURCHASING_BROKER = 'PurchasingBroker';
+    case PURCHASING_BROKER = 'PurchasingBroker';
 
-    public const INSPECTOR = 'Inspector';
+    case INSPECTOR = 'Inspector';
 
-    public const STYLIST = 'Stylist';
+    case STYLIST = 'Stylist';
 
-    public const PHOTOGRAPHER = 'Photographer';
+    case PHOTOGRAPHER = 'Photographer';
 
-    public const POTENTIAL = 'Potential';
+    case POTENTIAL = 'Potential';
 
-    public const PROJECT_DEVELOPER = 'ProjectDeveloper';
+    case PROJECT_DEVELOPER = 'ProjectDeveloper';
 
-    public const OCCUPANT = 'Occupant';
+    case OCCUPANT = 'Occupant';
 
-    public const SOMEONE_WHO_OPTED = 'SomeoneWhoOpted';
+    case SOMEONE_WHO_OPTED = 'SomeoneWhoOpted';
 
-    public const CLIENT = 'Client';
+    case CLIENT = 'Client';
 
-    public const OFFERING_AGENCY = 'OfferingAgency';
+    case OFFERING_AGENCY = 'OfferingAgency';
 
-    public const TENANT_REPRESENTATION_BROKER = 'TenantRepresentationBroker';
+    case TENANT_REPRESENTATION_BROKER = 'TenantRepresentationBroker';
 
-    public const RENTAL_AGENT = 'RentalAgent';
+    case RENTAL_AGENT = 'RentalAgent';
 
-    public const SALES_BROKER = 'SalesBroker';
+    case SALES_BROKER = 'SalesBroker';
 
-    public const CONTACT_PERSON = 'ContactPerson';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::VENDOR,
-            self::APPLICANT,
-            self::NOTARY,
-            self::PROPERTY_MANAGER,
-            self::FINANCIAL_ADVISOR,
-            self::APPRAISER,
-            self::PURCHASING_BROKER,
-            self::INSPECTOR,
-            self::STYLIST,
-            self::PHOTOGRAPHER,
-            self::POTENTIAL,
-            self::PROJECT_DEVELOPER,
-            self::OCCUPANT,
-            self::SOMEONE_WHO_OPTED,
-            self::CLIENT,
-            self::OFFERING_AGENCY,
-            self::TENANT_REPRESENTATION_BROKER,
-            self::RENTAL_AGENT,
-            self::SALES_BROKER,
-            self::CONTACT_PERSON,
-        ];
-    }
+    case CONTACT_PERSON = 'ContactPerson';
 }

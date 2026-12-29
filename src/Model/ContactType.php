@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ContactType.
  *
  *
  */
-class ContactType
+enum ContactType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NONE = 'None';
+    case NONE = 'None';
 
-    public const SEEKER = 'Seeker';
+    case SEEKER = 'Seeker';
 
-    public const MEMBER = 'Member';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NONE,
-            self::SEEKER,
-            self::MEMBER,
-        ];
-    }
+    case MEMBER = 'Member';
 }

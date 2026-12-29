@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * GardenQuality.
  *
  *
  */
-class GardenQuality
+enum GardenQuality: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const TO_CONSTRUCT = 'ToConstruct';
+    case TO_CONSTRUCT = 'ToConstruct';
 
-    public const DERELICT = 'Derelict';
+    case DERELICT = 'Derelict';
 
-    public const NORMAL = 'Normal';
+    case NORMAL = 'Normal';
 
-    public const BEAUTIFULLY_LANDSCAPED = 'BeautifullyLandscaped';
+    case BEAUTIFULLY_LANDSCAPED = 'BeautifullyLandscaped';
 
-    public const GROOMED = 'Groomed';
+    case GROOMED = 'Groomed';
 
-    public const CONSTRUCTED_BY_ARCHITECT = 'ConstructedByArchitect';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::TO_CONSTRUCT,
-            self::DERELICT,
-            self::NORMAL,
-            self::BEAUTIFULLY_LANDSCAPED,
-            self::GROOMED,
-            self::CONSTRUCTED_BY_ARCHITECT,
-        ];
-    }
+    case CONSTRUCTED_BY_ARCHITECT = 'ConstructedByArchitect';
 }

@@ -9,61 +9,34 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * EnergyClass.
  *
  *
  */
-class EnergyClass
+enum EnergyClass: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const APLUSPLUS = 'Aplusplus';
+    case APLUSPLUS = 'Aplusplus';
 
-    public const APLUS = 'Aplus';
+    case APLUS = 'Aplus';
 
-    public const A = 'A';
+    case A = 'A';
 
-    public const B = 'B';
+    case B = 'B';
 
-    public const C = 'C';
+    case C = 'C';
 
-    public const D = 'D';
+    case D = 'D';
 
-    public const E = 'E';
+    case E = 'E';
 
-    public const F = 'F';
+    case F = 'F';
 
-    public const G = 'G';
+    case G = 'G';
 
-    public const APLUSPLUSPLUS = 'Aplusplusplus';
+    case APLUSPLUSPLUS = 'Aplusplusplus';
 
-    public const APLUSPLUSPLUSPLUS = 'Aplusplusplusplus';
+    case APLUSPLUSPLUSPLUS = 'Aplusplusplusplus';
 
-    public const APLUSPLUSPLUSPLUSPLUS = 'Aplusplusplusplusplus';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::APLUSPLUS,
-            self::APLUS,
-            self::A,
-            self::B,
-            self::C,
-            self::D,
-            self::E,
-            self::F,
-            self::G,
-            self::APLUSPLUSPLUS,
-            self::APLUSPLUSPLUSPLUS,
-            self::APLUSPLUSPLUSPLUSPLUS,
-        ];
-    }
+    case APLUSPLUSPLUSPLUSPLUS = 'Aplusplusplusplusplus';
 }

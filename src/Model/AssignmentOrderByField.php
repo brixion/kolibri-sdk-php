@@ -9,46 +9,24 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AssignmentOrderByField.
  *
  * Order relation search results by the field indicated by AssignmentOrderByField.
  */
-class AssignmentOrderByField
+enum AssignmentOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LOCALITY_STREET_NAME_AND_NUMBER = 'LocalityStreetNameAndNumber';
+    case LOCALITY_STREET_NAME_AND_NUMBER = 'LocalityStreetNameAndNumber';
 
-    public const MODIFICATION_DATE = 'ModificationDate';
+    case MODIFICATION_DATE = 'ModificationDate';
 
-    public const CREATION_DATE = 'CreationDate';
+    case CREATION_DATE = 'CreationDate';
 
-    public const CONSTRUCTION_NUMBER = 'ConstructionNumber';
+    case CONSTRUCTION_NUMBER = 'ConstructionNumber';
 
-    public const KEY_NUMBER = 'KeyNumber';
+    case KEY_NUMBER = 'KeyNumber';
 
-    public const ACTIVITY_AND_DATE_TIME_MODIFIED = 'ActivityAndDateTimeModified';
+    case ACTIVITY_AND_DATE_TIME_MODIFIED = 'ActivityAndDateTimeModified';
 
-    public const ASSIGNMENT_TYPE = 'AssignmentType';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LOCALITY_STREET_NAME_AND_NUMBER,
-            self::MODIFICATION_DATE,
-            self::CREATION_DATE,
-            self::CONSTRUCTION_NUMBER,
-            self::KEY_NUMBER,
-            self::ACTIVITY_AND_DATE_TIME_MODIFIED,
-            self::ASSIGNMENT_TYPE,
-        ];
-    }
+    case ASSIGNMENT_TYPE = 'AssignmentType';
 }

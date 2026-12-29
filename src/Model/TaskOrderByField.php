@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TaskOrderByField.
  *
  * Order task search results by the field indicated by TaskOrderByField.
  */
-class TaskOrderByField
+enum TaskOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DEFAULT_ORDER = 'DefaultOrder';
+    case DEFAULT_ORDER = 'DefaultOrder';
 
-    public const END_DATE = 'EndDate';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DEFAULT_ORDER,
-            self::END_DATE,
-        ];
-    }
+    case END_DATE = 'EndDate';
 }

@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * LeaseholdOwnerType.
  *
  *
  */
-class LeaseholdOwnerType
+enum LeaseholdOwnerType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OTHER = 'Other';
+    case OTHER = 'Other';
 
-    public const MUNICIPALITY = 'Municipality';
+    case MUNICIPALITY = 'Municipality';
 
-    public const _PRIVATE = 'Private';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OTHER,
-            self::MUNICIPALITY,
-            self::_PRIVATE,
-        ];
-    }
+    case _PRIVATE = 'Private';
 }

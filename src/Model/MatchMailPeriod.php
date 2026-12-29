@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * MatchMailPeriod.
  *
  *
  */
-class MatchMailPeriod
+enum MatchMailPeriod: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NEVER = 'Never';
+    case NEVER = 'Never';
 
-    public const DAILY = 'Daily';
+    case DAILY = 'Daily';
 
-    public const WEEKLY = 'Weekly';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NEVER,
-            self::DAILY,
-            self::WEEKLY,
-        ];
-    }
+    case WEEKLY = 'Weekly';
 }

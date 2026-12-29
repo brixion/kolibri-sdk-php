@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BeverageHospitalitySectorType.
  *
  *
  */
-class BeverageHospitalitySectorType
+enum BeverageHospitalitySectorType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CAFE = 'Cafe';
+    case CAFE = 'Cafe';
 
-    public const EAT_CAFE = 'EatCafe';
+    case EAT_CAFE = 'EatCafe';
 
-    public const DISCO = 'Disco';
+    case DISCO = 'Disco';
 
-    public const CAFE_HALL_CENTER = 'CafeHallCenter';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CAFE,
-            self::EAT_CAFE,
-            self::DISCO,
-            self::CAFE_HALL_CENTER,
-        ];
-    }
+    case CAFE_HALL_CENTER = 'CafeHallCenter';
 }

@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * UnitOfVolume.
  *
  *
  */
-class UnitOfVolume
+enum UnitOfVolume: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CUBIC_METER = 'CubicMeter';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CUBIC_METER,
-        ];
-    }
+    case CUBIC_METER = 'CubicMeter';
 }

@@ -9,28 +9,12 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SearchAssignmentOrderByField.
  *
  *
  */
-class SearchAssignmentOrderByField
+enum SearchAssignmentOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CREATION_DATE = 'CreationDate';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CREATION_DATE,
-        ];
-    }
+    case CREATION_DATE = 'CreationDate';
 }

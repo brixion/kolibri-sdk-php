@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SearchAssignmentPeculiarityType.
  *
  *
  */
-class SearchAssignmentPeculiarityType
+enum SearchAssignmentPeculiarityType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const TARGET_GROUP_LISTING = 'TargetGroupListing';
+    case TARGET_GROUP_LISTING = 'TargetGroupListing';
 
-    public const RECREATIONAL_LISTING = 'RecreationalListing';
+    case RECREATIONAL_LISTING = 'RecreationalListing';
 
-    public const MONUMENTAL_LISTING = 'MonumentalListing';
+    case MONUMENTAL_LISTING = 'MonumentalListing';
 
-    public const TIMESHARE_LISTING = 'TimeshareListing';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::TARGET_GROUP_LISTING,
-            self::RECREATIONAL_LISTING,
-            self::MONUMENTAL_LISTING,
-            self::TIMESHARE_LISTING,
-        ];
-    }
+    case TIMESHARE_LISTING = 'TimeshareListing';
 }

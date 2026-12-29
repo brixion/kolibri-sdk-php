@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BusinessSpecification.
  *
  *
  */
-class BusinessSpecification
+enum BusinessSpecification: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const GOODWILL = 'Goodwill';
+    case GOODWILL = 'Goodwill';
 
-    public const INVENTORY = 'Inventory';
+    case INVENTORY = 'Inventory';
 
-    public const STAFF = 'Staff';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::GOODWILL,
-            self::INVENTORY,
-            self::STAFF,
-        ];
-    }
+    case STAFF = 'Staff';
 }

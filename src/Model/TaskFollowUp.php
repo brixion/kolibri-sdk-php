@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TaskFollowUp.
  *
  *
  */
-class TaskFollowUp
+enum TaskFollowUp: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const NONE = 'None';
+    case NONE = 'None';
 
-    public const TODAY = 'Today';
+    case TODAY = 'Today';
 
-    public const TOMORROW = 'Tomorrow';
+    case TOMORROW = 'Tomorrow';
 
-    public const THIS_WEEK = 'ThisWeek';
+    case THIS_WEEK = 'ThisWeek';
 
-    public const NEXT_WEEK = 'NextWeek';
+    case NEXT_WEEK = 'NextWeek';
 
-    public const NO_DATE = 'NoDate';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::NONE,
-            self::TODAY,
-            self::TOMORROW,
-            self::THIS_WEEK,
-            self::NEXT_WEEK,
-            self::NO_DATE,
-        ];
-    }
+    case NO_DATE = 'NoDate';
 }

@@ -9,52 +9,28 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PriceCode.
  *
  *
  */
-class PriceCode
+enum PriceCode: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const HIGHER_BUDGET = 'HigherBudget';
+    case HIGHER_BUDGET = 'HigherBudget';
 
-    public const PUBLIC_AUCTION = 'PublicAuction';
+    case PUBLIC_AUCTION = 'PublicAuction';
 
-    public const IN_CONSULTATION = 'InConsultation';
+    case IN_CONSULTATION = 'InConsultation';
 
-    public const TO_BE_NEGOTIATED = 'ToBeNegotiated';
+    case TO_BE_NEGOTIATED = 'ToBeNegotiated';
 
-    public const ON_REQUEST = 'OnRequest';
+    case ON_REQUEST = 'OnRequest';
 
-    public const ANY_PLAUSIBLE_BID = 'AnyPlausibleBid';
+    case ANY_PLAUSIBLE_BID = 'AnyPlausibleBid';
 
-    public const FIXED_PRICE = 'FixedPrice';
+    case FIXED_PRICE = 'FixedPrice';
 
-    public const BY_TENDER = 'ByTender';
+    case BY_TENDER = 'ByTender';
 
-    public const ASKING_PRICE = 'AskingPrice';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::HIGHER_BUDGET,
-            self::PUBLIC_AUCTION,
-            self::IN_CONSULTATION,
-            self::TO_BE_NEGOTIATED,
-            self::ON_REQUEST,
-            self::ANY_PLAUSIBLE_BID,
-            self::FIXED_PRICE,
-            self::BY_TENDER,
-            self::ASKING_PRICE,
-        ];
-    }
+    case ASKING_PRICE = 'AskingPrice';
 }

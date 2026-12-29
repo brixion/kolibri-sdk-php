@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BogCombinationObjectStatus.
  *
  *
  */
-class BogCombinationObjectStatus
+enum BogCombinationObjectStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PRESENT = 'Present';
+    case PRESENT = 'Present';
 
-    public const POSSIBLE = 'Possible';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PRESENT,
-            self::POSSIBLE,
-        ];
-    }
+    case POSSIBLE = 'Possible';
 }

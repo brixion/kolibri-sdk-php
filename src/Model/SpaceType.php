@@ -9,85 +9,50 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SpaceType.
  *
  *
  */
-class SpaceType
+enum SpaceType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const KITCHEN = 'Kitchen';
+    case KITCHEN = 'Kitchen';
 
-    public const BATHROOM = 'Bathroom';
+    case BATHROOM = 'Bathroom';
 
-    public const BALCONY = 'Balcony';
+    case BALCONY = 'Balcony';
 
-    public const ROOF_TERRACE = 'RoofTerrace';
+    case ROOF_TERRACE = 'RoofTerrace';
 
-    public const BEDROOM = 'Bedroom';
+    case BEDROOM = 'Bedroom';
 
-    public const LIVING_ROOM = 'LivingRoom';
+    case LIVING_ROOM = 'LivingRoom';
 
-    public const UTILITY_ROOM = 'UtilityRoom';
+    case UTILITY_ROOM = 'UtilityRoom';
 
-    public const SHOWER = 'Shower';
+    case SHOWER = 'Shower';
 
-    public const TOILET = 'Toilet';
+    case TOILET = 'Toilet';
 
-    public const CORRIDOR = 'Corridor';
+    case CORRIDOR = 'Corridor';
 
-    public const ENCLOSED_PORCH = 'EnclosedPorch';
+    case ENCLOSED_PORCH = 'EnclosedPorch';
 
-    public const HALL = 'Hall';
+    case HALL = 'Hall';
 
-    public const BOILER_ROOM = 'BoilerRoom';
+    case BOILER_ROOM = 'BoilerRoom';
 
-    public const STORE_ROOM = 'StoreRoom';
+    case STORE_ROOM = 'StoreRoom';
 
-    public const STORAGE = 'Storage';
+    case STORAGE = 'Storage';
 
-    public const DORMER = 'Dormer';
+    case DORMER = 'Dormer';
 
-    public const LOGGIA = 'Loggia';
+    case LOGGIA = 'Loggia';
 
-    public const VESTIBULE = 'Vestibule';
+    case VESTIBULE = 'Vestibule';
 
-    public const LAUNDRY_ROOM = 'LaundryRoom';
+    case LAUNDRY_ROOM = 'LaundryRoom';
 
-    public const CONSERVATORY = 'Conservatory';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::KITCHEN,
-            self::BATHROOM,
-            self::BALCONY,
-            self::ROOF_TERRACE,
-            self::BEDROOM,
-            self::LIVING_ROOM,
-            self::UTILITY_ROOM,
-            self::SHOWER,
-            self::TOILET,
-            self::CORRIDOR,
-            self::ENCLOSED_PORCH,
-            self::HALL,
-            self::BOILER_ROOM,
-            self::STORE_ROOM,
-            self::STORAGE,
-            self::DORMER,
-            self::LOGGIA,
-            self::VESTIBULE,
-            self::LAUNDRY_ROOM,
-            self::CONSERVATORY,
-        ];
-    }
+    case CONSERVATORY = 'Conservatory';
 }

@@ -9,43 +9,22 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * AssignmentType.
  *
  *
  */
-class AssignmentType
+enum AssignmentType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const OBJECT = 'Object';
+    case OBJECT = 'Object';
 
-    public const OBJECT_TYPE = 'ObjectType';
+    case OBJECT_TYPE = 'ObjectType';
 
-    public const PROJECT = 'Project';
+    case PROJECT = 'Project';
 
-    public const ACQUISITION = 'Acquisition';
+    case ACQUISITION = 'Acquisition';
 
-    public const ACQUISITION_OBJECT = 'AcquisitionObject';
+    case ACQUISITION_OBJECT = 'AcquisitionObject';
 
-    public const GENERIC = 'Generic';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::OBJECT,
-            self::OBJECT_TYPE,
-            self::PROJECT,
-            self::ACQUISITION,
-            self::ACQUISITION_OBJECT,
-            self::GENERIC,
-        ];
-    }
+    case GENERIC = 'Generic';
 }

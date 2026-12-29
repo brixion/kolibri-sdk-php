@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PoultryHousingType.
  *
  *
  */
-class PoultryHousingType
+enum PoultryHousingType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const CAGE_HOUSING = 'CageHousing';
+    case CAGE_HOUSING = 'CageHousing';
 
-    public const TRADITIONAL_HOUSING = 'TraditionalHousing';
+    case TRADITIONAL_HOUSING = 'TraditionalHousing';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::CAGE_HOUSING,
-            self::TRADITIONAL_HOUSING,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

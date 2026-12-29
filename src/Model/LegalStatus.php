@@ -9,67 +9,38 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * LegalStatus.
  *
  *
  */
-class LegalStatus
+enum LegalStatus: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const ENTIRE_LOT = 'EntireLot';
+    case ENTIRE_LOT = 'EntireLot';
 
-    public const PARTIAL_LOT = 'PartialLot';
+    case PARTIAL_LOT = 'PartialLot';
 
-    public const APARTMENT_RIGHTS = 'ApartmentRights';
+    case APARTMENT_RIGHTS = 'ApartmentRights';
 
-    public const COOPERATIVE_OWNERSHIP = 'CooperativeOwnership';
+    case COOPERATIVE_OWNERSHIP = 'CooperativeOwnership';
 
-    public const EXISTING = 'Existing';
+    case EXISTING = 'Existing';
 
-    public const NEW_BUILD = 'NewBuild';
+    case NEW_BUILD = 'NewBuild';
 
-    public const FREE_SIMPLE = 'FreeSimple';
+    case FREE_SIMPLE = 'FreeSimple';
 
-    public const SHARED_OWNERSHIP = 'SharedOwnership';
+    case SHARED_OWNERSHIP = 'SharedOwnership';
 
-    public const APARTMENT_OWNERSHIP = 'ApartmentOwnership';
+    case APARTMENT_OWNERSHIP = 'ApartmentOwnership';
 
-    public const COOPERATIVE_HOUSING = 'CooperativeHousing';
+    case COOPERATIVE_HOUSING = 'CooperativeHousing';
 
-    public const IMMOVABLE_PROPERTY = 'ImmovableProperty';
+    case IMMOVABLE_PROPERTY = 'ImmovableProperty';
 
-    public const JOINT_ESTATE = 'JointEstate';
+    case JOINT_ESTATE = 'JointEstate';
 
-    public const MOVABLE_PROPERTY = 'MovableProperty';
+    case MOVABLE_PROPERTY = 'MovableProperty';
 
-    public const RIGHT_OF_SUPERFICIES = 'RightOfSuperficies';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::ENTIRE_LOT,
-            self::PARTIAL_LOT,
-            self::APARTMENT_RIGHTS,
-            self::COOPERATIVE_OWNERSHIP,
-            self::EXISTING,
-            self::NEW_BUILD,
-            self::FREE_SIMPLE,
-            self::SHARED_OWNERSHIP,
-            self::APARTMENT_OWNERSHIP,
-            self::COOPERATIVE_HOUSING,
-            self::IMMOVABLE_PROPERTY,
-            self::JOINT_ESTATE,
-            self::MOVABLE_PROPERTY,
-            self::RIGHT_OF_SUPERFICIES,
-        ];
-    }
+    case RIGHT_OF_SUPERFICIES = 'RightOfSuperficies';
 }

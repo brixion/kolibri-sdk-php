@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BrochureType.
  *
  *
  */
-class BrochureType
+enum BrochureType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const BROCHURE = 'Brochure';
+    case BROCHURE = 'Brochure';
 
-    public const CONVERSHEET = 'Conversheet';
+    case CONVERSHEET = 'Conversheet';
 
-    public const WINDOW_PRESENTATION = 'WindowPresentation';
+    case WINDOW_PRESENTATION = 'WindowPresentation';
 
-    public const OTHER = 'Other';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::BROCHURE,
-            self::CONVERSHEET,
-            self::WINDOW_PRESENTATION,
-            self::OTHER,
-        ];
-    }
+    case OTHER = 'Other';
 }

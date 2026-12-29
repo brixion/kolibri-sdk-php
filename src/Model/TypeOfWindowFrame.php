@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * TypeOfWindowFrame.
  *
  *
  */
-class TypeOfWindowFrame
+enum TypeOfWindowFrame: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const PLASTIC = 'Plastic';
+    case PLASTIC = 'Plastic';
 
-    public const PARTIAL_WOOD = 'PartialWood';
+    case PARTIAL_WOOD = 'PartialWood';
 
-    public const WOOD = 'Wood';
+    case WOOD = 'Wood';
 
-    public const ALUMINUM = 'Aluminum';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::PLASTIC,
-            self::PARTIAL_WOOD,
-            self::WOOD,
-            self::ALUMINUM,
-        ];
-    }
+    case ALUMINUM = 'Aluminum';
 }

@@ -9,34 +9,16 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ConfidentialityLevel.
  *
  *
  */
-class ConfidentialityLevel
+enum ConfidentialityLevel: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const LIMITED_AUDIENCE = 'LimitedAudience';
+    case LIMITED_AUDIENCE = 'LimitedAudience';
 
-    public const _PUBLIC = 'Public';
+    case _PUBLIC = 'Public';
 
-    public const CONFIDENTIAL = 'Confidential';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::LIMITED_AUDIENCE,
-            self::_PUBLIC,
-            self::CONFIDENTIAL,
-        ];
-    }
+    case CONFIDENTIAL = 'Confidential';
 }

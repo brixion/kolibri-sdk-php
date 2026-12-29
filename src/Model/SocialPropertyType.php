@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * SocialPropertyType.
  *
  *
  */
-class SocialPropertyType
+enum SocialPropertyType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const HEALTHCARE = 'Healthcare';
+    case HEALTHCARE = 'Healthcare';
 
-    public const SPORTS = 'Sports';
+    case SPORTS = 'Sports';
 
-    public const CULTURAL = 'Cultural';
+    case CULTURAL = 'Cultural';
 
-    public const RELIGIOUS = 'Religious';
+    case RELIGIOUS = 'Religious';
 
-    public const EDUCATIONAL = 'Educational';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::HEALTHCARE,
-            self::SPORTS,
-            self::CULTURAL,
-            self::RELIGIOUS,
-            self::EDUCATIONAL,
-        ];
-    }
+    case EDUCATIONAL = 'Educational';
 }

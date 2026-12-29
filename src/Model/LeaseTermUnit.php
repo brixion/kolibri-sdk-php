@@ -9,40 +9,20 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * LeaseTermUnit.
  *
  *
  */
-class LeaseTermUnit
+enum LeaseTermUnit: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DAY = 'Day';
+    case DAY = 'Day';
 
-    public const WEEK = 'Week';
+    case WEEK = 'Week';
 
-    public const MONTH = 'Month';
+    case MONTH = 'Month';
 
-    public const QUARTER = 'Quarter';
+    case QUARTER = 'Quarter';
 
-    public const YEAR = 'Year';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DAY,
-            self::WEEK,
-            self::MONTH,
-            self::QUARTER,
-            self::YEAR,
-        ];
-    }
+    case YEAR = 'Year';
 }

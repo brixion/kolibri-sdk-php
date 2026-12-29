@@ -9,31 +9,14 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * ReminderTermField.
  *
  * Search for a text in one of the fields indicated by the ReminderTermField.
  */
-class ReminderTermField
+enum ReminderTermField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SUBJECT = 'Subject';
+    case SUBJECT = 'Subject';
 
-    public const LOCATION = 'Location';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SUBJECT,
-            self::LOCATION,
-        ];
-    }
+    case LOCATION = 'Location';
 }

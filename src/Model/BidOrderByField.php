@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * BidOrderByField.
  *
  *
  */
-class BidOrderByField
+enum BidOrderByField: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const DEFAULT_ORDER = 'DefaultOrder';
+    case DEFAULT_ORDER = 'DefaultOrder';
 
-    public const AMOUNT = 'Amount';
+    case AMOUNT = 'Amount';
 
-    public const BID_DATE_TIME = 'BidDateTime';
+    case BID_DATE_TIME = 'BidDateTime';
 
-    public const VALID_UNTIL = 'ValidUntil';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::DEFAULT_ORDER,
-            self::AMOUNT,
-            self::BID_DATE_TIME,
-            self::VALID_UNTIL,
-        ];
-    }
+    case VALID_UNTIL = 'ValidUntil';
 }

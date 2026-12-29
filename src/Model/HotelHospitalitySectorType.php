@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * HotelHospitalitySectorType.
  *
  *
  */
-class HotelHospitalitySectorType
+enum HotelHospitalitySectorType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const HOTEL = 'Hotel';
+    case HOTEL = 'Hotel';
 
-    public const LUXURY_HOTEL = 'LuxuryHotel';
+    case LUXURY_HOTEL = 'LuxuryHotel';
 
-    public const CONGRESS_HOTEL = 'CongressHotel';
+    case CONGRESS_HOTEL = 'CongressHotel';
 
-    public const HOTEL_GARNI = 'HotelGarni';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::HOTEL,
-            self::LUXURY_HOTEL,
-            self::CONGRESS_HOTEL,
-            self::HOTEL_GARNI,
-        ];
-    }
+    case HOTEL_GARNI = 'HotelGarni';
 }

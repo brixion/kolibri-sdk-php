@@ -9,37 +9,18 @@ declare(strict_types=1);
 
 namespace Brixion\Kolibri\Model;
 
-use Brixion\Kolibri\ObjectSerializer;
-
 /**
  * PigCompanyType.
  *
  *
  */
-class PigCompanyType
+enum PigCompanyType: string
 {
-    /**
-     * Possible values of this enum
-     */
-    public const SOWS = 'Sows';
+    case SOWS = 'Sows';
 
-    public const MEAT = 'Meat';
+    case MEAT = 'Meat';
 
-    public const SOWS_AND_MEAT = 'SowsAndMeat';
+    case SOWS_AND_MEAT = 'SowsAndMeat';
 
-    public const BREEDING = 'Breeding';
-
-    /**
-     * Gets allowable values of the enum
-     * @return string[]
-     */
-    public static function getAllowableEnumValues()
-    {
-        return [
-            self::SOWS,
-            self::MEAT,
-            self::SOWS_AND_MEAT,
-            self::BREEDING,
-        ];
-    }
+    case BREEDING = 'Breeding';
 }
