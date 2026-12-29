@@ -1372,7 +1372,7 @@ class ObjectTypeAssignment implements ModelInterface, ArrayAccess, \JsonSerializ
         $this->setIfExists('gardens', $data ?? [], null);
         $this->setIfExists('comfort_quality', $data ?? [], null);
         $this->setIfExists('boiler_year_of_construction', $data ?? [], null);
-        $this->setIfExists('boiler_type', $data ?? [], '');
+        $this->setIfExists('boiler_type', $data ?? [], null);
         $this->setIfExists('external_storage', $data ?? [], null);
         $this->setIfExists('building_related_outdoor_space', $data ?? [], null);
         $this->setIfExists('usable_area', $data ?? [], null);

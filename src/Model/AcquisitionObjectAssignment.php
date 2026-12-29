@@ -2298,7 +2298,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
         $this->setIfExists('beverages_non_hospitality_industry_area', $data ?? [], null);
         $this->setIfExists('boiler_fuel', $data ?? [], null);
         $this->setIfExists('boiler_property', $data ?? [], null);
-        $this->setIfExists('boiler_type', $data ?? [], '');
+        $this->setIfExists('boiler_type', $data ?? [], null);
         $this->setIfExists('boiler_year_of_construction', $data ?? [], null);
         $this->setIfExists('building_capacity', $data ?? [], null);
         $this->setIfExists('building_capacity_area_percentage', $data ?? [], null);
@@ -2310,7 +2310,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
         $this->setIfExists('b_vo', $data ?? [], null);
         $this->setIfExists('capacity', $data ?? [], null);
         $this->setIfExists('comfort_quality', $data ?? [], null);
-        $this->setIfExists('company_name', $data ?? [], '');
+        $this->setIfExists('company_name', $data ?? [], null);
         $this->setIfExists('complete_space', $data ?? [], null);
         $this->setIfExists('construction_options', $data ?? [], null);
         $this->setIfExists('building_related_outdoor_space', $data ?? [], null);
@@ -2319,7 +2319,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
         $this->setIfExists('current_destinationd', $data ?? [], null);
         $this->setIfExists('current_usages', $data ?? [], null);
         $this->setIfExists('description', $data ?? [], null);
-        $this->setIfExists('display_name', $data ?? [], '');
+        $this->setIfExists('display_name', $data ?? [], null);
         $this->setIfExists('drainage', $data ?? [], null);
         $this->setIfExists('drainage_horse_rack', $data ?? [], null);
         $this->setIfExists('energy_label', $data ?? [], null);
@@ -2409,7 +2409,7 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
         $this->setIfExists('location_places', $data ?? [], null);
         $this->setIfExists('logistic_function', $data ?? [], null);
         $this->setIfExists('loose_soil_price', $data ?? [], null);
-        $this->setIfExists('lot_name', $data ?? [], '');
+        $this->setIfExists('lot_name', $data ?? [], null);
         $this->setIfExists('maintenance_inside', $data ?? [], null);
         $this->setIfExists('maintenance_outside', $data ?? [], null);
         $this->setIfExists('number_of_animal_places', $data ?? [], null);
@@ -2449,9 +2449,9 @@ class AcquisitionObjectAssignment implements ModelInterface, ArrayAccess, \JsonS
         $this->setIfExists('pollution', $data ?? [], null);
         $this->setIfExists('poultry_farming_subtype', $data ?? [], null);
         $this->setIfExists('public_oriented_services', $data ?? [], null);
-        $this->setIfExists('public_reference', $data ?? [], '');
+        $this->setIfExists('public_reference', $data ?? [], null);
         $this->setIfExists('real_estate_group', $data ?? [], null);
-        $this->setIfExists('region_keys_dsv', $data ?? [], '');
+        $this->setIfExists('region_keys_dsv', $data ?? [], null);
         $this->setIfExists('renovation_year', $data ?? [], null);
         $this->setIfExists('residential_building', $data ?? [], null);
         $this->setIfExists('residential_subtype_other', $data ?? [], null);
