@@ -401,7 +401,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError
+     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse
      */
     public function communicationLogBlobsDefineNew($real_estate_agency_id, $request, string $contentType = self::contentTypes['communicationLogBlobsDefineNew'][0])
     {
@@ -420,7 +420,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function communicationLogBlobsDefineNewWithHttpInfo($real_estate_agency_id, $request, string $contentType = self::contentTypes['communicationLogBlobsDefineNew'][0])
     {
@@ -435,118 +435,6 @@ class CommunicationLogBlobsApi
             }
 
             $statusCode = $response->getStatusCode();
-
-
-            switch ($statusCode) {
-                case 200:
-                    if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 400:
-                    if ('\Brixion\Kolibri\Model\ErrorResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\ErrorResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\ErrorResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 409:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 403:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-            }
 
             if ($statusCode < 200 || $statusCode > 299) {
                 throw new ApiException(
@@ -1073,7 +961,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \SplFileObject|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError
+     * @return \SplFileObject
      */
     public function communicationLogBlobsDownload($communication_log_blob_id, $file_name_and_extension, $real_estate_agency_id, $as_pdf = false, string $contentType = self::contentTypes['communicationLogBlobsDownload'][0])
     {
@@ -1092,7 +980,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \SplFileObject|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \SplFileObject, HTTP status code, HTTP response headers (array of strings)
      */
     public function communicationLogBlobsDownloadWithHttpInfo($communication_log_blob_id, $file_name_and_extension, $real_estate_agency_id, $as_pdf = false, string $contentType = self::contentTypes['communicationLogBlobsDownload'][0])
     {
@@ -1107,118 +995,6 @@ class CommunicationLogBlobsApi
             }
 
             $statusCode = $response->getStatusCode();
-
-
-            switch ($statusCode) {
-                case 200:
-                    if ('\SplFileObject' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\SplFileObject' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\SplFileObject', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 400:
-                    if ('\Brixion\Kolibri\Model\ErrorResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\ErrorResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\ErrorResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 409:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 403:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-            }
 
             if ($statusCode < 200 || $statusCode > 299) {
                 throw new ApiException(
@@ -1518,7 +1294,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsEmailMessageResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse
+     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsEmailMessageResponse
      */
     public function communicationLogBlobsDownloadAsEmailMessage($communication_log_blob_id, $real_estate_agency_id, string $contentType = self::contentTypes['communicationLogBlobsDownloadAsEmailMessage'][0])
     {
@@ -1537,7 +1313,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsEmailMessageResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsEmailMessageResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function communicationLogBlobsDownloadAsEmailMessageWithHttpInfo($communication_log_blob_id, $real_estate_agency_id, string $contentType = self::contentTypes['communicationLogBlobsDownloadAsEmailMessage'][0])
     {
@@ -1552,145 +1328,6 @@ class CommunicationLogBlobsApi
             }
 
             $statusCode = $response->getStatusCode();
-
-
-            switch ($statusCode) {
-                case 200:
-                    if ('\Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsEmailMessageResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsEmailMessageResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsEmailMessageResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 403:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 409:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 404:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 400:
-                    if ('\Brixion\Kolibri\Model\ErrorResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\ErrorResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\ErrorResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-            }
 
             if ($statusCode < 200 || $statusCode > 299) {
                 throw new ApiException(
@@ -1971,7 +1608,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsSmsMessageResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse
+     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsSmsMessageResponse
      */
     public function communicationLogBlobsDownloadAsSmsMessage($communication_log_blob_id, $real_estate_agency_id, string $contentType = self::contentTypes['communicationLogBlobsDownloadAsSmsMessage'][0])
     {
@@ -1990,7 +1627,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsSmsMessageResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsSmsMessageResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function communicationLogBlobsDownloadAsSmsMessageWithHttpInfo($communication_log_blob_id, $real_estate_agency_id, string $contentType = self::contentTypes['communicationLogBlobsDownloadAsSmsMessage'][0])
     {
@@ -2005,145 +1642,6 @@ class CommunicationLogBlobsApi
             }
 
             $statusCode = $response->getStatusCode();
-
-
-            switch ($statusCode) {
-                case 200:
-                    if ('\Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsSmsMessageResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsSmsMessageResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\CommunicationLogBlobsDownloadAsSmsMessageResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 403:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 409:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 404:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 400:
-                    if ('\Brixion\Kolibri\Model\ErrorResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\ErrorResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\ErrorResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-            }
 
             if ($statusCode < 200 || $statusCode > 299) {
                 throw new ApiException(
@@ -2424,7 +1922,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse
+     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse
      */
     public function communicationLogBlobsRead($id, $real_estate_agency_id, string $contentType = self::contentTypes['communicationLogBlobsRead'][0])
     {
@@ -2443,7 +1941,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function communicationLogBlobsReadWithHttpInfo($id, $real_estate_agency_id, string $contentType = self::contentTypes['communicationLogBlobsRead'][0])
     {
@@ -2458,145 +1956,6 @@ class CommunicationLogBlobsApi
             }
 
             $statusCode = $response->getStatusCode();
-
-
-            switch ($statusCode) {
-                case 200:
-                    if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 403:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 409:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 404:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 400:
-                    if ('\Brixion\Kolibri\Model\ErrorResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\ErrorResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\ErrorResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-            }
 
             if ($statusCode < 200 || $statusCode > 299) {
                 throw new ApiException(
@@ -2878,7 +2237,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError
+     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse
      */
     public function communicationLogBlobsSave($real_estate_agency_id, $request, string $contentType = self::contentTypes['communicationLogBlobsSave'][0])
     {
@@ -2897,7 +2256,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function communicationLogBlobsSaveWithHttpInfo($real_estate_agency_id, $request, string $contentType = self::contentTypes['communicationLogBlobsSave'][0])
     {
@@ -2912,145 +2271,6 @@ class CommunicationLogBlobsApi
             }
 
             $statusCode = $response->getStatusCode();
-
-
-            switch ($statusCode) {
-                case 200:
-                    if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\CommunicationLogBlobsSingleItemResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 404:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 400:
-                    if ('\Brixion\Kolibri\Model\ErrorResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\ErrorResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\ErrorResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 409:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 403:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-            }
 
             if ($statusCode < 200 || $statusCode > 299) {
                 throw new ApiException(
@@ -3330,7 +2550,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSearchResponse|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError
+     * @return \Brixion\Kolibri\Model\CommunicationLogBlobsSearchResponse
      */
     public function communicationLogBlobsSearch($real_estate_agency_id, $request, string $contentType = self::contentTypes['communicationLogBlobsSearch'][0])
     {
@@ -3349,7 +2569,7 @@ class CommunicationLogBlobsApi
      *
      * @throws \Brixion\Kolibri\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSearchResponse|\Brixion\Kolibri\Model\ErrorResponse|\Brixion\Kolibri\Model\HttpError|\Brixion\Kolibri\Model\HttpError, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \Brixion\Kolibri\Model\CommunicationLogBlobsSearchResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function communicationLogBlobsSearchWithHttpInfo($real_estate_agency_id, $request, string $contentType = self::contentTypes['communicationLogBlobsSearch'][0])
     {
@@ -3364,118 +2584,6 @@ class CommunicationLogBlobsApi
             }
 
             $statusCode = $response->getStatusCode();
-
-
-            switch ($statusCode) {
-                case 200:
-                    if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSearchResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\CommunicationLogBlobsSearchResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\CommunicationLogBlobsSearchResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 400:
-                    if ('\Brixion\Kolibri\Model\ErrorResponse' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\ErrorResponse' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\ErrorResponse', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 409:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-                case 403:
-                    if ('\Brixion\Kolibri\Model\HttpError' === '\SplFileObject') {
-                        $content = $response->getBody(); //stream goes to serializer
-                    } else {
-                        $content = (string) $response->getBody();
-                        if ('\Brixion\Kolibri\Model\HttpError' !== 'string') {
-                            try {
-                                $content = json_decode($content, false, 512, JSON_THROW_ON_ERROR);
-                            } catch (\JsonException $exception) {
-                                throw new ApiException(
-                                    sprintf(
-                                        'Error JSON decoding server response (%s)',
-                                        $request->getUri(),
-                                    ),
-                                    $statusCode,
-                                    $response->getHeaders(),
-                                    $content,
-                                );
-                            }
-                        }
-                    }
-
-                    return [
-                        ObjectSerializer::deserialize($content, '\Brixion\Kolibri\Model\HttpError', []),
-                        $response->getStatusCode(),
-                        $response->getHeaders(),
-                    ];
-            }
 
             if ($statusCode < 200 || $statusCode > 299) {
                 throw new ApiException(
@@ -4962,7 +4070,7 @@ class CommunicationLogBlobsApi
      */
     protected function createHttpClientOption()
     {
-        $options = [];
+        $options = [RequestOptions::HTTP_ERRORS => true];
         if ($this->config->getDebug()) {
             $options[RequestOptions::DEBUG] = fopen($this->config->getDebugFile(), 'a');
             if (!$options[RequestOptions::DEBUG]) {
